@@ -1,6 +1,355 @@
 {
- "updated": "2026-11-28T02:15:24+00:00",
+ "updated": "2026-11-28T17:14:58+00:00",
  "items": [
+  {
+   "topic": "mind",
+   "kind": "recall",
+   "title": "Quick retrieval: this edition",
+   "body": "Try these from memory before scrolling back: What was Java called before 1995? What does zugzwang mean? Which Tamil scholar is called Tamil Thatha? What magnified the galaxy LAP1-B for Webb? What's the 'fresh start effect'?",
+   "edition": "2026-11-28-pm",
+   "order": 30,
+   "id": "2026-11-28-pm-030"
+  },
+  {
+   "topic": "writing",
+   "kind": "poem",
+   "title": "Night, the last train's hum",
+   "body": "Far off, the last train\nhums along its rail,\na long low note\nthe whole town hears without listening.\n\nThen only the crickets,\nkeeping the tempo\nthe train has handed them.",
+   "who": "Original",
+   "edition": "2026-11-28-pm",
+   "order": 29,
+   "id": "2026-11-28-pm-029"
+  },
+  {
+   "topic": "facts",
+   "kind": "fact",
+   "title": "The axolotl regrows itself",
+   "body": "The axolotl, a smiling salamander from the lakes around Mexico City, can regrow lost limbs, parts of its spinal cord and even parts of its heart and eyes. Unusually, it often stays in its gilled, water-dwelling young form all its life, with feathery gills fanning out from its head.",
+   "q": "Where do wild axolotls come from?",
+   "a": "The lakes and canals around Mexico City, such as Xochimilco.",
+   "edition": "2026-11-28-pm",
+   "order": 28,
+   "id": "2026-11-28-pm-028"
+  },
+  {
+   "topic": "ai",
+   "kind": "idea",
+   "title": "Give the agent a stop rule",
+   "body": "Agents are good at continuing; they are less good at knowing when to pause. Say up front when it should stop and check with you: 'Stop if a test fails twice', 'Ask before deleting anything', 'Pause after the plan, before writing code.' A clear stop rule saves you from returning to a long run that went confidently in the wrong direction.",
+   "hook": "Wonder: what single stop rule would have saved your last long agent run?",
+   "edition": "2026-11-28-pm",
+   "order": 27,
+   "id": "2026-11-28-pm-027"
+  },
+  {
+   "topic": "chess",
+   "kind": "idea",
+   "title": "Zugzwang: when moving is the problem",
+   "body": "Zugzwang is German for 'compulsion to move'. It describes a position where you would be perfectly safe if you could pass, but every legal move makes things worse. Chess has no passing, so it shows up most in endgames, especially king and pawn endings, where a single spare pawn move can decide the game.",
+   "q": "What does zugzwang mean?",
+   "a": "Compulsion to move: any move worsens your position.",
+   "edition": "2026-11-28-pm",
+   "order": 26,
+   "id": "2026-11-28-pm-026"
+  },
+  {
+   "topic": "wisdom",
+   "kind": "quote",
+   "title": "Smile at trouble",
+   "who": "Thirukkural 621 (own rendering)",
+   "body": "When trouble comes, meet it with a smile; nothing overcomes trouble quite like that.",
+   "edition": "2026-11-28-pm",
+   "order": 25,
+   "id": "2026-11-28-pm-025"
+  },
+  {
+   "topic": "craft",
+   "kind": "tip",
+   "title": "Java: Comparator.comparing and thenComparing",
+   "body": "Instead of writing compare() by hand, build sorters from keys: people.sort(Comparator.comparing(Person::city).thenComparing(Person::age).reversed()). Use comparingInt for primitive keys to avoid boxing, and Comparator.nullsLast(...) when a key may be null. Note that reversed() at the end reverses the whole chain, not just the last key.",
+   "q": "In comparing(a).thenComparing(b).reversed(), what gets reversed?",
+   "a": "The whole combined ordering, both a and b.",
+   "edition": "2026-11-28-pm",
+   "order": 24,
+   "id": "2026-11-28-pm-024"
+  },
+  {
+   "topic": "computing",
+   "kind": "fact",
+   "title": "The slide rule, a pocket computer for 350 years",
+   "body": "Around the 1620s, soon after John Napier's logarithms, William Oughtred put two logarithmic scales side by side so that sliding one along the other multiplied numbers. Engineers carried slide rules for the next three and a half centuries, and Apollo astronauts took small ones as backups, until pocket electronic calculators replaced them in the 1970s.",
+   "hook": "Wonder: why does sliding two log scales turn multiplication into addition?",
+   "edition": "2026-11-28-pm",
+   "order": 23,
+   "id": "2026-11-28-pm-023"
+  },
+  {
+   "topic": "adhd",
+   "kind": "tip",
+   "title": "Put a landing between tasks",
+   "body": "Switching straight from one task to the next can leave your attention stuck on the old one. Give yourself a two-minute landing: write one line about where you left off, close those tabs, stand up, have water. Then open only what the next task needs. The note means you don't have to keep the old task in your head.",
+   "edition": "2026-11-28-pm",
+   "order": 22,
+   "id": "2026-11-28-pm-022"
+  },
+  {
+   "topic": "history",
+   "kind": "fact",
+   "title": "Beschi, the Italian who wrote Tamil poetry",
+   "body": "Costanzo Giuseppe Beschi, an Italian Jesuit, arrived in India in 1710 and mastered the language so well that he wrote Thembavani, a long Tamil epic. He compiled Tamil dictionaries and grammars, and translated parts of the Thirukkural into Latin, one of the first ways European readers met it. He took the Tamil name Veeramamunivar.",
+   "q": "Which Tamil classic did Beschi translate in part into Latin?",
+   "a": "The Thirukkural.",
+   "edition": "2026-11-28-pm",
+   "order": 21,
+   "id": "2026-11-28-pm-021"
+  },
+  {
+   "topic": "space",
+   "kind": "news",
+   "title": "Big galaxies hold less dark matter in their hearts",
+   "body": "A study of 136 nearby galaxies, published in Nature Astronomy on 26 November with researchers from the Instituto de Astrofísica de Canarias, found that the inner regions of the most massive galaxies contain less dark matter than leading computer simulations predict, including IllustrisTNG, EAGLE and SIMBA. It is a gentle nudge for the models to be refined.",
+   "hook": "Wonder: how do you weigh something you cannot see?",
+   "source": {
+    "name": "Starlust",
+    "url": "https://starlust.org/space-weekly-recap-november-21-november-27-2026-key-stories-you-may-have-missed/"
+   },
+   "edition": "2026-11-28-pm",
+   "order": 20,
+   "id": "2026-11-28-pm-020"
+  },
+  {
+   "topic": "mind",
+   "kind": "idea",
+   "title": "The IKEA effect",
+   "body": "In experiments by Michael Norton, Daniel Mochon and Dan Ariely, people valued storage boxes they had assembled themselves more highly than identical ready-built ones, as long as they finished them. Effort makes things feel ours. It is worth remembering when reviewing your own work: some of your fondness for it is the effort talking.",
+   "q": "What condition did the IKEA effect depend on in the experiments?",
+   "a": "Finishing the assembly; incomplete builds lost the extra value.",
+   "edition": "2026-11-28-pm",
+   "order": 19,
+   "id": "2026-11-28-pm-019"
+  },
+  {
+   "topic": "writing",
+   "kind": "tip",
+   "title": "Arrive late, leave early",
+   "body": "Screenwriters have an old rule for scenes: enter as late as you can and leave as soon as the point has landed. Skip the knock on the door and the 'how are you'; begin mid-conversation, just before the thing that matters. End on the turn, not on the goodbyes. Readers fill in the edges happily.",
+   "edition": "2026-11-28-pm",
+   "order": 18,
+   "id": "2026-11-28-pm-018"
+  },
+  {
+   "topic": "ai",
+   "kind": "news",
+   "title": "An AI agent pays a shop directly from a bank",
+   "body": "TrueLayer says an AI agent working for Papa John's made the first agent-initiated Pay by Bank payment to a named UK retailer on 27 November. The pilot ran inside the Financial Conduct Authority's Supercharged Sandbox with Lloyds and NatWest, testing how a person can let an agent pay on their behalf while staying in control of the approval.",
+   "hook": "Wonder: what should an agent always ask you before spending your money?",
+   "source": {
+    "name": "RIO Rundown",
+    "url": "https://riorundown.substack.com/p/ai-news-nov-28-2026-ai-infrastructure"
+   },
+   "edition": "2026-11-28-pm",
+   "order": 17,
+   "id": "2026-11-28-pm-017"
+  },
+  {
+   "topic": "facts",
+   "kind": "fact",
+   "title": "The kiwi's enormous egg",
+   "body": "New Zealand's kiwi is about the size of a chicken, yet a female lays an egg that can be close to a fifth of her own body weight, one of the largest eggs for body size of any bird. The father usually does most of the sitting on it, for around two and a half months.",
+   "q": "Roughly what fraction of a female kiwi's weight can her egg be?",
+   "a": "Close to a fifth.",
+   "edition": "2026-11-28-pm",
+   "order": 16,
+   "id": "2026-11-28-pm-016"
+  },
+  {
+   "topic": "craft",
+   "kind": "idea",
+   "title": "Sliding-window rate limits",
+   "body": "A fixed window ('100 requests per minute, counting from :00') lets a client send 100 at 0:59 and 100 more at 1:00. A sliding window counts the last 60 seconds from right now instead. A cheap approximation keeps two counters, this minute and the last, and weights the old one by how much of it still overlaps the window.",
+   "hook": "Wonder: why might a fixed window let twice the allowed traffic through in two seconds?",
+   "edition": "2026-11-28-pm",
+   "order": 15,
+   "id": "2026-11-28-pm-015"
+  },
+  {
+   "topic": "chess",
+   "kind": "idea",
+   "title": "Why it's called the Petrov",
+   "body": "The defence 1.e4 e5 2.Nf3 Nf6 is named after Alexander Petrov, a nineteenth-century Russian master who analysed it, along with Carl Jaenisch. In many languages it is simply called the Russian Game. Black answers the attack on e5 by counter-attacking e4, and the symmetry it often produces has made it a favourite of players who want a solid, hard-to-crack position.",
+   "q": "What does Black do in the Petrov instead of defending the e5 pawn?",
+   "a": "Counter-attacks White's e4 pawn with 2...Nf6.",
+   "edition": "2026-11-28-pm",
+   "order": 14,
+   "id": "2026-11-28-pm-014"
+  },
+  {
+   "topic": "writing",
+   "kind": "story",
+   "title": "The tailor's last button",
+   "body": "Every Saturday Raman closed his shop at nine, but he always left one shirt unfinished on purpose, missing only its last button. 'So Monday has a beginning,' he told his granddaughter. Years later she ran the shop herself. On her first Saturday she sewed every button, looked at the finished rack, then quietly snipped one off and set it in the tin.",
+   "who": "Original",
+   "edition": "2026-11-28-pm",
+   "order": 13,
+   "id": "2026-11-28-pm-013"
+  },
+  {
+   "topic": "computing",
+   "kind": "fact",
+   "title": "Java was first called Oak",
+   "body": "In 1991 James Gosling and a small team at Sun Microsystems began the 'Green Project' to write software for consumer devices like set-top boxes. Gosling's new language was named Oak, reportedly after a tree outside his office. The name was already taken as a trademark, so in 1995 it launched to the world as Java.",
+   "q": "What was Java called before 1995?",
+   "a": "Oak.",
+   "edition": "2026-11-28-pm",
+   "order": 12,
+   "id": "2026-11-28-pm-012"
+  },
+  {
+   "topic": "wisdom",
+   "kind": "quote",
+   "title": "Knowing when",
+   "who": "Sun Tzu, The Art of War III (tr. Lionel Giles, 1910)",
+   "body": "He will win who knows when to fight and when not to fight.",
+   "edition": "2026-11-28-pm",
+   "order": 11,
+   "id": "2026-11-28-pm-011"
+  },
+  {
+   "topic": "space",
+   "kind": "news",
+   "title": "Progress 97 docks with the space station",
+   "body": "The uncrewed Progress 97 cargo ship docked with the International Space Station on 26 November, at the Earth-facing port of the Rassvet module, two days after launching from Baikonur. It brought about three tonnes of food, fuel and supplies, and will stay attached for about eight months. A Cygnus XL cargo ship is due to follow on Sunday.",
+   "q": "Roughly how long will Progress 97 stay docked at the ISS?",
+   "a": "About eight months.",
+   "source": {
+    "name": "Starlust",
+    "url": "https://starlust.org/space-weekly-recap-november-21-november-27-2026-key-stories-you-may-have-missed/"
+   },
+   "edition": "2026-11-28-pm",
+   "order": 10,
+   "id": "2026-11-28-pm-010"
+  },
+  {
+   "topic": "mind",
+   "kind": "idea",
+   "title": "The fresh start effect",
+   "body": "Hengchen Dai, Katherine Milkman and Jason Riis found that people are more likely to begin new goals at 'temporal landmarks': the start of a week, a month, a year, or just after a birthday. Google searches for 'diet' and gym visits both rise at these points. You can make your own landmark by naming one: 'From Monday, the first hour is for reading.'",
+   "q": "What do researchers call the boost in motivation at the start of a week or month?",
+   "a": "The fresh start effect.",
+   "edition": "2026-11-28-pm",
+   "order": 9,
+   "id": "2026-11-28-pm-009"
+  },
+  {
+   "topic": "ai",
+   "kind": "news",
+   "title": "AWS adds Nitro Sandboxes for isolated workloads",
+   "body": "Announced at KubeCon + CloudNativeCon, AWS Nitro Sandboxes create isolated compartments for containers inside a single EC2 instance, using the Nitro hypervisor. A confidential mode stops even the parent instance from looking inside. They run with EKS or ECS, which suits teams that want to give AI agents a safe place to run untrusted code.",
+   "hook": "Wonder: what is the smallest box an agent's code needs to run safely?",
+   "source": {
+    "name": "RIO Rundown",
+    "url": "https://riorundown.substack.com/p/ai-news-nov-28-2026-ai-infrastructure"
+   },
+   "edition": "2026-11-28-pm",
+   "order": 8,
+   "id": "2026-11-28-pm-008"
+  },
+  {
+   "topic": "facts",
+   "kind": "fact",
+   "title": "A cashew grows outside its fruit",
+   "body": "Each cashew nut hangs below a fleshy, pear-shaped 'cashew apple', in a kidney-shaped shell of its own. The apple is juicy and is eaten or made into drinks in places like Goa, while the nut has to be roasted out of its shell before it is safe to eat.",
+   "hook": "Wonder: why might a plant hang its seed outside the fruit?",
+   "edition": "2026-11-28-pm",
+   "order": 7,
+   "id": "2026-11-28-pm-007"
+  },
+  {
+   "topic": "history",
+   "kind": "fact",
+   "title": "U. V. Swaminatha Iyer, the manuscript hunter",
+   "body": "In the late 1800s many Sangam-era Tamil classics survived only on fragile palm leaves scattered across monasteries and family homes. U. V. Swaminatha Iyer spent decades travelling to find them, comparing copies line by line and printing careful editions, including Civaka Cintamani in 1887. Tamils still call him 'Tamil Thatha', grandfather of Tamil.",
+   "q": "What affectionate title is U. V. Swaminatha Iyer known by?",
+   "a": "Tamil Thatha, 'grandfather of Tamil'.",
+   "edition": "2026-11-28-pm",
+   "order": 6,
+   "id": "2026-11-28-pm-006"
+  },
+  {
+   "topic": "craft",
+   "kind": "tip",
+   "title": "Java: Collectors.groupingBy",
+   "body": "Collectors.groupingBy turns a stream into a Map of lists in one line: orders.stream().collect(groupingBy(Order::city)) gives Map<String, List<Order>>. Add a second collector to summarise each group instead, such as groupingBy(Order::city, counting()) for counts or summingInt(Order::qty) for totals.",
+   "q": "How do you get counts per key instead of lists with groupingBy?",
+   "a": "Pass a downstream collector: groupingBy(keyFn, Collectors.counting()).",
+   "edition": "2026-11-28-pm",
+   "order": 5,
+   "id": "2026-11-28-pm-005"
+  },
+  {
+   "topic": "adhd",
+   "kind": "tip",
+   "title": "Stop where you know what comes next",
+   "body": "When you pause a piece of work, stop just before an easy step, not at a neat finish. Leave a half-written sentence, a test you already know how to fix, or a note that says 'next: add the totals'. Tomorrow you start with something obvious to do, and starting is often the hardest part.",
+   "hook": "Wonder: what is the easy next step you could leave for tomorrow's you?",
+   "edition": "2026-11-28-pm",
+   "order": 4,
+   "id": "2026-11-28-pm-004"
+  },
+  {
+   "topic": "ai",
+   "kind": "news",
+   "title": "OS-Omni tests agents on six kinds of screens",
+   "body": "A new benchmark called OS-Omni measures computer-use agents across Windows, Ubuntu, macOS, iOS, Android and the web. The best agent reached an average success rate of 68.5%, against a human reference of 77.3%. Agents were noticeably weaker on Apple's iOS and macOS than elsewhere, a useful hint about where the training data is thin.",
+   "q": "On which platforms did computer-use agents do worst in OS-Omni?",
+   "a": "iOS and macOS.",
+   "source": {
+    "name": "AI Agent Store",
+    "url": "https://aiagentstore.ai/ai-agent-news/this-week"
+   },
+   "edition": "2026-11-28-pm",
+   "order": 3,
+   "id": "2026-11-28-pm-003"
+  },
+  {
+   "topic": "writing",
+   "kind": "poem",
+   "title": "Saturday, half past ten",
+   "body": "The week has put its shoes away.\nThe kettle ticks as it cools,\na moth considers the bulb\nand decides against it.\n\nNothing is due.\nEven the clock on the wall\nseems to be reading\nrather than counting.",
+   "who": "Original",
+   "edition": "2026-11-28-pm",
+   "order": 2,
+   "id": "2026-11-28-pm-002"
+  },
+  {
+   "topic": "space",
+   "kind": "news",
+   "title": "Webb finds a galaxy made of almost pristine gas",
+   "body": "A team led by Kimihiko Nakajima of Kanazawa University used Webb to study LAP1-B, a galaxy seen as it was about 800 million years after the Big Bang. A foreground galaxy cluster magnified it roughly 100 times, and more than 30 hours of spectroscopy showed oxygen at only about 1/240th of the Sun's level, the most chemically primitive star-forming galaxy found so far. Its unusual carbon-to-oxygen ratio matches what theory expects from the very first generation of stars.",
+   "q": "What natural 'lens' let Webb see the faint galaxy LAP1-B in detail?",
+   "a": "Gravitational lensing by a foreground galaxy cluster, magnifying it about 100 times.",
+   "source": {
+    "name": "ScienceDaily (Kanazawa University)",
+    "url": "https://www.sciencedaily.com/releases/2026/11/261126063322.htm"
+   },
+   "edition": "2026-11-28-pm",
+   "order": 1,
+   "id": "2026-11-28-pm-001"
+  },
+  {
+   "topic": "chess",
+   "kind": "news",
+   "title": "Geneva: Game 4 opens with a Petrov",
+   "body": "With the match level at 1.5–1.5 after three draws, Gukesh opened Game 4 with 1.e4 and Sindarov answered with the Petrov's Defence. After 3.d4 Nxe4 4.dxe5 d5 5.Be2, Sindarov spent about 18 minutes before 5...Nc6, and by 6...a6 the players had left every game in the Mega database behind. Game 5 follows on Sunday, with Sindarov back on the white side, again at 19:30 India time.",
+   "hook": "Wonder: why would a player spend 18 minutes on move five of a prepared opening?",
+   "source": {
+    "name": "ChessBase India",
+    "url": "https://chessbase.in/news-bites/game-4-starts-sindarov-goes-for-the-petrov"
+   },
+   "edition": "2026-11-28-pm",
+   "order": 0,
+   "id": "2026-11-28-pm-000"
+  },
   {
    "topic": "mind",
    "kind": "recall",
@@ -9753,354 +10102,6 @@
    "edition": "2026-11-14-am",
    "order": 17,
    "id": "2026-11-14-am-017"
-  },
-  {
-   "topic": "writing",
-   "kind": "idea",
-   "title": "Fix the verb, drop the adverb",
-   "body": "'She walked slowly' asks two words to do one job. 'She ambled', 'she trudged', 'she drifted' each carry a different mood in a single word. When you spot an adverb leaning on a verb, try swapping in a stronger verb. Keep the adverb only when it adds something the verb can't.",
-   "q": "What's a one-word alternative to 'walked slowly' that adds mood?",
-   "a": "Any precise verb, e.g. ambled, trudged, drifted, strolled.",
-   "edition": "2026-11-14-am",
-   "order": 16,
-   "id": "2026-11-14-am-016"
-  },
-  {
-   "topic": "chess",
-   "kind": "news",
-   "title": "A 15-year-old wins Freestyle Friday",
-   "body": "International Master Khuong Duy Dau, a 15-year-old from Vietnam, won Chess.com's Freestyle Friday on 13 November, finishing a clear 1.5 points ahead of second place. Freestyle (Chess960) shuffles the back-rank pieces, so memorised openings help much less and fresh thinking from move one is rewarded.",
-   "hook": "Wonder: which of your skills would survive if the 'starting position' of your work were shuffled?",
-   "source": {
-    "name": "Chess.com",
-    "url": "https://www.chess.com/news/view/dau-wins-freestyle-friday-november-13-2026"
-   },
-   "edition": "2026-11-14-am",
-   "order": 15,
-   "id": "2026-11-14-am-015"
-  },
-  {
-   "topic": "craft",
-   "kind": "tip",
-   "title": "Java 11: String.repeat",
-   "body": "Need a divider line or some padding? Since Java 11, \"-\".repeat(40) gives you forty dashes, no loop or StringBuilder needed. repeat(0) returns an empty string, and a negative count throws IllegalArgumentException.",
-   "q": "What does \"ab\".repeat(3) return?",
-   "a": "\"ababab\"",
-   "edition": "2026-11-14-am",
-   "order": 14,
-   "id": "2026-11-14-am-014"
-  },
-  {
-   "topic": "wisdom",
-   "kind": "quote",
-   "title": "First, who you would be",
-   "body": "First say to yourself what you would be; and then do what you have to do.",
-   "who": "Epictetus, Discourses (III.23)",
-   "edition": "2026-11-14-am",
-   "order": 13,
-   "id": "2026-11-14-am-013"
-  },
-  {
-   "topic": "computing",
-   "kind": "fact",
-   "title": "ELIZA, the 1966 conversation",
-   "body": "In the mid-1960s at MIT, Joseph Weizenbaum wrote ELIZA, a program that chatted by matching patterns and reflecting your words back, most famously in a 'DOCTOR' script that imitated a gentle therapist. It understood nothing, yet people found talking to it surprisingly absorbing. Weizenbaum himself became one of the first thoughtful voices asking how we should relate to machines that seem to listen.",
-   "hook": "Wonder: why does being heard feel real even when we know the listener is simple?",
-   "edition": "2026-11-14-am",
-   "order": 12,
-   "id": "2026-11-14-am-012"
-  },
-  {
-   "topic": "space",
-   "kind": "news",
-   "title": "A white dwarf that ticks every 7.9 minutes",
-   "body": "Astronomers from Curtin University and ICRAR found a white dwarf sending out radio pulses every 7.9 minutes while it orbits a Sun-like star. It's the first time this kind of slow, repeating radio signal has been traced to a white dwarf paired with a Sun-like partner, and the pulses seem to carry hints of activity on the companion star. The system goes by GPM J071507-114153.",
-   "q": "How often does this white dwarf's radio signal repeat?",
-   "a": "About every 7.9 minutes.",
-   "source": {
-    "name": "Sci.News",
-    "url": "https://www.sci.news/astronomy/long-period-transient-white-dwarf-sun-like-star-15195.html"
-   },
-   "edition": "2026-11-14-am",
-   "order": 11,
-   "id": "2026-11-14-am-011"
-  },
-  {
-   "topic": "writing",
-   "kind": "story",
-   "title": "The library's returns slot",
-   "body": "Every night at closing, Meera emptied the returns slot. Most books came back silent. Some came back with things inside: a bus ticket, a pressed neem leaf, a shopping list that said only 'eggs, patience'.\n\nShe kept the list. Over the years she found it again three times, in three different books, in three different hands.\n\nShe never learned who wrote it first. She just bought eggs, and practised the other thing.",
-   "edition": "2026-11-14-am",
-   "order": 10,
-   "id": "2026-11-14-am-010"
-  },
-  {
-   "topic": "facts",
-   "kind": "fact",
-   "title": "Goats see in widescreen",
-   "body": "Goats, sheep and many other grazing animals have horizontal, rectangular pupils. The shape gives them a wide panoramic view of the ground around them, and remarkably, their eyes rotate as they lower their heads to graze so the pupils stay level with the horizon.",
-   "hook": "Wonder: what would your day look like with nearly all-round vision?",
-   "edition": "2026-11-14-am",
-   "order": 9,
-   "id": "2026-11-14-am-009"
-  },
-  {
-   "topic": "mind",
-   "kind": "idea",
-   "title": "Look at the target, not your elbow",
-   "body": "In motor learning, Gabriele Wulf and colleagues found again and again that people learn and perform better with an external focus (the path of the ball, the target, the effect of the movement) than an internal one (what the wrist or elbow is doing). Thinking about body parts tends to make movement stiffer. Coaches now often phrase cues outward: 'push the floor away' rather than 'straighten your knees'.",
-   "q": "Which usually works better for skilled movement: focus on your body, or on the movement's effect?",
-   "a": "On the effect (an external focus).",
-   "edition": "2026-11-14-am",
-   "order": 8,
-   "id": "2026-11-14-am-008"
-  },
-  {
-   "topic": "ai",
-   "kind": "news",
-   "title": "n8n opens up Nod, a personal agent that runs on your machine",
-   "body": "n8n Labs released Nod as open source under the Apache 2.0 licence. It's a personal automation agent that runs locally on a Mac, Windows PC or private server, works inside a sandboxed browser and desktop, and lets you pick which model powers it. The examples are pleasantly ordinary: preparing for a meeting, filing invoices, cancelling a subscription.",
-   "q": "What licence did n8n use for Nod?",
-   "a": "Apache 2.0.",
-   "source": {
-    "name": "AI Daily Digest (DEV Community), 13 Nov 2026",
-    "url": "https://dev.to/hiroki-ii-ai/ai-daily-digest-november-13-2026-gemini-4-hydrogen-goes-default-googles-gemini-glasses-open-2a94"
-   },
-   "edition": "2026-11-14-am",
-   "order": 7,
-   "id": "2026-11-14-am-007"
-  },
-  {
-   "topic": "history",
-   "kind": "fact",
-   "title": "Kamban's Ramayana",
-   "body": "Around the 12th century, the Tamil poet Kambar retold the Ramayana in Tamil verse. The Kamba Ramayanam isn't a translation of Valmiki: it reshapes scenes, lingers on landscapes and emotions, and is loved for its music. A Tamil saying holds that even the loom in Kambar's house could sing verse.",
-   "hook": "Wonder: when a story is retold in a new language, how much of it becomes the new teller's?",
-   "edition": "2026-11-14-am",
-   "order": 6,
-   "id": "2026-11-14-am-006"
-  },
-  {
-   "topic": "adhd",
-   "kind": "tip",
-   "title": "Start with a warm-up task",
-   "body": "'Eat the frog first' doesn't suit every brain. If starting is the hard part, begin with a tiny task you can finish in five minutes: reply to one message, rename one file. A quick win builds momentum, and momentum is easier to steer toward the big task than a cold start is. Just choose the warm-up in advance so it doesn't become the whole morning.",
-   "q": "What's the one guardrail for using a warm-up task?",
-   "a": "Pick it in advance and keep it tiny, so it leads into the main task instead of replacing it.",
-   "edition": "2026-11-14-am",
-   "order": 5,
-   "id": "2026-11-14-am-005"
-  },
-  {
-   "topic": "chess",
-   "kind": "news",
-   "title": "Caruana touches 2800 in Budapest",
-   "body": "On day four of the Total Chess pilot in Budapest, Fabiano Caruana beat Vincent Keymer and climbed to 2800.0 on the live rating list. The same day Magnus Carlsen lost to Haik Martirosyan, a reminder that even long reigns at the top are made of ordinary, winnable games. Group play continues through 15 November.",
-   "hook": "Wonder: what does a rating number actually measure, a person or a recent run of games?",
-   "source": {
-    "name": "Chess.com",
-    "url": "https://www.chess.com/news/view/2026-total-chess-world-championship-tour-pilot-day-4"
-   },
-   "edition": "2026-11-14-am",
-   "order": 4,
-   "id": "2026-11-14-am-004"
-  },
-  {
-   "topic": "craft",
-   "kind": "idea",
-   "title": "LSM trees: write fast, tidy later",
-   "body": "Many databases (Cassandra, RocksDB, LevelDB) use a log-structured merge tree. New writes go into a sorted in-memory table; when it fills, it's flushed to disk as an immutable sorted file. In the background, files are merged ('compaction') so reads don't have to check too many of them. The trade: writes are cheap and sequential, reads may touch several files, and compaction quietly does the housekeeping.",
-   "q": "In an LSM tree, what background process keeps reads from checking too many files?",
-   "a": "Compaction: merging the sorted on-disk files together.",
-   "edition": "2026-11-14-am",
-   "order": 3,
-   "id": "2026-11-14-am-003"
-  },
-  {
-   "topic": "space",
-   "kind": "news",
-   "title": "Perseverance confirms organic carbon in old Mars rocks",
-   "body": "NASA's Perseverance rover has confirmed complex organic carbon sitting just beneath the surface of ancient Martian rocks. Organic carbon isn't a sign of life by itself, but it is one of the ingredients scientists hope to find, and rocks that kept it safe for billions of years are exactly the kind worth bringing home one day.",
-   "q": "Does finding organic carbon on Mars prove there was life there?",
-   "a": "No. It's an ingredient for life, not proof of it; it can also form without biology.",
-   "source": {
-    "name": "ScienceDaily",
-    "url": "https://www.sciencedaily.com/releases/2026/11/261111005908.htm"
-   },
-   "edition": "2026-11-14-am",
-   "order": 2,
-   "id": "2026-11-14-am-002"
-  },
-  {
-   "topic": "writing",
-   "kind": "poem",
-   "title": "Saturday, slow tea",
-   "body": "No alarm today.\nThe light finds the kitchen first,\nthen the steel tumbler,\nthen me.\n\nThe tea takes its time.\nSo do I.\nSomewhere a crow is reading the morning aloud\nand nobody is asking it to hurry.",
-   "edition": "2026-11-14-am",
-   "order": 1,
-   "id": "2026-11-14-am-001"
-  },
-  {
-   "topic": "ai",
-   "kind": "news",
-   "title": "Gemini 4 Hydrogen becomes Google's fast default",
-   "body": "Google released Gemini 4 Hydrogen, a quick, low-cost model that takes over from Gemini 3.8 Flash as the go-to choice for high-volume work, with coding agents in mind. It adds an extra 'xhigh' thinking level above the existing ones, and it showed up the same day inside Google's Antigravity editor alongside a mode that can hand a task between models mid-run.",
-   "hook": "Wonder: when a 'small' model gets good enough, what do you stop sending to the big one?",
-   "source": {
-    "name": "AI Daily Digest (DEV Community), 13 Nov 2026",
-    "url": "https://dev.to/hiroki-ii-ai/ai-daily-digest-november-13-2026-gemini-4-hydrogen-goes-default-googles-gemini-glasses-open-2a94"
-   },
-   "edition": "2026-11-14-am",
-   "order": 0,
-   "id": "2026-11-14-am-000"
-  },
-  {
-   "topic": "facts",
-   "kind": "fact",
-   "title": "An 85-letter hill",
-   "body": "A hill in New Zealand's Hawke's Bay carries one of the longest place names in the world: an 85-letter Māori name usually shortened to Taumata. It honours a traveller named Tamatea, who is said to have played his flute there.",
-   "hook": "Wonder: what would you name a hill after something you did there?",
-   "edition": "2026-11-13-pm",
-   "order": 29,
-   "id": "2026-11-13-pm-029"
-  },
-  {
-   "topic": "writing",
-   "kind": "poem",
-   "title": "Rice drying on the terrace",
-   "body": "Spread thin on an old sari,\nthe grains take the sun\none by one,\nwhile a crow considers\nand decides, for now,\nto be patient too.",
-   "edition": "2026-11-13-pm",
-   "order": 28,
-   "id": "2026-11-13-pm-028"
-  },
-  {
-   "topic": "craft",
-   "kind": "idea",
-   "title": "Head-of-line blocking",
-   "body": "When requests share one ordered line, a single slow one holds up everything behind it, even the quick ones. That's head-of-line blocking. HTTP/2 fixed it at the request level by multiplexing streams over one connection, and HTTP/3 (over QUIC) fixed it at the transport level, so one lost packet only stalls its own stream.",
-   "q": "What does HTTP/3 change so one lost packet doesn't stall every stream?",
-   "a": "It runs over QUIC, where each stream is delivered independently.",
-   "edition": "2026-11-13-pm",
-   "order": 27,
-   "id": "2026-11-13-pm-027"
-  },
-  {
-   "topic": "wisdom",
-   "kind": "quote",
-   "title": "Such stuff as dreams",
-   "body": "We are such stuff\nAs dreams are made on, and our little life\nIs rounded with a sleep.",
-   "who": "William Shakespeare, The Tempest",
-   "edition": "2026-11-13-pm",
-   "order": 26,
-   "id": "2026-11-13-pm-026"
-  },
-  {
-   "topic": "chess",
-   "kind": "idea",
-   "title": "The Réti manoeuvre: chase two goals at once",
-   "body": "In Richard Réti's 1921 study, White's king looks hopelessly far from Black's runaway pawn. But by walking diagonally, the king moves towards the enemy pawn and towards supporting its own pawn at the same time. Black can't stop both ideas, and the game is drawn.\n\nThe lesson: on a chessboard, a diagonal walk is as short as a straight one.",
-   "hook": "Wonder: where in life does one move serve two goals?",
-   "edition": "2026-11-13-pm",
-   "order": 25,
-   "id": "2026-11-13-pm-025"
-  },
-  {
-   "topic": "computing",
-   "kind": "fact",
-   "title": "The Memex, a 1945 dream of linked documents",
-   "body": "In his 1945 essay 'As We May Think', engineer Vannevar Bush imagined a desk called the Memex that stored a person's books and notes on microfilm and let them build 'trails' linking one document to another. Decades later, hypertext pioneers cited it as an inspiration for the web's links.",
-   "hook": "Wonder: what would your own trail of linked notes look like?",
-   "edition": "2026-11-13-pm",
-   "order": 24,
-   "id": "2026-11-13-pm-024"
-  },
-  {
-   "topic": "mind",
-   "kind": "idea",
-   "title": "Let the trained hands work",
-   "body": "When a skill is well learned, watching every step too closely can make it worse. Studies of skilled golfers and typists found that focusing on the mechanics under pressure disrupted fluent performance, while a simple outward focus, like the target or a single word, helped it flow.",
-   "q": "Why can thinking hard about each step hurt a well-practised skill?",
-   "a": "It disrupts the automatic, fluent control that practice built; an outward focus helps it run smoothly.",
-   "edition": "2026-11-13-pm",
-   "order": 23,
-   "id": "2026-11-13-pm-023"
-  },
-  {
-   "topic": "writing",
-   "kind": "idea",
-   "title": "Give the side character an errand",
-   "body": "A minor character feels real the moment they want something unrelated to the hero: the shopkeeper needs to close early for a wedding, the friend is hunting for a lost charger. One line of their own small errand makes the world feel busy and alive beyond the main plot.",
-   "hook": "Wonder: what is the most minor person in your story trying to get done today?",
-   "edition": "2026-11-13-pm",
-   "order": 22,
-   "id": "2026-11-13-pm-022"
-  },
-  {
-   "topic": "space",
-   "kind": "fact",
-   "title": "The Sun gets a little lighter every second",
-   "body": "Fusion in the Sun's core turns mass into energy, about four million tonnes every second. It sounds enormous, but the Sun is so vast that over its whole life so far it has lost only a tiny fraction of a percent of its mass this way.",
-   "hook": "Wonder: the sunlight on your face was, a moment ago, a little bit of the Sun's weight.",
-   "edition": "2026-11-13-pm",
-   "order": 21,
-   "id": "2026-11-13-pm-021"
-  },
-  {
-   "topic": "history",
-   "kind": "fact",
-   "title": "Pamban Bridge, India's first sea bridge",
-   "body": "Opened in 1914, the Pamban railway bridge carried trains across the sea to Rameswaram island, making it India's first sea bridge. Its middle section was a lift span whose two halves rolled upward to let ships pass beneath.",
-   "q": "What made the old Pamban Bridge special when it opened in 1914?",
-   "a": "It was India's first sea bridge, with a middle span that opened upward for ships.",
-   "edition": "2026-11-13-pm",
-   "order": 20,
-   "id": "2026-11-13-pm-020"
-  },
-  {
-   "topic": "adhd",
-   "kind": "tip",
-   "title": "Write the 'why' next to the 'what'",
-   "body": "A task like 'email Priya' is easy to skip; 'email Priya so the trip dates are settled' carries its own reason. Adding a few words of why gives your brain the interest and meaning it needs to start, and makes it clearer which tasks can quietly be dropped.",
-   "hook": "Wonder: which item on your list has no reason left?",
-   "edition": "2026-11-13-pm",
-   "order": 19,
-   "id": "2026-11-13-pm-019"
-  },
-  {
-   "topic": "ai",
-   "kind": "news",
-   "title": "Anthropic: one shared agent beat many personal ones",
-   "body": "Anthropic's alignment team tested frontier models in four multi-agent settings where several people had to share an outcome. In every setting, the group did worse when each person had their own agent than when one shared agent served everyone. Three of the test environments are released as a benchmark, MAMUBench.",
-   "q": "In Anthropic's 'Worse Together' study, which setup gave better group outcomes?",
-   "a": "One shared agent serving everyone, rather than one agent per person.",
-   "source": {
-    "name": "Anthropic Alignment",
-    "url": "https://alignment.anthropic.com/2026/worse-together"
-   },
-   "edition": "2026-11-13-pm",
-   "order": 18,
-   "id": "2026-11-13-pm-018"
-  },
-  {
-   "topic": "facts",
-   "kind": "fact",
-   "title": "The see-through frog",
-   "body": "Glass frogs have translucent bellies, so you can see their organs from below. While they sleep, some species go a step further: they tuck most of their red blood cells away in the liver, which makes their bodies even more transparent.",
-   "hook": "Wonder: what else in nature hides by becoming clearer rather than darker?",
-   "edition": "2026-11-13-pm",
-   "order": 17,
-   "id": "2026-11-13-pm-017"
-  },
-  {
-   "topic": "craft",
-   "kind": "idea",
-   "title": "Java 16: Stream.toList()",
-   "body": "Since Java 16 you can write list.stream().filter(...).toList() instead of .collect(Collectors.toList()). It's shorter, and the result is unmodifiable: calling add() on it throws UnsupportedOperationException.\n\nNeed a list you can change later? Keep using Collectors.toCollection(ArrayList::new).",
-   "q": "Can you add elements to the list returned by Stream.toList()?",
-   "a": "No, it's unmodifiable; adding throws UnsupportedOperationException.",
-   "edition": "2026-11-13-pm",
-   "order": 16,
-   "id": "2026-11-13-pm-016"
   }
  ]
 }
