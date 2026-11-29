@@ -1,6 +1,331 @@
 {
- "updated": "2026-11-29T02:15:30+00:00",
+ "updated": "2026-11-29T17:19:58+00:00",
  "items": [
+  {
+   "topic": "mind",
+   "kind": "recall",
+   "title": "Quick retrieval: this edition",
+   "body": "Try these from memory before scrolling back.",
+   "q": "Three quick ones: Which asteroid feeds the Geminids? What does Warnsdorff's rule tell the knight? How many chunks fit in working memory, by Cowan's estimate?",
+   "a": "3200 Phaethon; go to the square with the fewest onward moves; about four.",
+   "edition": "2026-11-29-pm",
+   "order": 28,
+   "id": "2026-11-29-pm-028"
+  },
+  {
+   "topic": "writing",
+   "kind": "poem",
+   "title": "Monday, the first scooter",
+   "who": "Original",
+   "body": "Before the light is sure of itself\none scooter coughs awake below,\nthen two, then the street.\nThe week begins the way bread rises:\nquietly, and then all at once.",
+   "edition": "2026-11-29-pm",
+   "order": 27,
+   "id": "2026-11-29-pm-027"
+  },
+  {
+   "topic": "ai",
+   "kind": "news",
+   "title": "Azure AI Gateway becomes a standalone service",
+   "body": "Microsoft has made Azure AI Gateway generally available as a standalone service. It sits in front of the AI models a team uses and applies token limits and cost controls before passing requests on, and it works with models from several providers, including Azure OpenAI, OpenAI, Anthropic, Amazon Bedrock and Google Vertex AI. One front door makes it easier to see, and budget for, what agents are actually doing.",
+   "source": {
+    "name": "RIO Rundown, 29 Nov 2026 (via InfoQ)",
+    "url": "https://riorundown.substack.com/p/ai-news-nov-29-2026-ai-infrastructure"
+   },
+   "edition": "2026-11-29-pm",
+   "order": 26,
+   "id": "2026-11-29-pm-026"
+  },
+  {
+   "topic": "wisdom",
+   "kind": "quote",
+   "title": "The first letter",
+   "who": "Thirukkural 1 (own rendering)",
+   "body": "As every letter begins with A,\nso the whole world begins with the Divine.",
+   "edition": "2026-11-29-pm",
+   "order": 25,
+   "id": "2026-11-29-pm-025"
+  },
+  {
+   "topic": "craft",
+   "kind": "idea",
+   "title": "Java 11: Files.readString and writeString",
+   "body": "Reading a small text file used to take a reader, a loop and a try block. Since Java 11:\n\nString text = Files.readString(Path.of(\"notes.txt\"));\nFiles.writeString(Path.of(\"out.txt\"), text.toUpperCase());\n\nBoth use UTF-8 by default, and there are overloads that take a Charset. Keep them for files that comfortably fit in memory; stream larger ones with Files.lines.",
+   "q": "What charset do Files.readString and writeString use by default?",
+   "a": "UTF-8.",
+   "edition": "2026-11-29-pm",
+   "order": 24,
+   "id": "2026-11-29-pm-024"
+  },
+  {
+   "topic": "adhd",
+   "kind": "tip",
+   "title": "Keep a done list",
+   "body": "A to-do list only ever shows what's left. At the end of the day, jot down what you actually did, including the unplanned things: the call you returned, the form you finally sent. Seeing the day's real work written out makes it easier to believe in tomorrow, and it's useful evidence on days that feel like nothing happened.",
+   "q": "What goes on a done list?",
+   "a": "Everything you actually did that day, planned or not.",
+   "edition": "2026-11-29-pm",
+   "order": 23,
+   "id": "2026-11-29-pm-023"
+  },
+  {
+   "topic": "computing",
+   "kind": "fact",
+   "title": "COBOL, business in English words",
+   "body": "In 1959 a committee of computer makers, users and US government people met to design a common language for business programs. The result, COBOL, drew heavily on FLOW-MATIC, a language led by Grace Hopper, and used English-like statements such as ADD TAX TO TOTAL. The idea was that managers could read the code. Huge amounts of COBOL still quietly run payroll and banking systems today.",
+   "hook": "Wonder: which programs you use today might still be running in fifty years?",
+   "edition": "2026-11-29-pm",
+   "order": 22,
+   "id": "2026-11-29-pm-022"
+  },
+  {
+   "topic": "space",
+   "kind": "fact",
+   "title": "Geminids in two weeks, under dark skies",
+   "body": "The Geminid meteor shower peaks on the night of 13–14 December. Unlike most showers, it comes from an asteroid, 3200 Phaethon, rather than a comet. Under a truly dark sky it can show over a hundred meteors an hour. This year the Moon is a young crescent that sets early in the evening, so the best hours after midnight should be dark. A reclining chair and a blanket are all the equipment you need.",
+   "q": "What is the parent body of the Geminid meteors?",
+   "a": "The asteroid 3200 Phaethon.",
+   "edition": "2026-11-29-pm",
+   "order": 21,
+   "id": "2026-11-29-pm-021"
+  },
+  {
+   "topic": "ai",
+   "kind": "idea",
+   "title": "Ask for a dry run first",
+   "body": "Before letting an agent make a broad change, ask it to list exactly which files it would touch and what it would do to each, without changing anything yet. Reading a ten-line plan is easier than reviewing a hundred-line diff, and if the list includes a file you didn't expect, you've caught a misunderstanding before it cost anything.",
+   "q": "What does a dry run ask the agent for?",
+   "a": "The list of files and changes it intends to make, before making any.",
+   "edition": "2026-11-29-pm",
+   "order": 20,
+   "id": "2026-11-29-pm-020"
+  },
+  {
+   "topic": "facts",
+   "kind": "fact",
+   "title": "Venn didn't call them Venn diagrams",
+   "body": "The English logician John Venn introduced his overlapping-circle diagrams in an 1880 paper, building on circle diagrams that Leonhard Euler had used a century earlier. Venn himself called them Eulerian circles. His name was attached to them later by others, and it stuck.",
+   "edition": "2026-11-29-pm",
+   "order": 19,
+   "id": "2026-11-29-pm-019"
+  },
+  {
+   "topic": "history",
+   "kind": "fact",
+   "title": "Uttaramerur's rulebook on a temple wall",
+   "body": "At Uttaramerur, near Kanchipuram, inscriptions from the reign of the Chola king Parantaka I, around 920 CE, set out in detail how the village chose members of its committees. Names were written on palm-leaf tickets, placed in a pot (kudavolai), and drawn out by a young boy. The rules also listed who was eligible, such as owning some land and having learning. It is one of the most detailed records of local self-government from medieval India.",
+   "q": "What was the kudavolai system?",
+   "a": "Choosing committee members by drawing palm-leaf name tickets from a pot.",
+   "edition": "2026-11-29-pm",
+   "order": 18,
+   "id": "2026-11-29-pm-018"
+  },
+  {
+   "topic": "writing",
+   "kind": "idea",
+   "title": "Give two characters different words for one thing",
+   "body": "A grandmother calls it the 'almirah'; her grandson calls it 'the cupboard'. One says 'supper', the other 'dinner'. Letting characters name the same object differently shows age, place and history without a single line of backstory, and it gives dialogue a quiet texture readers feel before they notice it.",
+   "hook": "Wonder: what do you call something that your parents call by another name?",
+   "edition": "2026-11-29-pm",
+   "order": 17,
+   "id": "2026-11-29-pm-017"
+  },
+  {
+   "topic": "mind",
+   "kind": "idea",
+   "title": "About four things at once",
+   "body": "George Miller's famous 1956 paper suggested people hold 'seven, plus or minus two' items in short-term memory. Later work, notably Nelson Cowan's 2001 review, put the true limit nearer four chunks when people can't rehearse or group things. The practical lesson: if a plan has more than about four loose parts, write it down or group them into bigger chunks.",
+   "q": "Roughly how many chunks can working memory hold, by Cowan's estimate?",
+   "a": "About four.",
+   "edition": "2026-11-29-pm",
+   "order": 16,
+   "id": "2026-11-29-pm-016"
+  },
+  {
+   "topic": "craft",
+   "kind": "idea",
+   "title": "Canary releases: let a few go first",
+   "body": "Instead of deploying a new version to every server at once, send it to a small slice of traffic, say 1–5%, and watch error rates and latency against the old version. If the canary stays healthy, widen the rollout in steps; if not, roll that slice back and almost nobody noticed. The name comes from the canaries miners once carried as an early warning. The key is deciding in advance which numbers mean 'stop'.",
+   "q": "What should you decide before starting a canary release?",
+   "a": "Which metrics, and which thresholds, mean stop and roll back.",
+   "edition": "2026-11-29-pm",
+   "order": 15,
+   "id": "2026-11-29-pm-015"
+  },
+  {
+   "topic": "chess",
+   "kind": "idea",
+   "title": "The knight's tour",
+   "body": "Can a knight visit every square of the board exactly once? Yes, in many ways. Leonhard Euler studied the puzzle in a 1759 paper, and in 1823 H. C. von Warnsdorff gave a simple rule of thumb: always jump to the square that has the fewest onward moves. Saving the well-connected squares for later means the knight rarely traps itself in a corner.",
+   "q": "What is Warnsdorff's rule for the knight's tour?",
+   "a": "Move to the square with the fewest onward moves available.",
+   "edition": "2026-11-29-pm",
+   "order": 14,
+   "id": "2026-11-29-pm-014"
+  },
+  {
+   "topic": "space",
+   "kind": "news",
+   "title": "Cooking Venus in a NASA pressure vessel",
+   "body": "At NASA's Glenn Research Center, the Glenn Extreme Environment Rig recreates the heat, crushing pressure and chemistry near Venus's surface. Researchers led by Sara Taeko Port left minerals inside it for 60 days. One water-bearing mineral, brucite, dried and turned into magnesite, which then stayed stable, and micas swapped some of their water-related groups for fluorine, making them tougher in the heat. Such minerals could survive on Venus for billions of years, quiet clues for future missions like DAVINCI, VERITAS and EnVision.",
+   "q": "What is GEER?",
+   "a": "The Glenn Extreme Environment Rig, a NASA chamber that recreates Venus's surface conditions.",
+   "source": {
+    "name": "Universe Today",
+    "url": "https://www.universetoday.com/articles/nasas-giant-pressure-cooker-reveals-how-venus-hides-clues-to-its-potential-watery-past"
+   },
+   "edition": "2026-11-29-pm",
+   "order": 13,
+   "id": "2026-11-29-pm-013"
+  },
+  {
+   "topic": "writing",
+   "kind": "story",
+   "title": "The music teacher's tuning fork",
+   "who": "Original",
+   "body": "Every lesson began the same way: Mrs. Iyer struck the tuning fork on her knee and held it to the boy's ear. 'That's A,' she said. 'Everything else we'll find from here.' He thought it was a silly ritual until the evening, years later, a stage light failed and the orchestra went quiet. He tapped his knee, remembered the hum, and played the first note true.",
+   "edition": "2026-11-29-pm",
+   "order": 12,
+   "id": "2026-11-29-pm-012"
+  },
+  {
+   "topic": "ai",
+   "kind": "news",
+   "title": "Reflection AI releases Beam, its first open-weight model",
+   "body": "Reflection AI has released Beam, which the company describes as its first open-weight model, meaning anyone can download the weights and run it on their own machines. In an interview with Fast Company, CEO Misha Laskin talked about why he thinks open models matter: people and organisations can own and adapt the intelligence they depend on.",
+   "source": {
+    "name": "AI eNews digest, 29 Nov 2026 (via Fast Company)",
+    "url": "https://aienews.org/digest/2026-11-29/"
+   },
+   "edition": "2026-11-29-pm",
+   "order": 11,
+   "id": "2026-11-29-pm-011"
+  },
+  {
+   "topic": "facts",
+   "kind": "fact",
+   "title": "Sloths grow gardens in their fur",
+   "body": "A sloth moves so slowly, and its coarse hair holds so much moisture, that green algae grow in it. The algae give the fur a greenish tint that may help the animal blend into the canopy. A sloth's coat can also host moths, beetles and fungi: one animal, a small ecosystem.",
+   "hook": "Wonder: what else lives quietly on a creature that barely moves?",
+   "edition": "2026-11-29-pm",
+   "order": 10,
+   "id": "2026-11-29-pm-010"
+  },
+  {
+   "topic": "computing",
+   "kind": "fact",
+   "title": "Colossus, kept secret for thirty years",
+   "body": "At Bletchley Park in early 1944, a machine designed by Post Office engineer Tommy Flowers began helping codebreakers read high-level German teleprinter messages. Colossus used around 1,600 vacuum tubes in its first version, and read punched paper tape at about 5,000 characters per second. It is often called the first programmable electronic digital computer, though it was built for one job. Because it stayed secret until the 1970s, early histories of computing left it out entirely.",
+   "q": "Who designed Colossus?",
+   "a": "Tommy Flowers, a Post Office engineer.",
+   "edition": "2026-11-29-pm",
+   "order": 9,
+   "id": "2026-11-29-pm-009"
+  },
+  {
+   "topic": "wisdom",
+   "kind": "quote",
+   "title": "Ours, except time",
+   "who": "Seneca, Letters to Lucilius 1 (tr. Richard M. Gummere)",
+   "body": "Nothing, Lucilius, is ours, except time.",
+   "edition": "2026-11-29-pm",
+   "order": 8,
+   "id": "2026-11-29-pm-008"
+  },
+  {
+   "topic": "adhd",
+   "kind": "tip",
+   "title": "Set the alarm for leaving, not arriving",
+   "body": "An alarm at the time you need to be somewhere is no help; you needed to leave twenty minutes ago. Work backwards once: arrive 10:00, travel 25 minutes, shoes and bag 10, so the alarm says 'Start getting ready' at 9:25. Write that chain down for places you go often, and the maths is done for next time.",
+   "edition": "2026-11-29-pm",
+   "order": 7,
+   "id": "2026-11-29-pm-007"
+  },
+  {
+   "topic": "history",
+   "kind": "fact",
+   "title": "The Big Temple's shadow does fall",
+   "body": "The Brihadisvara temple in Thanjavur, built by the Chola king Rajaraja I and completed around 1010 CE, has a granite tower about 66 metres tall. A popular story says its shadow never touches the ground at noon. It's a myth: the tower casts a shadow like any other building, which anyone can see on a sunny day. The real marvel needs no exaggeration. It has been a UNESCO World Heritage Site since 1987, part of the Great Living Chola Temples.",
+   "hook": "Wonder: how did Chola builders raise a huge capstone to the top of a 66-metre tower?",
+   "edition": "2026-11-29-pm",
+   "order": 6,
+   "id": "2026-11-29-pm-006"
+  },
+  {
+   "topic": "mind",
+   "kind": "idea",
+   "title": "Name it to tame it",
+   "body": "In a 2007 brain-imaging study led by Matthew Lieberman at UCLA, people looking at photos of angry or frightened faces showed less activity in the amygdala when they picked a word for the emotion than when they matched the face by appearance. Psychologists call this affect labelling. Putting a feeling into a plain word, 'I'm frustrated', seems to turn its volume down a little.",
+   "q": "What is affect labelling?",
+   "a": "Putting a feeling into words, which tends to soften its intensity.",
+   "edition": "2026-11-29-pm",
+   "order": 5,
+   "id": "2026-11-29-pm-005"
+  },
+  {
+   "topic": "craft",
+   "kind": "idea",
+   "title": "Java 17: HexFormat",
+   "body": "Before Java 17, turning bytes into hex meant a hand-written loop or a library. Now there's java.util.HexFormat:\n\nString hex = HexFormat.of().formatHex(bytes);      // \"cafe01\"\nbyte[] back = HexFormat.of().parseHex(\"cafe01\");\nString mac = HexFormat.ofDelimiter(\":\").withUpperCase().formatHex(bytes); // \"CA:FE:01\"\n\nHexFormat objects are immutable and thread-safe, so you can keep one in a static field.",
+   "q": "Which Java 17 class formats and parses hex strings?",
+   "a": "java.util.HexFormat (e.g. HexFormat.of().formatHex(bytes)).",
+   "edition": "2026-11-29-pm",
+   "order": 4,
+   "id": "2026-11-29-pm-004"
+  },
+  {
+   "topic": "space",
+   "kind": "news",
+   "title": "A dying star's last heartbeat, frozen in a ring of gas",
+   "body": "Using ALMA, Raghvendra Sahai of NASA's JPL and colleagues studied IRAS 06530-0213, a carbon star about 12,000 light-years away that is shedding its outer layers. Around it they found a wide circular ring of gas left by the star's final 'thermal pulse', a burst of helium burning about 6,500 years ago. Inside the ring sits a younger hourglass-shaped nebula, formed roughly 700 years ago. The team calls it the first time a star's last nuclear heartbeat has been caught, preserved in gas.",
+   "q": "What left the giant ring of gas around IRAS 06530-0213?",
+   "a": "The star's final thermal pulse, about 6,500 years ago.",
+   "source": {
+    "name": "Universe Today",
+    "url": "https://www.universetoday.com/articles/alma-reveals-a-dying-stars-final-breath-encoded-in-a-giant-ring-of-gas"
+   },
+   "edition": "2026-11-29-pm",
+   "order": 3,
+   "id": "2026-11-29-pm-003"
+  },
+  {
+   "topic": "ai",
+   "kind": "news",
+   "title": "LlamaIndex releases a tiny OCR model that runs on a CPU",
+   "body": "LlamaIndex has released OCRia-nano-1, an open-weights model for reading scanned documents. At about 8.1 million parameters it is tiny by today's standards, small enough to run on an ordinary CPU inside the company's LiteParse tool. It reads text, rebuilds tables and recovers page layout. Not every useful model has to be large.",
+   "hook": "Wonder: how much of reading a page is really about layout, not letters?",
+   "source": {
+    "name": "AI eNews digest, 29 Nov 2026",
+    "url": "https://aienews.org/digest/2026-11-29/"
+   },
+   "edition": "2026-11-29-pm",
+   "order": 2,
+   "id": "2026-11-29-pm-002"
+  },
+  {
+   "topic": "writing",
+   "kind": "poem",
+   "title": "Night, the switch by the door",
+   "who": "Original",
+   "body": "Last one up,\nI touch the switch and the room\nfolds itself away:\nthe chair, the books, the cup I'll wash tomorrow,\nall of it keeping still for me till morning.",
+   "edition": "2026-11-29-pm",
+   "order": 1,
+   "id": "2026-11-29-pm-001"
+  },
+  {
+   "topic": "chess",
+   "kind": "news",
+   "title": "Geneva: Game 5 played on Sunday, Game 6 on Monday",
+   "body": "Game 5 of the World Championship began on Sunday with Sindarov opening 1.Nf3 and Gukesh answering 1…d5. Early on, both players sank into long thinks of about 25 minutes each, a sign of careful preparation meeting something unexpected. The match came into the game level at 2–2 after four draws. Game 6 follows on Monday 30 November, with colours reversed so Gukesh has White, and the first rest day of the week comes on Tuesday.",
+   "q": "Who has White in Game 6 of the Geneva match?",
+   "a": "Gukesh (colours reverse in even-numbered games).",
+   "source": {
+    "name": "ChessBase India",
+    "url": "https://chessbase.in/news-bites/game-5-starts-gukesh-takes-a-long-think-on-move-10"
+   },
+   "edition": "2026-11-29-pm",
+   "order": 0,
+   "id": "2026-11-29-pm-000"
+  },
   {
    "topic": "writing",
    "kind": "poem",
@@ -9764,338 +10089,6 @@
    "edition": "2026-11-15-am",
    "order": 14,
    "id": "2026-11-15-am-014"
-  },
-  {
-   "topic": "computing",
-   "kind": "fact",
-   "title": "Sketchpad, drawing with light",
-   "body": "In 1963 Ivan Sutherland built Sketchpad for his MIT PhD. With a light pen on a screen, you could draw lines and circles, copy shapes, and add constraints like 'keep these lines parallel'. It introduced ideas we now take for granted (objects and instances, zooming, direct manipulation) and is often called the ancestor of graphical interfaces and CAD.",
-   "q": "What input device did Sketchpad use?",
-   "a": "A light pen.",
-   "edition": "2026-11-15-am",
-   "order": 13,
-   "id": "2026-11-15-am-013"
-  },
-  {
-   "topic": "space",
-   "kind": "news",
-   "title": "Endeavour's new home opens",
-   "body": "California's new Air & Space Center in Los Angeles, the home of space shuttle Endeavour, opened to visitors on 13 November. Endeavour flew 25 missions before retiring in 2011, and in its new gallery it is displayed upright, ready-for-launch style, with its external tank and boosters.",
-   "hook": "Wonder: how does a 37-metre spacecraft feel when you stand beneath it?",
-   "source": {
-    "name": "Space.com",
-    "url": "https://www.space.com/space-exploration/californias-brand-new-air-and-space-center-home-of-the-space-shuttle-endeavour-opens-today"
-   },
-   "edition": "2026-11-15-am",
-   "order": 12,
-   "id": "2026-11-15-am-012"
-  },
-  {
-   "topic": "craft",
-   "kind": "idea",
-   "title": "Java 15: String.formatted",
-   "body": "Instead of String.format(\"Hi %s, you have %d items\", name, n), you can write \"Hi %s, you have %d items\".formatted(name, n). Same format rules, but it reads left to right and chains nicely, especially after a text block.",
-   "hook": "Wonder: where in your code does a format string hide at the end of a long line?",
-   "edition": "2026-11-15-am",
-   "order": 11,
-   "id": "2026-11-15-am-011"
-  },
-  {
-   "topic": "facts",
-   "kind": "fact",
-   "title": "'Nice' used to mean foolish",
-   "body": "The word 'nice' comes through Old French from Latin nescius, 'not knowing'. In medieval English it meant silly or ignorant. Over the centuries it drifted to 'fussy', then 'precise' (a 'nice distinction'), and only later to 'pleasant'.",
-   "q": "What did the Latin root of 'nice' mean?",
-   "a": "'Not knowing' (nescius).",
-   "edition": "2026-11-15-am",
-   "order": 10,
-   "id": "2026-11-15-am-010"
-  },
-  {
-   "topic": "history",
-   "kind": "fact",
-   "title": "The Kural reaches English readers",
-   "body": "In 1886 the missionary scholar G. U. Pope published an English translation of the Thirukkural, Thiruvalluvar's 1,330 couplets. He spent decades in Tamil Nadu and grew so fond of the language that he asked to be remembered as a student of Tamil. His translation helped carry the Kural's quiet, practical wisdom to readers far beyond the Tamil country.",
-   "hook": "Wonder: which couplet would you choose to carry into another language?",
-   "edition": "2026-11-15-am",
-   "order": 9,
-   "id": "2026-11-15-am-009"
-  },
-  {
-   "topic": "ai",
-   "kind": "news",
-   "title": "llama.cpp reaches version 1.0",
-   "body": "The team behind llama.cpp, the popular engine for running language models on ordinary computers, released v1.0.0 of both llama.cpp and its ggml library on 13 November. The new version numbers follow semantic versioning: a major bump now signals a breaking change to the public C API, minor bumps add features or models, and patches fix bugs. The project is about three and a half years old and supports more than 150 model architecture variants.",
-   "q": "In llama.cpp's new scheme, what does a major version bump signal?",
-   "a": "A breaking change to its public C API.",
-   "source": {
-    "name": "Hugging Face blog",
-    "url": "https://huggingface.co/blog/ggml-org/llama-cpp-v1"
-   },
-   "edition": "2026-11-15-am",
-   "order": 8,
-   "id": "2026-11-15-am-008"
-  },
-  {
-   "topic": "mind",
-   "kind": "idea",
-   "title": "Vary the practice",
-   "body": "Practising one exact version of a skill feels smooth, but practising small variations often transfers better. Children who practised beanbag throws at two distances did well at a third distance they'd never tried. Change the angle, the example, the wording, and your brain learns the rule underneath rather than one groove.",
-   "hook": "Wonder: what's one small variation you could add to something you practise?",
-   "edition": "2026-11-15-am",
-   "order": 7,
-   "id": "2026-11-15-am-007"
-  },
-  {
-   "topic": "writing",
-   "kind": "poem",
-   "title": "Sunday, the slow gate",
-   "body": "The gate creaks once\nand then decides\nto stay half open.\n\nA neighbour's radio,\nlow, somewhere.\nThe dosa pan, warming.\n\nNo one is late today.\nEven the crows\nare taking their time.",
-   "edition": "2026-11-15-am",
-   "order": 6,
-   "id": "2026-11-15-am-006"
-  },
-  {
-   "topic": "craft",
-   "kind": "idea",
-   "title": "Hot keys and salted keys",
-   "body": "Sharding spreads data by key, but one popular key (a celebrity's post, a big customer) can still pin a single shard at 100%. One fix is salting: write to key#0 … key#9 chosen at random, so the load lands on ten shards. The price is on the read side: you now read all ten and combine them. Salt only the keys that are truly hot.",
-   "q": "What does 'salting' a hot key trade away?",
-   "a": "Cheaper reads: you must read and merge all the salted copies.",
-   "edition": "2026-11-15-am",
-   "order": 5,
-   "id": "2026-11-15-am-005"
-  },
-  {
-   "topic": "chess",
-   "kind": "news",
-   "title": "Cramling and Strutinskaya crowned senior champions",
-   "body": "The FIDE World Senior Championships finished in Vrnjačka Banja, Serbia, on 14 November, with 385 players from 65 countries. Pia Cramling won Women 50+ with 9/11, and Galina Strutinskaya took Women 65+ with an outstanding 10/11. Murtas Kazhgaleyev won Open 50+ on 8.5/11, and Zurab Sturua topped a three-way tie on 8.5/11 in Open 65+, ahead of Keith Arkell and Alexander Mikhalevski.",
-   "q": "Who won the Women 65+ title, and with what score?",
-   "a": "Galina Strutinskaya, 10/11.",
-   "source": {
-    "name": "FIDE",
-    "url": "https://www.fide.com/world-senior-chess-champions-2026-crowned-in-vrnjacka-banja-serbia/"
-   },
-   "edition": "2026-11-15-am",
-   "order": 4,
-   "id": "2026-11-15-am-004"
-  },
-  {
-   "topic": "adhd",
-   "kind": "tip",
-   "title": "One tab in, one tab out",
-   "body": "Open browser tabs quietly pile up as unfinished promises. Try a simple rule while you work: before opening a new tab, close one you're done with. If a tab still matters, drop its link into a 'later' note so closing it doesn't feel like losing it.",
-   "hook": "Wonder: how many of your open tabs are really reminders in disguise?",
-   "edition": "2026-11-15-am",
-   "order": 3,
-   "id": "2026-11-15-am-003"
-  },
-  {
-   "topic": "space",
-   "kind": "fact",
-   "title": "The night it rained meteors",
-   "body": "On 17 November 1966, observers in the western United States saw the Leonids turn into a true meteor storm, with peak rates estimated at around 144,000 meteors an hour, dozens every second for a short while. Storms like that happen when Earth passes through an unusually dense, fresh trail of dust left by Comet Tempel–Tuttle. In an ordinary year the Leonids give a calm handful an hour, and that's still lovely.",
-   "q": "Which comet leaves the dust that becomes the Leonids?",
-   "a": "Comet Tempel–Tuttle.",
-   "source": {
-    "name": "Space.com",
-    "url": "https://www.space.com/stargazing/meteor-showers/60-years-ago-the-leonid-meteor-shower-produced-144-000-meteors-per-hour-could-it-happen-again"
-   },
-   "edition": "2026-11-15-am",
-   "order": 2,
-   "id": "2026-11-15-am-002"
-  },
-  {
-   "topic": "wisdom",
-   "kind": "quote",
-   "title": "Friendship's real work",
-   "body": "Friendship is not for laughing together. It is for stepping in, firmly, when a friend begins to stray.",
-   "who": "Thirukkural 784 (own rendering)",
-   "edition": "2026-11-15-am",
-   "order": 1,
-   "id": "2026-11-15-am-001"
-  },
-  {
-   "topic": "ai",
-   "kind": "news",
-   "title": "Cloudflare open-sources Kitesurf",
-   "body": "Cloudflare has released Kitesurf, its experimental browser engine built for AI agents, as open source. Kitesurf runs inside lightweight V8 isolates on Cloudflare Workers rather than as a full desktop browser. Now anyone can read the code, run it locally, or deploy their own copy to their Workers account.",
-   "hook": "Wonder: what does a browser look like when nobody needs to see the pixels?",
-   "source": {
-    "name": "Cloudflare blog",
-    "url": "https://blog.cloudflare.com/kitesurf-open-source/"
-   },
-   "edition": "2026-11-15-am",
-   "order": 0,
-   "id": "2026-11-15-am-000"
-  },
-  {
-   "topic": "mind",
-   "kind": "recall",
-   "title": "Quick retrieval: this edition",
-   "body": "Try answering before you peek. Pulling an answer out of memory strengthens it more than re-reading does.",
-   "q": "1) What does the Java 22 underscore mean? 2) Which project now hosts the Agent Name Service? 3) What are Titan's lakes made of?",
-   "a": "1) An unnamed variable you deliberately don't use. 2) The Linux Foundation. 3) Liquid methane and ethane.",
-   "edition": "2026-11-14-pm",
-   "order": 29,
-   "id": "2026-11-14-pm-029"
-  },
-  {
-   "topic": "writing",
-   "kind": "poem",
-   "title": "Ledger, Saturday night",
-   "body": "Two letters answered.\nOne plant watered twice by mistake.\nA long call with an old friend.\nNothing finished, nothing lost.\nI'll call it a fair day.",
-   "edition": "2026-11-14-pm",
-   "order": 28,
-   "id": "2026-11-14-pm-028"
-  },
-  {
-   "topic": "facts",
-   "kind": "fact",
-   "title": "Cats can't taste sweet",
-   "body": "Cats lack a working sweet-taste receptor: one of the two genes needed for it is broken in cats, as researchers reported in 2005. As strict meat-eaters they never needed it, so a cat ignoring cake isn't fussiness.",
-   "q": "Why don't cats care about sweet food?",
-   "a": "A gene needed for the sweet-taste receptor doesn't work in cats.",
-   "edition": "2026-11-14-pm",
-   "order": 27,
-   "id": "2026-11-14-pm-027"
-  },
-  {
-   "topic": "ai",
-   "kind": "news",
-   "title": "LangChain raises a Series C",
-   "body": "LangChain, maker of the LangChain framework and the LangSmith platform for testing and watching agents, raised $300 million at a $3 billion valuation, led by CapitalG. The company says LangSmith now has about 7,000 customers.",
-   "hook": "Wonder: why do agent teams need a place to watch traces, not just a framework?",
-   "source": {
-    "name": "AI Agent Store, week of 14 Nov 2026",
-    "url": "https://aiagentstore.ai/ai-agent-news/this-week"
-   },
-   "edition": "2026-11-14-pm",
-   "order": 26,
-   "id": "2026-11-14-pm-026"
-  },
-  {
-   "topic": "computing",
-   "kind": "fact",
-   "title": "The IBM PC's modest start",
-   "body": "IBM announced its Personal Computer, model 5150, on 12 August 1981. It ran an Intel 8088 at 4.77 MHz, and the base model came with just 16 KB of memory. Because IBM published its technical details and used off-the-shelf parts, other companies could build compatible machines, which is why 'PC' became a whole category.",
-   "q": "What processor did the original IBM PC use?",
-   "a": "The Intel 8088, at 4.77 MHz.",
-   "edition": "2026-11-14-pm",
-   "order": 25,
-   "id": "2026-11-14-pm-025"
-  },
-  {
-   "topic": "chess",
-   "kind": "news",
-   "title": "Vachier-Lagrave unbeaten in Budapest's Group D",
-   "body": "After four days of the Total Chess pilot in Budapest, Maxime Vachier-Lagrave was the only player without a loss in Group D, three points clear of Hans Niemann. Firouzja, Caruana and Martirosyan led the other three groups. Group play runs to 15 November, then knockouts follow after a rest day.",
-   "source": {
-    "name": "Chess.com, Total Chess pilot Day 4",
-    "url": "https://www.chess.com/news/view/2026-total-chess-world-championship-tour-pilot-day-4"
-   },
-   "edition": "2026-11-14-pm",
-   "order": 24,
-   "id": "2026-11-14-pm-024"
-  },
-  {
-   "topic": "wisdom",
-   "kind": "quote",
-   "title": "Thinking makes it so",
-   "body": "There is nothing either good or bad, but thinking makes it so.",
-   "who": "Shakespeare, Hamlet (II.ii)",
-   "edition": "2026-11-14-pm",
-   "order": 23,
-   "id": "2026-11-14-pm-023"
-  },
-  {
-   "topic": "craft",
-   "kind": "idea",
-   "title": "Hinted handoff: hold the note for a friend",
-   "body": "In Dynamo-style stores like Cassandra, if a replica is down when a write arrives, another node accepts it and keeps a 'hint' saying who it was really for. When the missing node returns, the hint is replayed to it. Writes stay available during short outages, and the data finds its proper home later.",
-   "q": "What does a node store during hinted handoff?",
-   "a": "The write plus a hint naming the replica it was meant for, replayed when that replica returns.",
-   "edition": "2026-11-14-pm",
-   "order": 22,
-   "id": "2026-11-14-pm-022"
-  },
-  {
-   "topic": "space",
-   "kind": "fact",
-   "title": "Titan's seas of methane",
-   "body": "Saturn's moon Titan is the only other world we know with stable liquid on its surface. It's far too cold for water to flow, so its lakes and seas are liquid methane and ethane. The largest, Kraken Mare, is bigger than the Caspian Sea, and Cassini radar mapped its shores.",
-   "hook": "Wonder: what would rain look like on a world where it rains methane?",
-   "edition": "2026-11-14-pm",
-   "order": 21,
-   "id": "2026-11-14-pm-021"
-  },
-  {
-   "topic": "mind",
-   "kind": "fact",
-   "title": "The Stroop effect",
-   "body": "In 1935 J. Ridley Stroop showed that naming the ink colour of a word is slower when the word spells a different colour, like RED printed in blue. Reading is so automatic that it competes with the task you meant to do. It's a gentle reminder that well-practised habits run whether or not you ask them to.",
-   "q": "Why is it slow to say 'blue' for the word RED printed in blue ink?",
-   "a": "Reading the word is automatic and competes with naming the ink colour.",
-   "edition": "2026-11-14-pm",
-   "order": 20,
-   "id": "2026-11-14-pm-020"
-  },
-  {
-   "topic": "writing",
-   "kind": "idea",
-   "title": "Let a character be wrong",
-   "body": "Give a character one belief that is quietly mistaken: the neighbour is rude, the shortcut is faster, the letter was never sent. The reader enjoys sensing the gap, and the moment the character finds out becomes a ready-made turn in the story.",
-   "hook": "Wonder: what were you once sure about that turned out not to be true?",
-   "edition": "2026-11-14-pm",
-   "order": 19,
-   "id": "2026-11-14-pm-019"
-  },
-  {
-   "topic": "history",
-   "kind": "fact",
-   "title": "How Indian numerals reached Europe",
-   "body": "The digits 0 to 9 with place value were developed in India. Around 825 CE the Baghdad scholar al-Khwarizmi wrote a book on calculating with these 'Hindu numerals', and in 1202 Fibonacci's Liber Abaci showed European merchants how much easier they made sums than Roman numerals. Al-Khwarizmi's name also gave us the word 'algorithm'.",
-   "q": "Which word in English comes from al-Khwarizmi's name?",
-   "a": "Algorithm.",
-   "edition": "2026-11-14-pm",
-   "order": 18,
-   "id": "2026-11-14-pm-018"
-  },
-  {
-   "topic": "adhd",
-   "kind": "tip",
-   "title": "A gentle weekly look-ahead",
-   "body": "Saturday or Sunday evening, spend fifteen minutes with the calendar for the coming week. Note one thing per day that needs preparing (a form, a bag, a charger) and put each on the day before. It's not a full plan, just fewer surprises on Monday.",
-   "hook": "Wonder: what's one thing next week that would be easier if you set it out tonight?",
-   "edition": "2026-11-14-pm",
-   "order": 17,
-   "id": "2026-11-14-pm-017"
-  },
-  {
-   "topic": "ai",
-   "kind": "news",
-   "title": "Google's agent teams that check their own work",
-   "body": "Google Research described Antigravity /teamwork, where several specialised Gemini 4 agents tackle open problems in maths and information theory. Each agent sees only the context it needs, and proposed answers go to 'falsifiers' such as the Lean 4 proof checker before anything is accepted. Google is opening the tools to outside researchers.",
-   "q": "What role does Lean 4 play in Antigravity /teamwork?",
-   "a": "It acts as a falsifier, checking candidate solutions before they're accepted.",
-   "source": {
-    "name": "Rio Rundown, AI News 14 Nov 2026",
-    "url": "https://riorundown.substack.com/p/ai-news-nov-14-2026-local-ai-ecosystem"
-   },
-   "edition": "2026-11-14-pm",
-   "order": 16,
-   "id": "2026-11-14-pm-016"
-  },
-  {
-   "topic": "chess",
-   "kind": "idea",
-   "title": "Shouldering: use your king as a wall",
-   "body": "In king endgames, the king can block the enemy king with its own body. Instead of racing straight for a pawn, step sideways or diagonally so the other king has to go around you. Those one or two lost tempi often decide whether a pawn queens or is caught.",
-   "hook": "Wonder: when is the fastest route not a straight line?",
-   "edition": "2026-11-14-pm",
-   "order": 15,
-   "id": "2026-11-14-pm-015"
   }
  ]
 }
