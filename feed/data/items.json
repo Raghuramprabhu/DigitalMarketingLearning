@@ -1,6 +1,327 @@
 {
- "updated": "2026-11-28T17:14:58+00:00",
+ "updated": "2026-11-29T02:15:30+00:00",
  "items": [
+  {
+   "topic": "writing",
+   "kind": "poem",
+   "title": "Night, the tap that drips",
+   "who": "Original",
+   "body": "One drop, then a long while,\nthen one more,\nas if the house were counting\nsomething slowly\nand had all night to get it right.",
+   "edition": "2026-11-29-am",
+   "order": 28,
+   "id": "2026-11-29-am-028"
+  },
+  {
+   "topic": "ai",
+   "kind": "news",
+   "title": "Solana Playground gets a built-in coding agent",
+   "body": "Solana Playground, a browser-based editor for writing programs on the Solana blockchain, now includes an AI coding agent that can explain existing code and make edits on request. The builders haven't said which model sits underneath. Learning tools with a patient explainer built in are becoming the norm.",
+   "source": {
+    "name": "AI Agents Directory, news brief 28 Nov 2026",
+    "url": "https://aiagentsdirectory.com/news/ai-agents-news-brief-november-28-2026"
+   },
+   "edition": "2026-11-29-am",
+   "order": 27,
+   "id": "2026-11-29-am-027"
+  },
+  {
+   "topic": "mind",
+   "kind": "recall",
+   "title": "Quick retrieval: this edition",
+   "body": "Try these from memory before scrolling back.",
+   "q": "Three quick ones: What does partitioningBy always include? Which piece wins the Saavedra position? Which way does a comet's tail point?",
+   "a": "Both true and false keys; an underpromoted rook; roughly away from the Sun.",
+   "edition": "2026-11-29-am",
+   "order": 26,
+   "id": "2026-11-29-am-026"
+  },
+  {
+   "topic": "space",
+   "kind": "news",
+   "title": "A hidden pair in one of Webb's calibration stars",
+   "body": "Telescopes like JWST check their optics against well-known star fields. Researchers at the Xinjiang Astronomical Observatory have found that one star system in such a calibration field is actually a binary: two stars where astronomers had counted one. It's a gentle reminder that even reference points in the sky can hold surprises.",
+   "source": {
+    "name": "Universe Today",
+    "url": "https://www.universetoday.com/articles/astronomers-discover-a-hidden-binary-in-a-star-system-used-to-calibrate-the-jwst"
+   },
+   "edition": "2026-11-29-am",
+   "order": 25,
+   "id": "2026-11-29-am-025"
+  },
+  {
+   "topic": "craft",
+   "kind": "idea",
+   "title": "Java 22: unnamed variables with _",
+   "body": "Since Java 22 you can use a single underscore for a variable you must declare but never use:\n\ntry { parse(s); } catch (NumberFormatException _) { return 0; }\nfor (var _ : items) count++;\nif (shape instanceof Circle(_, var r)) area = Math.PI * r * r;\n\nIt tells readers, and the compiler, 'this is ignored on purpose'.",
+   "q": "What does _ mean as a variable name since Java 22?",
+   "a": "An unnamed variable: declared because the syntax needs it, but deliberately unused.",
+   "edition": "2026-11-29-am",
+   "order": 24,
+   "id": "2026-11-29-am-024"
+  },
+  {
+   "topic": "wisdom",
+   "kind": "quote",
+   "title": "A clean mind",
+   "who": "Thirukkural 34 (own rendering)",
+   "body": "To keep the mind free of stain is the whole of virtue;\nall the rest is only noise and show.",
+   "edition": "2026-11-29-am",
+   "order": 23,
+   "id": "2026-11-29-am-023"
+  },
+  {
+   "topic": "computing",
+   "kind": "fact",
+   "title": "ELIZA, the program people talked to",
+   "body": "In the mid-1960s at MIT, Joseph Weizenbaum wrote ELIZA, a program that chatted by spotting keywords and turning your sentences back into questions. Its best-known script played a gently questioning counsellor. Weizenbaum was surprised how readily people opened up to something so simple, and spent much of his later career writing about what computers should and shouldn't be asked to do.",
+   "q": "How did ELIZA produce its replies?",
+   "a": "By spotting keywords and reflecting the user's sentences back as questions.",
+   "edition": "2026-11-29-am",
+   "order": 22,
+   "id": "2026-11-29-am-022"
+  },
+  {
+   "topic": "adhd",
+   "kind": "tip",
+   "title": "Give a transition a song",
+   "body": "Switching from one activity to another is often harder than the task itself. Pick one song as the bridge: when it starts, you begin wrapping up; by the time it ends, you're at the next thing. It turns a fuzzy 'soon' into about three and a half minutes with a beginning, middle and end.",
+   "edition": "2026-11-29-am",
+   "order": 21,
+   "id": "2026-11-29-am-021"
+  },
+  {
+   "topic": "writing",
+   "kind": "story",
+   "title": "The glove on the railing",
+   "who": "Original",
+   "body": "Someone had found a child's red glove and hung it on the park railing, fingers up, like a small wave. The next morning a second glove hung beside it, blue, a different size. By the weekend there were six, and a note in careful handwriting: LOST PROPERTY. FOUND PATIENCE. On Monday the red one was gone, and in its place someone had tied a ribbon.",
+   "edition": "2026-11-29-am",
+   "order": 20,
+   "id": "2026-11-29-am-020"
+  },
+  {
+   "topic": "history",
+   "kind": "fact",
+   "title": "The Pamban bridge, 1914",
+   "body": "For more than a century, trains to Rameswaram have crossed the sea. The Pamban rail bridge, about two kilometres long, opened in 1914 as India's first sea bridge. Its middle section was a Scherzer rolling lift span: two halves that rocked upward like see-saws to let boats pass through the channel. A new vertical-lift bridge now runs beside it.",
+   "hook": "Wonder: how do you build piers in the sea in 1912?",
+   "edition": "2026-11-29-am",
+   "order": 19,
+   "id": "2026-11-29-am-019"
+  },
+  {
+   "topic": "facts",
+   "kind": "fact",
+   "title": "Tamarind means 'Indian date'",
+   "body": "The word tamarind comes from the Arabic tamr hindī, 'date of India'. Arab traders thought the sticky brown pulp inside the pods looked and tasted a little like dates. The tree itself is native to tropical Africa, but it has grown in India for so long that it travelled to Europe with an Indian name.",
+   "q": "What does 'tamarind' mean in its original Arabic?",
+   "a": "'Indian date' (tamr hindī).",
+   "edition": "2026-11-29-am",
+   "order": 18,
+   "id": "2026-11-29-am-018"
+  },
+  {
+   "topic": "ai",
+   "kind": "idea",
+   "title": "Ask for the change in three lines first",
+   "body": "Before you read a long diff from a coding agent, ask it to describe the change in three lines: what it touched, why, and what it deliberately left alone. If the summary surprises you, you've found the place to look first. If it matches what you asked for, the review goes faster because you know what you're checking.",
+   "edition": "2026-11-29-am",
+   "order": 17,
+   "id": "2026-11-29-am-017"
+  },
+  {
+   "topic": "space",
+   "kind": "fact",
+   "title": "A comet's tail points away from the Sun",
+   "body": "A comet's tail doesn't trail behind it like smoke behind a train. Sunlight and the solar wind push dust and gas outward, so the tail always points roughly away from the Sun. When a comet is heading back out of the inner solar system, it travels tail-first.",
+   "q": "Which way does a comet's tail point?",
+   "a": "Roughly away from the Sun, whichever way the comet is moving.",
+   "edition": "2026-11-29-am",
+   "order": 16,
+   "id": "2026-11-29-am-016"
+  },
+  {
+   "topic": "craft",
+   "kind": "idea",
+   "title": "Leader leases: a time limit on being in charge",
+   "body": "In a cluster that needs one leader, the leader can hold a lease: a promise from the others that it is in charge until a set time, which it keeps renewing. If it goes quiet, the lease simply runs out and a new leader can be chosen, with no need to prove the old one has stopped. Allow a safety margin for clock drift, and pair leases with fencing tokens so a slow old leader can't write after its time is up.",
+   "q": "What happens to a lease when the leader stops renewing it?",
+   "a": "It expires, and the cluster can safely choose a new leader.",
+   "edition": "2026-11-29-am",
+   "order": 15,
+   "id": "2026-11-29-am-015"
+  },
+  {
+   "topic": "mind",
+   "kind": "idea",
+   "title": "The Ben Franklin effect",
+   "body": "Benjamin Franklin wrote that he won over a cool rival by asking to borrow a rare book from him, then returning it with thanks. The rival became friendly afterwards. A 1969 study found something similar: people who had done someone a favour tended to like that person more. Letting someone help you can be a gift to them too.",
+   "hook": "Wonder: who might enjoy being asked for a small favour this week?",
+   "edition": "2026-11-29-am",
+   "order": 14,
+   "id": "2026-11-29-am-014"
+  },
+  {
+   "topic": "chess",
+   "kind": "idea",
+   "title": "The Saavedra position",
+   "body": "White: king b6, pawn c6. Black: king a1, rook d5. White plays 1.c7 and the rook chases the king with checks: 1…Rd6+ 2.Kb5 Rd5+ 3.Kb4 Rd4+ 4.Kb3 Rd3+ 5.Kc2. Now 5…Rd4! sets a trap: if 6.c8=Q, then 6…Rc4+ and 7.Qxc4 is stalemate. Fernando Saavedra, a priest in Glasgow, found the answer in 1895: 6.c8=R!, threatening Ra8 mate. After 6…Ra4 7.Kb3 the rook is attacked and mate on c1 is threatened at once, so White wins.",
+   "q": "In the Saavedra position, which piece does White promote to, and why?",
+   "a": "A rook, because a queen would allow a stalemate trick.",
+   "edition": "2026-11-29-am",
+   "order": 13,
+   "id": "2026-11-29-am-013"
+  },
+  {
+   "topic": "writing",
+   "kind": "idea",
+   "title": "End the scene one beat after the change",
+   "body": "A scene usually turns on a single change: a secret told, a door closed, a decision made. Let the scene end just after that change, on a small reaction, instead of carrying on to tidy everything up. The reader walks into the next scene still carrying the moment, which is exactly where you want them.",
+   "q": "Where should a scene usually end?",
+   "a": "Just after its key change, on a small reaction, before everything is tidied up.",
+   "edition": "2026-11-29-am",
+   "order": 12,
+   "id": "2026-11-29-am-012"
+  },
+  {
+   "topic": "ai",
+   "kind": "news",
+   "title": "OpenAI's GPT-Live-1.1 for voice agents",
+   "body": "OpenAI has released GPT-Live-1.1, a model tuned for voice agents: assistants you talk to out loud, which need to respond quickly and handle interruptions the way a person on the phone would. Voice is slowly becoming its own branch of model design rather than text with a speaker attached.",
+   "source": {
+    "name": "AI Agents Directory, news brief 28 Nov 2026",
+    "url": "https://aiagentsdirectory.com/news/ai-agents-news-brief-november-28-2026"
+   },
+   "edition": "2026-11-29-am",
+   "order": 11,
+   "id": "2026-11-29-am-011"
+  },
+  {
+   "topic": "wisdom",
+   "kind": "quote",
+   "title": "Be such",
+   "who": "Marcus Aurelius, Meditations 10.16 (tr. George Long)",
+   "body": "No longer talk at all about the kind of man that a good man ought to be, but be such.",
+   "edition": "2026-11-29-am",
+   "order": 10,
+   "id": "2026-11-29-am-010"
+  },
+  {
+   "topic": "computing",
+   "kind": "fact",
+   "title": "LEO, the tea-shop computer",
+   "body": "The first computer to run routine business work belonged to J. Lyons & Co., a British firm famous for its tea shops and cakes. Their own machine, LEO I, ran its first regular office job in November 1951: working out the value of the bakeries' output. A catering company had decided that what it really needed was faster arithmetic, and built a computer to get it.",
+   "q": "What was LEO I's first regular job?",
+   "a": "Valuing the output of J. Lyons' bakeries, from November 1951.",
+   "edition": "2026-11-29-am",
+   "order": 9,
+   "id": "2026-11-29-am-009"
+  },
+  {
+   "topic": "facts",
+   "kind": "fact",
+   "title": "The platypus glows under UV light",
+   "body": "Shine ultraviolet light on a platypus and its brown fur gives off a soft blue-green glow. Researchers reported this in 2020 after checking museum specimens. Nobody is yet sure whether it does anything useful for the animal, which is mostly active at dusk and night.",
+   "q": "What colour does platypus fur glow under UV light?",
+   "a": "A blue-green glow.",
+   "edition": "2026-11-29-am",
+   "order": 8,
+   "id": "2026-11-29-am-008"
+  },
+  {
+   "topic": "history",
+   "kind": "fact",
+   "title": "Ajanta, found again in 1819",
+   "body": "The Ajanta caves in Maharashtra are about thirty Buddhist halls and monasteries cut into a horseshoe-shaped cliff above the Waghora river, made in phases from roughly the 2nd century BCE to the late 5th century CE. Their paintings of the Buddha's lives are among the finest surviving from ancient India. After centuries hidden by forest, they were noticed in 1819 by a British cavalry officer, John Smith, who left his name scratched in Cave 10. They became a UNESCO World Heritage Site in 1983.",
+   "hook": "Wonder: how do paint colours survive 1,500 years in a cave?",
+   "edition": "2026-11-29-am",
+   "order": 7,
+   "id": "2026-11-29-am-007"
+  },
+  {
+   "topic": "craft",
+   "kind": "idea",
+   "title": "Java: Collectors.partitioningBy",
+   "body": "When you want to split a stream into two groups by a yes/no test, use partitioningBy instead of groupingBy:\n\nMap<Boolean, List<Order>> split = orders.stream()\n    .collect(Collectors.partitioningBy(o -> o.total() > 1000));\n\nThe result always has both keys, true and false, even if one list is empty, so split.get(false) never returns null. It also takes a second collector, e.g. partitioningBy(test, counting()).",
+   "q": "What does partitioningBy guarantee that groupingBy doesn't?",
+   "a": "Both keys, true and false, are always present in the map.",
+   "edition": "2026-11-29-am",
+   "order": 6,
+   "id": "2026-11-29-am-006"
+  },
+  {
+   "topic": "adhd",
+   "kind": "tip",
+   "title": "Have a minimum-day plan",
+   "body": "Decide in advance what a 'minimum day' looks like: perhaps eat, drink some water, reply to one message, and step outside for five minutes. On low-energy days you do the minimum and call it a win, instead of losing the whole day to guilt about the full list. Good days still have the full plan.",
+   "q": "What is a minimum-day plan for?",
+   "a": "A small, pre-decided list that counts as a successful day when energy is low.",
+   "edition": "2026-11-29-am",
+   "order": 5,
+   "id": "2026-11-29-am-005"
+  },
+  {
+   "topic": "space",
+   "kind": "news",
+   "title": "Not every gap in a planet-forming disk is a planet",
+   "body": "ALMA has photographed dozens of dusty disks around young stars, many striped with bright rings and dark gaps. The tempting reading is that each gap marks a young planet clearing its path. New research argues that some gaps can form without any planet at all, so astronomers will need more than a gap to claim a hidden world.",
+   "hook": "Wonder: what else, besides a planet, could sweep a lane through dust?",
+   "source": {
+    "name": "Universe Today",
+    "url": "https://www.universetoday.com/articles/all-the-gaps-we-see-in-protoplanetary-disks-arent-from-planets"
+   },
+   "edition": "2026-11-29-am",
+   "order": 4,
+   "id": "2026-11-29-am-004"
+  },
+  {
+   "topic": "writing",
+   "kind": "poem",
+   "title": "Sunday, the slow idli steam",
+   "who": "Original",
+   "body": "The lid rattles once,\nthen settles to a soft hum.\nNobody is late.\nOn the window, a fog of breakfast\nthat the morning slowly wipes away.",
+   "edition": "2026-11-29-am",
+   "order": 3,
+   "id": "2026-11-29-am-003"
+  },
+  {
+   "topic": "ai",
+   "kind": "news",
+   "title": "Firefox lets you pick Mistral as its AI model",
+   "body": "Mozilla has added Mistral's open-weight Small 4 model as a choice inside Firefox's Smart Window, so people using the browser's built-in AI features can select which model answers them. It's a small step toward assistants where the model is a setting you choose, not a fixed part of the product.",
+   "source": {
+    "name": "AI Agents Directory, news brief 28 Nov 2026",
+    "url": "https://aiagentsdirectory.com/news/ai-agents-news-brief-november-28-2026"
+   },
+   "edition": "2026-11-29-am",
+   "order": 2,
+   "id": "2026-11-29-am-002"
+  },
+  {
+   "topic": "mind",
+   "kind": "idea",
+   "title": "Skill grows in the short rests",
+   "body": "In NIH studies of people learning a short typing sequence, much of the early improvement showed up across the brief rests between practice rounds rather than during the typing itself. Brain recordings suggested the sequence was being quietly replayed, many times faster, while people sat still. A pause in practice isn't wasted time; it may be where some of the learning sets.",
+   "hook": "Wonder: what is your brain rehearsing while you look out of the window?",
+   "edition": "2026-11-29-am",
+   "order": 1,
+   "id": "2026-11-29-am-001"
+  },
+  {
+   "topic": "chess",
+   "kind": "news",
+   "title": "Geneva: 2–2 after four draws, Game 5 today",
+   "body": "Gukesh and Javokhir Sindarov drew Game 4 of their World Championship match on Saturday, so the score is level at 2–2 after four games. Game 5 is today, Sunday, at 3 pm Geneva time (7:30 pm IST), with Sindarov playing White. The match runs to 14 classical games, and the first player to 7.5 points takes the title.",
+   "q": "How many points does a player need to win the 14-game Geneva match?",
+   "a": "7.5 points.",
+   "source": {
+    "name": "Particle",
+    "url": "https://particle.news/story/gukesh-and-sindarov-still-locked-at-2-2-after-four-consecutive-draws"
+   },
+   "edition": "2026-11-29-am",
+   "order": 0,
+   "id": "2026-11-29-am-000"
+  },
   {
    "topic": "mind",
    "kind": "recall",
@@ -9775,333 +10096,6 @@
    "edition": "2026-11-14-pm",
    "order": 15,
    "id": "2026-11-14-pm-015"
-  },
-  {
-   "topic": "craft",
-   "kind": "idea",
-   "title": "Skip lists: a linked list with express lanes",
-   "body": "A skip list keeps sorted items in a linked list, then adds sparser 'express' levels above it, each node promoted by a coin flip. Searches ride the top lane and drop down as they get close, giving about O(log n) lookups without the rotations of a balanced tree. Redis uses skip lists for its sorted sets.",
-   "q": "How does a skip list decide which nodes get an express-lane level?",
-   "a": "Randomly, like a coin flip for each level.",
-   "edition": "2026-11-14-pm",
-   "order": 14,
-   "id": "2026-11-14-pm-014"
-  },
-  {
-   "topic": "wisdom",
-   "kind": "quote",
-   "title": "While we postpone",
-   "body": "While we are postponing, life speeds by.",
-   "who": "Seneca, Letters to Lucilius, Letter 1 (tr. Gummere)",
-   "edition": "2026-11-14-pm",
-   "order": 13,
-   "id": "2026-11-14-pm-013"
-  },
-  {
-   "topic": "space",
-   "kind": "news",
-   "title": "Could dark energy once have been negative?",
-   "body": "Researchers at Istanbul Technical University explored a branch of a modified-gravity theory in which dark energy's effective density starts out negative in the early universe and crosses zero about 9.5 billion years ago. It's a theoretical model, not a finding: the authors note it still has to be tested against the full DESI survey data.",
-   "hook": "Wonder: how do astronomers 'look back' 9.5 billion years at all?",
-   "source": {
-    "name": "ScienceDaily, 13 Nov 2026",
-    "url": "https://www.sciencedaily.com/releases/2026/11/261111005901.htm"
-   },
-   "edition": "2026-11-14-pm",
-   "order": 12,
-   "id": "2026-11-14-pm-012"
-  },
-  {
-   "topic": "computing",
-   "kind": "fact",
-   "title": "Dijkstra's twenty-minute algorithm",
-   "body": "In 1956 Edsger Dijkstra was shopping in Amsterdam with his fiancée, sat down at a café terrace, and worked out his shortest-path algorithm in about twenty minutes, without pencil or paper. He later said avoiding paper forced him to keep it simple. It was published in 1959 and still guides route-finding today.",
-   "q": "Where did Dijkstra design his shortest-path algorithm?",
-   "a": "At a café terrace in Amsterdam, in about twenty minutes, without paper.",
-   "edition": "2026-11-14-pm",
-   "order": 11,
-   "id": "2026-11-14-pm-011"
-  },
-  {
-   "topic": "writing",
-   "kind": "story",
-   "title": "The bookstall's last customer",
-   "body": "At closing time the boy still stood by the comics, counting coins he did not have enough of. The old bookseller pulled the shutter halfway, then said he needed someone to check whether issue 12 had all its pages. The boy checked, carefully, every page. 'Good,' said the bookseller. 'Inspectors get paid in copies.'",
-   "edition": "2026-11-14-pm",
-   "order": 10,
-   "id": "2026-11-14-pm-010"
-  },
-  {
-   "topic": "facts",
-   "kind": "fact",
-   "title": "'Muscle' means 'little mouse'",
-   "body": "The word muscle comes from the Latin musculus, 'little mouse'. Romans apparently thought a flexing muscle under the skin looked like a small mouse moving about.",
-   "hook": "Wonder: which other body words hide an animal?",
-   "edition": "2026-11-14-pm",
-   "order": 9,
-   "id": "2026-11-14-pm-009"
-  },
-  {
-   "topic": "ai",
-   "kind": "news",
-   "title": "A DNS-style address book for agents",
-   "body": "The Agent Name Service (ANS) is now a Linux Foundation project. It gives AI agents verifiable identities using DNS records tied to a domain plus certificates, so one agent can check that another really belongs to the organisation it claims. Eleven organisations are listed as early supporters.",
-   "hook": "Wonder: how does your browser already know a website is who it says it is?",
-   "source": {
-    "name": "AI Agent Store, week of 14 Nov 2026",
-    "url": "https://aiagentstore.ai/ai-agent-news/this-week"
-   },
-   "edition": "2026-11-14-pm",
-   "order": 8,
-   "id": "2026-11-14-pm-008"
-  },
-  {
-   "topic": "mind",
-   "kind": "idea",
-   "title": "Write the worry down before the test",
-   "body": "In a 2011 study in Science, Gerardo Ramirez and Sian Beilock had students spend ten minutes writing about their worries just before an exam. Anxious students who did this scored better than those who sat quietly. One idea: putting the worry on paper frees working memory that would otherwise be busy holding it.",
-   "q": "What did students do for ten minutes before the exam in Ramirez and Beilock's study?",
-   "a": "Wrote freely about their worries about the test.",
-   "edition": "2026-11-14-pm",
-   "order": 7,
-   "id": "2026-11-14-pm-007"
-  },
-  {
-   "topic": "history",
-   "kind": "fact",
-   "title": "The big temple's tower at Thanjavur",
-   "body": "Rajaraja Chola I completed the Brihadisvara temple in Thanjavur around 1010 CE. Its tower rises about 66 metres and is built largely of granite, a stone not found close to the city, so huge blocks had to be brought in from elsewhere. It is part of UNESCO's 'Great Living Chola Temples', and worship there has continued for over a thousand years.",
-   "q": "Roughly when was Thanjavur's Brihadisvara temple completed?",
-   "a": "Around 1010 CE, under Rajaraja Chola I.",
-   "edition": "2026-11-14-pm",
-   "order": 6,
-   "id": "2026-11-14-pm-006"
-  },
-  {
-   "topic": "adhd",
-   "kind": "tip",
-   "title": "A ten-minute warning",
-   "body": "Switching away from something absorbing is often the hard part, not the next task itself. Set a soft alarm ten minutes before you need to stop, labelled with what comes next. The early nudge lets you find a natural pause instead of being yanked out mid-thought.",
-   "hook": "Wonder: which transition in your day is the bumpiest?",
-   "edition": "2026-11-14-pm",
-   "order": 5,
-   "id": "2026-11-14-pm-005"
-  },
-  {
-   "topic": "chess",
-   "kind": "news",
-   "title": "Andreikin nearly sweeps the 3|0 Thursdays",
-   "body": "Chess.com runs three 3-minute 'Thursday' tournaments each week. On 12 November GM Dmitry Andreikin won two of them and finished half a point short of taking the third, the closest anyone has come to winning all three in one week.",
-   "hook": "Wonder: what keeps a blitz player steady across three tournaments in one day?",
-   "source": {
-    "name": "Chess.com News, 13 Nov 2026",
-    "url": "https://www.chess.com/news/view/andreikin-nearly-sweeps-3-0-thursday-tournaments"
-   },
-   "edition": "2026-11-14-pm",
-   "order": 4,
-   "id": "2026-11-14-pm-004"
-  },
-  {
-   "topic": "craft",
-   "kind": "idea",
-   "title": "Java 22: say 'I don't need this' with _",
-   "body": "Since Java 22, an underscore can stand in for a variable you must declare but never use: catch (NumberFormatException _) { ... }, or a lambda like (k, _) -> k. It also works inside record patterns, e.g. case Point(var x, _) -> x. The code now tells the reader, and the compiler, that ignoring the value is deliberate.",
-   "q": "Which Java version finalised unnamed variables with _?",
-   "a": "Java 22 (JEP 456).",
-   "edition": "2026-11-14-pm",
-   "order": 3,
-   "id": "2026-11-14-pm-003"
-  },
-  {
-   "topic": "space",
-   "kind": "news",
-   "title": "A 'digital twin' of Webb finds a planet in old data",
-   "body": "A Caltech-led team published a method called FLIP in Nature. It builds a detailed computer model of Webb's NIRCam camera so the starlight around a bright star can be subtracted more cleanly. In tests it was 2 to 15 times more sensitive, and it uncovered a planet that had been sitting unnoticed in images Webb had already taken.",
-   "q": "What does the FLIP method model in order to remove starlight?",
-   "a": "Webb's own NIRCam instrument, as a detailed 'digital twin'.",
-   "source": {
-    "name": "ScienceDaily, 10 Nov 2026",
-    "url": "https://www.sciencedaily.com/releases/2026/11/261108233028.htm"
-   },
-   "edition": "2026-11-14-pm",
-   "order": 2,
-   "id": "2026-11-14-pm-002"
-  },
-  {
-   "topic": "writing",
-   "kind": "poem",
-   "title": "Saturday, half past ten",
-   "body": "The street has put its shoes away.\nOne window keeps a yellow square.\nThe kettle ticks as it cools down,\nand the week, folded, rests on a chair.",
-   "edition": "2026-11-14-pm",
-   "order": 1,
-   "id": "2026-11-14-pm-001"
-  },
-  {
-   "topic": "ai",
-   "kind": "news",
-   "title": "Rivals team up on one open inference engine",
-   "body": "LMSYS announced an SGLang Consortium that brings NVIDIA, AMD, Intel, Google, Meta, Cloudflare, Modal and RadixArk together to steer the open-source SGLang serving engine across different hardware. No new version or benchmark came with it; the news is simply that chip makers who usually compete will coordinate on one shared piece of plumbing.",
-   "hook": "Wonder: why might competitors happily share the 'boring' layer of a stack?",
-   "source": {
-    "name": "Rio Rundown, AI News 14 Nov 2026",
-    "url": "https://riorundown.substack.com/p/ai-news-nov-14-2026-local-ai-ecosystem"
-   },
-   "edition": "2026-11-14-pm",
-   "order": 0,
-   "id": "2026-11-14-pm-000"
-  },
-  {
-   "topic": "mind",
-   "kind": "recall",
-   "title": "Quick retrieval: this edition",
-   "body": "Try answering before you peek. Pulling an answer out of memory strengthens it more than re-reading does.",
-   "q": "1) What did Perseverance confirm in old Mars rocks? 2) What does compaction do in an LSM tree? 3) Who won Freestyle Friday on 13 November?",
-   "a": "1) Complex organic carbon just below the surface. 2) Merges sorted on-disk files so reads touch fewer of them. 3) IM Khuong Duy Dau, 15, of Vietnam.",
-   "edition": "2026-11-14-am",
-   "order": 30,
-   "id": "2026-11-14-am-030"
-  },
-  {
-   "topic": "facts",
-   "kind": "fact",
-   "title": "An ostrich's eye outweighs its brain",
-   "body": "An ostrich's eye is about 5 cm across, among the largest of any land animal, and each eye is bigger than its brain. Those huge eyes help it spot movement across open plains from a long way off.",
-   "hook": "Wonder: what would you notice if your eyes were the biggest thing in your head?",
-   "edition": "2026-11-14-am",
-   "order": 29,
-   "id": "2026-11-14-am-029"
-  },
-  {
-   "topic": "wisdom",
-   "kind": "quote",
-   "title": "The quality of mercy",
-   "body": "The quality of mercy is not strain'd,\nIt droppeth as the gentle rain from heaven\nUpon the place beneath: it is twice blest;\nIt blesseth him that gives and him that takes.",
-   "who": "Shakespeare, The Merchant of Venice (IV.i)",
-   "edition": "2026-11-14-am",
-   "order": 28,
-   "id": "2026-11-14-am-028"
-  },
-  {
-   "topic": "ai",
-   "kind": "news",
-   "title": "VS Code 1.146 helps you juggle many agents",
-   "body": "Microsoft's VS Code 1.146 adds tools for managing many agent sessions at once, so you can keep several parallel tasks visible instead of losing track of them in tabs. The release also starts a three-month countdown to retire the older Local agent harness, while the Copilot harness stays and keeps getting work.",
-   "q": "What's being retired in VS Code over the next three months?",
-   "a": "The Local agent harness (the Copilot harness stays).",
-   "source": {
-    "name": "AI Daily Digest (DEV Community), 13 Nov 2026",
-    "url": "https://dev.to/hiroki-ii-ai/ai-daily-digest-november-13-2026-gemini-4-hydrogen-goes-default-googles-gemini-glasses-open-2a94"
-   },
-   "edition": "2026-11-14-am",
-   "order": 27,
-   "id": "2026-11-14-am-027"
-  },
-  {
-   "topic": "computing",
-   "kind": "fact",
-   "title": "Ethernet began as a memo",
-   "body": "On 22 May 1973, Bob Metcalfe at Xerox PARC wrote a memo describing a way for computers in a building to share one cable and politely take turns talking. He called it Ethernet, borrowing the old idea of the 'luminiferous ether'. Versions of that idea still carry much of the world's local network traffic.",
-   "hook": "Wonder: what everyday technology around you started as a single page someone wrote?",
-   "edition": "2026-11-14-am",
-   "order": 26,
-   "id": "2026-11-14-am-026"
-  },
-  {
-   "topic": "chess",
-   "kind": "idea",
-   "title": "The windmill",
-   "body": "A windmill is a repeating discovered check: one piece shuttles back and forth, uncovering check each time and grabbing material on every swing while the king can only step aside. The most famous one came in Carlos Torre's win over Emanuel Lasker at Moscow 1925, where Torre's rook and bishop worked together to sweep up piece after piece.",
-   "q": "Which two players featured in the famous 1925 windmill game?",
-   "a": "Carlos Torre (winning) against Emanuel Lasker, Moscow 1925.",
-   "edition": "2026-11-14-am",
-   "order": 25,
-   "id": "2026-11-14-am-025"
-  },
-  {
-   "topic": "writing",
-   "kind": "poem",
-   "title": "Fourteenth of November",
-   "body": "The calendar says Saturday\nthe way a door says open.\n\nNothing urgent lives here.\nJust a window,\na fan turning slow enough to count,\nand the whole long afternoon\nfolded like a towel,\nwaiting.",
-   "edition": "2026-11-14-am",
-   "order": 24,
-   "id": "2026-11-14-am-024"
-  },
-  {
-   "topic": "craft",
-   "kind": "idea",
-   "title": "Raft leader election, in one breath",
-   "body": "In Raft, every node starts as a follower listening for heartbeats from a leader. If a follower hears nothing for a randomised timeout, it becomes a candidate, bumps the term number and asks others for votes. A majority makes it leader. The randomness is the clever bit: it makes it unlikely that two nodes stand for election at exactly the same moment, so ties settle quickly.",
-   "q": "Why are Raft election timeouts randomised?",
-   "a": "So nodes rarely become candidates at the same moment, which avoids repeated split votes.",
-   "edition": "2026-11-14-am",
-   "order": 23,
-   "id": "2026-11-14-am-023"
-  },
-  {
-   "topic": "space",
-   "kind": "fact",
-   "title": "Sunlight's long walk out of the Sun",
-   "body": "The light reaching you took about eight minutes to cross space, but its energy spent far longer inside the Sun. Near the core, energy is absorbed and re-emitted countless times, wandering outward in a random walk. Estimates for that journey range from tens of thousands of years to far longer.",
-   "hook": "Wonder: how old is the warmth on your skin this morning, really?",
-   "edition": "2026-11-14-am",
-   "order": 22,
-   "id": "2026-11-14-am-022"
-  },
-  {
-   "topic": "adhd",
-   "kind": "tip",
-   "title": "Hang the new habit on an old one",
-   "body": "New routines stick better when they ride on something you already do without thinking. 'After I switch on the kettle, I'll take my tablets.' 'After I close the laptop, I'll write tomorrow's first task.' The old habit becomes the reminder, so your memory doesn't have to be.",
-   "hook": "Wonder: which three things do you already do every single day that could carry a passenger?",
-   "edition": "2026-11-14-am",
-   "order": 21,
-   "id": "2026-11-14-am-021"
-  },
-  {
-   "topic": "facts",
-   "kind": "fact",
-   "title": "The # has a name: octothorpe",
-   "body": "The # symbol is called the octothorpe, a name usually traced to engineers at Bell Labs in the early 1960s, when the symbol was being added to telephone keypads. The 'octo' part points to its eight ends; the 'thorpe' part has several competing origin stories, and nobody is quite sure which is true.",
-   "q": "What is the formal name for the # symbol?",
-   "a": "The octothorpe.",
-   "edition": "2026-11-14-am",
-   "order": 20,
-   "id": "2026-11-14-am-020"
-  },
-  {
-   "topic": "mind",
-   "kind": "idea",
-   "title": "Willpower isn't a fuel tank (probably)",
-   "body": "'Ego depletion', the idea that self-control runs out like fuel, was popular for years. Then large, carefully planned replications across many labs found little or no effect. A kinder reading of the evidence: tiredness and boredom are real, but you're not a battery that hits zero. Rest, interest and good setup matter more than rationing yourself.",
-   "hook": "Wonder: which 'facts' about your own mind would you hold more loosely if they failed a replication?",
-   "edition": "2026-11-14-am",
-   "order": 19,
-   "id": "2026-11-14-am-019"
-  },
-  {
-   "topic": "history",
-   "kind": "fact",
-   "title": "Bhimbetka's painted shelters",
-   "body": "In the forested hills of Madhya Pradesh, the rock shelters of Bhimbetka hold paintings of animals, dancers, hunters and riders. Some are thought to be around 10,000 years old, and people kept adding to the walls over many later periods. The site was recognised by UNESCO as a World Heritage Site in 2003.",
-   "q": "In which Indian state are the Bhimbetka rock shelters?",
-   "a": "Madhya Pradesh.",
-   "edition": "2026-11-14-am",
-   "order": 18,
-   "id": "2026-11-14-am-018"
-  },
-  {
-   "topic": "ai",
-   "kind": "news",
-   "title": "AWS gives agent runtimes their own sealed rooms",
-   "body": "Amazon updated the runtime behind Bedrock AgentCore for long-running, multi-step agent work. Each session gets hardware-level isolation, starts faster and has more compute, and billing follows actual usage rather than reserved capacity, which suits agents that sit idle while waiting on a tool.",
-   "hook": "Wonder: why does an agent that 'waits' a lot need different pricing from a web server?",
-   "source": {
-    "name": "AI Agents News Brief, 13 Nov 2026",
-    "url": "https://aiagentsdirectory.com/news/ai-agents-news-brief-november-13-2026"
-   },
-   "edition": "2026-11-14-am",
-   "order": 17,
-   "id": "2026-11-14-am-017"
   }
  ]
 }
