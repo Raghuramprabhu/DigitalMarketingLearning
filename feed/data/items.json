@@ -1,6 +1,356 @@
 {
- "updated": "2026-11-29T17:19:58+00:00",
+ "updated": "2026-11-30T02:14:12+00:00",
  "items": [
+  {
+   "topic": "mind",
+   "kind": "recall",
+   "title": "Quick retrieval: this edition",
+   "body": "Try these from memory before scrolling back.",
+   "q": "Three quick ones: Where was the Evershed effect found? What kind of ball did the first trackball use? How many karanas are carved in Thanjavur's Big Temple?",
+   "a": "Kodaikanal; a Canadian five-pin bowling ball; 81.",
+   "edition": "2026-11-30-am",
+   "order": 30,
+   "id": "2026-11-30-am-030"
+  },
+  {
+   "topic": "writing",
+   "kind": "poem",
+   "title": "Morning star",
+   "who": "Original",
+   "body": "Venus, low over the water tank,\nso bright the crows seem to wait for it.\nI make the first coffee by its light.\nBy the time the milk boils, it's gone,\nas if it only came to see me start.",
+   "edition": "2026-11-30-am",
+   "order": 29,
+   "id": "2026-11-30-am-029"
+  },
+  {
+   "topic": "ai",
+   "kind": "idea",
+   "title": "Let the agent write the commit message, then read it as a review",
+   "body": "Before you accept an agent's change, ask it to write the commit message: what changed and why, in a few lines. If the message describes something you didn't ask for, or can't explain the why, the diff probably has the same problem. A short summary is a quick way to spot scope creep.",
+   "edition": "2026-11-30-am",
+   "order": 28,
+   "id": "2026-11-30-am-028"
+  },
+  {
+   "topic": "facts",
+   "kind": "fact",
+   "title": "One Mercury day lasts two Mercury years",
+   "body": "Mercury spins once every 59 Earth days and circles the Sun every 88. Put together, from one sunrise to the next on Mercury takes about 176 Earth days, which is two full Mercurian years. Stand in the right place and you'd even see the Sun pause and briefly back up in the sky.",
+   "hook": "Wonder: what would a calendar look like where a day is longer than a year?",
+   "edition": "2026-11-30-am",
+   "order": 27,
+   "id": "2026-11-30-am-027"
+  },
+  {
+   "topic": "craft",
+   "kind": "idea",
+   "title": "Java 11: Optional.isEmpty",
+   "body": "Negating isPresent() reads awkwardly: if (!result.isPresent()). Since Java 11 you can write if (result.isEmpty()). Small, but conditions that read the way you'd say them out loud are easier to review. Better still, ask whether map, orElse or ifPresentOrElse removes the if entirely.",
+   "edition": "2026-11-30-am",
+   "order": 26,
+   "id": "2026-11-30-am-026"
+  },
+  {
+   "topic": "space",
+   "kind": "fact",
+   "title": "Why Venus shines brightest as a crescent",
+   "body": "Venus is at its 'greatest brilliancy' in the dawn sky right now. Oddly, that moment comes when it is only about a quarter lit, not when it's full. When Venus is full it's on the far side of the Sun and small; as a crescent it's much closer, so its disc looks far bigger. Brightness peaks where the growing size and the shrinking lit fraction balance out.",
+   "q": "Is Venus brightest when full or when a crescent?",
+   "a": "As a crescent, about a quarter lit, because it's much closer and appears much larger.",
+   "source": {
+    "name": "EarthSky",
+    "url": "https://earthsky.org/astronomy-essentials/venus-brightest-greatest-brilliancy-greatest-illuminated-extent-2/"
+   },
+   "edition": "2026-11-30-am",
+   "order": 25,
+   "id": "2026-11-30-am-025"
+  },
+  {
+   "topic": "wisdom",
+   "kind": "quote",
+   "title": "First, what you would be",
+   "who": "Epictetus, Discourses III.23",
+   "body": "First say to yourself what you would be; and then do what you have to do.",
+   "edition": "2026-11-30-am",
+   "order": 24,
+   "id": "2026-11-30-am-024"
+  },
+  {
+   "topic": "chess",
+   "kind": "idea",
+   "title": "The windmill",
+   "body": "A windmill is a rook-and-bishop tactic: the rook gives discovered check, steps away to capture something, then steps back to discover check again, over and over, while the king can only shuffle. The best-known example is Torre–Lasker, Moscow 1925, where Carlos Torre's windmill swept up a pile of Lasker's pieces. When you see a rook and bishop lined up on a king, check for a turning windmill.",
+   "q": "In a windmill, what lets the rook keep capturing?",
+   "a": "Each rook move uncovers check from another piece (usually a bishop), so the opponent must answer the check and can't save the pieces.",
+   "edition": "2026-11-30-am",
+   "order": 23,
+   "id": "2026-11-30-am-023"
+  },
+  {
+   "topic": "mind",
+   "kind": "fact",
+   "title": "The Stroop effect",
+   "body": "Name the ink colour of the word RED printed in blue, and you'll be slower than if it were printed in red. John Ridley Stroop described this in 1935. Reading is so practised that it runs automatically and has to be held back. It's a neat window into how a fluent skill keeps working whether you've asked it to or not.",
+   "hook": "Wonder: which of your skills now runs on its own like that?",
+   "edition": "2026-11-30-am",
+   "order": 22,
+   "id": "2026-11-30-am-022"
+  },
+  {
+   "topic": "computing",
+   "kind": "fact",
+   "title": "Plankalkül, a language ahead of its machines",
+   "body": "Between 1942 and 1945 Konrad Zuse designed Plankalkül ('plan calculus'), the first high-level programming language: it had variables, arrays, loops and conditionals, and he even sketched chess-playing routines in it. There was no compiler to run it on the machines of the day. It was finally published in full in 1972, and a working implementation came only decades later.",
+   "q": "Who designed Plankalkül, and why wasn't it used at the time?",
+   "a": "Konrad Zuse; no compiler or machine of the 1940s could run it.",
+   "edition": "2026-11-30-am",
+   "order": 21,
+   "id": "2026-11-30-am-021"
+  },
+  {
+   "topic": "writing",
+   "kind": "story",
+   "title": "The tea stall's spare tumbler",
+   "who": "Original",
+   "body": "Murugan keeps one steel tumbler apart from the rest, upside down on a nail. Nobody drinks from it. Customers ask; he shrugs. On rainy mornings an old man with a cloth bag stops by, never ordering, just standing under the awning. Murugan takes the tumbler off its nail, fills it, sets it down without a word. The man drinks, rinses it himself, and hangs it back on the nail, upside down, exactly as he found it.",
+   "edition": "2026-11-30-am",
+   "order": 20,
+   "id": "2026-11-30-am-020"
+  },
+  {
+   "topic": "facts",
+   "kind": "fact",
+   "title": "An ostrich's eye outweighs its brain",
+   "body": "Each eye of an ostrich is about 5 centimetres across, the largest eye of any land animal. A single eye is bigger than the bird's brain. Those big eyes let it spot movement across the open savanna from a long way off.",
+   "q": "Which is larger in an ostrich: one eye or its brain?",
+   "a": "One eye.",
+   "edition": "2026-11-30-am",
+   "order": 19,
+   "id": "2026-11-30-am-019"
+  },
+  {
+   "topic": "ai",
+   "kind": "news",
+   "title": "Ai2's RoboTrack teaches robots to follow points",
+   "body": "The Allen Institute for AI has released RoboTrack, a benchmark and training set for point tracking in robot manipulation, which means following exact spots on objects (a cup's handle, a cloth's corner) as a robot moves them. It includes RoboTrack-Bench, 307 test videos, plus about 15 million simulated tracks for training. Better tracking helps a robot see what its hands are actually doing.",
+   "source": {
+    "name": "Mind & Machine Weekly",
+    "url": "https://mindandmachineweekly.substack.com/p/mind-and-machine-weekly-29-november"
+   },
+   "edition": "2026-11-30-am",
+   "order": 18,
+   "id": "2026-11-30-am-018"
+  },
+  {
+   "topic": "history",
+   "kind": "fact",
+   "title": "Dance poses carved into the Big Temple",
+   "body": "Bharatanatyam draws on the Natya Shastra's 108 karanas, the classic units of movement. On the upper floor of the Brihadisvara temple in Thanjavur, built under Rajaraja Chola I and completed around 1010 CE, sculptors carved 81 of them as panels of Shiva dancing. The rest were left as blank, unfinished panels, which dancers and historians still wonder about.",
+   "hook": "Wonder: why might the carvers have stopped at 81?",
+   "edition": "2026-11-30-am",
+   "order": 17,
+   "id": "2026-11-30-am-017"
+  },
+  {
+   "topic": "adhd",
+   "kind": "tip",
+   "title": "Hang the new habit on an old one",
+   "body": "A fresh habit with no fixed time tends to float away. Attach it to something you already do without thinking: after I pour my morning tea, I take my tablets; after I lock the door at night, I put my keys in the bowl. The old habit becomes the reminder, so you don't have to remember the reminder.",
+   "q": "Why does anchoring a new habit to an existing one help?",
+   "a": "The existing routine acts as a dependable cue, so you don't rely on memory or a separate alarm.",
+   "edition": "2026-11-30-am",
+   "order": 16,
+   "id": "2026-11-30-am-016"
+  },
+  {
+   "topic": "space",
+   "kind": "news",
+   "title": "Tiny black holes may have warmed the young universe",
+   "body": "Physicists at the PRISMA++ cluster and the Mainz Institute for Theoretical Physics have modelled the first moments after the Big Bang, publishing in Physical Review Letters. They suggest that swarms of primordial black holes, some perhaps smaller than an atom, slowly evaporated and then burst at different times, reheating the cosmos. Because the black holes came in many sizes, the gravitational waves they made would have stayed gentle enough not to upset the later formation of atoms.",
+   "hook": "Wonder: how can a black hole evaporate at all?",
+   "source": {
+    "name": "Universe Today",
+    "url": "https://www.universetoday.com/articles/exploding-microscopic-black-holes-warmed-young-universe"
+   },
+   "edition": "2026-11-30-am",
+   "order": 15,
+   "id": "2026-11-30-am-015"
+  },
+  {
+   "topic": "craft",
+   "kind": "idea",
+   "title": "Rendezvous hashing: let every key hold a vote",
+   "body": "To pick which server owns a key, score every server with hash(key + serverId) and choose the highest. That's rendezvous (highest-random-weight) hashing. When a server leaves, only the keys it owned move, each to its next-highest scorer, and there is no ring to manage. The cost is computing one score per server for each lookup, which is fine for tens of nodes. With thousands, consistent hashing or a hierarchy is cheaper.",
+   "q": "In rendezvous hashing, which keys move when a server is removed?",
+   "a": "Only the keys that server owned; each goes to the server with the next-highest score.",
+   "edition": "2026-11-30-am",
+   "order": 14,
+   "id": "2026-11-30-am-014"
+  },
+  {
+   "topic": "writing",
+   "kind": "idea",
+   "title": "Give the scene a clock",
+   "body": "A scene feels alive when something is quietly running out: the bus arrives in six minutes, the milk is about to boil, the shop shutter is halfway down. You don't need high stakes. A small ticking limit makes every line of dialogue cost something, and the reader leans in without knowing why.",
+   "hook": "Wonder: what small clock is ticking in the scene you're writing now?",
+   "edition": "2026-11-30-am",
+   "order": 13,
+   "id": "2026-11-30-am-013"
+  },
+  {
+   "topic": "chess",
+   "kind": "news",
+   "title": "Elvira Berend scores 9 out of 9 in Monaco",
+   "body": "The European Small Nations Championships finished in Monte-Carlo on 29 November, bringing together players from places such as Andorra, Liechtenstein, Malta, the Faroe Islands and San Marino. In the women's round-robin, WGM Elvira Berend of Luxembourg won every one of her nine games. The open section also went to Luxembourg: FM Nicolas Bourg took clear first with 7 out of 9.",
+   "source": {
+    "name": "European Chess Union",
+    "url": "https://www.europechess.org/european-small-nations-individual-chess-champions-2026-crowned/"
+   },
+   "edition": "2026-11-30-am",
+   "order": 12,
+   "id": "2026-11-30-am-012"
+  },
+  {
+   "topic": "facts",
+   "kind": "fact",
+   "title": "'Pundit' comes from Sanskrit",
+   "body": "English borrowed 'pundit' from Hindi paṇḍit, from Sanskrit paṇḍita, 'learned' or 'a scholar'. In British India it named a learned Hindu teacher or adviser, especially in law and scripture. Only later did it drift to mean any expert who offers opinions in public.",
+   "q": "What did the Sanskrit word behind 'pundit' mean?",
+   "a": "Learned; a scholar (paṇḍita).",
+   "edition": "2026-11-30-am",
+   "order": 11,
+   "id": "2026-11-30-am-011"
+  },
+  {
+   "topic": "ai",
+   "kind": "news",
+   "title": "WebBrain: a browser agent for models on your own machine",
+   "body": "WebBrain is a new open-source agent that lets locally run language models, served through tools like Ollama or llama.cpp, operate a web browser on their own: opening pages, clicking and reading. The code is on GitHub. Pairing a browser agent with a local model keeps the pages you visit and the model's reasoning on your own computer.",
+   "source": {
+    "name": "AI Agents Directory",
+    "url": "https://aiagentsdirectory.com/news/ai-agents-news-brief-november-29-2026"
+   },
+   "edition": "2026-11-30-am",
+   "order": 10,
+   "id": "2026-11-30-am-010"
+  },
+  {
+   "topic": "wisdom",
+   "kind": "quote",
+   "title": "Life speeds by",
+   "who": "Seneca, Letters to Lucilius 1 (tr. Gummere)",
+   "body": "While we are postponing, life speeds by.",
+   "edition": "2026-11-30-am",
+   "order": 9,
+   "id": "2026-11-30-am-009"
+  },
+  {
+   "topic": "computing",
+   "kind": "fact",
+   "title": "The trackball came before the mouse",
+   "body": "In 1952 the Royal Canadian Navy's DATAR project built a trackball so operators could move a marker on a radar-style display. The ball was a Canadian five-pin bowling ball, which is small enough to rest a hand on. Douglas Engelbart's wooden mouse arrived about a decade later.",
+   "hook": "Wonder: what everyday object would you have borrowed to build a pointing device?",
+   "edition": "2026-11-30-am",
+   "order": 8,
+   "id": "2026-11-30-am-008"
+  },
+  {
+   "topic": "mind",
+   "kind": "idea",
+   "title": "The expertise reversal effect",
+   "body": "Step-by-step guidance that helps a beginner can slow down someone who already knows the ground: they have to read and reconcile instructions they don't need. Researchers call this the expertise reversal effect. The practical lesson is to fade support as skill grows. Full worked examples early on, then partial ones, then just the problem.",
+   "q": "Why can detailed instructions hurt an expert's performance?",
+   "a": "Processing guidance they don't need adds load and gets in the way of what they already know (the expertise reversal effect).",
+   "edition": "2026-11-30-am",
+   "order": 7,
+   "id": "2026-11-30-am-007"
+  },
+  {
+   "topic": "space",
+   "kind": "news",
+   "title": "Could a second Earth-sized world hide beyond Pluto?",
+   "body": "Patryk Lykawka of the University of Southern Queensland and colleagues ran simulations of how the outer Solar System formed and compared them with the orbits of today's Kuiper Belt objects. Their best match includes a hypothetical planet of about two Earth masses orbiting 300 to 550 times farther from the Sun than Earth. It is a model, not a sighting: the Vera C. Rubin Observatory's sky survey is the likeliest way to find out whether anything is really out there.",
+   "hook": "Wonder: how faint would a planet be if sunlight took three days to reach it?",
+   "source": {
+    "name": "Universe Today",
+    "url": "https://www.universetoday.com/articles/new-model-suggests-earth-class-planet-lurks-beyond-pluto"
+   },
+   "edition": "2026-11-30-am",
+   "order": 6,
+   "id": "2026-11-30-am-006"
+  },
+  {
+   "topic": "craft",
+   "kind": "idea",
+   "title": "Java 16: Stream.toList()",
+   "body": "Instead of stream.collect(Collectors.toList()), Java 16 lets you write:\n\nList<String> names = people.stream().map(Person::name).toList();\n\nTwo differences worth knowing: the result is unmodifiable (add() throws), and it allows null elements. Collectors.toList() makes no promise about mutability, so if your code later adds to the list, keep the old form or use Collectors.toCollection(ArrayList::new).",
+   "q": "What happens if you call add() on the list returned by Stream.toList()?",
+   "a": "It throws UnsupportedOperationException; the list is unmodifiable.",
+   "edition": "2026-11-30-am",
+   "order": 5,
+   "id": "2026-11-30-am-005"
+  },
+  {
+   "topic": "writing",
+   "kind": "poem",
+   "title": "Monday, the dew on the scooter seat",
+   "who": "Original",
+   "body": "Someone has drawn a smiley\nin the dew on my scooter seat.\nI don't know who.\nI wipe it with my sleeve, gently,\nthe way you'd fold a letter you mean to keep.",
+   "edition": "2026-11-30-am",
+   "order": 4,
+   "id": "2026-11-30-am-004"
+  },
+  {
+   "topic": "history",
+   "kind": "fact",
+   "title": "Kodaikanal's solar observatory, 1899",
+   "body": "High in the Palani hills, the Kodaikanal Solar Observatory began work in 1899, chosen for its clear, steady mountain air. In 1909 the British astronomer John Evershed, working there, noticed gas flowing outward across the dark edges of sunspots. It is still called the Evershed effect, and the observatory's century-plus archive of daily Sun photographs remains a treasure for solar scientists.",
+   "q": "What is the Evershed effect, and where was it discovered?",
+   "a": "The outward flow of gas across a sunspot's outer region (penumbra), found at Kodaikanal in 1909.",
+   "edition": "2026-11-30-am",
+   "order": 3,
+   "id": "2026-11-30-am-003"
+  },
+  {
+   "topic": "ai",
+   "kind": "news",
+   "title": "Sakana AI releases Namazu Small",
+   "body": "Sakana AI has released Namazu Small, a reasoning model built as a mixture of experts: about 30 billion parameters in total, but only around 3 billion active for each token, which keeps it quick and cheap to run. It was trained further on top of NVIDIA's Nemotron 3 Nano. Sakana reports an average of 60.1 across 25 benchmarks, ahead of the larger Nemotron 3 Super's 56.2 on its own tests, though these are company numbers rather than independent ones.",
+   "q": "In a mixture-of-experts model like Namazu Small, why does '3B active' matter more than '30B total' for speed?",
+   "a": "Only the active parameters do work for each token, so it runs at roughly the cost of a 3B model while drawing on 30B of stored knowledge.",
+   "source": {
+    "name": "Mind & Machine Weekly",
+    "url": "https://mindandmachineweekly.substack.com/p/mind-and-machine-weekly-29-november"
+   },
+   "edition": "2026-11-30-am",
+   "order": 2,
+   "id": "2026-11-30-am-002"
+  },
+  {
+   "topic": "adhd",
+   "kind": "tip",
+   "title": "Keep a 'when stuck' card",
+   "body": "Write three moves on a card for the moment a task jams: 1) say out loud what you're trying to do, 2) do the smallest physical step (open the file, pick up the pen), 3) switch to a different spot for ten minutes. When you're stuck, choosing what to do next is itself the hard part. A card you wrote on a good day hands you the choice already made.",
+   "hook": "Wonder: what would your three moves be?",
+   "edition": "2026-11-30-am",
+   "order": 1,
+   "id": "2026-11-30-am-001"
+  },
+  {
+   "topic": "chess",
+   "kind": "news",
+   "title": "Geneva: Sindarov wins Game 5, leads 3–2",
+   "body": "After four draws, the World Championship has its first decisive game. Javokhir Sindarov, with White, opened 1.Nf3 for the first time in the match and steered into a King's Indian Attack setup, with a fresh idea, 13.e5, along the way. The game stayed balanced for a long time; then a queen trade led to a rook endgame that Sindarov handled precisely, and Gukesh resigned on move 47. The challenger now leads 3–2. Game 6 is today, Monday, with a rest day on Tuesday.",
+   "q": "What was the score after Game 5 in Geneva, and how did Sindarov open?",
+   "a": "Sindarov leads 3–2; he opened 1.Nf3, his first time in the match.",
+   "source": {
+    "name": "ChessBase",
+    "url": "https://en.chessbase.com/post/world-championship-2026-5"
+   },
+   "edition": "2026-11-30-am",
+   "order": 0,
+   "id": "2026-11-30-am-000"
+  },
   {
    "topic": "mind",
    "kind": "recall",
@@ -9745,350 +10095,6 @@
    "edition": "2026-11-15-pm",
    "order": 15,
    "id": "2026-11-15-pm-015"
-  },
-  {
-   "topic": "craft",
-   "kind": "idea",
-   "title": "Tail latency grows with fan-out",
-   "body": "If a single server answers slowly 1% of the time, that sounds fine. But a request that fans out to 100 servers has to wait for the slowest one: the chance that at least one is slow is 1 − 0.99^100, about 63%. That's why large systems obsess over the 99th percentile, and why Jeff Dean and Luiz Barroso's 2013 'The Tail at Scale' recommends hedged and tied requests.",
-   "q": "With a 1% slow rate per server, about how often does a 100-way fan-out hit at least one slow server?",
-   "a": "About 63% of the time (1 − 0.99^100).",
-   "edition": "2026-11-15-pm",
-   "order": 14,
-   "id": "2026-11-15-pm-014"
-  },
-  {
-   "topic": "writing",
-   "kind": "story",
-   "title": "The bangle seller's spare",
-   "body": "Every evening at the temple steps, the bangle seller kept one glass bangle off the stick: a plain green, slightly too big for anyone. Children asked about it; she said it was for later. Tonight a small girl came with her grandmother, whose wrist had grown thin. The green one slid on and stayed. 'Later,' the seller said, and began threading a new spare.",
-   "edition": "2026-11-15-pm",
-   "order": 13,
-   "id": "2026-11-15-pm-013"
-  },
-  {
-   "topic": "ai",
-   "kind": "news",
-   "title": "Plain keyword search keeps up at picking tools",
-   "body": "A community analysis published on Towards Data Science tested how agents find the right tool from a large catalogue. On a 200-question slice of the ToolRet benchmark, classic BM25 keyword search tied an 8-billion-parameter embedding model while running about 40 times faster on a CPU. Both did worse as the tool pool grew, a reminder that well-described tools matter more than fancy retrieval.",
-   "hook": "Wonder: where in your own stack might a simple method quietly match a heavy one?",
-   "source": {
-    "name": "Towards Data Science",
-    "url": "https://towardsdatascience.com/keyword-search-tied-an-8b-embedding-model-at-picking-agent-tools"
-   },
-   "edition": "2026-11-15-pm",
-   "order": 12,
-   "id": "2026-11-15-pm-012"
-  },
-  {
-   "topic": "space",
-   "kind": "fact",
-   "title": "Gemini XII, sixty years on",
-   "body": "From 11 to 15 November 1966, Jim Lovell and Buzz Aldrin flew Gemini XII, the last mission of the Gemini programme. Earlier spacewalks had left astronauts exhausted. Aldrin, who had rehearsed underwater, used handholds, foot restraints and frequent rests, and spent about five and a half hours working outside the capsule across three outings. It showed that careful, unhurried work in space was possible, just in time for Apollo.",
-   "q": "What helped Aldrin's Gemini XII spacewalks succeed where earlier ones had tired astronauts out?",
-   "a": "Underwater rehearsal, handholds and foot restraints, and planned rests.",
-   "edition": "2026-11-15-pm",
-   "order": 11,
-   "id": "2026-11-15-pm-011"
-  },
-  {
-   "topic": "wisdom",
-   "kind": "quote",
-   "title": "Aim high anyway",
-   "body": "Let every thought you think be a thought of rising. Even if the aim falls short, the aiming is never wasted.",
-   "who": "Thirukkural 596 (own rendering)",
-   "edition": "2026-11-15-pm",
-   "order": 10,
-   "id": "2026-11-15-pm-010"
-  },
-  {
-   "topic": "computing",
-   "kind": "fact",
-   "title": "Hollerith's census cards",
-   "body": "The 1880 US census took most of a decade to tabulate by hand. For 1890, Herman Hollerith's electric tabulator read punched cards, one per person: a pin passing through a hole closed a circuit and moved a counter dial. The count went far faster. Hollerith's company later merged into the firm that, in 1924, renamed itself IBM.",
-   "q": "How did Hollerith's tabulator 'read' a punched card?",
-   "a": "Pins passed through the holes and closed electric circuits, each advancing a counter.",
-   "edition": "2026-11-15-pm",
-   "order": 9,
-   "id": "2026-11-15-pm-009"
-  },
-  {
-   "topic": "facts",
-   "kind": "fact",
-   "title": "The narwhal's tusk is a tooth",
-   "body": "A narwhal's long, spiralled tusk is not a horn: it's a canine tooth, usually the left one, that grows straight out through the upper lip. It can reach around three metres, and it twists in a left-handed spiral as it grows. Most tusked narwhals are males, though a few females grow one too.",
-   "hook": "Wonder: why might a tooth grow in a spiral rather than straight?",
-   "edition": "2026-11-15-pm",
-   "order": 8,
-   "id": "2026-11-15-pm-008"
-  },
-  {
-   "topic": "mind",
-   "kind": "idea",
-   "title": "Change blindness",
-   "body": "In a 1998 study by Daniel Simons and Daniel Levin, a researcher stopped passers-by to ask for directions. Midway through, two workers carried a door between them, and the researcher was swapped for a different person. About half the people giving directions didn't notice. We see far less detail than it feels like we do; attention, not the eyes, decides what gets stored.",
-   "q": "In the 'door study', roughly what share of people failed to notice they were talking to a new person?",
-   "a": "About half.",
-   "edition": "2026-11-15-pm",
-   "order": 7,
-   "id": "2026-11-15-pm-007"
-  },
-  {
-   "topic": "chess",
-   "kind": "news",
-   "title": "Giri takes the lead in Group C",
-   "body": "On the penultimate day of the Total Chess pilot in Budapest, Anish Giri beat Abhimanyu Mishra to move to the top of Group C. In Group D, Arjun Erigaisi beat Maxime Vachier-Lagrave, leaving Vachier-Lagrave, Hans Niemann and Erigaisi level at the top, while Alireza Firouzja still leads Group A. Only the four group winners go through to the knockout, so Sunday's final round settles it.",
-   "hook": "Wonder: how differently would you play knowing only first place in your group counts?",
-   "source": {
-    "name": "Chess.com",
-    "url": "https://www.chess.com/news/view/2026-total-chess-world-championship-tour-pilot-day-5"
-   },
-   "edition": "2026-11-15-pm",
-   "order": 6,
-   "id": "2026-11-15-pm-006"
-  },
-  {
-   "topic": "history",
-   "kind": "fact",
-   "title": "Thanjavur paintings glow with real gold",
-   "body": "The Thanjavur style of painting flourished under the Nayak and later Maratha rulers of Thanjavur, roughly from the 17th to the 19th century. Artists built up raised relief with a chalk-and-gum paste, then laid thin gold foil over it, so haloes and jewellery catch the light. Some panels are also set with glass beads or stones, and the deep reds, greens and blues around them make the gold seem to float.",
-   "q": "What gives Thanjavur paintings their raised, glowing details?",
-   "a": "A built-up chalk-and-gum relief covered with thin gold foil, sometimes set with beads or stones.",
-   "edition": "2026-11-15-pm",
-   "order": 5,
-   "id": "2026-11-15-pm-005"
-  },
-  {
-   "topic": "ai",
-   "kind": "news",
-   "title": "Claude helps read Gödel's shorthand notebooks",
-   "body": "Logician Jan von Plato told The Guardian that Claude worked through Kurt Gödel's 1,009 pages of notes, written in the old Gabelsberger shorthand, in a couple of days this autumn. The reading surfaced hundreds of proved results that had never been catalogued, reported as 663 theorems. Scholars still check each one; the AI's job was to make a near-unreadable archive searchable.",
-   "hook": "Wonder: what other notebooks are waiting, unread, in a script few people can still decipher?",
-   "source": {
-    "name": "AI Weekly (citing The Guardian)",
-    "url": "https://aiweekly.co/alerts/von-plato-uses-claude-to-extract-663-theorems-from-gdel-notes"
-   },
-   "edition": "2026-11-15-pm",
-   "order": 4,
-   "id": "2026-11-15-pm-004"
-  },
-  {
-   "topic": "writing",
-   "kind": "poem",
-   "title": "Sunday, 10 pm",
-   "body": "The week is folded on the chair,\nits sleeves still holding the shape of my arms.\nThe kitchen tap lets go one drop,\nthen thinks better of the next.\nSomewhere a scooter takes the long way home.\nI leave the window open a finger's width\nso tomorrow can find its way in quietly.",
-   "edition": "2026-11-15-pm",
-   "order": 3,
-   "id": "2026-11-15-pm-003"
-  },
-  {
-   "topic": "craft",
-   "kind": "idea",
-   "title": "Java: Arrays.asList is fixed-size",
-   "body": "Arrays.asList(a, b, c) gives you a list that is a thin view over an array. You can set() an element (and it writes through to the array), but add() or remove() throws UnsupportedOperationException. If you need a growable list, wrap it: new ArrayList<>(Arrays.asList(...)). If you want a fully unchangeable one, List.of(...) is clearer, and it rejects nulls.",
-   "q": "What happens if you call add() on the list returned by Arrays.asList?",
-   "a": "It throws UnsupportedOperationException, because the list is fixed-size.",
-   "edition": "2026-11-15-pm",
-   "order": 2,
-   "id": "2026-11-15-pm-002"
-  },
-  {
-   "topic": "adhd",
-   "kind": "tip",
-   "title": "Turn off the badges",
-   "body": "Those little red number bubbles on app icons are designed to tug at you, and each tug costs a moment of attention. Go through your phone once and switch off badges for everything except the two or three apps where a count really matters. The apps still work; they just stop calling your name.",
-   "hook": "Wonder: which single badge do you check most without needing to?",
-   "edition": "2026-11-15-pm",
-   "order": 1,
-   "id": "2026-11-15-pm-001"
-  },
-  {
-   "topic": "space",
-   "kind": "news",
-   "title": "Euclid finds the most distant quasars yet",
-   "body": "ESA's Euclid telescope has turned up 31 quasars from the early universe, 12 of them at redshift 7 or beyond. Two set new distance records, at redshifts 7.77 and 7.69, edging past the previous record of 7.64 from 2021. Each was already shining as brightly as about a trillion Suns when the universe was roughly 670 million years old, about 5% of its present age.",
-   "q": "Roughly how old was the universe when the light from Euclid's record quasars set out?",
-   "a": "About 670 million years old, around 5% of its current age.",
-   "source": {
-    "name": "ScienceDaily (ESA)",
-    "url": "https://www.sciencedaily.com/releases/2026/11/261112230504.htm"
-   },
-   "edition": "2026-11-15-pm",
-   "order": 0,
-   "id": "2026-11-15-pm-000"
-  },
-  {
-   "topic": "mind",
-   "kind": "recall",
-   "title": "Quick retrieval: this edition",
-   "body": "Try answering before you peek. Pulling an answer out of memory strengthens it more than re-reading does.",
-   "q": "1) What did Cloudflare open-source this week? 2) What does Java's String.formatted do? 3) Who won Women 50+ at the World Senior Championships?",
-   "a": "1) Kitesurf, its browser engine for AI agents. 2) Fills a format string, called on the string itself. 3) Pia Cramling.",
-   "edition": "2026-11-15-am",
-   "order": 29,
-   "id": "2026-11-15-am-029"
-  },
-  {
-   "topic": "facts",
-   "kind": "fact",
-   "title": "Sea otters keep a favourite rock",
-   "body": "Sea otters use stones to crack open shellfish, floating on their backs and banging the shell against a rock on their chest. Many keep a favourite stone tucked in the loose skin pouch under a forearm and carry it from dive to dive.",
-   "hook": "Wonder: what's your own favourite, well-worn tool?",
-   "edition": "2026-11-15-am",
-   "order": 28,
-   "id": "2026-11-15-am-028"
-  },
-  {
-   "topic": "ai",
-   "kind": "idea",
-   "title": "Name the tools the way you'd name them for a new colleague",
-   "body": "Agents choose tools largely from their names and descriptions. 'search_orders_by_customer_email' gets picked correctly far more often than 'query2'. Write each tool's name and one-line description as if handing it to a new teammate on day one: what it does, when to use it, and what it returns.",
-   "hook": "Wonder: would a new teammate understand your tool names without asking?",
-   "edition": "2026-11-15-am",
-   "order": 27,
-   "id": "2026-11-15-am-027"
-  },
-  {
-   "topic": "chess",
-   "kind": "fact",
-   "title": "The Immortal Game",
-   "body": "In London in 1851, Adolf Anderssen sacrificed a bishop, both rooks and then his queen against Lionel Kieseritzky, and still delivered checkmate with his three remaining minor pieces. It was a casual game, played between sessions of a tournament, yet it's still taught as a celebration of daring, open play.",
-   "q": "Which pieces did Anderssen give up in the Immortal Game?",
-   "a": "A bishop, both rooks and his queen.",
-   "edition": "2026-11-15-am",
-   "order": 26,
-   "id": "2026-11-15-am-026"
-  },
-  {
-   "topic": "writing",
-   "kind": "idea",
-   "title": "Give the scene a weather of its own",
-   "body": "Weather in a story doesn't need to mirror the mood. A quarrel in bright, cheerful sunshine, or good news on a dull, drizzly afternoon, can feel truer and more surprising than a storm on cue. Choose the weather, then let your character notice it once, in their own words.",
-   "hook": "Wonder: what's the least likely weather for the scene you're writing?",
-   "edition": "2026-11-15-am",
-   "order": 25,
-   "id": "2026-11-15-am-025"
-  },
-  {
-   "topic": "computing",
-   "kind": "fact",
-   "title": "Pipes began as a garden-hose memo",
-   "body": "In a 1964 memo Doug McIlroy wrote that programs should connect like segments of garden hose, so the output of one could screw into the next. The idea waited until 1973, when Ken Thompson added pipes to Unix in a single night of work. The humble | still lets small tools team up into big jobs.",
-   "hook": "Wonder: which two small tools in your day could be joined like hose?",
-   "edition": "2026-11-15-am",
-   "order": 24,
-   "id": "2026-11-15-am-024"
-  },
-  {
-   "topic": "facts",
-   "kind": "fact",
-   "title": "Bluebirds aren't blue inside",
-   "body": "Most birds can't make blue pigment. A bluebird's or blue jay's feathers contain tiny structures that scatter blue light back at your eye. Crush a blue feather and the colour vanishes into brown-grey, because the structure, not a dye, made the blue.",
-   "q": "Why does a crushed blue feather lose its colour?",
-   "a": "The blue comes from the feather's microscopic structure, not pigment.",
-   "edition": "2026-11-15-am",
-   "order": 23,
-   "id": "2026-11-15-am-023"
-  },
-  {
-   "topic": "space",
-   "kind": "fact",
-   "title": "Mariner 9, the first Mars orbiter",
-   "body": "In November 1971 NASA's Mariner 9 became the first spacecraft to orbit another planet. It arrived during a global dust storm and simply waited for the dust to settle. When the air cleared, it mapped most of Mars and revealed giant volcanoes and the vast canyon system now called Valles Marineris, named after the spacecraft.",
-   "hook": "Wonder: what would you photograph first if you'd waited months for the dust to clear?",
-   "source": {
-    "name": "Space.com",
-    "url": "https://www.space.com/space-exploration/on-this-day-in-space-november-13-2026"
-   },
-   "edition": "2026-11-15-am",
-   "order": 22,
-   "id": "2026-11-15-am-022"
-  },
-  {
-   "topic": "history",
-   "kind": "fact",
-   "title": "Madurai's towers of colour",
-   "body": "The Meenakshi Amman Temple in Madurai has 14 gopurams, its tall gateway towers, crowded with thousands of painted figures of gods, animals and guardians. Much of the complex we see today was built or rebuilt under the Nayak rulers in the 16th and 17th centuries, and the tallest tower, on the south side, rises about 50 metres.",
-   "q": "How many gopurams does the Meenakshi Amman Temple have?",
-   "a": "Fourteen.",
-   "edition": "2026-11-15-am",
-   "order": 21,
-   "id": "2026-11-15-am-021"
-  },
-  {
-   "topic": "mind",
-   "kind": "idea",
-   "title": "The frequency illusion",
-   "body": "Learn a new word or notice a new car model, and suddenly it seems to be everywhere. It isn't more common; your attention has a new filter, and memory pays extra attention when the new thing turns up. Learners can use it on purpose: name a concept clearly and you'll start spotting it in the wild.",
-   "hook": "Wonder: what idea from this feed might you start noticing everywhere this week?",
-   "edition": "2026-11-15-am",
-   "order": 20,
-   "id": "2026-11-15-am-020"
-  },
-  {
-   "topic": "craft",
-   "kind": "idea",
-   "title": "Java 9: Stream.iterate with a stop sign",
-   "body": "The three-argument Stream.iterate(seed, hasNext, next) works like a for loop as a stream: Stream.iterate(1, x -> x < 1000, x -> x * 2) gives 1, 2, 4 … 512 and then stops. No limit() guessing, and no infinite stream by accident.",
-   "q": "What are the three arguments to Stream.iterate in Java 9+?",
-   "a": "A seed, a condition to keep going, and a step function.",
-   "edition": "2026-11-15-am",
-   "order": 19,
-   "id": "2026-11-15-am-019"
-  },
-  {
-   "topic": "wisdom",
-   "kind": "quote",
-   "title": "Not in our stars",
-   "body": "The fault, dear Brutus, is not in our stars,\nBut in ourselves.",
-   "who": "Shakespeare, Julius Caesar",
-   "hook": "Wonder: what small thing is already within your reach today?",
-   "edition": "2026-11-15-am",
-   "order": 18,
-   "id": "2026-11-15-am-018"
-  },
-  {
-   "topic": "writing",
-   "kind": "story",
-   "title": "The lost-and-found shelf",
-   "body": "At the small station, the stationmaster kept a lost-and-found shelf: one glove, a tiffin box, a child's blue pencil. Every Sunday he dusted them and set them a little straighter. Nobody ever came for the glove. But one morning a girl stepped off the 7:10, walked straight to the shelf, and took the pencil. 'I drew the river with it,' she said, 'and it wasn't finished.' He nodded as if he'd been expecting her all year.",
-   "edition": "2026-11-15-am",
-   "order": 17,
-   "id": "2026-11-15-am-017"
-  },
-  {
-   "topic": "ai",
-   "kind": "news",
-   "title": "OpenAI and Databricks lay out the playbook",
-   "body": "Databricks published a guide to its partnership with OpenAI, describing three common ways companies use the pair: ChatGPT with a Databricks Genie plugin for business users, Codex routed through Databricks' gateway for engineers, and custom agents built on GPT models. The idea is that AI works on a company's governed data without that data needing to leave its guarded home.",
-   "source": {
-    "name": "Databricks blog",
-    "url": "https://www.databricks.com/blog/openai-and-databricks-enterprise-ai-your-governed-data"
-   },
-   "edition": "2026-11-15-am",
-   "order": 16,
-   "id": "2026-11-15-am-016"
-  },
-  {
-   "topic": "adhd",
-   "kind": "tip",
-   "title": "Batch errands by place, not by list",
-   "body": "A long errand list feels like ten separate efforts. Group the items by where they happen ('near the bank', 'at home on the phone', 'online'), then do one place at a time. Every switch between places costs energy, so fewer switches leaves more for the errands themselves.",
-   "q": "Why group errands by location?",
-   "a": "It cuts the number of switches, and each switch costs energy.",
-   "edition": "2026-11-15-am",
-   "order": 15,
-   "id": "2026-11-15-am-015"
-  },
-  {
-   "topic": "chess",
-   "kind": "idea",
-   "title": "The minority attack",
-   "body": "In some Queen's Gambit structures, White has two pawns on the queenside against Black's three. Oddly, White pushes those fewer pawns forward (b4–b5) to swap them off and leave Black with a weak, isolated or backward pawn on c6 or d5. The smaller group attacks the bigger one to create a long-term target.",
-   "hook": "Wonder: when does having fewer pawns on a wing make attacking easier?",
-   "edition": "2026-11-15-am",
-   "order": 14,
-   "id": "2026-11-15-am-014"
   }
  ]
 }
