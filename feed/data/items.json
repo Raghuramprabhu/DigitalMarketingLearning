@@ -1,6 +1,362 @@
 {
- "updated": "2026-11-30T17:20:36+00:00",
+ "updated": "2026-12-01T02:14:32+00:00",
  "items": [
+  {
+   "topic": "mind",
+   "kind": "recall",
+   "title": "Quick retrieval: this edition",
+   "body": "Try these from memory before scrolling back.",
+   "q": "Three quick ones: Where is the World Championship being played? What does 'Mamalla' mean? What are Titan's lakes made of?",
+   "a": "The Fondation Martin Bodmer library near Geneva; great wrestler; liquid methane and ethane.",
+   "edition": "2026-12-01-am",
+   "order": 31,
+   "id": "2026-12-01-am-031"
+  },
+  {
+   "topic": "writing",
+   "kind": "poem",
+   "title": "Night, the folded blanket",
+   "who": "Original",
+   "body": "The blanket kept since last winter\ncomes down from the top shelf\nsmelling faintly of the cupboard\nand of last year's quiet nights.\nIt doesn't ask what happened since.\nIt only does what it has always done.",
+   "edition": "2026-12-01-am",
+   "order": 30,
+   "id": "2026-12-01-am-030"
+  },
+  {
+   "topic": "mind",
+   "kind": "idea",
+   "title": "The Ulysses contract",
+   "body": "In the Odyssey, Odysseus has his crew tie him to the mast so he can hear the Sirens without steering toward them. Psychologists call this pre-commitment: deciding in a calm moment so that a later, tempted moment has fewer choices. Leaving the phone charger outside the bedroom is a small Ulysses contract.",
+   "q": "What is a 'Ulysses contract'?",
+   "a": "A pre-commitment made in a calm moment that limits your options later, like Odysseus tied to the mast.",
+   "edition": "2026-12-01-am",
+   "order": 29,
+   "id": "2026-12-01-am-029"
+  },
+  {
+   "topic": "wisdom",
+   "kind": "quote",
+   "title": "The best revenge",
+   "body": "The best way of avenging thyself is not to become like the wrong doer.",
+   "who": "Marcus Aurelius, Meditations 6.6 (tr. George Long, 1862)",
+   "edition": "2026-12-01-am",
+   "order": 28,
+   "id": "2026-12-01-am-028"
+  },
+  {
+   "topic": "facts",
+   "kind": "fact",
+   "title": "A jiffy is a real unit",
+   "body": "'In a jiffy' sounds vague, but scientists and engineers have given it real values. In electronics a jiffy is often one tick of the mains supply, 1/50 or 1/60 of a second, and some physicists have used it for the time light takes to travel one centimetre, about 33 trillionths of a second.",
+   "hook": "Wonder: how many jiffies have passed since you started reading this?",
+   "edition": "2026-12-01-am",
+   "order": 27,
+   "id": "2026-12-01-am-027"
+  },
+  {
+   "topic": "ai",
+   "kind": "news",
+   "title": "Gemini Notebook gets an API and an MCP server",
+   "body": "Google's Gemini Notebook, the tool formerly called NotebookLM, now has an API and a remote MCP server in public preview for personal accounts. The server offers a handful of tools for creating notebooks and adding sources, so an agent can gather reading material into a notebook for you.",
+   "hook": "Wonder: which pile of reading would you most like an agent to organise into a notebook?",
+   "source": {
+    "name": "This is not Average: AI Frontier Daily, 30 Nov",
+    "url": "https://kellyabbott1.substack.com/p/ai-frontier-daily-2026-11-30"
+   },
+   "edition": "2026-12-01-am",
+   "order": 26,
+   "id": "2026-12-01-am-026"
+  },
+  {
+   "topic": "craft",
+   "kind": "idea",
+   "title": "LSM trees: write first, sort later",
+   "body": "Log-structured merge trees, used in LevelDB, RocksDB and Cassandra, make writes fast by collecting them in memory, then flushing them to disk as sorted, unchangeable files. In the background, compaction merges those files and throws away old versions. Writes are cheap; reads may have to check a few files, which is why such systems often use Bloom filters to skip files quickly.",
+   "hook": "Wonder: what's the cost of making writes cheap, and who pays it later?",
+   "edition": "2026-12-01-am",
+   "order": 25,
+   "id": "2026-12-01-am-025"
+  },
+  {
+   "topic": "chess",
+   "kind": "idea",
+   "title": "Smothered mate",
+   "body": "A smothered mate happens when a king is trapped by its own pieces and a knight delivers check, since nothing can block a knight. The classic pattern, often called Philidor's Legacy: a queen check on g8 forces the rook to take, and then the knight mates on f7. The king's own guards become its walls.",
+   "q": "Why can only a knight deliver a true smothered mate?",
+   "a": "A knight's check can't be blocked, and the king has no free squares because its own pieces surround it.",
+   "edition": "2026-12-01-am",
+   "order": 24,
+   "id": "2026-12-01-am-024"
+  },
+  {
+   "topic": "space",
+   "kind": "fact",
+   "title": "Andromeda's light is older than our species",
+   "body": "The Andromeda Galaxy is about 2.5 million light-years away, so the faint smudge you can see from a dark site left it about 2.5 million years ago, long before modern humans existed. It's one of the most distant things you can see with your own eyes.",
+   "hook": "Wonder: what was happening on Earth when tonight's Andromeda light set out?",
+   "edition": "2026-12-01-am",
+   "order": 23,
+   "id": "2026-12-01-am-023"
+  },
+  {
+   "topic": "computing",
+   "kind": "fact",
+   "title": "The Mother of All Demos, December 1968",
+   "body": "On 9 December 1968 in San Francisco, Douglas Engelbart and his team gave a 90-minute live demonstration that showed the mouse, linked text you could click through, windows on one screen, shared editing, and video calling between two sites. Much of it would take decades to reach ordinary desks. The nickname 'the Mother of All Demos' came later.",
+   "q": "Who led the 1968 'Mother of All Demos'?",
+   "a": "Douglas Engelbart, with his team from SRI.",
+   "edition": "2026-12-01-am",
+   "order": 22,
+   "id": "2026-12-01-am-022"
+  },
+  {
+   "topic": "writing",
+   "kind": "idea",
+   "title": "Give your character two wants that can't both win",
+   "body": "A character who wants one thing is a straight line. One who wants two things that pull against each other, to be honest and to be liked, to leave home and to be needed there, becomes interesting. Every choice now costs something, and the reader leans in to see which want gives way.",
+   "hook": "Wonder: which two of your own wants quietly argue with each other?",
+   "edition": "2026-12-01-am",
+   "order": 21,
+   "id": "2026-12-01-am-021"
+  },
+  {
+   "topic": "history",
+   "kind": "fact",
+   "title": "Mamallapuram, the great wrestler's town",
+   "body": "Mamallapuram takes its name from 'Mamalla', meaning 'great wrestler', a title of the 7th-century Pallava king Narasimhavarman I. Many of the town's famous rock-cut monuments date from his time and the reigns that followed. The name honoured a king, but the stone carvings made the town remembered.",
+   "hook": "Wonder: which towns near you are named after a person's nickname?",
+   "edition": "2026-12-01-am",
+   "order": 20,
+   "id": "2026-12-01-am-020"
+  },
+  {
+   "topic": "facts",
+   "kind": "fact",
+   "title": "Owls turn their heads because their eyes can't",
+   "body": "An owl's eyes are long tubes held in place by bone, so they can't roll in their sockets the way ours do. To look around, an owl turns its whole head, as far as about 270 degrees, helped by extra neck bones and special blood vessels.",
+   "q": "Why does an owl turn its head so far?",
+   "a": "Its tube-shaped eyes are fixed in their sockets, so it can't move them to look around.",
+   "edition": "2026-12-01-am",
+   "order": 19,
+   "id": "2026-12-01-am-019"
+  },
+  {
+   "topic": "mind",
+   "kind": "idea",
+   "title": "The mere exposure effect",
+   "body": "In 1968 Robert Zajonc showed that people tend to like things more simply because they've seen them more often, made-up words, unfamiliar faces, odd symbols. Familiarity feels like warmth. It's worth knowing in both directions: give a new habit or skill some easy, repeated contact, and notice when 'I like this' might only mean 'I'm used to this'.",
+   "hook": "Wonder: what did you dislike at first that grew on you just by being around?",
+   "edition": "2026-12-01-am",
+   "order": 18,
+   "id": "2026-12-01-am-018"
+  },
+  {
+   "topic": "ai",
+   "kind": "news",
+   "title": "Coding agents tend to change more than they need",
+   "body": "A Microsoft Research preprint looked at 7,660 solved coding tasks from GitHub Copilot CLI across 18 models. On SWE-bench Verified, agent patches changed a median of about 2.3 times as many lines as the human fixes, and roughly 11% of the changed code wasn't needed at all. A gentle reminder to ask agents for the smallest change that works, and to read the diff.",
+   "q": "About how much larger were agent patches than human ones in the study?",
+   "a": "A median of about 2.3 times as many changed lines, with roughly 11% of agent code not needed.",
+   "source": {
+    "name": "DEV Community: AI Daily Digest, 30 Nov",
+    "url": "https://dev.to/hiroki-ii-ai/ai-daily-digest-november-30-2026-gemini-4-carbon-opens-wide-cursor-agents-go-multiplayer-and-1d1k"
+   },
+   "edition": "2026-12-01-am",
+   "order": 17,
+   "id": "2026-12-01-am-017"
+  },
+  {
+   "topic": "adhd",
+   "kind": "tip",
+   "title": "Ask for it in writing",
+   "body": "Spoken instructions can slip away before you get to act on them, especially when there are several steps. It's fine to ask, kindly and without apology, 'Could you send me that in a message?' Or write it down yourself and read it back. Moving the details from your head onto a page frees working memory for the actual task.",
+   "hook": "Wonder: which instructions do you usually get only by voice?",
+   "edition": "2026-12-01-am",
+   "order": 16,
+   "id": "2026-12-01-am-016"
+  },
+  {
+   "topic": "craft",
+   "kind": "idea",
+   "title": "Read-your-writes consistency",
+   "body": "A user updates their profile, refreshes, and sees the old version, because the read went to a replica that hadn't caught up. Read-your-writes consistency promises that a user always sees their own changes. Common ways to get it: send that user's reads to the leader for a short while after a write, or remember the version they wrote and only read from replicas that have reached it.",
+   "hook": "Wonder: which screen in your app would feel most broken if it showed a user's old data?",
+   "edition": "2026-12-01-am",
+   "order": 15,
+   "id": "2026-12-01-am-015"
+  },
+  {
+   "topic": "chess",
+   "kind": "puzzle",
+   "title": "Réti's king chases two hares",
+   "body": "In Richard Réti's famous 1921 study, White has a king on h8 and a pawn on c6; Black has a king on a6 and a pawn on h5. The black pawn looks unstoppable and the white king seems hopelessly far away. Yet White draws with Kg7!, walking diagonally so that each step heads toward both the black pawn and the support of its own pawn at once.",
+   "q": "What's the key idea in the Réti study?",
+   "a": "A diagonal king walk can pursue two goals at the same time, because diagonal steps cover as much ground as straight ones.",
+   "edition": "2026-12-01-am",
+   "order": 14,
+   "id": "2026-12-01-am-014"
+  },
+  {
+   "topic": "writing",
+   "kind": "story",
+   "title": "The slow clock",
+   "who": "Original",
+   "body": "The clock in the old reading room ran four minutes slow, and nobody fixed it. Regulars said it was the only place in town that gave you four extra minutes. Students finished their last page under it; the retired postmaster finished his crossword. When a new librarian finally reached for the winding key, a small girl at the nearest table looked up and said, 'Please don't. That's where I keep my extra time.' The key went back in the drawer.",
+   "edition": "2026-12-01-am",
+   "order": 13,
+   "id": "2026-12-01-am-013"
+  },
+  {
+   "topic": "space",
+   "kind": "fact",
+   "title": "Titan has lakes, just not of water",
+   "body": "Saturn's moon Titan is the only place besides Earth where we've seen stable liquid lying on the surface. Its lakes and seas are filled with liquid methane and ethane, and the largest, Kraken Mare, is bigger than the Caspian Sea. Cassini's radar mapped them through Titan's thick orange haze.",
+   "hook": "Wonder: what would rain feel like if it were made of methane?",
+   "edition": "2026-12-01-am",
+   "order": 12,
+   "id": "2026-12-01-am-012"
+  },
+  {
+   "topic": "computing",
+   "kind": "fact",
+   "title": "Sketchpad, 1963: drawing on a computer",
+   "body": "For his MIT doctoral thesis in 1963, Ivan Sutherland built Sketchpad, which let a person draw directly on a screen with a light pen. You could draw a shape, copy it, and set rules such as 'these lines stay parallel', and the drawing kept to them. Many ideas behind today's design tools, and even object-oriented thinking, can be traced back to it.",
+   "q": "What input device did Sketchpad use?",
+   "a": "A light pen, pointed directly at the screen.",
+   "edition": "2026-12-01-am",
+   "order": 11,
+   "id": "2026-12-01-am-011"
+  },
+  {
+   "topic": "wisdom",
+   "kind": "quote",
+   "title": "In imagination",
+   "body": "There are more things, Lucilius, likely to frighten us than there are to crush us; we suffer more often in imagination than in reality.",
+   "who": "Seneca, Letter 13 (tr. Richard M. Gummere, 1917)",
+   "edition": "2026-12-01-am",
+   "order": 10,
+   "id": "2026-12-01-am-010"
+  },
+  {
+   "topic": "facts",
+   "kind": "fact",
+   "title": "The dot on an i has a name",
+   "body": "The little dot above a lowercase i or j is called a tittle. The word is old, from the Latin 'titulus', a small mark written above a letter, and it's the 'tittle' in the old phrase 'every jot and tittle'.",
+   "hook": "Wonder: how many other tiny marks in writing have names we never use?",
+   "edition": "2026-12-01-am",
+   "order": 9,
+   "id": "2026-12-01-am-009"
+  },
+  {
+   "topic": "mind",
+   "kind": "idea",
+   "title": "The split-attention effect",
+   "body": "When a diagram and its explanation sit apart, a legend in one corner and the labels in another, your mind spends effort just joining them up. Studies by John Sweller and Paul Chandler found people learn better when the words are placed right on the picture. When you make notes or slides, put the label where the eye already is.",
+   "q": "What's the simple fix for the split-attention effect?",
+   "a": "Put explanations directly on or next to the part of the picture they describe, instead of in a separate legend.",
+   "edition": "2026-12-01-am",
+   "order": 8,
+   "id": "2026-12-01-am-008"
+  },
+  {
+   "topic": "ai",
+   "kind": "news",
+   "title": "Cursor's cloud agents become a team thing",
+   "body": "Cursor has made its cloud agents 'multiplayer'. Several teammates can now steer the same running agent from Slack, Microsoft Teams, Jira, Linear or GitHub, and shared agents run under a team service account rather than one person's login. The idea is that an agent working on a ticket can take guidance from whoever knows that part of the code best.",
+   "hook": "Wonder: who on your team would you want to nudge an agent's work, and when?",
+   "source": {
+    "name": "DEV Community: AI Daily Digest, 30 Nov",
+    "url": "https://dev.to/hiroki-ii-ai/ai-daily-digest-november-30-2026-gemini-4-carbon-opens-wide-cursor-agents-go-multiplayer-and-1d1k"
+   },
+   "edition": "2026-12-01-am",
+   "order": 7,
+   "id": "2026-12-01-am-007"
+  },
+  {
+   "topic": "history",
+   "kind": "fact",
+   "title": "A temple wall that tells a dynasty's story",
+   "body": "The Vaikuntha Perumal temple in Kanchipuram was built in the 8th century under the Pallava king Nandivarman II. Its cloister walls carry carved panels showing scenes from Pallava history, including the choosing and crowning of Nandivarman himself, a rare case of a dynasty recording its own story in stone. Inside, Vishnu appears on three levels: standing, seated and reclining.",
+   "q": "In which three postures does Vishnu appear in the Vaikuntha Perumal temple?",
+   "a": "Standing, seated and reclining, on three levels.",
+   "edition": "2026-12-01-am",
+   "order": 6,
+   "id": "2026-12-01-am-006"
+  },
+  {
+   "topic": "adhd",
+   "kind": "tip",
+   "title": "Buy the second charger",
+   "body": "If you often hunt for the same thing, keys, charger, pen, reading glasses, consider keeping a duplicate where you need it: a charger in the bag and one by the bed, a pen in every room. It's not a failure of organising; it simply removes a search that costs time and attention every day. A small one-time expense can quietly buy back many minutes.",
+   "hook": "Wonder: which object do you look for most often in a week?",
+   "edition": "2026-12-01-am",
+   "order": 5,
+   "id": "2026-12-01-am-005"
+  },
+  {
+   "topic": "craft",
+   "kind": "idea",
+   "title": "Java 9: Stream.iterate with a stop condition",
+   "body": "Java 8's Stream.iterate(seed, next) runs forever unless you add limit(). Java 9 added a three-argument version that reads like a for loop: Stream.iterate(1, n -> n < 1000, n -> n * 2) gives 1, 2, 4 … 512 and stops on its own. It's handy when the end depends on the value, not on a count.",
+   "q": "What are the three arguments to Java 9's Stream.iterate?",
+   "a": "A seed, a hasNext predicate, and a next function, like the three parts of a for loop.",
+   "edition": "2026-12-01-am",
+   "order": 4,
+   "id": "2026-12-01-am-004"
+  },
+  {
+   "topic": "writing",
+   "kind": "poem",
+   "title": "First of December",
+   "who": "Original",
+   "body": "The calendar turns its last page\nwith the quiet of a door left ajar.\nOne month to go, it says,\nnot as a warning,\nbut the way a friend says\nthere's still tea in the pot.",
+   "edition": "2026-12-01-am",
+   "order": 3,
+   "id": "2026-12-01-am-003"
+  },
+  {
+   "topic": "chess",
+   "kind": "news",
+   "title": "Geneva: a rest day among old books",
+   "body": "The World Championship match is being played at the Fondation Martin Bodmer, a museum and library of rare books and manuscripts in Cologny, just outside Geneva. After six of fourteen games Sindarov leads Gukesh 4–2, with eight games still to come. This week's games fall on Monday, Wednesday, Thursday and Friday, so Tuesday is a quiet day for both players before Game 7.",
+   "hook": "Wonder: what would you do with a free day in a library full of centuries-old books?",
+   "source": {
+    "name": "Al Jazeera",
+    "url": "https://aljazeera.com/sports/2026/11/30/javokhir-sindarov-leads-gukesh-dommaraju-in-world-chess-championship-final"
+   },
+   "edition": "2026-12-01-am",
+   "order": 2,
+   "id": "2026-12-01-am-002"
+  },
+  {
+   "topic": "space",
+   "kind": "news",
+   "title": "The white dwarf that survived its own supernova",
+   "body": "Astronomers writing in Nature Astronomy describe SN 2024vjm, a faint, slow-fading explosion in the galaxy NGC 6744, more than 30 million light-years away. It looks like a partial Type Ia supernova: the white dwarf threw off just under a tenth of its mass and lived on. The BlackGEM survey in Chile caught it, and Euclid had happened to image the same spot about eleven months earlier, showing nothing there beforehand.",
+   "q": "Roughly how much of its mass did the white dwarf behind SN 2024vjm lose?",
+   "a": "Just under 10%, so it survived the explosion.",
+   "source": {
+    "name": "Space.com",
+    "url": "https://www.space.com/astronomy/stars/astronomers-discover-an-invincible-star-that-survived-its-own-supernova-explosion"
+   },
+   "edition": "2026-12-01-am",
+   "order": 1,
+   "id": "2026-12-01-am-001"
+  },
+  {
+   "topic": "ai",
+   "kind": "news",
+   "title": "Gemini 4 Carbon opens to everyone",
+   "body": "Google has made Gemini 4 Carbon generally available. Until now it was limited to a programme for cybersecurity defenders; it can now be used through the Gemini API in AI Studio, in the Gemini app, and in Google's Antigravity coding environment, where a '/swarm' preview lets several agents work on one task together. Google's own benchmark claims put it near the top for agentic coding, so it's worth trying on a real task of yours before trusting the leaderboard.",
+   "hook": "Wonder: what's one small, real task you'd use to judge a new model for yourself?",
+   "source": {
+    "name": "DEV Community: AI Daily Digest, 30 Nov",
+    "url": "https://dev.to/hiroki-ii-ai/ai-daily-digest-november-30-2026-gemini-4-carbon-opens-wide-cursor-agents-go-multiplayer-and-1d1k"
+   },
+   "edition": "2026-12-01-am",
+   "order": 0,
+   "id": "2026-12-01-am-000"
+  },
   {
    "topic": "mind",
    "kind": "recall",
@@ -9727,372 +10083,6 @@
    "edition": "2026-11-16-pm",
    "order": 18,
    "id": "2026-11-16-pm-018"
-  },
-  {
-   "topic": "ai",
-   "kind": "idea",
-   "title": "Make an agent's write actions safe to repeat",
-   "body": "A developer-forum bug report this week described an approved tool write running twice when a response continued. Whether or not that bug gets fixed, it's a good reminder: anything an agent does that changes the world (sending, booking, paying, posting) should be idempotent. Give each action a unique key and have the tool ignore a repeat of a key it has already seen.",
-   "q": "What simple guard makes a repeated agent action harmless?",
-   "a": "An idempotency key: a unique ID per action that the tool remembers and refuses to apply twice.",
-   "source": {
-    "name": "AI Agent Store, week of 16 Nov 2026",
-    "url": "https://aiagentstore.ai/ai-agent-news/this-week"
-   },
-   "edition": "2026-11-16-pm",
-   "order": 17,
-   "id": "2026-11-16-pm-017"
-  },
-  {
-   "topic": "facts",
-   "kind": "fact",
-   "title": "Rats laugh when tickled",
-   "body": "Neuroscientist Jaak Panksepp found that young rats, when tickled, give off rapid high-pitched chirps around 50 kHz, too high for us to hear without special equipment. They chase the tickling hand for more, much like children playing. He described it as a kind of rat laughter.",
-   "hook": "Wonder: how many happy sounds in the world are just out of our hearing range?",
-   "edition": "2026-11-16-pm",
-   "order": 16,
-   "id": "2026-11-16-pm-016"
-  },
-  {
-   "topic": "chess",
-   "kind": "idea",
-   "title": "The isolated queen's pawn",
-   "body": "A pawn on d4 (or d5) with no friendly pawns on the c- or e-files is an isolated queen's pawn. In the middlegame it's often a strength: open files for your rooks, a strong outpost on e5, and room for an attack. In the endgame it tends to become a target. So the side with the IQP usually wants action early, and the opponent wants trades, plus a knight parked on the square right in front of it.",
-   "q": "Why does the side facing an IQP usually welcome piece trades?",
-   "a": "The pawn's dynamic strengths fade and it becomes a weak target in the endgame.",
-   "edition": "2026-11-16-pm",
-   "order": 15,
-   "id": "2026-11-16-pm-015"
-  },
-  {
-   "topic": "craft",
-   "kind": "idea",
-   "title": "Java 19: HashMap.newHashMap(n)",
-   "body": "new HashMap<>(100) doesn't mean 'room for 100 entries'; it sets the initial capacity, and with the default 0.75 load factor the map resizes after about 75. Since Java 19 you can say what you mean: HashMap.newHashMap(100) sizes the map so 100 mappings fit without resizing. There are matching factories for LinkedHashMap, HashSet, LinkedHashSet and WeakHashMap.",
-   "q": "With default settings, about when does new HashMap<>(100) first resize?",
-   "a": "After roughly 75 entries (capacity × 0.75 load factor).",
-   "edition": "2026-11-16-pm",
-   "order": 14,
-   "id": "2026-11-16-pm-014"
-  },
-  {
-   "topic": "writing",
-   "kind": "story",
-   "title": "The watchman's crossword",
-   "body": "Every night the building watchman did the newspaper crossword, and every morning he left it on the lift ledge with one clue unsolved. For months nobody touched it. Then one Tuesday the gap was filled in, in green ink. The next day, another. He never found out who it was, and he never asked. He just started leaving two clues blank, so they'd both have something to look forward to.",
-   "edition": "2026-11-16-pm",
-   "order": 13,
-   "id": "2026-11-16-pm-013"
-  },
-  {
-   "topic": "space",
-   "kind": "news",
-   "title": "Why Uranus and Neptune have tilted magnetic fields",
-   "body": "Uranus's magnetic field is tilted about 59 degrees from its spin axis and Neptune's about 47, far more than Earth's. New simulations led by Chi Yan at the University of Texas suggest the reason: electrical conductivity that rises with depth inside these ice giants. The models also predict the magnetic poles could wander noticeably within decades, something future auroral images from Webb might check.",
-   "q": "Roughly how tilted is Uranus's magnetic field from its spin axis?",
-   "a": "About 59 degrees.",
-   "source": {
-    "name": "ScienceDaily (UT Jackson School of Geosciences)",
-    "url": "https://www.sciencedaily.com/releases/2026/11/261114202204.htm"
-   },
-   "edition": "2026-11-16-pm",
-   "order": 12,
-   "id": "2026-11-16-pm-012"
-  },
-  {
-   "topic": "wisdom",
-   "kind": "quote",
-   "title": "The sweetest music",
-   "body": "'The flute is sweet, the veena is sweet,' say those who have never heard the babble of their own little ones.",
-   "who": "Thirukkural 66 (own rendering)",
-   "edition": "2026-11-16-pm",
-   "order": 11,
-   "id": "2026-11-16-pm-011"
-  },
-  {
-   "topic": "computing",
-   "kind": "fact",
-   "title": "The Altair 8800 on a magazine cover",
-   "body": "The January 1975 cover of Popular Electronics showed the Altair 8800, a build-it-yourself computer kit from MITS in Albuquerque, based on Intel's 8080 chip. It had switches and blinking lights instead of a keyboard and screen. Two young fans, Bill Gates and Paul Allen, wrote a BASIC interpreter for it, which became the first product of their new company, Microsoft.",
-   "q": "Which processor powered the Altair 8800?",
-   "a": "The Intel 8080.",
-   "edition": "2026-11-16-pm",
-   "order": 10,
-   "id": "2026-11-16-pm-010"
-  },
-  {
-   "topic": "adhd",
-   "kind": "tip",
-   "title": "Keep a low-energy menu",
-   "body": "Some hours the brain is a sports car, some hours it's a bicycle with a flat. Write a short list of useful tasks that need almost no willpower: sort the downloads folder, water the plants, rename files, refill the stapler. When energy dips, pick from the menu instead of forcing the hard thing or scrolling. It's still progress.",
-   "hook": "Wonder: what three tasks would go on your low-energy menu?",
-   "edition": "2026-11-16-pm",
-   "order": 9,
-   "id": "2026-11-16-pm-009"
-  },
-  {
-   "topic": "ai",
-   "kind": "news",
-   "title": "AT&T runs about 500 agent workflows in production",
-   "body": "AT&T says its Business Agent Foundry now runs close to 500 agentic workflows in production, handling over a million transactions a month and about 45 billion tokens a day. Uses include customer provisioning, network operations and sales prospecting, and it plans to triple the count within a year. These are the company's own figures.",
-   "hook": "Wonder: which boring, repeatable task in your week would make a good first agent workflow?",
-   "source": {
-    "name": "AI Agent Store, week of 16 Nov 2026",
-    "url": "https://aiagentstore.ai/ai-agent-news/this-week"
-   },
-   "edition": "2026-11-16-pm",
-   "order": 8,
-   "id": "2026-11-16-pm-008"
-  },
-  {
-   "topic": "facts",
-   "kind": "fact",
-   "title": "'Serendipity' came from Sri Lanka's old name",
-   "body": "In 1754 the writer Horace Walpole coined 'serendipity' in a letter, inspired by a tale called The Three Princes of Serendip, whose heroes kept discovering things they weren't looking for. Serendip is an old name for Sri Lanka. So the word for happy accidents is a little souvenir from an island just south of Tamil Nadu.",
-   "q": "Which country's old name is hidden in 'serendipity'?",
-   "a": "Sri Lanka (Serendip).",
-   "edition": "2026-11-16-pm",
-   "order": 7,
-   "id": "2026-11-16-pm-007"
-  },
-  {
-   "topic": "mind",
-   "kind": "idea",
-   "title": "Hick's law: more choices, slower start",
-   "body": "In the early 1950s William Hick and Ray Hyman found that the time people take to choose grows with the number of options, roughly with its logarithm. Doubling the options adds about the same small delay each time. It's why a short menu feels fast. When you're stuck, try trimming the choices before trying harder.",
-   "hook": "Wonder: which daily choice could you shrink to two options?",
-   "edition": "2026-11-16-pm",
-   "order": 6,
-   "id": "2026-11-16-pm-006"
-  },
-  {
-   "topic": "history",
-   "kind": "fact",
-   "title": "The Ashtadiggajas: eight poets, eight elephants",
-   "body": "Krishnadevaraya, who ruled Vijayanagara from 1509 to 1529, gathered eight celebrated Telugu poets at his court. They were called the Ashtadiggajas, after the eight mythical elephants said to hold up the eight directions of the world. Allasani Peddana, honoured as the 'grandfather of Telugu poetry', was among them, and later tradition counts the witty Tenali Ramakrishna too. The king was a poet himself.",
-   "q": "Why were Krishnadevaraya's eight court poets called the Ashtadiggajas?",
-   "a": "After the eight mythical elephants that hold up the eight directions.",
-   "edition": "2026-11-16-pm",
-   "order": 5,
-   "id": "2026-11-16-pm-005"
-  },
-  {
-   "topic": "chess",
-   "kind": "news",
-   "title": "Nakamura's 74th Bullet Brawl",
-   "body": "Hikaru Nakamura won Saturday's Bullet Brawl on Chess.com with 178 points, 21 clear of Jeffery Xiong. It's his 74th Bullet Brawl title and his 25th of 2026 alone. IM Renato Terry was third, and WIM Melika Mohammadi took the women's prize. The next Brawl is on 21 November.",
-   "hook": "Wonder: what does one-minute chess train that slow chess can't?",
-   "source": {
-    "name": "Chess.com",
-    "url": "https://www.chess.com/news/view/hikaru-nakamura-wins-bullet-brawl-nov-14-2026"
-   },
-   "edition": "2026-11-16-pm",
-   "order": 4,
-   "id": "2026-11-16-pm-004"
-  },
-  {
-   "topic": "craft",
-   "kind": "idea",
-   "title": "CQRS: one model to write, another to read",
-   "body": "CQRS (Command Query Responsibility Segregation) splits a system's writes from its reads. Commands go to a model shaped for rules and consistency; queries hit read models shaped for the screens that need them, often denormalised copies kept up to date from events. It shines when reads and writes look very different, and it's overkill for a simple CRUD app, because you now own the job of keeping the read side in sync.",
-   "q": "What new job does CQRS give you in exchange for tailored read models?",
-   "a": "Keeping the read models in sync with the write side (usually eventually consistent).",
-   "edition": "2026-11-16-pm",
-   "order": 3,
-   "id": "2026-11-16-pm-003"
-  },
-  {
-   "topic": "writing",
-   "kind": "poem",
-   "title": "Monday, the water tank",
-   "body": "Up on the roof the tank is filling,\na low hum like someone thinking.\nThe day's dishes are drying in a row,\neach one a small finished thing.\nDown the lane a scooter coughs, then settles.\nThe week has started.\nThat was the hard part,\nand it's done.",
-   "edition": "2026-11-16-pm",
-   "order": 2,
-   "id": "2026-11-16-pm-002"
-  },
-  {
-   "topic": "space",
-   "kind": "news",
-   "title": "Euclid finds its first comet",
-   "body": "ESA's Euclid telescope, built to map dark matter, has discovered its first comet: C/2026 S1 (Euclid), about 1.3 billion km away, between the orbits of Jupiter and Saturn. Mikko Pöntinen of the University of Helsinki spotted it as a small streak across five sets of images from September. A fuzzy glow around it hints that it's already shedding dust and gas.",
-   "q": "Between which two planets' orbits was Euclid's first comet found?",
-   "a": "Jupiter and Saturn.",
-   "source": {
-    "name": "Space.com, 16 Nov 2026",
-    "url": "https://www.space.com/astronomy/comets/euclid-discovers-its-1st-comet-space-photo-of-the-day-for-nov-16-2026"
-   },
-   "edition": "2026-11-16-pm",
-   "order": 1,
-   "id": "2026-11-16-pm-001"
-  },
-  {
-   "topic": "ai",
-   "kind": "news",
-   "title": "ElevenLabs previews ElevenAI for meetings",
-   "body": "ElevenLabs has opened early-access sign-ups for ElevenAI, an app that transcribes meetings, keeps their context searchable, and offers dictation in more than 90 languages. A companion agent can act on the notes afterwards, for example by drafting the follow-up email. It's a preview for now, so details may change.",
-   "q": "What can ElevenAI's agent do with meeting notes?",
-   "a": "Act on them, for example drafting a follow-up email.",
-   "source": {
-    "name": "AI Agent Store, week of 16 Nov 2026",
-    "url": "https://aiagentstore.ai/ai-agent-news/this-week"
-   },
-   "edition": "2026-11-16-pm",
-   "order": 0,
-   "id": "2026-11-16-pm-000"
-  },
-  {
-   "topic": "mind",
-   "kind": "recall",
-   "title": "Quick retrieval: this edition",
-   "body": "Try answering before you peek. Pulling an answer out of memory strengthens it more than re-reading does.",
-   "q": "1) Which Tamil word gave English 'catamaran'? 2) What did Apollo 12's crew bring back from Surveyor 3? 3) What does Math.clamp throw on?",
-   "a": "1) Kattumaram, 'tied wood'. 2) Parts including its TV camera. 3) When min is greater than max.",
-   "edition": "2026-11-16-am",
-   "order": 29,
-   "id": "2026-11-16-am-029"
-  },
-  {
-   "topic": "writing",
-   "kind": "poem",
-   "title": "Leonid night",
-   "body": "Somewhere above the neem tree\ndust from an old comet is arriving,\nfine as rangoli powder,\nlighting itself once and gone.\nYou don't have to catch them all.\nOne is plenty.\nMake a small wish, the kind\nthat fits in a pocket.",
-   "edition": "2026-11-16-am",
-   "order": 28,
-   "id": "2026-11-16-am-028"
-  },
-  {
-   "topic": "ai",
-   "kind": "idea",
-   "title": "Ask the agent where it's unsure",
-   "body": "At the end of a task, add one line to your prompt: 'List anything you assumed or weren't sure about.' Agents often make reasonable guesses silently. Getting them written down turns hidden guesses into a short checklist you can review in a minute.",
-   "hook": "Wonder: which of your own assumptions today would you want written down?",
-   "edition": "2026-11-16-am",
-   "order": 27,
-   "id": "2026-11-16-am-027"
-  },
-  {
-   "topic": "facts",
-   "kind": "fact",
-   "title": "Venus is the planets' only goddess",
-   "body": "Of the eight planets, Venus is the only one named after a female figure from mythology, the Roman goddess of love. Mercury, Mars, Jupiter, Saturn, Uranus and Neptune are named for male gods, and Earth's name comes from old English and Germanic words for the ground. Venus's surface features make up for it: almost all are named after women.",
-   "hook": "Wonder: if you could name a crater on Venus, who would it honour?",
-   "edition": "2026-11-16-am",
-   "order": 26,
-   "id": "2026-11-16-am-026"
-  },
-  {
-   "topic": "wisdom",
-   "kind": "quote",
-   "title": "Whoever says it",
-   "body": "Whatever is said, and whoever says it, wisdom looks past the speaker to the truth of the words.",
-   "who": "Thirukkural 423 (own rendering)",
-   "edition": "2026-11-16-am",
-   "order": 25,
-   "id": "2026-11-16-am-025"
-  },
-  {
-   "topic": "chess",
-   "kind": "idea",
-   "title": "Outposts: a home your knight can keep",
-   "body": "An outpost is a square in your opponent's half that no enemy pawn can ever attack, ideally backed by one of your own pawns. A knight planted there is very hard to remove; it can only be traded off by a minor piece. When you look at a position, ask: which squares can the opponent's pawns no longer guard?",
-   "q": "What makes a square an outpost?",
-   "a": "No enemy pawn can attack it, and ideally your own pawn supports it.",
-   "edition": "2026-11-16-am",
-   "order": 24,
-   "id": "2026-11-16-am-024"
-  },
-  {
-   "topic": "computing",
-   "kind": "fact",
-   "title": "India's first digital computer arrived in Kolkata",
-   "body": "In 1956 the Indian Statistical Institute in Kolkata installed an HEC-2M, a British-made machine, usually counted as the first digital computer in India. The ISI, founded by P. C. Mahalanobis, needed it for heavy statistical work, and it became a training ground for some of India's earliest programmers.",
-   "hook": "Wonder: what problem would you have queued up for India's only computer in 1956?",
-   "edition": "2026-11-16-am",
-   "order": 23,
-   "id": "2026-11-16-am-023"
-  },
-  {
-   "topic": "history",
-   "kind": "fact",
-   "title": "Mahamaham, the festival on Jupiter's clock",
-   "body": "At Kumbakonam, the Mahamaham festival is held about once every twelve years, when Jupiter enters the sign of Leo (Simha). Pilgrims gather to bathe in the Mahamaham tank, surrounded by small shrines. Because Jupiter takes close to twelve years to circle the Sun, an ancient festival calendar is quietly keeping time with a planet. The last one was in 2016.",
-   "q": "Roughly how often is the Mahamaham festival held, and why?",
-   "a": "About every 12 years, when Jupiter enters Leo (Simha).",
-   "edition": "2026-11-16-am",
-   "order": 22,
-   "id": "2026-11-16-am-022"
-  },
-  {
-   "topic": "writing",
-   "kind": "idea",
-   "title": "Let an object carry the feeling",
-   "body": "Instead of telling us a character is lonely, show what they do with an object: setting two cups out by habit, then putting one back. Readers trust what they notice more than what they're told. Pick one small thing in the scene and let it quietly hold the emotion.",
-   "hook": "Wonder: what object in your room would tell a stranger how your week is going?",
-   "edition": "2026-11-16-am",
-   "order": 21,
-   "id": "2026-11-16-am-021"
-  },
-  {
-   "topic": "space",
-   "kind": "fact",
-   "title": "Apollo 12 landed next to an old friend",
-   "body": "Apollo 12 launched on 14 November 1969 and touched down five days later in the Ocean of Storms, close enough to the robotic Surveyor 3 lander (there since 1967) for Pete Conrad and Alan Bean to walk over to it. They brought pieces of Surveyor home, including its TV camera, so engineers could study how materials had fared after two and a half years on the Moon. It was a showcase of pinpoint landing.",
-   "q": "Which earlier spacecraft did Apollo 12's astronauts visit on the Moon?",
-   "a": "Surveyor 3, which had landed in 1967.",
-   "source": {
-    "name": "NASA APOD, 14 Nov 2026",
-    "url": "https://science.nasa.gov/image-article/apod-2026-november-14-apollo-12-and-surveyor-3/"
-   },
-   "edition": "2026-11-16-am",
-   "order": 20,
-   "id": "2026-11-16-am-020"
-  },
-  {
-   "topic": "ai",
-   "kind": "news",
-   "title": "Building agents in Java with Bedrock and Spring AI",
-   "body": "A new AWS blog post walks Java developers through building autonomous agents with Amazon Bedrock and Spring AI. It covers the parts that matter in production: tool calling, memory, resilience and coordinating several agents together. Handy if you'd like to try agents without leaving the Spring world.",
-   "q": "Which Java framework does the AWS guide pair with Bedrock?",
-   "a": "Spring AI.",
-   "source": {
-    "name": "AI Agents Directory, News Brief 12 Nov 2026",
-    "url": "https://aiagentsdirectory.com/news/ai-agents-news-brief-november-12-2026"
-   },
-   "edition": "2026-11-16-am",
-   "order": 19,
-   "id": "2026-11-16-am-019"
-  },
-  {
-   "topic": "adhd",
-   "kind": "tip",
-   "title": "Make Monday's first task tiny",
-   "body": "The start of a week can feel like a cliff. Choose a first task so small it's almost silly: open the document, reply to one message, fill one water bottle. Finishing something in the first ten minutes sets the tone, and momentum is easier to keep than to find.",
-   "hook": "Wonder: what's the smallest real thing you could finish in the next ten minutes?",
-   "edition": "2026-11-16-am",
-   "order": 18,
-   "id": "2026-11-16-am-018"
-  },
-  {
-   "topic": "mind",
-   "kind": "idea",
-   "title": "Incubation: step away from the puzzle",
-   "body": "Stuck on a problem? A break can help. A 2009 meta-analysis by Ut Na Sio and Thomas Ormerod found an 'incubation effect': setting a problem aside often improved later solutions, especially for creative problems and when the break was filled with a light, undemanding activity. Work on it properly first, then walk away and let it sit.",
-   "q": "According to the incubation research, what kind of break helps most?",
-   "a": "One filled with a light, undemanding activity, after real work on the problem first.",
-   "edition": "2026-11-16-am",
-   "order": 17,
-   "id": "2026-11-16-am-017"
-  },
-  {
-   "topic": "facts",
-   "kind": "fact",
-   "title": "Cheetahs purr, but can't roar",
-   "body": "Big cats split roughly into roarers and purrers. Lions, tigers, leopards and jaguars can roar; cheetahs can't, but they purr steadily, much like a house cat, and also make high bird-like chirps to call to each other.",
-   "q": "What sound do cheetahs make instead of roaring?",
-   "a": "They purr, and they chirp.",
-   "edition": "2026-11-16-am",
-   "order": 16,
-   "id": "2026-11-16-am-016"
   }
  ]
 }
