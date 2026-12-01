@@ -1,6 +1,365 @@
 {
- "updated": "2026-12-01T02:14:32+00:00",
+ "updated": "2026-12-01T17:21:23+00:00",
  "items": [
+  {
+   "topic": "mind",
+   "kind": "recall",
+   "title": "Quick retrieval: this edition",
+   "body": "Try these from memory before scrolling back.",
+   "q": "Three quick ones: What does 'kattumaram' mean? Which star cluster is the Moon passing in front of every month until 2029? What did Galileo use to measure lunar mountains?",
+   "a": "Tied wood; the Pleiades; the lengths of their shadows.",
+   "edition": "2026-12-01-pm",
+   "order": 31,
+   "id": "2026-12-01-pm-031"
+  },
+  {
+   "topic": "writing",
+   "kind": "poem",
+   "title": "Night, the first cold tap",
+   "who": "Original",
+   "body": "December arrives through the tap:\nthe water runs a little colder,\nsurprised, as if it too\nhad forgotten the year was ending.\nI hold my hands under it anyway,\nthen dry them slowly,\nthe towel warm from the day's last sun.",
+   "edition": "2026-12-01-pm",
+   "order": 30,
+   "id": "2026-12-01-pm-030"
+  },
+  {
+   "topic": "mind",
+   "kind": "idea",
+   "title": "Learning underwater, remembering underwater",
+   "body": "In a 1975 study, Duncan Godden and Alan Baddeley had divers learn word lists either on the beach or underwater, then recall them in the same place or the other one. Words learned underwater were recalled better underwater, and words learned on land were recalled better on land. Memory carries some of its surroundings with it, so practise, at least sometimes, in conditions like the ones where you'll need it.",
+   "hook": "Wonder: where will you actually use what you're learning, and could you practise there once?",
+   "edition": "2026-12-01-pm",
+   "order": 29,
+   "id": "2026-12-01-pm-029"
+  },
+  {
+   "topic": "facts",
+   "kind": "fact",
+   "title": "Mulligatawny is 'pepper water'",
+   "body": "Mulligatawny soup takes its name from Tamil 'milagu-thanni', 'pepper water', a thin, peppery broth much like rasam. In colonial Madras, British cooks adapted it into a thicker soup, and the name travelled with it to English menus.",
+   "q": "What does 'milagu-thanni' mean?",
+   "a": "Pepper water.",
+   "edition": "2026-12-01-pm",
+   "order": 28,
+   "id": "2026-12-01-pm-028"
+  },
+  {
+   "topic": "ai",
+   "kind": "idea",
+   "title": "Ask what it didn't check",
+   "body": "When an agent finishes, it usually tells you what it did. Add one more question: 'What did you not check, and what are you least sure about?' Agents can often name the untested edge case or the file they skimmed, and that short list tells you exactly where to spend your own review time.",
+   "hook": "Wonder: which question would you ask a new colleague after their first task?",
+   "edition": "2026-12-01-pm",
+   "order": 27,
+   "id": "2026-12-01-pm-027"
+  },
+  {
+   "topic": "chess",
+   "kind": "idea",
+   "title": "The fortress: a wall the stronger side can't break",
+   "body": "Sometimes the side that is behind in material can build a position the other side simply cannot break into. A classic example: king and bishop plus a rook's pawn against a lone king. If the bishop doesn't control the queening square and the defending king reaches that corner, it's a draw, however long White tries. Knowing your fortresses turns some lost-looking endgames into calm half-points.",
+   "q": "Why is bishop and rook's pawn against a lone king sometimes a draw?",
+   "a": "If the bishop can't control the promotion square, the defending king sits in the corner and can't be driven out.",
+   "edition": "2026-12-01-pm",
+   "order": 26,
+   "id": "2026-12-01-pm-026"
+  },
+  {
+   "topic": "craft",
+   "kind": "idea",
+   "title": "Java 9: CompletableFuture timeouts",
+   "body": "Since Java 9, a CompletableFuture can carry its own deadline. orTimeout(2, TimeUnit.SECONDS) completes it exceptionally with a TimeoutException if it isn't done in time. completeOnTimeout(fallback, 2, TimeUnit.SECONDS) completes it with a fallback value instead. Both are cleaner than blocking on get(timeout) in another thread.\n\nprice.completeOnTimeout(cachedPrice, 300, TimeUnit.MILLISECONDS)",
+   "q": "What's the difference between orTimeout and completeOnTimeout?",
+   "a": "orTimeout fails the future with a TimeoutException; completeOnTimeout finishes it with a fallback value.",
+   "edition": "2026-12-01-pm",
+   "order": 25,
+   "id": "2026-12-01-pm-025"
+  },
+  {
+   "topic": "wisdom",
+   "kind": "quote",
+   "title": "Find the truth in it",
+   "body": "Whatever is said, and whoever says it, wisdom is seeing the truth in the thing itself.",
+   "who": "Thirukkural 423 (own rendering)",
+   "edition": "2026-12-01-pm",
+   "order": 24,
+   "id": "2026-12-01-pm-024"
+  },
+  {
+   "topic": "computing",
+   "kind": "fact",
+   "title": "Zuse's Z3, 1941",
+   "body": "In Berlin in 1941, Konrad Zuse completed the Z3, an electromechanical computer built from about 2,600 telephone relays. It worked in binary, used floating-point numbers, and read its programs from punched film. It is often called the first working programmable, fully automatic digital computer. A replica built in the 1960s can be seen at the Deutsches Museum in Munich.",
+   "q": "What did Zuse's Z3 read its programs from?",
+   "a": "Punched film, holes punched in old movie film.",
+   "edition": "2026-12-01-pm",
+   "order": 23,
+   "id": "2026-12-01-pm-023"
+  },
+  {
+   "topic": "adhd",
+   "kind": "tip",
+   "title": "Set a check-in alarm for hyperfocus",
+   "body": "Deep focus is a gift, but it can run straight through meals, water and stiff shoulders. Before you start something absorbing, set a gentle alarm for 60 or 90 minutes. When it rings, you don't have to stop: just drink some water, stretch, and decide on purpose whether to keep going.",
+   "hook": "Wonder: what's the kindest sound you could choose for that alarm?",
+   "edition": "2026-12-01-pm",
+   "order": 22,
+   "id": "2026-12-01-pm-022"
+  },
+  {
+   "topic": "space",
+   "kind": "fact",
+   "title": "Galileo turns his telescope to the Moon",
+   "body": "On 30 November 1609, Galileo began a series of observations of the Moon through a telescope he had built, magnifying about 20 times. He drew its changing face night after night and saw that the line between light and shadow was ragged: mountains and craters, not a perfect polished sphere. He even estimated the heights of lunar mountains from their shadows, and published it all in Sidereus Nuncius in March 1610.",
+   "q": "How did Galileo estimate the heights of mountains on the Moon?",
+   "a": "From the lengths of the shadows they cast.",
+   "edition": "2026-12-01-pm",
+   "order": 21,
+   "id": "2026-12-01-pm-021"
+  },
+  {
+   "topic": "history",
+   "kind": "fact",
+   "title": "Rajaraja's great land survey",
+   "body": "Around 1001 CE, the Chola king Rajaraja I had the land of his kingdom measured and recorded, so that revenue could be assessed field by field. Inscriptions from his reign refer to this survey, and land was described down to small fractions of a unit. It is one of the earliest large, systematic land surveys known in South Indian history.",
+   "q": "Roughly when did Rajaraja Chola I order his land survey?",
+   "a": "Around 1001 CE.",
+   "edition": "2026-12-01-pm",
+   "order": 20,
+   "id": "2026-12-01-pm-020"
+  },
+  {
+   "topic": "writing",
+   "kind": "idea",
+   "title": "Give a minor character an errand of their own",
+   "body": "Side characters feel like furniture when they exist only to help the hero. Give one a small errand of their own: the shopkeeper is counting change because she's saving for her daughter's bus pass, the guard keeps glancing at a cricket score. A single private purpose makes the world feel full of other lives going on just off the page.",
+   "hook": "Wonder: what is the waiter in your story hoping will happen after his shift?",
+   "edition": "2026-12-01-pm",
+   "order": 19,
+   "id": "2026-12-01-pm-019"
+  },
+  {
+   "topic": "ai",
+   "kind": "news",
+   "title": "Gemini API: old model names now point to newer models",
+   "body": "Google has begun answering requests for some older Gemini API model names with newer models: from 1 December, calls to gemini-2.5-pro are served by gemini-3.8-flash, and gemini-2.5-flash by gemini-3.5-flash-lite. The model string in your code doesn't change and calls still succeed, but behaviour can, including function calling and thinking settings. A good day to re-run your tests if you use those names.",
+   "hook": "Wonder: which of your projects names a model and has no test to notice if it changes?",
+   "source": {
+    "name": "DEV Community: AI Daily Digest, 1 Dec",
+    "url": "https://dev.to/hiroki-ii-ai/ai-daily-digest-december-1-2026-anthropic-hits-the-brakes-openai-proposes-a-superintelligence-3oj4"
+   },
+   "edition": "2026-12-01-pm",
+   "order": 18,
+   "id": "2026-12-01-pm-018"
+  },
+  {
+   "topic": "facts",
+   "kind": "fact",
+   "title": "A snail's tongue is covered in teeth",
+   "body": "Snails and slugs eat with a radula, a ribbon-like tongue lined with rows of tiny teeth, thousands of them in many species. It works like a file, scraping food as it moves. Worn teeth at the front are replaced from behind. Limpets, sea snails, have radula teeth hardened with an iron mineral, among the strongest materials known in nature.",
+   "hook": "Wonder: what does a garden snail sound like eating, if you listen closely?",
+   "edition": "2026-12-01-pm",
+   "order": 17,
+   "id": "2026-12-01-pm-017"
+  },
+  {
+   "topic": "mind",
+   "kind": "idea",
+   "title": "The end-of-history illusion",
+   "body": "In a 2013 study of about 19,000 people, Jordi Quoidbach, Daniel Gilbert and Timothy Wilson found that people at every age agreed they had changed a lot over the past ten years, yet expected to change very little in the next ten. We see our past growth clearly and underestimate the growth still ahead. It's a kind reason to hold today's tastes and plans a little loosely.",
+   "q": "What is the end-of-history illusion?",
+   "a": "Believing you've changed a lot in the past but will change little in the future.",
+   "edition": "2026-12-01-pm",
+   "order": 16,
+   "id": "2026-12-01-pm-016"
+  },
+  {
+   "topic": "craft",
+   "kind": "idea",
+   "title": "Java 21: Math.clamp",
+   "body": "Keeping a number inside a range used to mean Math.max(min, Math.min(max, value)), which is easy to write backwards. Java 21 added Math.clamp(value, min, max), with versions for int, long, float and double. It throws IllegalArgumentException if min is greater than max, so a mistake shows up instead of hiding.\n\nint volume = Math.clamp(requested, 0, 100);",
+   "hook": "Wonder: where in your code is a hand-rolled min/max quietly doing a clamp?",
+   "edition": "2026-12-01-pm",
+   "order": 15,
+   "id": "2026-12-01-pm-015"
+  },
+  {
+   "topic": "chess",
+   "kind": "fact",
+   "title": "Why the Dragon is called the Dragon",
+   "body": "In the Sicilian Dragon, Black's pawns on d6, e7, f7, g6 and h7 make a curved line. The Russian master Fyodor Dus-Chotimirsky is usually credited with naming it around 1901, because the shape reminded him of the constellation Draco, the dragon. The 'Hyperaccelerated' version, 2...g6, fianchettoes the bishop even earlier.",
+   "q": "What gave the Sicilian Dragon its name?",
+   "a": "Black's pawn shape was said to resemble the constellation Draco, the dragon.",
+   "edition": "2026-12-01-pm",
+   "order": 14,
+   "id": "2026-12-01-pm-014"
+  },
+  {
+   "topic": "space",
+   "kind": "news",
+   "title": "The Moon keeps visiting the Pleiades",
+   "body": "NASA's Astronomy Picture of the Day for 30 November shows the bright, nearly full Moon just beside the Pleiades, photographed from Dhaka. Right now the Moon's tilted, slowly turning orbit carries it across the cluster every month, sometimes hiding its stars. The caption says this run of monthly occultations continues until 2029; after that, the next series won't begin until 2042.",
+   "hook": "Wonder: where will you be when the Moon next slides over the Seven Sisters?",
+   "source": {
+    "name": "NASA APOD: Supermoon Before Star Cluster",
+    "url": "https://science.nasa.gov/image-article/apod-2026-november-30-supermoon-before-star-cluster/"
+   },
+   "edition": "2026-12-01-pm",
+   "order": 13,
+   "id": "2026-12-01-pm-013"
+  },
+  {
+   "topic": "writing",
+   "kind": "story",
+   "title": "The lending umbrella stand",
+   "who": "Original",
+   "body": "Outside the small post office stood an umbrella stand with a card: 'Take one if it rains. Bring one back when it doesn't.' For years the count never matched. Some weeks there were three umbrellas, some weeks eleven. Nobody knew who started it. The postmistress, asked once, only said, 'The town keeps it,' and went back to weighing a parcel. On the first wet evening of December, a boy took a green one, and the next morning returned it with a second, smaller umbrella, folded beside it like a younger brother.",
+   "edition": "2026-12-01-pm",
+   "order": 12,
+   "id": "2026-12-01-pm-012"
+  },
+  {
+   "topic": "computing",
+   "kind": "fact",
+   "title": "The moth in the logbook, 1947",
+   "body": "On 9 September 1947, operators of the Harvard Mark II found a moth caught in one of its relays. They taped it into the logbook with the note 'First actual case of bug being found.' Engineers had already called faults 'bugs' for decades, which is why the note is a joke. Grace Hopper, who worked on the Harvard machines, loved telling the story, and the page is now kept at the Smithsonian.",
+   "q": "Did the 1947 moth give us the word 'bug'?",
+   "a": "No. Engineers already used 'bug' for faults; the logbook note was a joke about finding a literal one.",
+   "edition": "2026-12-01-pm",
+   "order": 11,
+   "id": "2026-12-01-pm-011"
+  },
+  {
+   "topic": "wisdom",
+   "kind": "quote",
+   "title": "Thinking makes it so",
+   "body": "There is nothing either good or bad, but thinking makes it so.",
+   "who": "William Shakespeare, Hamlet (II.ii)",
+   "edition": "2026-12-01-pm",
+   "order": 10,
+   "id": "2026-12-01-pm-010"
+  },
+  {
+   "topic": "adhd",
+   "kind": "tip",
+   "title": "Write the next physical action",
+   "body": "'Sort out taxes' is a project, and projects are hard to start because the brain can't see the first move. Rewrite it as the next thing your hands would do: 'find last year's Form 16 in the blue folder'. A list of visible, physical actions is easier to begin than a list of fog.",
+   "q": "What's a better to-do item than 'Plan the trip'?",
+   "a": "A physical next action, like 'open the train booking site and check dates for the 20th'.",
+   "edition": "2026-12-01-pm",
+   "order": 9,
+   "id": "2026-12-01-pm-009"
+  },
+  {
+   "topic": "ai",
+   "kind": "news",
+   "title": "TSMC writes a design kit for AI agents",
+   "body": "TSMC has introduced an 'AI Design Kit' that packages process-specific chip-implementation guidance in a form AI agents can follow, alongside the usual design kit rather than replacing it. Its A14 process is the first supported node. In a demo, agents from Cadence and Synopsys produced an A14 place-and-route reference flow from a single natural-language request. TSMC's claims of big productivity gains are its own, not yet measured independently.",
+   "hook": "Wonder: what would a 'how we do things here' guide for agents look like in your own field?",
+   "source": {
+    "name": "DEV Community: AI Daily Digest, 30 Nov",
+    "url": "https://dev.to/hiroki-ii-ai/ai-daily-digest-november-30-2026-gemini-4-carbon-opens-wide-cursor-agents-go-multiplayer-and-1d1k"
+   },
+   "edition": "2026-12-01-pm",
+   "order": 8,
+   "id": "2026-12-01-pm-008"
+  },
+  {
+   "topic": "history",
+   "kind": "fact",
+   "title": "Muziris, the pepper port",
+   "body": "Muziris, on the Kerala coast near the Periyar river, was one of the great ports of the ancient Indian Ocean. A Sangam poem in the Akananuru describes Yavana ships arriving with gold and leaving with pepper, and a 2nd-century papyrus now in Vienna lists the cargo of a ship called the Hermapollon sailing from there. Excavations at Pattanam are helping locate the old town.",
+   "hook": "Wonder: how did a spice from Kerala's hills end up on Roman tables?",
+   "edition": "2026-12-01-pm",
+   "order": 7,
+   "id": "2026-12-01-pm-007"
+  },
+  {
+   "topic": "facts",
+   "kind": "fact",
+   "title": "'Catamaran' is a Tamil word",
+   "body": "The English word 'catamaran' comes from Tamil 'kattumaram', meaning 'tied wood': a raft made by binding logs together, still used by fishermen on the Coromandel coast. Sailors carried the word into English in the 1600s, and today it also names sleek two-hulled racing boats.",
+   "q": "What does the Tamil word 'kattumaram' mean?",
+   "a": "'Tied wood', a raft of logs bound together.",
+   "edition": "2026-12-01-pm",
+   "order": 6,
+   "id": "2026-12-01-pm-006"
+  },
+  {
+   "topic": "mind",
+   "kind": "idea",
+   "title": "The picture superiority effect",
+   "body": "Pictures are remembered better than words. In a 1967 study, Roger Shepard showed people over 600 pictures, one at a time; tested soon after, they picked out the ones they had seen about 97% of the time, better than they did with words or sentences. When you make notes, a small sketch beside the key idea gives memory a second door to come in by.",
+   "hook": "Wonder: what would you draw beside the one idea you most want to remember this week?",
+   "edition": "2026-12-01-pm",
+   "order": 5,
+   "id": "2026-12-01-pm-005"
+  },
+  {
+   "topic": "craft",
+   "kind": "idea",
+   "title": "Lamport clocks: counting instead of telling time",
+   "body": "Machines in a distributed system can't fully trust each other's wall clocks. In 1978 Leslie Lamport proposed a simple counter instead: each process adds one before every event, stamps the count on every message it sends, and on receiving a message sets its counter to max(its own, the message's) + 1. If event A could have caused event B, A's number is smaller. The reverse isn't promised: a smaller number doesn't prove a cause.",
+   "q": "What does a process do to its Lamport counter when a message arrives?",
+   "a": "Sets it to the larger of its own value and the message's timestamp, then adds one.",
+   "edition": "2026-12-01-pm",
+   "order": 4,
+   "id": "2026-12-01-pm-004"
+  },
+  {
+   "topic": "space",
+   "kind": "news",
+   "title": "Hera finds DART's crater on Dimorphos",
+   "body": "ESA's Hera spacecraft has photographed the crater left when NASA's DART probe struck the small moonlet Dimorphos in September 2022. The crater is roughly the width of a sports stadium and flattened one face of the 151-metre moonlet. Hera also spotted hundreds of boulders, a few metres across, that nobody had seen before. It will creep closer, to about 13 km, this month.",
+   "q": "Roughly how wide is Dimorphos, the moonlet DART struck?",
+   "a": "About 151 metres across.",
+   "source": {
+    "name": "Sci.News: Hera spots DART crater on Dimorphos",
+    "url": "https://www.sci.news/space/hera-crater-asteroid-moonlet-dimorphos-15224.html"
+   },
+   "edition": "2026-12-01-pm",
+   "order": 3,
+   "id": "2026-12-01-pm-003"
+  },
+  {
+   "topic": "ai",
+   "kind": "news",
+   "title": "Honeycomb's SRE agents are now generally available",
+   "body": "Observability company Honeycomb has made its AI site-reliability agents generally available. 'Goal Agents' run in the background toward a goal a team sets, such as keeping an eye on a new release, and report what they find. 'Personal Agents' answer one engineer's questions on demand inside Honeycomb, in Slack, or through MCP. Each finding links back to the query, trace or deploy it came from, so a person can check the evidence.",
+   "hook": "Wonder: which slow, watchful job on your team would suit a background agent with a single goal?",
+   "source": {
+    "name": "PR Newswire: Honeycomb's AI SRE Agents Now Generally Available",
+    "url": "https://www.prnewswire.com/news-releases/honeycombs-ai-sre-agents-now-generally-available-302953115.html"
+   },
+   "edition": "2026-12-01-pm",
+   "order": 2,
+   "id": "2026-12-01-pm-002"
+  },
+  {
+   "topic": "writing",
+   "kind": "poem",
+   "title": "Tuesday, the rest-day evening",
+   "who": "Original",
+   "body": "No board tonight, no clock,\njust the long table cleared\nand a glass of water\nmaking a small ring of light.\nEven a match between two minds\nleaves room for a quiet day.\nThe pieces sleep in their box,\neach one in its own felt bed.",
+   "edition": "2026-12-01-pm",
+   "order": 1,
+   "id": "2026-12-01-pm-001"
+  },
+  {
+   "topic": "chess",
+   "kind": "news",
+   "title": "Geneva: Sindarov wins Game 6, rest day today",
+   "body": "Javokhir Sindarov won Game 6 of the World Championship on Monday with the Black pieces, answering Gukesh's 1.e4 with the Hyperaccelerated Dragon (1...c5 2.Nf3 g6). His quick 10...f6 and an exchange sacrifice on move 13 led to a sharp fight that ended after 25 moves. Sindarov now leads 4–2 in a match to 7.5 points. Tuesday is a rest day; Game 7 is on Wednesday at 7:30 pm IST, with eight games still to come.",
+   "q": "What score does a player need to win this World Championship match?",
+   "a": "7.5 points out of a possible 14 classical games.",
+   "source": {
+    "name": "ChessBase India: World Championship 2026 Game 6",
+    "url": "https://chessbase.in/news/world-championship-2026-game-6-report"
+   },
+   "edition": "2026-12-01-pm",
+   "order": 0,
+   "id": "2026-12-01-pm-000"
+  },
   {
    "topic": "mind",
    "kind": "recall",
@@ -9721,368 +10080,6 @@
    "edition": "2026-11-17-am",
    "order": 20,
    "id": "2026-11-17-am-020"
-  },
-  {
-   "topic": "history",
-   "kind": "fact",
-   "title": "Hampi's stone chariot",
-   "body": "In the courtyard of the Vittala temple at Hampi stands a shrine carved as a chariot, built in the 16th century under the Vijayanagara kings. It houses Garuda, the eagle who carries Vishnu. Its stone wheels were once carved to look as if they could turn, and the chariot now appears on India's ₹50 note.",
-   "q": "Which Indian banknote shows Hampi's stone chariot?",
-   "a": "The ₹50 note.",
-   "edition": "2026-11-17-am",
-   "order": 19,
-   "id": "2026-11-17-am-019"
-  },
-  {
-   "topic": "mind",
-   "kind": "idea",
-   "title": "The Zeigarnik effect, with an honest footnote",
-   "body": "In the 1920s Bluma Zeigarnik reported that people remembered interrupted tasks better than finished ones. Later studies have been mixed, so it's not a law of the mind. What does hold up is the practical cousin: unfinished tasks tug at attention, and writing down a concrete next step tends to quiet that tug.",
-   "hook": "Wonder: which open loop is tugging at you right now, and what's its next step?",
-   "edition": "2026-11-17-am",
-   "order": 18,
-   "id": "2026-11-17-am-018"
-  },
-  {
-   "topic": "chess",
-   "kind": "news",
-   "title": "Mayank Chakraborty wins in Misamis Occidental",
-   "body": "Seventeen-year-old Indian GM Mayank Chakraborty won the Misamis Occidental International Chess Tournament in the Philippines. He led by a full point going into the last round and drew with Vietnam's GM Nguyen Duc Hoa to finish on 7 points from 9, ahead of a 78-player field. Daniel Quizon and Michael Concio Jr shared next place on 6.5.",
-   "q": "How did Mayank secure first place in the final round?",
-   "a": "He drew with GM Nguyen Duc Hoa, keeping his lead to finish on 7/9.",
-   "source": {
-    "name": "The Manila Times, 16 Nov 2026",
-    "url": "https://www.manilatimes.net/2026/11/16/sports/indian-teen-rules-misamis-occidental-international-chess-tournament/2470832"
-   },
-   "edition": "2026-11-17-am",
-   "order": 17,
-   "id": "2026-11-17-am-017"
-  },
-  {
-   "topic": "ai",
-   "kind": "news",
-   "title": "OpenAI starts a blog about science done with AI",
-   "body": "OpenAI has launched a dedicated science blog to share research results and first-hand accounts from scientists using AI. It plans to cover methods and limitations too, with the aim of making AI-assisted science easier to inspect and reproduce.",
-   "hook": "Wonder: what would make you trust a discovery that an AI helped make?",
-   "source": {
-    "name": "The Neuron, 16 Nov 2026",
-    "url": "https://www.theneuron.ai/digest/everything-that-happened-in-ai-today-monday-november-16-2026/"
-   },
-   "edition": "2026-11-17-am",
-   "order": 16,
-   "id": "2026-11-17-am-016"
-  },
-  {
-   "topic": "adhd",
-   "kind": "tip",
-   "title": "Build a launch pad by the door",
-   "body": "Pick one spot near the door, a tray or a hook, where everything for tomorrow lives: keys, badge, charger, the letter to post. Load it the night before, while you still remember. In the morning you aren't searching; you're just picking up.",
-   "hook": "Wonder: what's the one thing you most often walk back inside for?",
-   "edition": "2026-11-17-am",
-   "order": 15,
-   "id": "2026-11-17-am-015"
-  },
-  {
-   "topic": "craft",
-   "kind": "idea",
-   "title": "Java 12: Collectors.teeing",
-   "body": "Collectors.teeing runs two collectors over one stream and merges their results. For example: stream.collect(Collectors.teeing(Collectors.counting(), Collectors.summingInt(Order::qty), (n, total) -> new Summary(n, total))). One pass, two answers, no second loop.",
-   "q": "How many collectors does Collectors.teeing combine?",
-   "a": "Two, plus a function that merges their results.",
-   "edition": "2026-11-17-am",
-   "order": 14,
-   "id": "2026-11-17-am-014"
-  },
-  {
-   "topic": "space",
-   "kind": "news",
-   "title": "NASA's $1 million Moon Base Challenge for students",
-   "body": "NASA has opened the Moon Base Challenge, a $1 million competition for U.S. high-school and college teams to design pieces of a future lunar base. Teams can work on power, habitats, life support, transport, communications or keeping astronauts protected. Registration runs through NASA's STEM Gateway until 25 January 2027.",
-   "hook": "Wonder: which part of a Moon base would you most want to design?",
-   "source": {
-    "name": "ScienceDaily, 16 Nov 2026",
-    "url": "https://www.sciencedaily.com/releases/2026/11/261115085542.htm"
-   },
-   "edition": "2026-11-17-am",
-   "order": 13,
-   "id": "2026-11-17-am-013"
-  },
-  {
-   "topic": "writing",
-   "kind": "story",
-   "title": "The cobbler's spare lace",
-   "body": "The cobbler at the corner kept one black lace hanging from a nail, never for sale. Schoolboys with flapping shoes, a groom ten minutes late, an old man who had tied the same knot for sixty years until it gave: each got the lace, and each came back days later with a new one, sometimes brown, once bright green. He hung whatever came back on the nail. In twenty years he never bought a lace for it. The nail was always full.",
-   "edition": "2026-11-17-am",
-   "order": 12,
-   "id": "2026-11-17-am-012"
-  },
-  {
-   "topic": "facts",
-   "kind": "fact",
-   "title": "The fruit came before the colour",
-   "body": "In English, 'orange' named the fruit first. The word arrived via French from Sanskrit 'nāraṅga' through Persian and Arabic. Before oranges were common in England, the colour was often just called 'yellow-red'; 'orange' as a colour name only caught on in the 1500s.",
-   "hook": "Wonder: what other colours are named after things?",
-   "edition": "2026-11-17-am",
-   "order": 11,
-   "id": "2026-11-17-am-011"
-  },
-  {
-   "topic": "computing",
-   "kind": "fact",
-   "title": "The bug that was really a moth",
-   "body": "On 9 September 1947, operators of the Harvard Mark II found a moth trapped in a relay and taped it into the logbook with the note 'First actual case of bug being found.' The joke works because engineers had already been calling glitches 'bugs' for decades; Edison used the word in the 1870s. Grace Hopper loved telling the story, and the logbook page now sits in the Smithsonian.",
-   "q": "Where was the famous 1947 moth found?",
-   "a": "In a relay of the Harvard Mark II computer.",
-   "edition": "2026-11-17-am",
-   "order": 10,
-   "id": "2026-11-17-am-010"
-  },
-  {
-   "topic": "wisdom",
-   "kind": "quote",
-   "title": "Be the promontory",
-   "body": "Be like the promontory against which the waves continually break, but it stands firm and tames the fury of the water around it.",
-   "who": "Marcus Aurelius, Meditations 4.49 (tr. George Long)",
-   "edition": "2026-11-17-am",
-   "order": 9,
-   "id": "2026-11-17-am-009"
-  },
-  {
-   "topic": "ai",
-   "kind": "news",
-   "title": "A 145-billion-parameter model for your own computer",
-   "body": "Edge0 has released Edge0-145B, an open-source model built to run on capable personal computers, aimed at coding and harder reasoning. The company says it runs above 80 tokens a second locally with about 29 GB peak memory. A smaller Edge0-120B and local inference tools came alongside. These are the company's own numbers, so expect independent tests to follow.",
-   "hook": "Wonder: what would you ask a strong model if you knew nothing ever left your machine?",
-   "source": {
-    "name": "The Neuron, 16 Nov 2026",
-    "url": "https://www.theneuron.ai/digest/everything-that-happened-in-ai-today-monday-november-16-2026/"
-   },
-   "edition": "2026-11-17-am",
-   "order": 8,
-   "id": "2026-11-17-am-008"
-  },
-  {
-   "topic": "history",
-   "kind": "fact",
-   "title": "Kallanai, a dam nearly two thousand years old",
-   "body": "The Kallanai, or Grand Anicut, on the Kaveri near Thanjavur is traditionally credited to the Chola king Karikalan, around the 2nd century CE. Built from unhewn stone laid across the riverbed, it diverts water into the delta's canals, and in a rebuilt and strengthened form it still does that job today, which makes it one of the oldest water-regulating works in the world still in use.",
-   "q": "Which river does the Kallanai span?",
-   "a": "The Kaveri (Cauvery).",
-   "edition": "2026-11-17-am",
-   "order": 7,
-   "id": "2026-11-17-am-007"
-  },
-  {
-   "topic": "mind",
-   "kind": "idea",
-   "title": "The zone of proximal development",
-   "body": "Psychologist Lev Vygotsky described a sweet spot for learning: the things you can't yet do alone, but can do with a little help. Too easy and nothing grows; too hard and help can't reach you. Good teachers, and good tutorials, aim for that middle band, then quietly remove the support as you stop needing it.",
-   "q": "What is Vygotsky's 'zone of proximal development'?",
-   "a": "What a learner can't yet do alone but can do with guidance.",
-   "edition": "2026-11-17-am",
-   "order": 6,
-   "id": "2026-11-17-am-006"
-  },
-  {
-   "topic": "chess",
-   "kind": "news",
-   "title": "Nakamura holds off a 15-year-old to reach London",
-   "body": "In the Round of 16 of Speed Chess Championship XI, Hikaru Nakamura beat 15-year-old GM Yagiz Erdogmus 12–8 and booked his place at the live finals in London. Erdogmus made it interesting by winning the bullet segment, the fastest part of the match.",
-   "hook": "Wonder: why might the youngest players shine brightest at the fastest time controls?",
-   "source": {
-    "name": "Chess.com, 16 Nov 2026",
-    "url": "https://www.chess.com/news/view/2026-speed-chess-championship-r16-nakamura-erdogmus"
-   },
-   "edition": "2026-11-17-am",
-   "order": 5,
-   "id": "2026-11-17-am-005"
-  },
-  {
-   "topic": "writing",
-   "kind": "poem",
-   "title": "Tuesday, the milk packet",
-   "body": "Six-ten. The packet on the step\nis cold the way only mornings are.\nI carry it in like a small moon,\nsnip the corner, pour,\nand the pan begins its slow white thinking.\nNothing is decided yet.\nThe whole day is still on low flame.",
-   "edition": "2026-11-17-am",
-   "order": 4,
-   "id": "2026-11-17-am-004"
-  },
-  {
-   "topic": "craft",
-   "kind": "idea",
-   "title": "Idempotency keys: 'I already did that'",
-   "body": "When a client retries a payment or an order because the network hiccuped, the server can't tell a retry from a fresh request. So the client sends a unique idempotency key with each logical request. The server stores the key with the result; if the same key arrives again, it returns the saved result instead of doing the work twice. Keep keys for a sensible window, and store key and outcome in the same transaction.",
-   "q": "What does the server return when it sees an idempotency key it has already processed?",
-   "a": "The stored result of the first request, without repeating the work.",
-   "edition": "2026-11-17-am",
-   "order": 3,
-   "id": "2026-11-17-am-003"
-  },
-  {
-   "topic": "adhd",
-   "kind": "tip",
-   "title": "Make time visible",
-   "body": "Time that you can't see tends to vanish. A visual timer, the kind with a coloured wedge that shrinks, turns 'twenty minutes' into a shape you can glance at without doing sums. Put it in your line of sight, not on your phone, so checking it doesn't open a door to everything else.",
-   "hook": "Wonder: which of your tasks always takes longer than it feels like it does?",
-   "edition": "2026-11-17-am",
-   "order": 2,
-   "id": "2026-11-17-am-002"
-  },
-  {
-   "topic": "space",
-   "kind": "fact",
-   "title": "Leonids, after midnight",
-   "body": "The Leonid meteor shower peaks around 17–18 November. The Moon is near first quarter, so it sets around midnight, leaving the hours before dawn dark, which is also when Leo, the shower's radiant, climbs high. Expect a gentle 10 to 15 meteors an hour from a dark site. The grit comes from Comet 55P/Tempel–Tuttle, and it meets Earth head-on at about 71 km per second, among the fastest of any shower.",
-   "q": "Which comet leaves the dust behind the Leonids?",
-   "a": "55P/Tempel–Tuttle, which returns roughly every 33 years.",
-   "edition": "2026-11-17-am",
-   "order": 1,
-   "id": "2026-11-17-am-001"
-  },
-  {
-   "topic": "ai",
-   "kind": "news",
-   "title": "Sierra's Poppy: a polite sign on the shop door for agents",
-   "body": "Sierra has released Poppy 1.0, a protocol that lets a business say which actions personal AI agents are allowed to take on its behalf. Shopify has switched it on across its stores, Meta's Muse looks for it automatically, and more than 100 companies are taking part. Think of it as robots.txt for doing things, not just reading things.",
-   "hook": "Wonder: what would you want your own front door to tell a visiting agent?",
-   "source": {
-    "name": "The Neuron, 16 Nov 2026",
-    "url": "https://www.theneuron.ai/digest/everything-that-happened-in-ai-today-monday-november-16-2026/"
-   },
-   "edition": "2026-11-17-am",
-   "order": 0,
-   "id": "2026-11-17-am-000"
-  },
-  {
-   "topic": "mind",
-   "kind": "recall",
-   "title": "Quick retrieval: this edition",
-   "body": "Try answering before you peek. Pulling an answer out of memory strengthens it more than re-reading does.",
-   "q": "1) Which country's old name hides in 'serendipity'? 2) What does HashMap.newHashMap(100) promise? 3) Who first spotted Euclid's first comet, and at which university?",
-   "a": "1) Sri Lanka (Serendip). 2) Room for 100 mappings without resizing. 3) Mikko Pöntinen, University of Helsinki.",
-   "edition": "2026-11-16-pm",
-   "order": 29,
-   "id": "2026-11-16-pm-029"
-  },
-  {
-   "topic": "ai",
-   "kind": "news",
-   "title": "digna brings data-quality checks to your own agents",
-   "body": "digna has launched digna Agentic, digna Data Reconciliation and the digna Engine, tools for checking data quality that can run on-premises, in a private cloud or in a customer's own cloud account. An MCP server lets assistants like ChatGPT, Claude, Gemini and open models ask questions of them. A tidy example of agents being plugged into existing tools rather than replacing them.",
-   "hook": "Wonder: which tool you already use would you most like an agent to be able to ask questions of?",
-   "source": {
-    "name": "AI Agent Store, week of 16 Nov 2026",
-    "url": "https://aiagentstore.ai/ai-agent-news/this-week"
-   },
-   "edition": "2026-11-16-pm",
-   "order": 28,
-   "id": "2026-11-16-pm-028"
-  },
-  {
-   "topic": "facts",
-   "kind": "fact",
-   "title": "A banana plant is a giant herb",
-   "body": "The banana 'tree' has no wood. Its trunk is a pseudostem made of tightly wrapped leaf bases, which makes the banana the largest herbaceous flowering plant. After it fruits, that stem dies back and new shoots grow from the underground base to take its place.",
-   "hook": "Wonder: what else in the kitchen garden is not quite what it seems?",
-   "edition": "2026-11-16-pm",
-   "order": 27,
-   "id": "2026-11-16-pm-027"
-  },
-  {
-   "topic": "craft",
-   "kind": "idea",
-   "title": "Debounce vs throttle",
-   "body": "Both calm down a noisy stream of events, in different ways. Debounce waits until things go quiet: run the search only after the user stops typing for 300 ms. Throttle sets a steady pace: handle scroll at most once every 100 ms, no matter how many events arrive. Ask: do I want the final value after a burst (debounce), or regular updates during it (throttle)?",
-   "q": "Updating a progress indicator while a user scrolls: debounce or throttle?",
-   "a": "Throttle, for regular updates during the burst.",
-   "edition": "2026-11-16-pm",
-   "order": 26,
-   "id": "2026-11-16-pm-026"
-  },
-  {
-   "topic": "wisdom",
-   "kind": "quote",
-   "title": "Love all, trust a few",
-   "body": "Love all, trust a few, do wrong to none.",
-   "who": "William Shakespeare, All's Well That Ends Well",
-   "edition": "2026-11-16-pm",
-   "order": 25,
-   "id": "2026-11-16-pm-025"
-  },
-  {
-   "topic": "chess",
-   "kind": "fact",
-   "title": "You may castle with a rook under attack",
-   "body": "Castling is forbidden if your king is in check, would pass through an attacked square, or would land on one. But the rook has no such rule. It can be attacked, and when castling queenside it may cross b1 (or b8) even if that square is covered. Plenty of club players skip a good castle because they think otherwise.",
-   "q": "In queenside castling, may the rook cross an attacked b1 square?",
-   "a": "Yes. Only the king's start, path and landing squares must be safe.",
-   "edition": "2026-11-16-pm",
-   "order": 24,
-   "id": "2026-11-16-pm-024"
-  },
-  {
-   "topic": "computing",
-   "kind": "fact",
-   "title": "Turing's 1936 paper",
-   "body": "In 1936, at 24, Alan Turing published 'On Computable Numbers'. To answer a question in pure logic, he imagined a simple machine that reads and writes symbols on a tape, following a table of rules, and showed that one 'universal' machine could imitate any other. It was a thought experiment, but it's the idea underneath every stored-program computer.",
-   "q": "What could Turing's 'universal machine' do?",
-   "a": "Imitate any other such machine, given its rules on the tape.",
-   "edition": "2026-11-16-pm",
-   "order": 23,
-   "id": "2026-11-16-pm-023"
-  },
-  {
-   "topic": "adhd",
-   "kind": "tip",
-   "title": "When the alarm rings, stand up first",
-   "body": "A timer goes off and the brain says 'one more minute', and then it's an hour. Make the rule about your body, not your decision: when the alarm rings, stand up. You can sit back down if you truly want to, but standing breaks the spell and gives your brain a moment to choose on purpose.",
-   "edition": "2026-11-16-pm",
-   "order": 22,
-   "id": "2026-11-16-pm-022"
-  },
-  {
-   "topic": "space",
-   "kind": "news",
-   "title": "Emergency-blanket film for Moon-base insulation",
-   "body": "Engineers at the University of Pennsylvania stacked hundreds of thin Mylar sheets, the shiny film in emergency blankets, into a light insulation they call HyLIFS. Their small samples held up under heavy compression, about 20 MPa, through repeated cycles. That could one day help shelters keep warm through the long lunar night, though the team says making it at scale is still to be worked out.",
-   "hook": "Wonder: what else in a first-aid kit might be quietly space-grade?",
-   "source": {
-    "name": "ScienceDaily (University of Pennsylvania)",
-    "url": "https://www.sciencedaily.com/releases/2026/11/261115085549.htm"
-   },
-   "edition": "2026-11-16-pm",
-   "order": 21,
-   "id": "2026-11-16-pm-021"
-  },
-  {
-   "topic": "writing",
-   "kind": "idea",
-   "title": "Keep the small promises you make",
-   "body": "Anton Chekhov advised that if a gun hangs on the wall in the first act, it should be used by the last. The principle works for small things too: a locked drawer, a half-finished letter, a recipe nobody can get right. Readers notice what you linger on and quietly wait. Either pay it off, or don't linger.",
-   "hook": "Wonder: what detail in your current draft is quietly making a promise?",
-   "edition": "2026-11-16-pm",
-   "order": 20,
-   "id": "2026-11-16-pm-020"
-  },
-  {
-   "topic": "history",
-   "kind": "fact",
-   "title": "Madras had an observatory in 1786",
-   "body": "In 1786 William Petrie set up a private astronomical observatory in Madras, one of the earliest modern observatories in Asia. A few years later the East India Company took it over, and it was used for star catalogues, timekeeping and mapping India. In 1899 its astronomy work moved up to the clearer skies of Kodaikanal, where a solar observatory still watches the Sun.",
-   "hook": "Wonder: what would the night sky over Madras have looked like in 1786, without city lights?",
-   "edition": "2026-11-16-pm",
-   "order": 19,
-   "id": "2026-11-16-pm-019"
-  },
-  {
-   "topic": "mind",
-   "kind": "idea",
-   "title": "Judge your learning later, not right away",
-   "body": "Right after studying something, it feels familiar, so we overrate how well we'll remember it. In a 1991 study, Thomas Nelson and John Dunlosky found that predictions made after a short delay were far more accurate than ones made immediately. So test yourself a bit later, not straight after reading, before deciding what you know.",
-   "q": "When are judgments of 'I know this' most accurate?",
-   "a": "After a delay, not immediately after studying.",
-   "edition": "2026-11-16-pm",
-   "order": 18,
-   "id": "2026-11-16-pm-018"
   }
  ]
 }
