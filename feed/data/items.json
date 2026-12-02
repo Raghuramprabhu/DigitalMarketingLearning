@@ -1,6 +1,359 @@
 {
- "updated": "2026-12-01T17:21:23+00:00",
+ "updated": "2026-12-02T02:14:33+00:00",
  "items": [
+  {
+   "topic": "mind",
+   "kind": "recall",
+   "title": "Quick retrieval: this edition",
+   "body": "Try these from memory before scrolling back.",
+   "q": "Three quick ones: Which chess move wins in Fool's mate? Who is 'algorithm' named after? Which star of the Winter Triangle is closest to us?",
+   "a": "2...Qh4#; al-Khwarizmi; Sirius.",
+   "edition": "2026-12-02-am",
+   "order": 30,
+   "id": "2026-12-02-am-030"
+  },
+  {
+   "topic": "writing",
+   "kind": "poem",
+   "title": "Night, the stairs counted",
+   "who": "Original",
+   "body": "Eleven stairs to the terrace.\nI count them going up,\nforget to count them coming down,\nthe stars having taken\nthe numbers out of my pocket.\nDownstairs, the house\nis warm and asks nothing.",
+   "edition": "2026-12-02-am",
+   "order": 29,
+   "id": "2026-12-02-am-029"
+  },
+  {
+   "topic": "ai",
+   "kind": "idea",
+   "title": "Deny by default",
+   "body": "A calm way to give agents tools: start with nothing allowed, then grant each permission for a reason you can say aloud. 'Can read the calendar; can draft, not send, emails.' Allow-lists are easy to review and fail safe; a block-list has to imagine every bad action in advance. The same rule served firewalls for decades and suits agents just as well.",
+   "q": "Why is an allow-list safer than a block-list for agent tools?",
+   "a": "Anything not explicitly granted is refused, so unforeseen actions fail safe instead of slipping through.",
+   "edition": "2026-12-02-am",
+   "order": 28,
+   "id": "2026-12-02-am-028"
+  },
+  {
+   "topic": "facts",
+   "kind": "fact",
+   "title": "The fruit named the colour",
+   "body": "In English the fruit came first. 'Orange' arrived via Old French from Sanskrit nāraṅga, through Persian and Arabic, and only in the early 1500s did people start using it for the colour too. Before that, an English speaker might have described a robin's breast or a sunset as 'yellow-red'.",
+   "hook": "Wonder: what colour would you name after a fruit, if there were a spare one?",
+   "edition": "2026-12-02-am",
+   "order": 27,
+   "id": "2026-12-02-am-027"
+  },
+  {
+   "topic": "chess",
+   "kind": "puzzle",
+   "title": "Fool's mate: the fastest finish",
+   "body": "White plays 1.f3, Black replies 1...e5, White plays 2.g4. Black to move and mate in one.",
+   "q": "What's Black's mating move?",
+   "a": "2...Qh4#. The queen checks along the opened diagonal, and the king has no escape. This two-move mate is called Fool's mate.",
+   "edition": "2026-12-02-am",
+   "order": 26,
+   "id": "2026-12-02-am-026"
+  },
+  {
+   "topic": "craft",
+   "kind": "idea",
+   "title": "The sidecar: help that rides alongside",
+   "body": "A sidecar is a helper process deployed next to each service instance, sharing its network and lifecycle. It handles cross-cutting chores, TLS, retries, metrics, log shipping, so the service code stays focused. Service meshes are largely built from sidecars. The trade-off is extra memory and an extra hop on every call, which is why some newer designs move these jobs into shared node-level agents.",
+   "hook": "Wonder: which chore in your services is copied into every codebase and could ride alongside instead?",
+   "edition": "2026-12-02-am",
+   "order": 25,
+   "id": "2026-12-02-am-025"
+  },
+  {
+   "topic": "adhd",
+   "kind": "tip",
+   "title": "Build a launch pad",
+   "body": "Pick one spot near the door, a tray, a hook, a basket, where keys, wallet, badge, earphones and anything leaving the house tomorrow must live. When an item comes in, it goes there; when something needs to go out, it waits there. One fixed spot removes a dozen small searches from the busiest minutes of the morning.",
+   "q": "What's the one rule of a launch pad?",
+   "a": "Everything that goes in and out with you lives in that one spot.",
+   "edition": "2026-12-02-am",
+   "order": 24,
+   "id": "2026-12-02-am-024"
+  },
+  {
+   "topic": "computing",
+   "kind": "fact",
+   "title": "Leibniz counts in ones and zeros, 1703",
+   "body": "Gottfried Wilhelm Leibniz described base-2 arithmetic in a paper presented to the Paris Academy of Sciences in 1703, showing how any number can be written with only 0 and 1. He was delighted to find, through a letter from the missionary Joachim Bouvet, that the hexagrams of the Chinese I Ching could be read the same way. Two centuries later, binary became the language of machines.",
+   "hook": "Wonder: what would counting feel like if you only had two fingers?",
+   "edition": "2026-12-02-am",
+   "order": 23,
+   "id": "2026-12-02-am-023"
+  },
+  {
+   "topic": "space",
+   "kind": "idea",
+   "title": "Find the Winter Triangle",
+   "body": "December evenings bring the Winter Triangle up in the east. Start at Orion's Belt: follow it down-left to Sirius, the brightest star of the night. Orion's reddish shoulder, Betelgeuse, is the second corner, and Procyon, to the left of Orion, is the third. Sirius is only about 8.6 light-years away, one reason it outshines the rest.",
+   "q": "Which three stars make the Winter Triangle?",
+   "a": "Sirius, Betelgeuse and Procyon.",
+   "source": {
+    "name": "NASA Science",
+    "url": "https://science.nasa.gov/solar-system/skywatching/skywatching-tips/whats-up-december-2026-skywatching-tips-from-nasa/"
+   },
+   "edition": "2026-12-02-am",
+   "order": 22,
+   "id": "2026-12-02-am-022"
+  },
+  {
+   "topic": "wisdom",
+   "kind": "quote",
+   "title": "Your own friend",
+   "body": "Lift yourself by your own self; do not let yourself sink. The self alone is its own friend, and the self alone its own foe.",
+   "who": "Bhagavad Gita 6.5 (own rendering)",
+   "edition": "2026-12-02-am",
+   "order": 21,
+   "id": "2026-12-02-am-021"
+  },
+  {
+   "topic": "ai",
+   "kind": "news",
+   "title": "An agent that handles a return end to end",
+   "body": "AWS described Resolutions for Amazon Connect, an AI agent for customer service that can look up an order, confirm a delivery problem, send a return label and start a refund. AWS says it connects to more than 200 systems, and anything it can't resolve is handed to a person.",
+   "hook": "Wonder: what's the cleanest hand-off you've ever had from a machine to a human?",
+   "source": {
+    "name": "AI Agent Store",
+    "url": "https://aiagentstore.ai/ai-agent-news/daily/2026-12-01"
+   },
+   "edition": "2026-12-02-am",
+   "order": 20,
+   "id": "2026-12-02-am-020"
+  },
+  {
+   "topic": "mind",
+   "kind": "idea",
+   "title": "The Zeigarnik effect, gently",
+   "body": "In 1927 Bluma Zeigarnik, prompted by a waiter who remembered unpaid orders but forgot paid ones, found people recalled interrupted tasks better than finished ones. Later studies are mixed on how strong the effect is, but the practical lesson is kind: an unfinished task tends to tug at attention, so writing down where you stopped can quiet the tug.",
+   "q": "What observation prompted Zeigarnik's study?",
+   "a": "A waiter remembering unpaid orders but forgetting them once paid.",
+   "edition": "2026-12-02-am",
+   "order": 19,
+   "id": "2026-12-02-am-019"
+  },
+  {
+   "topic": "writing",
+   "kind": "idea",
+   "title": "Let the place change the conversation",
+   "body": "The same talk reads differently on a moving train, in a hospital corridor, or while two people fold laundry. Before writing a key conversation, ask where it would be hardest, or most awkward, or most tender to have it. Setting can interrupt, overhear, or give hands something to do, and the dialogue gets quieter and truer around it.",
+   "hook": "Wonder: where would your characters least want to have this conversation?",
+   "edition": "2026-12-02-am",
+   "order": 18,
+   "id": "2026-12-02-am-018"
+  },
+  {
+   "topic": "history",
+   "kind": "fact",
+   "title": "Brahmagupta writes rules for zero",
+   "body": "In 628 CE, the mathematician Brahmagupta finished the Brahmasphutasiddhanta in Bhinmal, in today's Rajasthan. It is among the first texts to treat zero as a number in its own right, with rules for adding, subtracting and multiplying with it, and with negative numbers, which he described as debts and positives as fortunes.",
+   "q": "How did Brahmagupta describe negative and positive numbers?",
+   "a": "As debts and fortunes.",
+   "edition": "2026-12-02-am",
+   "order": 17,
+   "id": "2026-12-02-am-017"
+  },
+  {
+   "topic": "craft",
+   "kind": "idea",
+   "title": "Event sourcing: keep the diary, not just the balance",
+   "body": "Most systems store the current state, a balance of 500. Event sourcing stores what happened instead: deposited 1000, withdrew 300, withdrew 200. The current state is a fold over those events. You get a full audit trail and can rebuild past states or new views for free. The costs: replaying long histories (so you snapshot), and events are forever, so their shape needs care.",
+   "hook": "Wonder: which table in your system would you most like to be able to rewind?",
+   "edition": "2026-12-02-am",
+   "order": 16,
+   "id": "2026-12-02-am-016"
+  },
+  {
+   "topic": "facts",
+   "kind": "fact",
+   "title": "Black, white and green pepper are one berry",
+   "body": "Black, white and green peppercorns all come from the same vine, Piper nigrum, native to the Western Ghats. Green ones are picked unripe and preserved. Black ones are unripe berries dried until the skin darkens and wrinkles. White pepper is the seed with its outer layer soaked off. Only the processing differs.",
+   "q": "How is white pepper made?",
+   "a": "By removing the outer layer of the pepper berry, leaving just the seed.",
+   "edition": "2026-12-02-am",
+   "order": 15,
+   "id": "2026-12-02-am-015"
+  },
+  {
+   "topic": "space",
+   "kind": "news",
+   "title": "Europa Clipper waves past home tomorrow",
+   "body": "On 3 December, NASA's Europa Clipper swings past Earth for a gravity assist, borrowing a little of our planet's orbital speed to reshape its path toward Jupiter. It is due to arrive in 2030 to study icy Europa and the ocean beneath its shell. Earth barely notices; the spacecraft gains a great deal.",
+   "hook": "Wonder: what's the smallest push that changed your direction for years?",
+   "source": {
+    "name": "NASA Science",
+    "url": "https://science.nasa.gov/solar-system/skywatching/skywatching-tips/whats-up-december-2026-skywatching-tips-from-nasa/"
+   },
+   "edition": "2026-12-02-am",
+   "order": 14,
+   "id": "2026-12-02-am-014"
+  },
+  {
+   "topic": "ai",
+   "kind": "news",
+   "title": "Amazon releases Ergo, an open-weight model for agents",
+   "body": "AWS also introduced Amazon Ergo, an open-weight model aimed at agentic coding and knowledge work, trained on its own Trainium chips. AWS was candid that it isn't quite as strong as the leading closed models; the appeal is that teams can download it, run it where they like and tune it for their own agents.",
+   "q": "What does 'open-weight' let a team do that an API-only model doesn't?",
+   "a": "Download the model itself, run it on their own infrastructure and fine-tune it.",
+   "source": {
+    "name": "ITPro",
+    "url": "https://www.itpro.com/it-infrastructure/live/aws-re-invent-2026-all-the-news-updates-and-announcements-from-the-day-one-keynote"
+   },
+   "edition": "2026-12-02-am",
+   "order": 13,
+   "id": "2026-12-02-am-013"
+  },
+  {
+   "topic": "writing",
+   "kind": "story",
+   "title": "The library's slowest borrower",
+   "who": "Original",
+   "body": "Mrs. Iyer renewed the same atlas every three weeks for two years. The librarian finally asked where she was going. 'Nowhere,' she said, 'I'm on page 212.' She showed him: a pencilled dotted line from Madurai, across seas and mountains, now crossing a desert in Chile. 'My husband and I walk around the block every evening. I added up forty years of it. This is how far we have got.' When she reached the last page, she returned the atlas and borrowed a book about stars.",
+   "edition": "2026-12-02-am",
+   "order": 12,
+   "id": "2026-12-02-am-012"
+  },
+  {
+   "topic": "chess",
+   "kind": "idea",
+   "title": "The exchange sacrifice",
+   "body": "Giving up a rook for a bishop or knight is called 'sacrificing the exchange'. On paper you lose about two points of material, but you may gain a dominant minor piece, broken enemy pawns, or a king that can't hide. Tigran Petrosian was famous for doing it quietly, as defence, to kill an opponent's attack before it began.",
+   "q": "In chess, what does 'the exchange' refer to?",
+   "a": "The difference between a rook and a minor piece (bishop or knight).",
+   "edition": "2026-12-02-am",
+   "order": 11,
+   "id": "2026-12-02-am-011"
+  },
+  {
+   "topic": "computing",
+   "kind": "fact",
+   "title": "Babbage's engine, finally built in 1991",
+   "body": "Charles Babbage designed his Difference Engine No. 2 in the 1840s but never built it. In 1991, for the bicentenary of his birth, London's Science Museum completed the calculating section from his drawings, using tolerances achievable in his era. It worked, computing results to 31 digits. Its printer, also Babbage's design, was finished in 2000.",
+   "q": "What did the 1991 Science Museum build prove about Babbage's design?",
+   "a": "That it worked: built to his drawings, the engine calculated correctly.",
+   "edition": "2026-12-02-am",
+   "order": 10,
+   "id": "2026-12-02-am-010"
+  },
+  {
+   "topic": "wisdom",
+   "kind": "quote",
+   "title": "Hold every hour",
+   "body": "Hold every hour in your grasp. Lay hold of to-day's task, and you will not need to depend so much upon to-morrow's.",
+   "who": "Seneca, Letters to Lucilius 1 (tr. Richard M. Gummere, 1917)",
+   "edition": "2026-12-02-am",
+   "order": 9,
+   "id": "2026-12-02-am-009"
+  },
+  {
+   "topic": "mind",
+   "kind": "idea",
+   "title": "Semantic satiation",
+   "body": "Say a word aloud thirty times, 'spoon, spoon, spoon...', and it starts to sound strange and empty. This is semantic satiation, a name coined by psychologist Leon Jakobovits James in 1962. Repeating the word briefly tires the link between its sound and its meaning. The meaning comes back within moments, as if nothing happened.",
+   "hook": "Wonder: what word would you least like to lose for a few seconds?",
+   "edition": "2026-12-02-am",
+   "order": 8,
+   "id": "2026-12-02-am-008"
+  },
+  {
+   "topic": "facts",
+   "kind": "fact",
+   "title": "'Algorithm' is a person's name",
+   "body": "The word 'algorithm' comes from al-Khwarizmi, a 9th-century scholar in Baghdad's House of Wisdom. Latin translations of his book on Hindu–Arabic numerals rendered his name as 'Algoritmi', and the name drifted into a word for step-by-step methods. Another of his books gave us 'algebra', from al-jabr in its title.",
+   "q": "Which everyday maths word comes from the title of al-Khwarizmi's book?",
+   "a": "Algebra (from al-jabr).",
+   "edition": "2026-12-02-am",
+   "order": 7,
+   "id": "2026-12-02-am-007"
+  },
+  {
+   "topic": "craft",
+   "kind": "idea",
+   "title": "Java 25: ScopedValue, context without ThreadLocal",
+   "body": "Scoped values became final in Java 25 (JEP 506). You declare a key once, static final ScopedValue<User> USER = ScopedValue.newInstance(), then bind it for a block: ScopedValue.where(USER, user).run(() -> handle()). Anything called inside can read USER.get(). The binding is immutable and ends when the block ends, so there's nothing to clean up, and it works well with many virtual threads.",
+   "q": "How long does a ScopedValue binding last?",
+   "a": "Only for the block passed to run (or call); it ends automatically when that block finishes.",
+   "edition": "2026-12-02-am",
+   "order": 6,
+   "id": "2026-12-02-am-006"
+  },
+  {
+   "topic": "adhd",
+   "kind": "tip",
+   "title": "Let time be something you can see",
+   "body": "Time is hard to feel when it's invisible. A visual timer, the kind with a coloured disc that shrinks, or even an analogue clock with a sticky arrow at the stop time, turns '20 minutes' into a shape you can glance at. Many people with ADHD find a picture of time easier to work with than a number.",
+   "hook": "Wonder: what's one task today you could put under a visible clock?",
+   "edition": "2026-12-02-am",
+   "order": 5,
+   "id": "2026-12-02-am-005"
+  },
+  {
+   "topic": "space",
+   "kind": "news",
+   "title": "A crescent Moon joins Venus and Spica",
+   "body": "Early risers get a gentle pairing this week. On 4 December the crescent Moon lines up with brilliant Venus and the star Spica low in the southeast before dawn, and on 5 December an even thinner crescent makes a small triangle with them. Look about an hour before sunrise.",
+   "hook": "Wonder: Spica is two stars, Venus is a planet, the Moon is a moon. How many kinds of light are in that one patch of sky?",
+   "source": {
+    "name": "BBC Sky at Night Magazine",
+    "url": "https://www.skyatnightmagazine.com/news/moon-planets-1-5-december-2026"
+   },
+   "edition": "2026-12-02-am",
+   "order": 4,
+   "id": "2026-12-02-am-004"
+  },
+  {
+   "topic": "history",
+   "kind": "fact",
+   "title": "Kallanai, a dam still at work",
+   "body": "The Kallanai, or Grand Anicut, across the Kaveri near Thanjavur is traditionally credited to the Chola king Karikalan, around the 2nd century CE. Built of unshaped stones set across the riverbed, it diverts water into channels for the delta's fields. It is often called one of the oldest water-regulating structures in the world still in use; the British engineer Arthur Cotton studied and strengthened it in the 19th century.",
+   "q": "Which river does the Kallanai stand on?",
+   "a": "The Kaveri.",
+   "edition": "2026-12-02-am",
+   "order": 3,
+   "id": "2026-12-02-am-003"
+  },
+  {
+   "topic": "ai",
+   "kind": "news",
+   "title": "AWS gives each agent its own identity",
+   "body": "At re:Invent in Las Vegas on 1 December, AWS announced IAM for Agents, which gives every agent and sub-agent its own verifiable identity and credentials. Alongside it came Greenlight, now in preview: you describe rules in plain English, it turns them into checked policies, and it blocks tool calls that break them before they run.",
+   "hook": "Wonder: if your agents each had a badge, which doors would you leave unlocked?",
+   "source": {
+    "name": "ITPro",
+    "url": "https://www.itpro.com/it-infrastructure/live/aws-re-invent-2026-all-the-news-updates-and-announcements-from-the-day-one-keynote"
+   },
+   "edition": "2026-12-02-am",
+   "order": 2,
+   "id": "2026-12-02-am-002"
+  },
+  {
+   "topic": "writing",
+   "kind": "poem",
+   "title": "Morning, the kettle's first sound",
+   "who": "Original",
+   "body": "Before the kettle sings\nit hums, a low thought\nnot yet ready to be said.\nI wait with it,\ntwo cups out on the counter,\nthe window still deciding\nwhat colour the day will be.",
+   "edition": "2026-12-02-am",
+   "order": 1,
+   "id": "2026-12-02-am-001"
+  },
+  {
+   "topic": "chess",
+   "kind": "news",
+   "title": "Geneva: Game 7 this evening, Sindarov with White",
+   "body": "After Tuesday's rest day, the World Championship match resumes today with Game 7 at 3 pm in Geneva (7:30 pm IST). Javokhir Sindarov leads Gukesh 4–2 and has the white pieces, as he does in every odd-numbered game. Eight games remain at most; the first to 7.5 points takes the title.",
+   "q": "Who has White in the odd-numbered games of the Geneva match?",
+   "a": "Javokhir Sindarov.",
+   "source": {
+    "name": "ChessBase India",
+    "url": "https://chessbase.in/news/world-championship-2026-game-6-report"
+   },
+   "edition": "2026-12-02-am",
+   "order": 0,
+   "id": "2026-12-02-am-000"
+  },
   {
    "topic": "mind",
    "kind": "recall",
@@ -9741,345 +10094,6 @@
    "edition": "2026-11-17-pm",
    "order": 20,
    "id": "2026-11-17-pm-020"
-  },
-  {
-   "topic": "mind",
-   "kind": "idea",
-   "title": "Guess before you learn",
-   "body": "Trying to answer a question before you've studied the material, even getting it wrong, tends to help you remember the right answer once you see it. Researchers call this the pretesting effect (Richland, Kornell and Kao, 2009). The guess prepares a slot in memory for the answer to land in.",
-   "q": "What's the pretesting effect?",
-   "a": "Attempting questions before studying improves later memory of the answers, even if your guesses were wrong.",
-   "edition": "2026-11-17-pm",
-   "order": 19,
-   "id": "2026-11-17-pm-019"
-  },
-  {
-   "topic": "writing",
-   "kind": "idea",
-   "title": "Name the specific thing",
-   "body": "'Flowers' is a fog; 'jasmine, wilting on the gatepost' is a place. Specific nouns do the describing for you, so you need fewer adjectives. When a sentence feels flat, look for the general word and ask: which one, exactly? A kind of tree, a brand of biscuit, the name of the street.",
-   "hook": "Wonder: which general word in your last message could become a specific one?",
-   "edition": "2026-11-17-pm",
-   "order": 18,
-   "id": "2026-11-17-pm-018"
-  },
-  {
-   "topic": "ai",
-   "kind": "news",
-   "title": "Bland previews a voice model that listens while it talks",
-   "body": "Bland AI has opened a research preview of Tofu-1, a full-duplex speech-to-speech model: it can listen and speak at the same time, with no text transcript in between. Because the audio isn't flattened into words, tone and background sound stay available to the model, which Bland pitches for calls over noisy or weak lines.",
-   "hook": "Wonder: what do we lose when speech becomes a transcript?",
-   "source": {
-    "name": "AI Weekly",
-    "url": "https://aiweekly.co/ai-news-today/edition/2026-11-16"
-   },
-   "edition": "2026-11-17-pm",
-   "order": 17,
-   "id": "2026-11-17-pm-017"
-  },
-  {
-   "topic": "facts",
-   "kind": "fact",
-   "title": "A teaspoon of neutron star",
-   "body": "A neutron star packs more than the Sun's mass into a ball about 20 km wide. Its matter is so dense that a teaspoonful would weigh billions of tonnes on Earth, more than every car on the planet put together.",
-   "hook": "Wonder: how big would Earth be squeezed to that density?",
-   "edition": "2026-11-17-pm",
-   "order": 16,
-   "id": "2026-11-17-pm-016"
-  },
-  {
-   "topic": "craft",
-   "kind": "idea",
-   "title": "Java 21: virtual threads",
-   "body": "Since Java 21 (JEP 444), Thread.ofVirtual() and Executors.newVirtualThreadPerTaskExecutor() give you threads that cost little more than an object. When a virtual thread blocks on I/O, the JVM parks it and frees the underlying carrier thread for others. So plain blocking code can handle many thousands of concurrent requests. Don't pool them; make a new one per task.",
-   "q": "Should you put virtual threads in a pool?",
-   "a": "No. They're cheap; create one per task.",
-   "edition": "2026-11-17-pm",
-   "order": 15,
-   "id": "2026-11-17-pm-015"
-  },
-  {
-   "topic": "chess",
-   "kind": "idea",
-   "title": "Lucena: build a bridge",
-   "body": "Rook and pawn against rook, with your pawn on the seventh and your king in front of it, often looks stuck: step out and the enemy rook checks you forever. The fix is the 'bridge'. Bring your rook to the fourth rank, step the king out, and when the checks come, block with your rook. The pawn then promotes. The position carries Lucena's name from a 1497 book, though it actually appears first in Salvio's 1634 work.",
-   "q": "In the Lucena position, which rank does the rook go to for the bridge?",
-   "a": "The fourth rank (from the attacker's side), so it can block checks later.",
-   "edition": "2026-11-17-pm",
-   "order": 14,
-   "id": "2026-11-17-pm-014"
-  },
-  {
-   "topic": "wisdom",
-   "kind": "quote",
-   "body": "Men are disturbed not by the things which happen, but by the opinions about the things.",
-   "who": "Epictetus, Enchiridion 5 (tr. George Long)",
-   "hook": "Wonder: what's today's 'thing', and what's the opinion wrapped around it?",
-   "edition": "2026-11-17-pm",
-   "order": 13,
-   "id": "2026-11-17-pm-013"
-  },
-  {
-   "topic": "space",
-   "kind": "fact",
-   "title": "Pluto's heart",
-   "body": "When New Horizons flew past Pluto in July 2015, it photographed a huge pale heart shape now called Tombaugh Regio, after Clyde Tombaugh, who found Pluto in 1930. The heart's left lobe, Sputnik Planitia, is a smooth basin of frozen nitrogen, slowly churning in cells a few tens of kilometres across, like a very cold, very slow lava lamp.",
-   "hook": "Wonder: what does a nitrogen glacier sound like, if anything?",
-   "edition": "2026-11-17-pm",
-   "order": 12,
-   "id": "2026-11-17-pm-012"
-  },
-  {
-   "topic": "computing",
-   "kind": "fact",
-   "title": "Ada Lovelace's Note G",
-   "body": "In 1843 Ada Lovelace translated an Italian article by Luigi Menabrea about Charles Babbage's Analytical Engine and added her own notes, longer than the article itself. Note G sets out, step by step, how the Engine could calculate Bernoulli numbers. It's often called the first published computer program. She also suggested the Engine might work with symbols, such as musical notes, not just numbers.",
-   "q": "What did Lovelace's Note G show the Analytical Engine computing?",
-   "a": "Bernoulli numbers.",
-   "edition": "2026-11-17-pm",
-   "order": 11,
-   "id": "2026-11-17-pm-011"
-  },
-  {
-   "topic": "writing",
-   "kind": "story",
-   "title": "The cobbler's radio",
-   "body": "The cobbler keeps his radio tuned between two stations, so it plays a little of each and neither wins. A boy asked him once why he didn't fix it. 'Then I'd have to choose,' the cobbler said, and went back to the sole he was stitching, humming a tune that belonged to both.",
-   "edition": "2026-11-17-pm",
-   "order": 10,
-   "id": "2026-11-17-pm-010"
-  },
-  {
-   "topic": "mind",
-   "kind": "idea",
-   "title": "Mix it up: interleaving",
-   "body": "Practising one type of problem in a block feels smooth, but mixing types often teaches more. In a 2007 study by Doug Rohrer and Kelli Taylor, students who practised mixed maths problems did markedly better on a later test than those who practised in blocks. The mix forces you to choose the method, not just apply it, and choosing is the skill the real test asks for.",
-   "q": "Why does interleaving help even though it feels harder?",
-   "a": "It makes you decide which method fits each problem, the skill a real test needs.",
-   "edition": "2026-11-17-pm",
-   "order": 9,
-   "id": "2026-11-17-pm-009"
-  },
-  {
-   "topic": "ai",
-   "kind": "news",
-   "title": "macOS gives users clearer controls over agents",
-   "body": "Apple has described new Mac permission controls coming with macOS 27.3, aimed at apps and AI agents that operate other apps. Permissions are reorganised into clearer groups, there's one consistent way to grant access by picking an app from a list, apps ask per request, and a visible indicator shows when one app is controlling another. Developers get guidance and entitlements for backup and assistive-technology apps.",
-   "hook": "Wonder: which of your apps would you let another app drive?",
-   "source": {
-    "name": "TechCrunch",
-    "url": "https://techcrunch.com/2026/11/16/apple-reveals-new-mac-security-controls-as-ai-agents-raise-privacy-risks/"
-   },
-   "edition": "2026-11-17-pm",
-   "order": 8,
-   "id": "2026-11-17-pm-008"
-  },
-  {
-   "topic": "history",
-   "kind": "fact",
-   "title": "Keeladi, a town on the Vaigai",
-   "body": "At Keeladi, near Madurai in Sivaganga district, excavations since 2015 have uncovered an ancient urban settlement: brick structures, drains, ring wells, dice, spindle whorls and many potsherds inscribed in Tamil-Brahmi script. The Tamil Nadu archaeology department's reported dates push some layers centuries earlier than once assumed; scholars are still refining the timeline. A site museum at Keeladi now displays the finds.",
-   "q": "Which river does the Keeladi site lie near?",
-   "a": "The Vaigai, near Madurai.",
-   "edition": "2026-11-17-pm",
-   "order": 7,
-   "id": "2026-11-17-pm-007"
-  },
-  {
-   "topic": "adhd",
-   "kind": "tip",
-   "title": "Body doubling: work beside someone",
-   "body": "Many people with ADHD find it easier to start and stay on a task when someone else is simply present and also working: a friend at the same table, a colleague on a quiet video call, or an online co-working room. The other person doesn't help with the task. Their presence just makes the room feel like a place where work happens. Research is still early, but it's cheap to try.",
-   "hook": "Wonder: who could you sit quietly beside for 25 minutes this week?",
-   "edition": "2026-11-17-pm",
-   "order": 6,
-   "id": "2026-11-17-pm-006"
-  },
-  {
-   "topic": "chess",
-   "kind": "news",
-   "title": "JP Morgan Chase wins the corporate chess league",
-   "body": "JP Morgan Chase won Season 14 of the North American Corporate Chess League, its first title, beating PwC 3–2 in the final. The top-seeded team also won 3–2 against NVIDIA in the quarterfinal and Susquehanna in the semifinal. FM Maggie Feng clinched the final by winning a tricky endgame. The team was IM Edward Song, FMs Alex Bian and Maggie Feng, NM Asuka Nakamura and Calvin Yang.",
-   "hook": "Wonder: what would your office team's board order be?",
-   "source": {
-    "name": "Chess.com",
-    "url": "https://www.chess.com/news/view/jp-morgan-chase-wins-north-american-corporate-chess-league-season-14"
-   },
-   "edition": "2026-11-17-pm",
-   "order": 5,
-   "id": "2026-11-17-pm-005"
-  },
-  {
-   "topic": "craft",
-   "kind": "idea",
-   "title": "Backpressure: let the slow part set the pace",
-   "body": "When a producer makes work faster than a consumer can handle it, something has to give. Without a plan, queues grow until memory runs out. Backpressure means the consumer signals 'slow down': a bounded queue that blocks or rejects when full, a reactive stream that only sends what was requested, or TCP's window shrinking. The system then runs at the speed of its slowest stage, which is the honest speed anyway.",
-   "q": "What's the simplest way to add backpressure between two threads in Java?",
-   "a": "Use a bounded BlockingQueue (e.g. ArrayBlockingQueue): put() waits when it's full.",
-   "edition": "2026-11-17-pm",
-   "order": 4,
-   "id": "2026-11-17-pm-004"
-  },
-  {
-   "topic": "space",
-   "kind": "news",
-   "title": "Hera flies in rectangles around Didymos",
-   "body": "ESA's Hera spacecraft has settled in beside the asteroid pair Didymos and Dimorphos, about 25–30 km away, at roughly 196 million km from Earth. Gravity there is so weak that Hera drifts at about 12 cm per second, firing its thrusters every three or four days and turning 90 degrees each time, so its path traces a rectangle. It's set up so that a missed burn makes it drift away, not closer. Next comes a nearer look at about 20 km, and two shoebox-sized CubeSats, Juventas and Milani, will later fly closer still.",
-   "hook": "Wonder: how slowly would you have to walk to match 12 cm per second?",
-   "source": {
-    "name": "ScienceDaily / ESA",
-    "url": "https://www.sciencedaily.com/releases/2026/11/261115085545.htm"
-   },
-   "edition": "2026-11-17-pm",
-   "order": 3,
-   "id": "2026-11-17-pm-003"
-  },
-  {
-   "topic": "facts",
-   "kind": "fact",
-   "title": "A strawberry isn't a berry",
-   "body": "Botanically, a berry grows from a single flower's ovary with seeds inside, which is why bananas, tomatoes and grapes count. A strawberry doesn't: its red flesh is a swollen flower base, and each little 'seed' on the outside is really a tiny fruit of its own, called an achene, with a seed inside.",
-   "q": "What are the little 'seeds' on a strawberry's surface, botanically?",
-   "a": "Achenes: each one is a tiny fruit containing a seed.",
-   "edition": "2026-11-17-pm",
-   "order": 2,
-   "id": "2026-11-17-pm-002"
-  },
-  {
-   "topic": "ai",
-   "kind": "news",
-   "title": "Cognition's Devin Bots manage a team of coding agents",
-   "body": "Cognition has introduced Devin Bots, a longer-lived layer that manages groups of its Devin coding agents over days or weeks. A Bot can split a project, such as building an Android version of an iPhone app, into pieces, hand them out, and keep the result in step as the original changes. It joins a team's Slack as a member, remembers context across weeks, and pings people when it needs a decision. Each Bot runs on its own cloud machine with admin-set access to repos and tools, and can have its own budget.",
-   "hook": "Wonder: what would you want a manager-agent to ask you before it starts?",
-   "source": {
-    "name": "Fortune",
-    "url": "https://fortune.com/2026/11/17/exclusive-cognition-bets-on-devin-bots-coding-agents-in-challenge-to-anthropics-duet-and-openais-dots/"
-   },
-   "edition": "2026-11-17-pm",
-   "order": 1,
-   "id": "2026-11-17-pm-001"
-  },
-  {
-   "topic": "writing",
-   "kind": "poem",
-   "title": "Tuesday, the stairwell light",
-   "body": "Press the switch and the stairwell wakes,\nkeeps its small promise of a minute.\nI climb past the shoes outside each door,\nthe smell of someone's tadka, a radio low.\nOn the fourth floor the light gives up,\nkindly, right as I find my key.",
-   "edition": "2026-11-17-pm",
-   "order": 0,
-   "id": "2026-11-17-pm-000"
-  },
-  {
-   "topic": "mind",
-   "kind": "recall",
-   "title": "Quick retrieval: this edition",
-   "body": "Try answering before you peek. Pulling an answer out of memory strengthens it more than re-reading does.",
-   "q": "1) Which comet feeds the Leonids? 2) What does an idempotency key let a server do? 3) Which dam on the Kaveri is credited to Karikala Chola?",
-   "a": "1) 55P/Tempel–Tuttle. 2) Return the saved result of a repeated request instead of redoing it. 3) The Kallanai (Grand Anicut).",
-   "edition": "2026-11-17-am",
-   "order": 30,
-   "id": "2026-11-17-am-030"
-  },
-  {
-   "topic": "facts",
-   "kind": "fact",
-   "title": "Elephants can't jump",
-   "body": "Adult elephants can't get all four feet off the ground at once, even when they move fast. Their 'running' is more of a speedy walk, keeping at least one foot down. With bones built for carrying great weight, they simply don't need to leap.",
-   "hook": "Wonder: which other big animals keep one foot on the ground?",
-   "edition": "2026-11-17-am",
-   "order": 29,
-   "id": "2026-11-17-am-029"
-  },
-  {
-   "topic": "chess",
-   "kind": "idea",
-   "title": "Key squares: where the king must reach",
-   "body": "In king-and-pawn endings, the attacking king doesn't need to escort the pawn step by step; it needs to reach a key square. For a pawn on e4, the key squares are d6, e6 and f6: two ranks ahead. If the king gets to any of them, the pawn promotes whatever the defender does. (Rook pawns are the exception.) Think of the key squares as the doorway; the king just has to get through it.",
-   "q": "For a white pawn on e4, what are the key squares?",
-   "a": "d6, e6 and f6.",
-   "edition": "2026-11-17-am",
-   "order": 28,
-   "id": "2026-11-17-am-028"
-  },
-  {
-   "topic": "ai",
-   "kind": "idea",
-   "title": "Give the agent a notes file",
-   "body": "Long tasks overflow an agent's context. A simple fix: ask it to keep a plain notes file in the workspace, recording decisions, what's done and what's next, and to reread it before each step. It costs a few lines, survives restarts, and gives you something readable when you check in.",
-   "hook": "Wonder: what's the one line you'd want the agent to write before it stops for the day?",
-   "edition": "2026-11-17-am",
-   "order": 27,
-   "id": "2026-11-17-am-027"
-  },
-  {
-   "topic": "writing",
-   "kind": "poem",
-   "title": "Leonids, late",
-   "body": "I set the alarm for three\nand went out with a blanket and no plan.\nFor a long time, nothing.\nThen one thin silver stitch,\nthe sky mending something I couldn't see,\nand gone before I could point.\nI stayed another hour\njust in case it needed a witness.",
-   "edition": "2026-11-17-am",
-   "order": 26,
-   "id": "2026-11-17-am-026"
-  },
-  {
-   "topic": "wisdom",
-   "kind": "quote",
-   "title": "The tongue's burn",
-   "body": "A burn from fire heals in time; a wound made by the tongue does not.",
-   "who": "Thirukkural 129 (own rendering)",
-   "edition": "2026-11-17-am",
-   "order": 25,
-   "id": "2026-11-17-am-025"
-  },
-  {
-   "topic": "computing",
-   "kind": "fact",
-   "title": "ENIAC's first programmers",
-   "body": "ENIAC, finished in 1945, had no stored programs; it was 'programmed' by wiring cables and setting switches. The six people who worked out how were Kay McNulty, Betty Jennings, Betty Snyder, Marlyn Wescoff, Fran Bilas and Ruth Lichterman. They learned the machine from its wiring diagrams, and their work was largely overlooked for decades.",
-   "q": "How was ENIAC programmed at first?",
-   "a": "By plugging cables and setting switches, not by stored software.",
-   "edition": "2026-11-17-am",
-   "order": 24,
-   "id": "2026-11-17-am-024"
-  },
-  {
-   "topic": "space",
-   "kind": "fact",
-   "title": "The Pleiades are high on November evenings",
-   "body": "Look east after dark this month for a tiny, misty dipper of stars: the Pleiades, known in Tamil as Karthigai. The cluster is about 440 light-years away and young by star standards, around 100 million years old. Most eyes see six or seven stars; binoculars show dozens, and there are more than a thousand members.",
-   "hook": "Wonder: how many Pleiades can you count before you reach for binoculars?",
-   "edition": "2026-11-17-am",
-   "order": 23,
-   "id": "2026-11-17-am-023"
-  },
-  {
-   "topic": "craft",
-   "kind": "idea",
-   "title": "Trace IDs: one thread through many services",
-   "body": "When a request passes through ten services, logs alone can't tell you which lines belong together. Distributed tracing gives the request a trace ID at the edge and passes it along in headers; each hop records a span with its own ID, its parent and its timing. Stitch spans together and you see the whole journey, including which hop was slow. The W3C 'traceparent' header is the common standard.",
-   "hook": "Wonder: in your system, which hop would you guess is slowest, and how sure are you?",
-   "edition": "2026-11-17-am",
-   "order": 22,
-   "id": "2026-11-17-am-022"
-  },
-  {
-   "topic": "facts",
-   "kind": "fact",
-   "title": "An octopus has three hearts",
-   "body": "Two small hearts push blood through the gills; a third pumps it round the body. Their blood is blue, because it carries oxygen on copper-based haemocyanin rather than iron-based haemoglobin. Curiously, the main heart pauses while the octopus swims, one reason they prefer crawling.",
-   "q": "Why is octopus blood blue?",
-   "a": "It carries oxygen with copper-based haemocyanin.",
-   "edition": "2026-11-17-am",
-   "order": 21,
-   "id": "2026-11-17-am-021"
-  },
-  {
-   "topic": "writing",
-   "kind": "idea",
-   "title": "Tell the reader where to stand",
-   "body": "Early in a scene, give one concrete detail that places the reader: the smell of the bus depot, the slope of the floor, the light from one window. Readers relax once they know where they are, and then they can pay attention to who is there and what they want.",
-   "hook": "Wonder: what's the single detail that would tell a stranger where you're sitting right now?",
-   "edition": "2026-11-17-am",
-   "order": 20,
-   "id": "2026-11-17-am-020"
   }
  ]
 }
