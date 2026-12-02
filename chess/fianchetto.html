@@ -1,0 +1,304 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Fianchetto Family</title>
+  <meta name="description" content="One fortress against everything: the King's Indian, Pirc and Modern as Black, and the King's Indian Attack as White, learned through ideas, story and an arena you play yourself.">
+  <script>(function(){var t=null;try{t=localStorage.getItem("dml-theme");}catch(e){}if(t!=="light"&&t!=="dark")t="light";document.documentElement.setAttribute("data-theme",t);})();</script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,wght@0,400;0,500;0,700;1,400&family=Fraunces:ital,opsz,wght@0,9..144,600;0,9..144,700;1,9..144,600&family=JetBrains+Mono:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="chess.css">
+  <style>
+    .radar { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 12px; margin: 10px 0 0; }
+    .radar .r { background: var(--card); border: 1px solid var(--line); border-left: 4px solid var(--c); border-radius: 12px; padding: 14px 15px; }
+    .radar .r .if { font: 700 11px var(--font-mono); letter-spacing: .12em; color: var(--c); text-transform: uppercase; }
+    .radar .r b { display: block; font: 700 17px/1.3 var(--font-display); margin: 4px 0 6px; }
+    .radar .r p { margin: 0; color: var(--soft); font-size: 14.5px; }
+    .setup { font: 700 15px var(--font-mono); text-align: center; background: var(--card); border: 1px dashed var(--gold); border-radius: 12px; padding: 12px; margin: 18px 0; color: var(--gold); }
+    .gameintro { text-align: center; color: var(--soft); max-width: 680px; margin: 30px auto 0; }
+  </style>
+  <style>
+    .repcard { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 12px; margin: 18px 0; }
+    .repcard .r { background: var(--card); border: 1px solid var(--line); border-left: 4px solid var(--c); border-radius: 12px; padding: 14px 15px; }
+    .repcard .r .if { font: 700 11px var(--font-mono); letter-spacing: .12em; color: var(--c); text-transform: uppercase; }
+    .repcard .r b { display: block; font: 700 17px/1.3 var(--font-display); margin: 4px 0 6px; }
+    .repcard .r .mono { font: 600 14px var(--font-mono); color: var(--ink); }
+    .repcard .r p { margin: 6px 0 0; color: var(--soft); font-size: 14.5px; }
+    .radar { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 12px; margin: 10px 0 0; }
+    .radar .r { background: var(--card); border: 1px solid var(--line); border-left: 4px solid var(--c); border-radius: 12px; padding: 14px 15px; }
+    .radar .r .if { font: 700 11px var(--font-mono); letter-spacing: .12em; color: var(--c); text-transform: uppercase; }
+    .radar .r b { display: block; font: 700 17px/1.3 var(--font-display); margin: 4px 0 6px; }
+    .radar .r p { margin: 0; color: var(--soft); font-size: 14.5px; }
+    .setup { font: 700 15px var(--font-mono); text-align: center; background: var(--card); border: 1px dashed var(--gold); border-radius: 12px; padding: 12px; margin: 18px 0; color: var(--gold); }
+    .war { background: var(--card); border: 1px solid var(--line); border-radius: var(--r); padding: 18px 20px; margin: 22px 0; border-left: 4px solid var(--gold); }
+    .war .k { font: 700 11px var(--font-mono); letter-spacing: .14em; color: var(--gold); text-transform: uppercase; }
+    .war h4 { font: 700 21px/1.25 var(--font-display); margin: 6px 0 8px; }
+    .war p { margin: 0 0 10px; }
+  </style>
+</head>
+<body>
+
+<header class="bar">
+  <div class="bar-in">
+    <a class="home" href="../">← <span>Field Notes</span></a>
+    <span class="logo">The Fianchetto Family<span>: one fortress</span></span>
+    <span class="grow"></span>
+    <a class="pill" href="london.html" title="London System page">♙<span class="hide-sm"> London</span></a>
+    <a class="pill" href="./" title="Tactics page">⚔️<span class="hide-sm"> Tactics</span></a>
+    <a class="pill score-pill" id="scorePill" href="#arena-sec" title="Arena puzzles solved">♞ 0</a>
+    <button class="pill" id="themebtn" type="button" aria-label="Toggle light or dark mode">☀️ Light</button>
+  </div>
+</header>
+
+<section class="hero">
+  <div class="wide hero-in">
+    <div>
+      <span class="eyebrow">Chess · openings for Black (and one for White) · one setup against everything</span>
+      <h1>Let him punch.<br><em>Then punch back.</em></h1>
+      <p class="lede">In 1974 Muhammad Ali leaned on the ropes and let George Foreman punch himself tired for seven rounds. In the eighth, Ali knocked him out. He called it the rope-a-dope.</p>
+      <p class="lede" style="font-size:17px">The <b>King's Indian</b>, the <b>Pirc</b> and the <b>Modern</b> play chess the same way. You let White build a big centre, hide your king behind a long-range bishop, and strike back once White has overextended. One fortress covers 1.e4, 1.d4 and everything else, and the <b>King's Indian Attack</b> gives you the same fortress as White.</p>
+      <div class="ctas">
+        <a class="btn" href="#principle">Start with the idea ↓</a>
+        <a class="btn ghost" href="#rep">Your repertoire card 🗺️</a>
+        <a class="btn ghost" href="#arena-sec">Arena ⚔️</a>
+      </div>
+    </div>
+    <div class="hero-board">
+      <div id="heroBoard" data-loop="l-point"></div>
+      <div class="hero-cap">the centre locks, the storm begins · loops forever</div>
+    </div>
+  </div>
+</section>
+
+<section class="block" id="principle">
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="num">THE FIRST PRINCIPLE</div>
+      <h2>A big centre is also a big target</h2>
+    </div>
+    <p>Classical chess said: occupy the centre with pawns. In the 1920s a group of players called the <b>hypermoderns</b>, including Aron Nimzowitsch and Richard Réti, said something stranger: you can <i>control</i> the centre from a distance, let your opponent occupy it, and then attack what he built.</p>
+    <div class="setup">...d6 · ...Nf6 · ...g6 · ...Bg7 · castle → then punch with ...e5, ...c5 or ...f5</div>
+    <p>Three names, one family:</p>
+    <div class="trio">
+      <div class="t" style="--c:var(--guard)"><div class="ic">♟</div><h4>King's Indian</h4><p>Against 1.d4 (with c4). Start with 1...Nf6 and 2...g6. The main punch is ...e5.</p><div class="pats">vs 1.d4 · 1.c4 · 1.Nf3</div></div>
+      <div class="t" style="--c:var(--linec)"><div class="ic">♟</div><h4>Pirc</h4><p>Against 1.e4. Start with 1...d6, 2...Nf6, 3...g6. Punch with ...e5 or ...c5.</p><div class="pats">vs 1.e4</div></div>
+      <div class="t" style="--c:var(--clock)"><div class="ic">♟</div><h4>Modern</h4><p>Against anything. Start with 1...g6 and delay ...Nf6. The most flexible, often with ...c5 or ...c6 and ...b5.</p><div class="pats">vs everything</div></div>
+    </div>
+    <div class="callout gold"><div class="emo">🧭</div><p><b>The question that runs the whole family:</b> "Has White committed his centre yet?" If not, keep building the fortress. If he has, punch it: ...e5 from the front, ...c5 from the side. If the centre locks, storm the side your pawns point to.</p></div>
+  </div>
+  <div class="wide" style="margin-top:26px">
+    <div class="toc">
+      <a href="#fortress" style="--c:var(--guard)"><span class="n">01 · BUILD</span><b>The fortress</b><small>Five bricks against everything.</small></a>
+      <a href="#sniper" style="--c:var(--guard)"><span class="n">02 · BUILD</span><b>The g7 sniper</b><small>Quiet for fifteen moves, then deadly.</small></a>
+      <a href="#e5" style="--c:var(--linec)"><span class="n">03 · PUNCH</span><b>The ...e5 punch</b><small>Hit the centre head-on.</small></a>
+      <a href="#c5" style="--c:var(--linec)"><span class="n">04 · PUNCH</span><b>The ...c5 punch</b><small>Hit it from the side.</small></a>
+      <a href="#point" style="--c:var(--clock)"><span class="n">05 · STORM</span><b>Pawns point the way</b><small>The famous kingside storm.</small></a>
+      <a href="#race" style="--c:var(--clock)"><span class="n">06 · STORM</span><b>Don't castle into the storm</b><small>Against the 150 Attack.</small></a>
+      <a href="#mirror" style="--c:var(--clock)"><span class="n">07 · STORM</span><b>The mirror</b><small>The King's Indian Attack, as White.</small></a>
+    </div>
+  </div>
+</section>
+
+<section class="lesson" id="fortress" style="--c:var(--guard)">
+  <div class="wrap">
+    <div class="kick">Idea 01 · build the fortress</div>
+    <h3>The fortress</h3>
+    <div class="metaphor">A castle doesn't need to own the valley. It needs thick walls and a long-range gun.</div>
+    <div class="story"><p>Against 1.e4, 1.d4, 1.c4 or 1.Nf3, you play the same five moves: <b>...d6, ...Nf6, ...g6, ...Bg7, castle</b>. The order shifts a little, but the building doesn't.</p><p>That's the gift of this family. Instead of learning ten openings, you learn one fortress deeply, and every game teaches you something about the next one.</p></div>
+    <div class="principle"><div class="lbl">First principle</div><p>Your pawn on d6 and knight on f6 guard the centre without occupying it. The g6 pawn opens a door for the bishop, and the bishop on g7 guards your king and the long diagonal at the same time. Every brick has two jobs.</p></div>
+    <div class="tells"><div>Have I played ...d6, ...Nf6, ...g6, ...Bg7 and castled?</div><div>Is my bishop on g7 looking down an open or a closed diagonal?</div><div>Has White committed to a big centre yet? Then it's almost time to punch.</div></div>
+  </div>
+  <div class="wide"><div data-hero="l-fortress"></div></div>
+  <div class="wrap">
+    <div class="twist"><div class="q">Why not play ...d5 or ...e5 on move 1, like the textbooks say?</div><div class="tap">tap to reveal</div>
+      <div class="a">Because this family is <b>hypermodern</b>: you invite White to build a big centre, then attack it once it's committed. A big centre is a target as well as an asset. You choose to hit it later, on your terms.</div></div>
+  </div>
+</section>
+
+<section class="lesson" id="sniper" style="--c:var(--guard)">
+  <div class="wrap">
+    <div class="kick">Idea 02 · build the fortress</div>
+    <h3>The g7 sniper</h3>
+    <div class="metaphor">A sniper on a hill fires only once or twice in a battle, and that's enough.</div>
+    <div class="story"><p>The bishop on g7 can sit still for fifteen moves and still be your best piece. It looks down the long diagonal from g7 to a1, straight through the centre.</p><p>While the centre is full of pawns, it waits. The moment the pawns come off, it fires: at a knight on e5, a pawn on b2, a rook on a1.</p></div>
+    <div class="principle"><div class="lbl">First principle</div><p>A fianchettoed bishop is strongest when the long diagonal opens. So, as Black, you usually <b>want</b> the centre pawns traded, and White usually wants to keep them locked or to trade off your bishop (with Be3, Qd2 and Bh6).</p></div>
+    <div class="tells"><div>What would my g7 bishop see if the d4 or e5 pawn disappeared?</div><div>Is White trying to trade it with Bh6? Then think twice about castling early.</div><div>Never trade the g7 bishop cheaply: it guards your king's dark squares.</div></div>
+  </div>
+  <div class="wide"><div data-hero="l-sniper"></div></div>
+  <div class="wrap">
+    <div class="twist"><div class="q">If the g7 bishop is so strong, why does White often try Bh6 to trade it?</div><div class="tap">tap to reveal</div>
+      <div class="a">Because it's also the <b>main defender of your king</b>. Without it, the dark squares f6, g7 and h6 become holes, and a white queen on h6 can be deadly. That's why the 150 Attack (lesson 06) is built around Bh6.</div></div>
+  </div>
+</section>
+
+<section class="lesson" id="e5" style="--c:var(--linec)">
+  <div class="wrap">
+    <div class="kick">Idea 03 · punch the centre</div>
+    <h3>The ...e5 punch</h3>
+    <div class="metaphor">Let him climb onto the stage, then pull the rug.</div>
+    <div class="story"><p>In the King's Indian, White usually builds the dream centre: pawns on c4, d4 and e4. You let him. Then, once you've castled, you play <b>...e5</b> and ask the centre a question.</p><p>White has three answers. Take on e5: the centre opens and your sniper wakes up. Defend: the tension stays and you can add ...Nc6 or ...exd4. Push d5: the centre locks, and the game moves to the wings (lesson 05).</p></div>
+    <div class="principle"><div class="lbl">First principle</div><p>An opening punch works when your king is safe and your pieces are developed. That's why ...e5 comes <b>after</b> castling: you build first, then hit.</p></div>
+    <div class="tells"><div>Fortress finished? Then look for ...e5.</div><div>After ...e5, count the attackers and defenders on d4.</div><div>If White pushes d5, the centre is locked: switch to the pawns-point rule.</div></div>
+  </div>
+  <div class="wide"><div data-hero="l-e5"></div></div>
+  <div class="wrap">
+    <div class="twist"><div class="q">Against your London opponent today, which punch did you use?</div><div class="tap">tap to reveal</div>
+      <div class="a">You played <b>13...e5</b>, and White answered 14.d5, locking the centre. That's the classical King's Indian structure, reached from a London.</div></div>
+  </div>
+</section>
+
+<section class="lesson" id="c5" style="--c:var(--linec)">
+  <div class="wrap">
+    <div class="kick">Idea 04 · punch the centre</div>
+    <h3>The ...c5 punch</h3>
+    <div class="metaphor">If the front gate is too strong, hit the wall from the side.</div>
+    <div class="story"><p>Sometimes White's centre is too big to punch head-on. In the Pirc's Austrian Attack, White puts pawns on d4, e4 <b>and</b> f4. A frontal ...e5 is hard to arrange.</p><p>So you hit the base of the chain from the side with <b>...c5</b>. If White takes, your queen comes to a5 and wins the pawn back, and the long diagonal opens for the sniper.</p></div>
+    <div class="principle"><div class="lbl">First principle</div><p>A pawn chain is only as strong as its base. The d4 pawn holds White's whole centre together, and ...c5 attacks it from a direction the e- and f-pawns can't help defend.</p></div>
+    <div class="tells"><div>Is White's centre three pawns wide (d4, e4, f4)? Think ...c5.</div><div>After dxc5, look for ...Qa5: it pins the c3 knight and wins the pawn back.</div><div>...c5 also works in the Modern, often before you even play ...Nf6.</div></div>
+  </div>
+  <div class="wide"><div data-hero="l-c5"></div></div>
+  <div class="wrap">
+    <div class="twist"><div class="q">Why is ...c5 often better than ...e5 against the Austrian Attack?</div><div class="tap">tap to reveal</div>
+      <div class="a">With a pawn on f4, White can answer ...e5 with fxe5 or dxe5 and keep control. The c-pawn attacks d4 from the side, where none of White's other pawns can protect it.</div></div>
+  </div>
+</section>
+<div class="war"><div class="k">Mid-chapter aha · Kursk, 1943</div><h4>Let them come, then strike back</h4>
+<p>In the summer of 1943 the German army prepared a huge armoured attack on the Kursk bulge. The Soviet side knew it was coming. Instead of attacking first, they dug belt after belt of defences, minefields and anti-tank guns, and let the panzers grind forward into them.</p>
+<p>When the attack had spent its strength, the Soviets launched their own counter-offensives. The side that waited ended up winning the battle.</p>
+<p>That's the fianchetto family in one story: build the fortress, let White commit everything to the centre, and counterattack once his attack has nowhere left to go.</p></div>
+<section class="lesson" id="point" style="--c:var(--clock)">
+  <div class="wrap">
+    <div class="kick">Idea 05 · the storm</div>
+    <h3>Pawns point the way</h3>
+    <div class="metaphor">A pawn chain is an arrow. Read where it points, and attack there.</div>
+    <div class="story"><p>When White answers ...e5 with d5, the centre locks. Now look at the two pawn chains. Black's d6 and e5 point to the <b>kingside</b>. White's d5 and e4 point to the <b>queenside</b>.</p><p>So Black storms the kingside with ...f5, ...f4, ...g5, ...g4, and White races on the queenside with c5. It's one of the most exciting structures in chess, and it's just as exciting at 1300 as at 2700.</p></div>
+    <div class="principle"><div class="lbl">First principle</div><p>Pawns that point at a part of the board give you more space there, and more space means your pieces can gather there faster than the defender's. That's why you attack <b>where your pawns point</b>.</p></div>
+    <div class="tells"><div>Is the centre locked (d5 against e5)? Then stop playing in the centre.</div><div>Black: ...Ne8 or ...Nd7, then ...f5. White: c5 and the c-file.</div><div>In a race, count tempi: whose attack lands first?</div></div>
+  </div>
+  <div class="wide"><div data-hero="l-point"></div></div>
+  <div class="wrap">
+    <div class="twist"><div class="q">Why does the knight usually retreat from f6 before ...f5?</div><div class="tap">tap to reveal</div>
+      <div class="a">Because it's standing in front of the f-pawn. The knight goes to e8 or d7 to let the pawn through, and later it often comes back via f6 to join the attack.</div></div>
+  </div>
+</section>
+
+<section class="lesson" id="race" style="--c:var(--clock)">
+  <div class="wrap">
+    <div class="kick">Idea 06 · the storm</div>
+    <h3>Don't castle into the storm</h3>
+    <div class="metaphor">If you know where the bombs will fall, don't move your house there.</div>
+    <div class="story"><p>Some White players don't care about theory. They play Be3, Qd2, f3, Bh6 and h4-h5, aiming straight at your castled king. It's simple and dangerous, and you'll meet it a lot online.</p><p>The answer isn't to hurry. <b>Delay castling</b>, stop the h-pawn with ...h5, and start your own attack on the queenside with ...c6 and ...b5. Often your king ends up safest in the centre or on the other side.</p></div>
+    <div class="principle"><div class="lbl">First principle</div><p>An attack needs a target. If your king isn't on g8 yet, White's kingside storm hits empty air, and the moves he spent on it are moves he didn't spend on development.</p></div>
+    <div class="tells"><div>White has Be3 and Qd2? Expect Bh6 and h4. Don't castle yet.</div><div>...h5 stops the h-pawn. ...c6 and ...b5 start your counterplay.</div><div>Kings on opposite wings means a race: attack, don't defend.</div></div>
+  </div>
+  <div class="wide"><div data-hero="l-race"></div></div>
+  <div class="wrap">
+    <div class="twist"><div class="q">Why is it called the "150 Attack"?</div><div class="tap">tap to reveal</div>
+      <div class="a">It was popular with British club players rated around 150 on the old national grading scale, so the name means roughly "the club player's attack". Strong players use it too.</div></div>
+  </div>
+</section>
+
+<section class="lesson" id="mirror" style="--c:var(--clock)">
+  <div class="wrap">
+    <div class="kick">Idea 07 · the storm</div>
+    <h3>The mirror: King's Indian Attack</h3>
+    <div class="metaphor">Same fortress, other colour, one move faster.</div>
+    <div class="story"><p>Everything you've learned also works as White. The <b>King's Indian Attack</b> is the fortress played with the white pieces: Nf3, g3, Bg2, d3, castle, and then e4 and often e5.</p><p>Because White moves first, you're a whole move ahead of the Black version. You can use it against almost anything, but it's at its best against French and Sicilian setups, where Black puts a pawn on e6.</p></div>
+    <div class="principle"><div class="lbl">First principle</div><p>The rules don't change with the colour. Build the fortress, lock the centre with e5, and attack <b>where your pawns point</b>: h4-h5, Nf1-h2-g4, Qg4. Black usually races on the queenside.</p></div>
+    <div class="tells"><div>Nf3, g3, Bg2, O-O, d3, Nbd2, e4: the White fortress.</div><div>Once Black plays ...e6 and ...d5: e5, then h4 and Nf1.</div><div>Your London is your main weapon; this is your surprise weapon.</div></div>
+  </div>
+  <div class="wide"><div data-hero="l-mirror"></div></div>
+  <div class="wrap">
+    <div class="twist"><div class="q">Why does the pawn on e5 matter so much in the King's Indian Attack?</div><div class="tap">tap to reveal</div>
+      <div class="a">It locks the centre, takes the f6 square from Black's knight (the main defender of his king) and points your whole army at the kingside.</div></div>
+  </div>
+</section>
+
+
+<section class="block" id="radar" style="border-top:1px solid var(--line)">
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="num">MIDDLEGAME RADAR</div>
+      <h2>"When you see this, think that."</h2>
+      <p>These positions repeat themselves, which is why this family suits a hobby player: the same handful of ideas wins game after game.</p>
+    </div>
+  </div>
+  <div class="wide">
+    <div class="radar">
+      <div class="r" style="--c:var(--linec)"><span class="if">If White builds c4-d4-e4</span><b>Finish the fortress, then ...e5.</b><p>Castle first. The punch comes once your king is safe.</p></div>
+      <div class="r" style="--c:var(--linec)"><span class="if">If White adds f4 too</span><b>Punch from the side: ...c5.</b><p>After dxc5, ...Qa5 pins the c3 knight and wins the pawn back.</p></div>
+      <div class="r" style="--c:var(--clock)"><span class="if">If White plays d5 (centre locked)</span><b>Knight back, then ...f5.</b><p>Attack where your pawns point. ...f4, ...g5, ...g4 follow.</p></div>
+      <div class="r" style="--c:var(--guard)"><span class="if">If the centre opens</span><b>Wake the sniper.</b><p>Look down the long diagonal: knights on e5 and c3, pawns on b2, rooks on a1.</p></div>
+      <div class="r" style="--c:var(--clock)"><span class="if">If White plays Be3 + Qd2</span><b>Don't castle yet.</b><p>He wants Bh6 and h4-h5. Answer ...h5, then ...c6 and ...b5.</p></div>
+      <div class="r" style="--c:var(--guard)"><span class="if">If White trades queens early</span><b>Don't relax: look at e4.</b><p>The ...Nxe4 trick often wins a pawn back once the sniper covers e5.</p></div>
+      <div class="r" style="--c:var(--clock)"><span class="if">If White plays the London</span><b>Same fortress, then ...e5 or ...c5.</b><p>Exactly what you did today: ...g6, ...Bg7, ...d6, castle, ...e5.</p></div>
+      <div class="r" style="--c:var(--clock)"><span class="if">Playing White, after ...e6 and ...d5</span><b>King's Indian Attack: e5, then h4.</b><p>Lock the centre and storm the kingside with h4-h5 and Nf1-h2-g4.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="block" id="rep" style="border-top:1px solid var(--line)">
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="num">YOUR REPERTOIRE CARD</div>
+      <h2>What to play, against everything</h2>
+      <p>Screenshot this. It covers almost every game you'll play on Lichess.</p>
+    </div>
+    <div class="repcard">
+      <div class="r" style="--c:var(--linec)"><span class="if">They play 1.e4</span><b>Pirc</b><span class="mono">1...d6 2...Nf6 3...g6</span><p>Then ...Bg7 and castle. Against f4, ...c5. Against Be3 + Qd2, ...c6, ...b5 and delay castling.</p></div>
+      <div class="r" style="--c:var(--guard)"><span class="if">They play 1.d4</span><b>King's Indian</b><span class="mono">1...Nf6 2...g6 3...Bg7</span><p>Then ...d6 and castle. Punch with ...e5. If d5, ...f5.</p></div>
+      <div class="r" style="--c:var(--guard)"><span class="if">They play 1.c4 or 1.Nf3</span><b>Same fortress</b><span class="mono">1...Nf6 2...g6 3...Bg7</span><p>...d6 and castle. Punch with ...e5 or ...c5 when they commit.</p></div>
+      <div class="r" style="--c:var(--clock)"><span class="if">You want to surprise them</span><b>Modern</b><span class="mono">1...g6 2...Bg7 3...d6</span><p>Keep ...Nf6 in your pocket. Good for blitz: same ideas, fewer forcing lines.</p></div>
+      <div class="r" style="--c:var(--clock)"><span class="if">You're White</span><b>London (main) · KIA (surprise)</b><span class="mono">Nf3 · g3 · Bg2 · O-O · d3 · e4</span><p>Against ...e6 and ...d5 setups, the King's Indian Attack: e5, then h4.</p></div>
+    </div>
+    <div class="callout gold"><div class="emo">🎲</div><p><b>Why this is exciting at your level:</b> most club opponents grab the big centre and then don't know what to do with it. You'll get the punches, the races and the sniper tactics you love, and you already have the right instinct: your bishop-and-queen lines decided three of your games today.</p></div>
+  </div>
+</section>
+
+<section class="block" id="arena-sec" style="border-top:1px solid var(--line)">
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="num">THE ARENA · YOUR MOVE</div>
+      <h2>Play the fortress yourself.</h2>
+      <p>Eight positions, one from your own game today. Some give you three candidate moves to choose from; in others you make the moves yourself (tap a piece, then its square). The hint button names the idea first.</p>
+    </div>
+  </div>
+  <div class="wide">
+    <div class="scoreline" id="arenaScore"></div>
+    <div class="toolbar"><button class="btn small ghost" id="arenaShuffle" type="button">🔀 Shuffle</button><button class="btn small ghost" id="arenaReset" type="button">Reset progress</button></div>
+    <div class="deck" id="arenaDeck"></div>
+    <div class="viewer" id="arena">
+      <div><div class="vb" id="arenaBoard"></div></div>
+      <div class="vt">
+        <div class="title" id="arenaTitle"></div>
+        <div class="src" id="arenaSrc"></div>
+        <div class="task" id="arenaTask"></div>
+        <div class="choices" id="arenaChoices"></div>
+        <div class="status" id="arenaStatus"></div>
+        <div class="ctrls">
+          <button id="arenaHint" type="button">💡 Hint</button>
+          <button id="arenaSolve" type="button">Show solution</button>
+          <button id="arenaRetry" type="button">↺ Retry</button>
+          <button id="arenaNext" class="main" type="button">Next puzzle ▶</button>
+        </div>
+        <div class="narr" id="arenaLog" style="min-height:0"></div>
+        <div class="why" id="arenaWhy"><div class="lbl">Why it worked</div><div id="arenaWhyT"></div></div>
+        <div id="arenaName"></div>
+      </div>
+    </div>
+    <div class="pagenav"><a class="btn" href="london.html">♙ The London: the story</a><a class="btn ghost" href="london-storms.html">⛈️ Two London storms</a><a class="btn ghost" href="./">⚔️ Tactics: the story</a><a class="btn ghost" href="../">← Field Notes</a></div>
+  </div>
+</section>
+
+<footer>
+  Every lesson line is replayed move by move with python-chess. The two arena puzzles where you make the moves yourself were checked with a small material search; the engine wasn't available, so the multiple-choice puzzles are judged by the principle they teach rather than by engine scores.<br>
+  History in outline: the hypermodern school (1920s), the Battle of Kursk (1943), Ali–Foreman (1974). Pieces: "cburnett" set by Colin M.L. Burnett, CC BY-SA 3.0, via lichess.org.
+</footer>
+
+<script src="board.js"></script>
+<script src="fianchetto-data.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
