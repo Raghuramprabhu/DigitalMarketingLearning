@@ -3,7 +3,7 @@
 (function () {
   'use strict';
   var G = window.ATTACKS, $ = function (id) { return document.getElementById(id); };
-  var KEY = 'dml-chess-attacks';
+  var KEY = window.ATTACKS_KEY || 'dml-chess-attacks';
   var store = { get: function () { try { return JSON.parse(localStorage.getItem(KEY) || '{}'); } catch (e) { return {}; } },
                 set: function (v) { try { localStorage.setItem(KEY, JSON.stringify(v)); } catch (e) { } } };
   var saved = store.get(); saved.solved = saved.solved || {}; saved.seen = saved.seen || {};
@@ -51,7 +51,7 @@
     stop(); gi = i; ply = 0;
     var x = g();
     $('game').style.setProperty('--c', x.c);
-    $('gKick').textContent = 'Battle ' + (i + 1) + ' of 3 · ' + x.result;
+    $('gKick').textContent = 'Battle ' + (i + 1) + ' of ' + G.length + ' · ' + x.result;
     $('gTitle').textContent = x.title;
     $('gSrc').textContent = x.players + ' · ' + x.event;
     $('bWar').textContent = x.war;

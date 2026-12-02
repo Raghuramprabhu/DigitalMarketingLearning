@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>London Storms</title>
+  <meta name="description" content="Two aggressive London System games told as stories: Shankland's h-pawn thorn on h6 (Pegasus Bridge) and Tang's rook lift and pawn storm against Nakamura (Kargil 1999).">
+  <script>(function(){var t=null;try{t=localStorage.getItem("dml-theme");}catch(e){}if(t!=="light"&&t!=="dark")t="light";document.documentElement.setAttribute("data-theme",t);})();</script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,wght@0,400;0,500;0,700;1,400&family=Fraunces:ital,opsz,wght@0,9..144,600;0,9..144,700;1,9..144,600&family=JetBrains+Mono:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="chess.css">
+  <style>
+    .gtabs { display: grid; grid-template-columns: repeat(2, 1fr); gap: 12px; margin: 26px 0 0; }
+    .gtab { text-align: left; cursor: pointer; background: var(--card); border: 1px solid var(--line); border-top: 5px solid var(--c); border-radius: 14px; padding: 14px 15px 12px; color: var(--ink); font: inherit; transition: transform .15s, box-shadow .15s; }
+    .gtab:hover { transform: translateY(-3px); }
+    .gtab.on { box-shadow: 0 0 0 2px var(--c); }
+    .gtab .n { font: 700 11px var(--font-mono); letter-spacing: .12em; color: var(--c); text-transform: uppercase; }
+    .gtab b { display: block; font: 700 20px/1.2 var(--font-display); margin: 4px 0 2px; }
+    .gtab small { display: block; color: var(--soft); font-size: 13px; line-height: 1.35; }
+    .gtab .war { margin-top: 8px; font: 600 12px var(--font-mono); color: var(--dim); }
+    .gtab .done { float: right; font-size: 13px; color: var(--green); }
+    @media (max-width: 760px) { .gtabs { grid-template-columns: 1fr; } .gtab b { font-size: 18px; } }
+
+    .brief { position: relative; background: var(--card); border: 1px solid var(--line); border-left: 5px solid var(--c); border-radius: 16px; padding: 22px 22px 8px; margin: 26px 0; }
+    .brief .stamp { font: 700 11px var(--font-mono); letter-spacing: .16em; text-transform: uppercase; color: var(--c); }
+    .brief h3 { margin: 6px 0 12px; padding-right: 70px; }
+    .brief p { font-size: 17px; }
+    .brief .mini, .mini { font-size: 14.5px; color: var(--soft); font-style: italic; border-top: 1px dashed var(--line2); padding-top: 10px; }
+    .brief.folded .body { display: none; }
+    .brief .fold { position: absolute; top: 14px; right: 14px; }
+
+    .game-head { text-align: center; margin: 40px 0 6px; }
+    .game-head .kick { font: 700 12px var(--font-mono); letter-spacing: .14em; text-transform: uppercase; color: var(--c); }
+    .game-head h2 { margin: 6px 0 4px; }
+    .game-head .src { color: var(--soft); font-size: 15px; }
+
+    .movelist .m.key::after { content: ""; display: inline-block; width: 5px; height: 5px; border-radius: 50%; background: var(--c); margin-left: 3px; vertical-align: middle; }
+    .beat-t { font: 700 12px var(--font-mono); letter-spacing: .12em; text-transform: uppercase; color: var(--c); margin-bottom: 6px; }
+    .narr.stale { opacity: .55; }
+    .narr .since { font: 600 12px var(--font-mono); color: var(--dim); margin-bottom: 4px; }
+    .nowmove { font: 700 13px var(--font-mono); color: var(--dim); margin: 0 0 8px; min-height: 18px; }
+
+    .quizbox { display: none; margin: 10px 0 4px; padding: 14px; border-radius: 14px; border: 2px solid var(--c); background: var(--card2); animation: fadeUp .35s; }
+    .quizbox.show { display: block; }
+    .quizbox .who { font: 700 11px var(--font-mono); letter-spacing: .14em; text-transform: uppercase; color: var(--c); }
+    .quizbox .q { font-size: 16.5px; margin: 6px 0 4px; }
+    .quizbox .choices .cand { font-size: 16px; }
+    .quizbox .why { display: block; }
+    .quizbox .why:empty { display: none; }
+    .quizbox .qctrls { display: flex; gap: 8px; flex-wrap: wrap; margin-top: 8px; }
+    .quizbox .qctrls button { border: 1px solid var(--line2); background: var(--card); color: var(--ink); border-radius: 10px; padding: 8px 12px; font: 600 14px var(--font-body); cursor: pointer; }
+    .pause { display: inline-block; font: 700 11px var(--font-mono); letter-spacing: .12em; background: var(--c); color: #fff; border-radius: 6px; padding: 2px 7px; margin-bottom: 6px; }
+
+    .debrief { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; margin: 20px 0 10px; }
+    .debrief .d { background: var(--card); border: 1px solid var(--line); border-top: 4px solid var(--c); border-radius: 14px; padding: 14px 15px; }
+    .debrief .d .k { font: 700 11px var(--font-mono); color: var(--c); letter-spacing: .12em; }
+    .debrief .d b { display: block; font: 700 18px/1.25 var(--font-display); margin: 4px 0 6px; color: var(--ink); }
+    .debrief .d p { margin: 0; color: var(--soft); font-size: 15px; }
+    @media (max-width: 760px) { .debrief { grid-template-columns: 1fr; } }
+    .linkline { text-align: center; font: italic 600 19px/1.45 var(--font-display); color: var(--ink); max-width: 680px; margin: 18px auto 0; }
+    .nextgame { text-align: center; margin: 18px 0 0; }
+
+    .thread { display: grid; grid-template-columns: repeat(2, 1fr); gap: 12px; margin: 20px 0; }
+    .thread .t { background: var(--card); border: 1px solid var(--line); border-radius: 14px; padding: 16px; border-left: 5px solid var(--c); }
+    .thread .t .k { font: 700 11px var(--font-mono); color: var(--c); letter-spacing: .12em; text-transform: uppercase; }
+    .thread .t b { display: block; font: 700 19px/1.25 var(--font-display); margin: 4px 0 6px; }
+    .thread .t p { margin: 0; color: var(--soft); font-size: 15px; }
+    @media (max-width: 760px) { .thread { grid-template-columns: 1fr; } }
+    .drill { background: var(--card); border: 2px dashed var(--gold); border-radius: 16px; padding: 18px 20px; margin: 18px 0; }
+    .drill .k { font: 700 11px var(--font-mono); letter-spacing: .14em; color: var(--gold); text-transform: uppercase; }
+    .drill ol { margin: 8px 0 0; padding-left: 22px; }
+    .drill li { margin-bottom: 6px; }
+  </style>
+</head>
+<body>
+
+<header class="bar">
+  <div class="bar-in">
+    <a class="home" href="../">← <span>Field Notes</span></a>
+    <span class="logo">London storms<span>: two attacks</span></span>
+    <span class="grow"></span>
+    <a class="pill" href="london.html" title="London System page">🏠<span class="hide-sm"> London</span></a>
+    <a class="pill" href="./" title="Tactics page">⚔️<span class="hide-sm"> Tactics</span></a>
+    <a class="pill" href="london-attacks.html" title="Three more London attacks">🎖️<span class="hide-sm"> Attacks</span></a>
+    <span class="pill score-pill" id="scorePill" title="Pause-and-predict questions solved on the first try">🎯 0/6</span>
+    <button class="pill" id="themebtn" type="button" aria-label="Toggle light or dark mode">🌙 Dark</button>
+  </div>
+</header>
+
+<section class="hero">
+  <div class="wrap" style="text-align:center">
+    <span class="eyebrow">Chess · London System · two pawn storms</span>
+    <h1>Two storms.<br><em>Two hills.</em></h1>
+    <p class="lede">The London has a reputation as the boring opening. These two games are the opposite: White throws his kingside pawns forward and goes straight for the king.</p>
+    <p class="lede" style="font-size:17px">One attack is <b>slow</b>: a single pawn lands on h6 and sits there for 43 moves. The other is <b>fast</b>: a rook climbs to h3 and the pawns charge. Read the briefing, replay the game, and when the board says <b>PAUSE</b>, it's your move.</p>
+    <div class="gtabs" id="gtabs"></div>
+  </div>
+</section>
+
+<section class="block" id="game">
+  <div class="wide">
+    <div class="game-head">
+      <div class="kick" id="gKick"></div>
+      <h2 id="gTitle"></h2>
+      <div class="src" id="gSrc"></div>
+    </div>
+
+    <div class="wrap" style="padding:0">
+      <div class="brief" id="brief">
+        <button class="btn small ghost fold" id="foldBtn" type="button">Hide</button>
+        <div class="stamp">🎖️ Briefing</div>
+        <div class="body">
+          <h3 id="bWar"></h3>
+          <div id="bText"></div>
+        </div>
+      </div>
+    </div>
+
+    <div class="viewer" id="viewer">
+      <div class="vb">
+        <div id="board"></div>
+        <div class="who"><span id="whoW"></span><span class="turn" id="turn"></span></div>
+      </div>
+      <div class="vt">
+        <div class="nowmove" id="nowMove"></div>
+        <div class="quizbox" id="quiz">
+          <span class="pause">⏸ PAUSE · YOUR MOVE</span>
+          <div class="who" id="qWho"></div>
+          <div class="q" id="qText"></div>
+          <div class="choices" id="qOpts"></div>
+          <div class="status" id="qStatus" style="display:none"></div>
+          <div class="why" id="qWhy"></div>
+          <div class="qctrls"><button id="qReveal" type="button">Show the answer</button></div>
+        </div>
+        <div class="narr" id="narr"></div>
+        <div class="ctrls">
+          <button id="bStart" type="button" aria-label="Start">⏮</button>
+          <button id="bPrev" type="button" aria-label="Back">◀</button>
+          <button id="bNext" class="main" type="button">Next ▶</button>
+          <button id="bPlay" type="button" aria-label="Autoplay">⏵ Play</button>
+          <button id="bEnd" type="button" aria-label="End">⏭</button>
+          <span class="stepno" id="stepNo"></span>
+        </div>
+        <div class="movelist" id="moves"></div>
+      </div>
+    </div>
+
+    <div class="wrap" style="padding:0">
+      <div class="sec-head" style="margin:40px 0 0"><div class="num">DEBRIEF</div><h3 style="margin-top:6px">Take these into your next Lichess game</h3></div>
+      <div class="debrief" id="debrief"></div>
+      <p class="linkline" id="linkline"></p>
+      <div class="nextgame"><button class="btn" id="nextGame" type="button">Next battle ▶</button></div>
+    </div>
+  </div>
+</section>
+
+<section class="block" id="thread" style="border-top:1px solid var(--line); padding-top:50px">
+  <div class="wrap">
+    <div class="sec-head"><div class="num">THE COMMON THREAD</div><h2>Two ways to storm a king</h2>
+      <p>Both attacks started from the same quiet London setup, and both only worked because the centre was closed and White's own king was safe.</p></div>
+    <div class="thread">
+      <div class="t" style="--c:var(--teal)"><div class="k">Shankland · Pegasus Bridge</div><b>The thorn: land early, then wait</b><p>One pawn deep in enemy land changes the whole game, even if it never moves again. Hold the position; the breakthrough comes later.</p></div>
+      <div class="t" style="--c:var(--gold)"><div class="k">Tang · Kargil</div><b>The storm: guns first, then climbers</b><p>Bring the heavy pieces over first (Rf3–h3, Qg4), then push the pawns. Pawns alone don't break a king; pawns with artillery behind them do.</p></div>
+    </div>
+    <div class="callout gold"><div class="emo">♟️</div><div><p><b>You already play these ideas.</b> In your Englund game today you lifted a rook with <span class="mono">Rb3</span> and later pushed <span class="mono">g4–g5</span> to chase away the knight blocking your queen and bishop on the long diagonal. That's Tang's recipe, in your own game.</p></div></div>
+    <div class="drill">
+      <div class="k">Your drill for the next 10 Lichess games</div>
+      <ol>
+        <li>Before pushing <b>h4</b> or <b>g4</b>, ask: <i>is the centre closed, and is my own king safe?</i> If yes, storm.</li>
+        <li>If your third rank is empty, look for a <b>rook lift</b> (Rf3–h3 or Rb3–g3).</li>
+        <li>When your queen is attacked: <b>checks first</b>, then retreats.</li>
+      </ol>
+    </div>
+    <div class="pagenav"><a class="btn ghost" href="london-attacks.html">🎖️ Three more London attacks</a><a class="btn ghost" href="london.html">🏠 The London: the story</a><a class="btn ghost" href="../">← Field Notes</a></div>
+  </div>
+</section>
+
+<footer>
+  Game scores: Shankland–Gurel (Prague Masters 2025, round 1, PGN as published by ChessTerra), Tang–Nakamura (as annotated by Remote Chess Academy, which doesn't name the event). Both games are replayed move by move with python-chess, and every pause-and-predict claim (legal moves, captures, mate threats, the pin) was checked in code. The verdict on 34...f5 is from Chess.com's round report.<br>
+  History: Pegasus Bridge (6 June 1944) and the Kargil War (1999), told in outline.<br>
+  Pieces: "cburnett" set by Colin M.L. Burnett, CC BY-SA 3.0, via lichess.org.
+</footer>
+
+<script src="board.js"></script>
+<script src="storms-data.js"></script>
+<script src="attacks.js"></script>
+</body>
+</html>
