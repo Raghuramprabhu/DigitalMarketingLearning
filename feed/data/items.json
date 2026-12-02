@@ -1,6 +1,356 @@
 {
- "updated": "2026-12-02T02:14:33+00:00",
+ "updated": "2026-12-02T17:15:06+00:00",
  "items": [
+  {
+   "topic": "mind",
+   "kind": "recall",
+   "title": "Quick retrieval: this edition",
+   "body": "Try these from memory before scrolling back.",
+   "q": "Three quick ones: Where does the French Defence get its name? How many hearts does an octopus have? What does an idempotency key stop a retry from doing?",
+   "a": "An 1834 London–Paris correspondence match; three; doing the work (like a payment) twice.",
+   "edition": "2026-12-02-pm",
+   "order": 30,
+   "id": "2026-12-02-pm-030"
+  },
+  {
+   "topic": "writing",
+   "kind": "poem",
+   "title": "Night, the drying clothes",
+   "who": "Original",
+   "body": "On the balcony line\nthe clothes hang still,\nholding the shape of the day\nthey were washed in.\nBy morning they will be light\nand ready to be someone again.\nFor now they rest, like me,\nunder the same few stars.",
+   "edition": "2026-12-02-pm",
+   "order": 29,
+   "id": "2026-12-02-pm-029"
+  },
+  {
+   "topic": "ai",
+   "kind": "idea",
+   "title": "Ask the agent what it would do with more time",
+   "body": "At the end of an agent's task, ask: 'If you had another hour, what would you check or improve?' The answer is often a short, honest list of loose ends: tests it skipped, edge cases it noticed, assumptions it made. It's a gentle way to find what to review first.",
+   "hook": "Wonder: what's on your own 'one more hour' list today?",
+   "edition": "2026-12-02-pm",
+   "order": 28,
+   "id": "2026-12-02-pm-028"
+  },
+  {
+   "topic": "facts",
+   "kind": "fact",
+   "title": "Bubble wrap began as wallpaper",
+   "body": "In 1957 two American engineers, Alfred Fielding and Marc Chavannes, sealed two shower curtains together to trap air bubbles, hoping to sell it as textured wallpaper. It didn't catch on as wallpaper. A few years later it found its real calling as packing material.",
+   "edition": "2026-12-02-pm",
+   "order": 27,
+   "id": "2026-12-02-pm-027"
+  },
+  {
+   "topic": "chess",
+   "kind": "idea",
+   "title": "The stalemate trap with a queen",
+   "body": "King and queen against a lone king is an easy win, but there is one classic slip. With the black king on a8, the white queen on c7 and White's king far away, Black has no legal move and is not in check: stalemate, and a draw. When the enemy king is cornered, slow down and leave it a square until your own king arrives.",
+   "q": "Black king a8, White queen c7, Black to move. What is the result?",
+   "a": "Stalemate, a draw.",
+   "edition": "2026-12-02-pm",
+   "order": 26,
+   "id": "2026-12-02-pm-026"
+  },
+  {
+   "topic": "wisdom",
+   "kind": "quote",
+   "title": "Guard the tongue",
+   "who": "Thirukkural 127 (own rendering)",
+   "body": "Whatever else you leave unguarded, guard your tongue. Those who don't will grieve over the slips of their own words.",
+   "edition": "2026-12-02-pm",
+   "order": 25,
+   "id": "2026-12-02-pm-025"
+  },
+  {
+   "topic": "craft",
+   "kind": "idea",
+   "title": "Backpressure: let the slow side say 'wait'",
+   "body": "When a producer makes data faster than a consumer can handle it, something has to give: memory fills, latency climbs, or messages are dropped. Backpressure lets the consumer signal how much it can take. Reactive Streams does this with request(n); a bounded queue does it by blocking the producer when it's full. The whole pipeline then runs at the pace of its slowest step, calmly.",
+   "q": "In Reactive Streams, how does a subscriber tell the publisher how much it can take?",
+   "a": "By calling request(n).",
+   "edition": "2026-12-02-pm",
+   "order": 24,
+   "id": "2026-12-02-pm-024"
+  },
+  {
+   "topic": "space",
+   "kind": "fact",
+   "title": "Mars is brightening toward February",
+   "body": "Mars sits in Leo this month, rising a little earlier each night and getting brighter every week, from about magnitude +0.5 at the start of December to −0.1 by the end. Earth is catching up with it, and the two planets will be closest in their orbits around opposition on 19 February 2027.",
+   "q": "When is Mars at opposition in early 2027?",
+   "a": "19 February 2027.",
+   "source": {
+    "name": "BBC Sky at Night Magazine",
+    "url": "https://www.skyatnightmagazine.com/news/stargazing-december-2026"
+   },
+   "edition": "2026-12-02-pm",
+   "order": 23,
+   "id": "2026-12-02-pm-023"
+  },
+  {
+   "topic": "writing",
+   "kind": "idea",
+   "title": "Let the character be wrong for a good reason",
+   "body": "A mistake readers forgive is one they understand. If a character misreads a letter, show what they were hoping it would say. The error then tells us who they are, and when the truth arrives it lands as a feeling, not just a plot turn.",
+   "edition": "2026-12-02-pm",
+   "order": 22,
+   "id": "2026-12-02-pm-022"
+  },
+  {
+   "topic": "adhd",
+   "kind": "tip",
+   "title": "A two-line shutdown note",
+   "body": "Before you stop work for the day, write two lines: what you were doing, and the very next step. Your brain can let go once it trusts the thread is saved, and tomorrow you start from a sentence instead of a blank.",
+   "hook": "Wonder: what would tonight's two lines say?",
+   "edition": "2026-12-02-pm",
+   "order": 21,
+   "id": "2026-12-02-pm-021"
+  },
+  {
+   "topic": "history",
+   "kind": "fact",
+   "title": "Srirangam's tower, finished in 1987",
+   "body": "The great south gateway tower, the Rajagopuram, of the Ranganathaswamy temple at Srirangam was begun centuries ago and left unfinished. Work resumed in the 1980s, and the completed tower of thirteen tiers, about 73 metres tall, was consecrated in 1987. It is one of the tallest temple towers in Asia.",
+   "q": "In what decade was Srirangam's Rajagopuram finally completed?",
+   "a": "The 1980s (consecrated in 1987).",
+   "edition": "2026-12-02-pm",
+   "order": 20,
+   "id": "2026-12-02-pm-020"
+  },
+  {
+   "topic": "ai",
+   "kind": "news",
+   "title": "Budgets for every Bedrock user",
+   "body": "AWS also showed Amazon Bedrock Gateway, now in limited preview. It sits in front of the models a company uses and lets teams set spending limits per user, track costs and route each request to a suitable model, so a simple question doesn't go to the most expensive one.",
+   "hook": "Wonder: which of your questions really need the biggest model?",
+   "source": {
+    "name": "SiliconANGLE",
+    "url": "https://siliconangle.com/2026/12/02/proof-beats-promises-five-takeaways-from-matt-garmans-aws-reinvent-keynote/"
+   },
+   "edition": "2026-12-02-pm",
+   "order": 19,
+   "id": "2026-12-02-pm-019"
+  },
+  {
+   "topic": "computing",
+   "kind": "fact",
+   "title": "TIFRAC, made in Mumbai",
+   "body": "In 1960 the Tata Institute of Fundamental Research in Mumbai completed TIFRAC, one of the first computers designed and built in India. It used vacuum tubes and ferrite-core memory, and for several years it handled calculations for Indian scientists before commercial machines arrived.",
+   "hook": "Wonder: what would it take to build a computer from scratch with 1950s parts?",
+   "edition": "2026-12-02-pm",
+   "order": 18,
+   "id": "2026-12-02-pm-018"
+  },
+  {
+   "topic": "mind",
+   "kind": "idea",
+   "title": "Guess before you learn",
+   "body": "Trying to answer a question before you've studied the topic, even when you get it wrong, tends to help you remember the right answer once you learn it. Researchers call it the pretesting effect. The guess seems to prepare a slot in your mind for the answer to land in. So before a chapter, glance at its questions and take a quick guess.",
+   "q": "What is the pretesting effect?",
+   "a": "Guessing an answer before studying improves memory for the correct answer later, even when the guess was wrong.",
+   "edition": "2026-12-02-pm",
+   "order": 17,
+   "id": "2026-12-02-pm-017"
+  },
+  {
+   "topic": "facts",
+   "kind": "fact",
+   "title": "Seahorse fathers give birth",
+   "body": "In seahorses, the female places her eggs into a pouch on the male's belly. He carries them, keeps them supplied with oxygen, and weeks later releases tiny, fully formed seahorses into the water.",
+   "hook": "Wonder: what other animals share the care so evenly?",
+   "edition": "2026-12-02-pm",
+   "order": 16,
+   "id": "2026-12-02-pm-016"
+  },
+  {
+   "topic": "craft",
+   "kind": "idea",
+   "title": "Java 23: Markdown in doc comments",
+   "body": "Since Java 23 (JEP 467) you can write Javadoc in Markdown. Start each line with three slashes, ///, and use backticks for code, asterisks for emphasis and [Name] links to other classes. No more <p> and {@code} tags sprinkled through your comments.",
+   "q": "What starts a Markdown documentation comment in Java 23?",
+   "a": "Three slashes: ///",
+   "edition": "2026-12-02-pm",
+   "order": 15,
+   "id": "2026-12-02-pm-015"
+  },
+  {
+   "topic": "space",
+   "kind": "news",
+   "title": "A Christmas Eve supermoon",
+   "body": "December's full Moon, often called the Cold Moon, falls on 23–24 December and arrives close to perigee, its nearest point to Earth, so it counts as a supermoon. The best moment is moonrise: look east about 20 to 30 minutes after sunset, when it sits low and golden over the horizon.",
+   "q": "What is the name for the Moon's closest point to Earth in its orbit?",
+   "a": "Perigee.",
+   "source": {
+    "name": "BBC Sky at Night Magazine",
+    "url": "https://www.skyatnightmagazine.com/news/stargazing-december-2026"
+   },
+   "edition": "2026-12-02-pm",
+   "order": 14,
+   "id": "2026-12-02-pm-014"
+  },
+  {
+   "topic": "writing",
+   "kind": "story",
+   "title": "The bookshop's waiting chair",
+   "who": "Original",
+   "body": "The old bookshop had one chair, by the window, and a sign on it: 'For people who are waiting for someone.' Students waited there for friends. A grandfather waited there for a granddaughter at her tuition class next door. Nobody ever bought anything from that chair, and the owner never minded. 'Someone who waits among books,' she said, 'comes back when they have time.' She was right. They always did.",
+   "edition": "2026-12-02-pm",
+   "order": 13,
+   "id": "2026-12-02-pm-013"
+  },
+  {
+   "topic": "chess",
+   "kind": "fact",
+   "title": "Why it's called the French",
+   "body": "The French Defence (1.e4 e6) takes its name from an 1834 correspondence match between London and Paris. The Paris players used 1...e6 against London's 1.e4 and won that game, and the name stuck. It has been a solid, patient choice for Black ever since.",
+   "q": "Which match gave the French Defence its name?",
+   "a": "An 1834 correspondence match between London and Paris.",
+   "edition": "2026-12-02-pm",
+   "order": 12,
+   "id": "2026-12-02-pm-012"
+  },
+  {
+   "topic": "ai",
+   "kind": "news",
+   "title": "A database branch for every agent",
+   "body": "AWS described database branching for Amazon Aurora: an agent can get its own isolated copy of a production database to test changes on, without touching the live data. If the experiment goes wrong, the branch can simply be thrown away.",
+   "hook": "Wonder: what would you let an agent try if mistakes cost nothing?",
+   "source": {
+    "name": "ITPro",
+    "url": "https://www.itpro.com/it-infrastructure/live/aws-re-invent-2026-all-the-news-updates-and-announcements-from-the-day-one-keynote"
+   },
+   "edition": "2026-12-02-pm",
+   "order": 11,
+   "id": "2026-12-02-pm-011"
+  },
+  {
+   "topic": "wisdom",
+   "kind": "quote",
+   "title": "Our own opinion",
+   "who": "Marcus Aurelius, Meditations 12.4 (George Long translation)",
+   "body": "I have often wondered how it is that every man loves himself more than all the rest of men, but yet sets less value on his own opinion of himself than on the opinion of others.",
+   "edition": "2026-12-02-pm",
+   "order": 10,
+   "id": "2026-12-02-pm-010"
+  },
+  {
+   "topic": "history",
+   "kind": "fact",
+   "title": "Hampi's musical pillars",
+   "body": "In the Vittala temple at Hampi, built in the Vijayanagara period in the sixteenth century, slender stone pillars are carved around the main pillars of the hall. Tapped gently, they give off different ringing tones. The same temple courtyard holds the famous stone chariot.",
+   "hook": "Wonder: how would a sculptor tune a note into stone before cutting it?",
+   "edition": "2026-12-02-pm",
+   "order": 9,
+   "id": "2026-12-02-pm-009"
+  },
+  {
+   "topic": "mind",
+   "kind": "idea",
+   "title": "Interleaving: mix the practice",
+   "body": "Practising one kind of problem in a block (AAA, BBB, CCC) feels smooth. Mixing them (ABC, BCA, CAB) feels clumsier, yet in many studies it leads to better results on later tests. The mix forces you to decide which method fits each problem, and that choosing is exactly the skill a real test or a real job asks for.",
+   "q": "Why does interleaved practice help even though it feels harder?",
+   "a": "It makes you pick the right method for each problem, which blocked practice lets you skip.",
+   "edition": "2026-12-02-pm",
+   "order": 8,
+   "id": "2026-12-02-pm-008"
+  },
+  {
+   "topic": "facts",
+   "kind": "fact",
+   "title": "An octopus has three hearts",
+   "body": "Two small hearts push blood through the gills, and a third sends it around the body. The blood is blue, because it carries oxygen with a copper-based molecule, haemocyanin, rather than the iron-based haemoglobin we use.",
+   "hook": "Wonder: why might copper suit cold, low-oxygen water better than iron?",
+   "edition": "2026-12-02-pm",
+   "order": 7,
+   "id": "2026-12-02-pm-007"
+  },
+  {
+   "topic": "computing",
+   "kind": "fact",
+   "title": "ENIAC, programmed by hand",
+   "body": "ENIAC was shown to the public in February 1946 at the University of Pennsylvania. It used about 18,000 vacuum tubes and had no stored program: to give it a new problem, its programmers rewired plugboards and set rows of switches, which could take days. Six women, including Kay McNulty, Betty Jennings and Frances Bilas, worked out how to do that programming largely from wiring diagrams.",
+   "q": "How was ENIAC given a new problem to solve?",
+   "a": "By rewiring plugboards and setting switches; it had no stored program.",
+   "edition": "2026-12-02-pm",
+   "order": 6,
+   "id": "2026-12-02-pm-006"
+  },
+  {
+   "topic": "adhd",
+   "kind": "tip",
+   "title": "Borrow a body double",
+   "body": "Many people with ADHD find dull tasks easier with someone else quietly nearby, even if that person is doing something entirely different. It's often called body doubling. A friend on a video call, a library table, or a co-working session all count. Nobody has to supervise; their calm presence just helps you stay put.",
+   "hook": "Wonder: who could you sit beside for twenty minutes this week, each doing your own thing?",
+   "edition": "2026-12-02-pm",
+   "order": 5,
+   "id": "2026-12-02-pm-005"
+  },
+  {
+   "topic": "craft",
+   "kind": "idea",
+   "title": "Idempotency keys: same request, same answer",
+   "body": "A client sends 'pay ₹500', the network hiccups, and the client retries. Did the payment happen once or twice? An idempotency key fixes this: the client attaches a unique ID to the request, and the server stores the result under that ID. A retry with the same key gets the saved result back instead of a second payment. Keys usually expire after a day or so.",
+   "q": "What does the server return when it sees an idempotency key it has already processed?",
+   "a": "The stored result of the first request, without doing the work again.",
+   "edition": "2026-12-02-pm",
+   "order": 4,
+   "id": "2026-12-02-pm-004"
+  },
+  {
+   "topic": "space",
+   "kind": "news",
+   "title": "Gaia's fourth map of the Milky Way",
+   "body": "The European Space Agency released Gaia Data Release 4 today: about 1.5 trillion measurements of roughly two billion stars and other objects, drawn from five and a half years of the telescope's observations. Gaia itself finished its work in 2025, but astronomers will be reading this map for years, and a fifth release is planned for later this decade.",
+   "q": "About how many stars and other objects are in Gaia DR4?",
+   "a": "Roughly two billion.",
+   "source": {
+    "name": "Space.com",
+    "url": "https://space.com/astronomy/watch-live-europe-unveils-gaia-space-telescopes-largest-goldmine-of-cosmic-data-today"
+   },
+   "edition": "2026-12-02-pm",
+   "order": 3,
+   "id": "2026-12-02-pm-003"
+  },
+  {
+   "topic": "ai",
+   "kind": "news",
+   "title": "AWS Context: a map of what your data means",
+   "body": "At re:Invent this week AWS made AWS Context generally available. It builds a 'context graph' that tells agents what a company's tables and terms actually mean, so an agent asking about 'active customers' finds the right definition instead of guessing. AWS says creating the graphs is free.",
+   "hook": "Wonder: which word at your work means three different things to three different teams?",
+   "source": {
+    "name": "SiliconANGLE",
+    "url": "https://siliconangle.com/2026/12/02/proof-beats-promises-five-takeaways-from-matt-garmans-aws-reinvent-keynote/"
+   },
+   "edition": "2026-12-02-pm",
+   "order": 2,
+   "id": "2026-12-02-pm-002"
+  },
+  {
+   "topic": "writing",
+   "kind": "poem",
+   "title": "Evening, the bus window",
+   "who": "Original",
+   "body": "The bus window fogs\nand someone draws a small sun on it\nwith one finger.\nAt every stop it fades a little,\nthe streetlights moving through it,\nand by my stop it is only\na round, clear place\nto look out of.",
+   "edition": "2026-12-02-pm",
+   "order": 1,
+   "id": "2026-12-02-pm-001"
+  },
+  {
+   "topic": "chess",
+   "kind": "news",
+   "title": "Geneva: Game 7 opens with a French Exchange",
+   "body": "Javokhir Sindarov, leading 4–2, had White in Game 7 this evening and steered into a French Exchange: 1.e4 e6 2.d4 d5 3.exd5 exd5, a quiet, symmetrical pawn structure. The result wasn't in when this edition went out. Game 8 is tomorrow, 3 December, at 3 pm Geneva time (7:30 pm IST), with Gukesh taking White.",
+   "q": "Which pawn trade on move 3 defines the French Exchange?",
+   "a": "White plays exd5 and Black recaptures exd5, leaving symmetrical pawns.",
+   "source": {
+    "name": "ChessBase India",
+    "url": "https://chessbase.in/news-bites/game-7-starts-sindarov-goes-for-the-french-exchange"
+   },
+   "edition": "2026-12-02-pm",
+   "order": 0,
+   "id": "2026-12-02-pm-000"
+  },
   {
    "topic": "mind",
    "kind": "recall",
@@ -9747,353 +10097,6 @@
    "edition": "2026-11-18-am",
    "order": 20,
    "id": "2026-11-18-am-020"
-  },
-  {
-   "topic": "writing",
-   "kind": "idea",
-   "title": "Let a room tell you who lives there",
-   "body": "Before you describe a character, describe one corner of their room. A shelf of library books three weeks overdue, a mug washed and turned upside down, a calendar still on last month. Readers will build the person themselves, and they'll trust that person more because they did the work.",
-   "q": "What's a quick way to reveal a character without describing them?",
-   "a": "Show a few specific objects in their space and let the reader infer.",
-   "edition": "2026-11-18-am",
-   "order": 19,
-   "id": "2026-11-18-am-019"
-  },
-  {
-   "topic": "ai",
-   "kind": "news",
-   "title": "Google Maps can plan a multi-day trip",
-   "body": "Google Maps' Ask Maps feature can now build multi-day itineraries with live details about each stop, and you can adjust the plan mid-trip. Agent features can also look for appointments and contact local businesses on your behalf.",
-   "hook": "Wonder: which small errand would you happily hand to an agent first?",
-   "source": {
-    "name": "TechCrunch",
-    "url": "https://techcrunch.com/2026/11/16/google-maps-can-now-build-trip-itineraries-with-real-time-details-about-each-stop/"
-   },
-   "edition": "2026-11-18-am",
-   "order": 18,
-   "id": "2026-11-18-am-018"
-  },
-  {
-   "topic": "mind",
-   "kind": "tip",
-   "title": "Spread it out: the spacing effect",
-   "body": "Studying the same material in several shorter sessions with gaps between them beats one long session, even with the same total time. The gaps let you forget a little, and the effort of recalling it again is what strengthens memory. Try: today, in two days, then next week.",
-   "hook": "Wonder: what did you learn last week that you could gently recall right now?",
-   "edition": "2026-11-18-am",
-   "order": 17,
-   "id": "2026-11-18-am-017"
-  },
-  {
-   "topic": "chess",
-   "kind": "idea",
-   "title": "Philidor: the third-rank defence",
-   "body": "In a rook-and-pawn versus rook ending, the defending king sits in front of the pawn. Put your rook on your third rank (the sixth from the attacker's side) to keep the enemy king out. The moment the pawn steps onto that rank, swing your rook to the back and check from behind: the king has no shelter left.",
-   "q": "In the Philidor defence, what do you do once the pawn advances to your third rank?",
-   "a": "Move the rook to the far end and give checks from behind.",
-   "edition": "2026-11-18-am",
-   "order": 16,
-   "id": "2026-11-18-am-016"
-  },
-  {
-   "topic": "facts",
-   "kind": "fact",
-   "title": "A flamboyance of flamingos",
-   "body": "A group of flamingos is called a flamboyance. Their pink comes from pigments called carotenoids in the algae and brine shrimp they eat; chicks hatch grey and turn pink over a couple of years.",
-   "q": "Where does a flamingo's pink colour come from?",
-   "a": "Carotenoid pigments in its food, such as algae and brine shrimp.",
-   "edition": "2026-11-18-am",
-   "order": 15,
-   "id": "2026-11-18-am-015"
-  },
-  {
-   "topic": "craft",
-   "kind": "idea",
-   "title": "Java 14: switch as an expression",
-   "body": "Since Java 14 (JEP 361), switch can return a value, and arrow labels don't fall through:\n\nint days = switch (month) {\n  case FEB -> 28;\n  case APR, JUN, SEP, NOV -> 30;\n  default -> 31;\n};\n\nNo break statements, and over an enum the compiler checks that every case is covered when you leave out default.",
-   "q": "Do arrow-style case labels fall through to the next case?",
-   "a": "No. Each arrow case runs only its own expression or block.",
-   "edition": "2026-11-18-am",
-   "order": 14,
-   "id": "2026-11-18-am-014"
-  },
-  {
-   "topic": "space",
-   "kind": "news",
-   "title": "A fresh supernova, close enough to photograph",
-   "body": "A new Type Ia supernova, the explosion of a white dwarf star, has appeared in a spiral galaxy about 50 million light-years away. That is near by cosmic standards, so professionals have already begun detailed follow-up, and it is bright enough for skilled amateur astrophotographers to capture too.",
-   "hook": "Wonder: what was Earth like when that light set out?",
-   "source": {
-    "name": "Universe Today",
-    "url": "https://www.universetoday.com/articles/this-supernova-is-50-million-light-years-away-but-thats-close-enough-for-astronomers"
-   },
-   "edition": "2026-11-18-am",
-   "order": 13,
-   "id": "2026-11-18-am-013"
-  },
-  {
-   "topic": "writing",
-   "kind": "story",
-   "title": "The umbrella mender's map",
-   "body": "The umbrella mender kept a map of the town with tiny pencil dots: one for every umbrella he had fixed. After forty years the dots made a cloud over the old market, thinning toward the hills. A girl asked what it showed. 'Where people kept walking,' he said, 'even when it rained.'",
-   "edition": "2026-11-18-am",
-   "order": 12,
-   "id": "2026-11-18-am-012"
-  },
-  {
-   "topic": "ai",
-   "kind": "news",
-   "title": "Tencent releases Hy4 flash, a fast multimodal model",
-   "body": "Tencent has launched Hy4 flash, a multimodal model with 224 billion total parameters, of which only about 12 billion are active for any one request. It accepts up to a million tokens of context and is priced for high-volume, everyday workflows.",
-   "q": "Why can a 224-billion-parameter model be cheap to run?",
-   "a": "Only about 12 billion parameters are active per request (a mixture-of-experts style design).",
-   "source": {
-    "name": "Tencent",
-    "url": "https://www.tencent.com/tencent-launches-hy4-flash-to-power-high-speed-cost-efficient-ai-deployment-for-everyday-workflows/"
-   },
-   "edition": "2026-11-18-am",
-   "order": 11,
-   "id": "2026-11-18-am-011"
-  },
-  {
-   "topic": "wisdom",
-   "kind": "quote",
-   "title": "Very little is needed",
-   "body": "Very little is needed to make a happy life; it is all within yourself, in your way of thinking.",
-   "who": "Marcus Aurelius, Meditations 7.67",
-   "edition": "2026-11-18-am",
-   "order": 10,
-   "id": "2026-11-18-am-010"
-  },
-  {
-   "topic": "computing",
-   "kind": "fact",
-   "title": "Hedy Lamarr's frequency-hopping patent",
-   "body": "In 1942 the actress Hedy Lamarr and the composer George Antheil received a US patent for 'frequency hopping': switching a radio signal among many channels in a pattern known only to sender and receiver. Antheil's idea for syncing it came from player-piano rolls. The patent wasn't put to use at the time, but frequency hopping is now part of everyday radio technology such as Bluetooth.",
-   "hook": "Wonder: what other inventions began with someone borrowing an idea from music?",
-   "edition": "2026-11-18-am",
-   "order": 9,
-   "id": "2026-11-18-am-009"
-  },
-  {
-   "topic": "history",
-   "kind": "fact",
-   "title": "The Shore Temple at Mamallapuram",
-   "body": "The Shore Temple at Mamallapuram stands right at the edge of the Bay of Bengal. It was built in granite blocks in the early 8th century under the Pallava king Narasimhavarman II, also called Rajasimha. It is among the earliest structural stone temples in South India, and part of a UNESCO World Heritage Site since 1984.",
-   "q": "Which dynasty built the Shore Temple at Mamallapuram?",
-   "a": "The Pallavas, under Narasimhavarman II (Rajasimha).",
-   "edition": "2026-11-18-am",
-   "order": 8,
-   "id": "2026-11-18-am-008"
-  },
-  {
-   "topic": "mind",
-   "kind": "idea",
-   "title": "The generation effect",
-   "body": "Information you produce yourself sticks better than information you just read. In classic experiments (Slamecka and Graf, 1978), people remembered words better when they completed them from a clue (hot: c_ _ _) than when they read the full pair. So before checking an answer, try to produce it, even roughly.",
-   "q": "What is the generation effect?",
-   "a": "We remember information better when we generate it ourselves than when we simply read it.",
-   "edition": "2026-11-18-am",
-   "order": 7,
-   "id": "2026-11-18-am-007"
-  },
-  {
-   "topic": "adhd",
-   "kind": "tip",
-   "title": "Keep a parking lot for stray thoughts",
-   "body": "While you focus, keep a scrap of paper or a note titled 'Parking lot'. When a thought pops up (reply to Ravi, buy batteries, look up that song), write three words and go back. The thought is safe, so your brain can let go of it. Clear the lot at your next break.",
-   "hook": "Wonder: how many of today's 'urgent' thoughts will still feel urgent at your break?",
-   "edition": "2026-11-18-am",
-   "order": 6,
-   "id": "2026-11-18-am-006"
-  },
-  {
-   "topic": "chess",
-   "kind": "news",
-   "title": "Giri and Firouzja take first-day leads in Budapest",
-   "body": "The Total Chess semifinals began on 17 November. Anish Giri beat Maxime Vachier-Lagrave 14.5-5.5 on the day, winning the long Fast Classic game with White. Alireza Firouzja swept all four blitz games against Fabiano Caruana and won the day 12-8. Each semifinal runs two days, and the final is set for 19-20 November.",
-   "hook": "Wonder: how would you pace yourself in a match that mixes blitz, rapid and classical games?",
-   "source": {
-    "name": "Total Chess",
-    "url": "https://www.totalchess.com/news/giri-and-firouzja-take-first-day-leads-in-total-chess-semifinals"
-   },
-   "edition": "2026-11-18-am",
-   "order": 5,
-   "id": "2026-11-18-am-005"
-  },
-  {
-   "topic": "craft",
-   "kind": "idea",
-   "title": "Bloom filters: 'definitely not' or 'maybe'",
-   "body": "A Bloom filter is a small bit array plus a few hash functions. To add an item, set the bits its hashes point to. To check an item, look at those bits: if any is 0, the item was definitely never added; if all are 1, it was probably added. No false negatives, a tunable rate of false positives. Databases use them to skip disk reads for keys that aren't there.",
-   "q": "Can a Bloom filter ever say 'not present' for an item that was added?",
-   "a": "No. It can give false positives, never false negatives.",
-   "edition": "2026-11-18-am",
-   "order": 4,
-   "id": "2026-11-18-am-004"
-  },
-  {
-   "topic": "facts",
-   "kind": "fact",
-   "title": "Wombats make cube-shaped droppings",
-   "body": "Wombats are the only animals known to produce cube-shaped droppings. A 2021 study found it comes from the last part of the intestine, where walls of different stiffness press the waste into corners as it dries. Wombats stack them on rocks and logs as scent markers, and cubes don't roll away.",
-   "q": "Why might cube-shaped droppings be handy for a wombat?",
-   "a": "They stay put on rocks and logs, where wombats use them as scent markers.",
-   "edition": "2026-11-18-am",
-   "order": 3,
-   "id": "2026-11-18-am-003"
-  },
-  {
-   "topic": "space",
-   "kind": "news",
-   "title": "A lander for Callisto, Jupiter's quiet moon",
-   "body": "China has outlined plans for a small lander on Callisto, the outermost of Jupiter's four big Galilean moons, carrying two proposed instruments. It would be only the second landing on a Solar System body beyond Mars (the first was Huygens on Titan in 2005). Callisto's ancient surface is among the most heavily cratered in the Solar System, a record of billions of years of gentle bombardment.",
-   "q": "Which of Jupiter's four Galilean moons orbits farthest out?",
-   "a": "Callisto.",
-   "source": {
-    "name": "Universe Today",
-    "url": "https://www.universetoday.com/articles/china-signals-its-intention-to-land-on-jupiters-moon-callisto"
-   },
-   "edition": "2026-11-18-am",
-   "order": 2,
-   "id": "2026-11-18-am-002"
-  },
-  {
-   "topic": "writing",
-   "kind": "poem",
-   "title": "Wednesday, the first bus",
-   "body": "The first bus sighs at the corner,\nempty, lit like a lantern on wheels.\nThe driver nods to no one in particular.\nI nod back. That counts.\nThe whole day is still folded,\nlike a letter nobody has opened yet.",
-   "edition": "2026-11-18-am",
-   "order": 1,
-   "id": "2026-11-18-am-001"
-  },
-  {
-   "topic": "ai",
-   "kind": "news",
-   "title": "Hugging Face now routes model calls through OpenRouter",
-   "body": "Hugging Face has teamed up with OpenRouter: language-model requests made through Hugging Face can now be routed via OpenRouter, which picks a provider by price, speed and reliability. Developers keep the same Hugging Face token and API, so nothing in their code has to change.",
-   "hook": "Wonder: what would you build if switching model providers cost nothing?",
-   "source": {
-    "name": "Hugging Face blog",
-    "url": "https://huggingface.co/blog/openrouter"
-   },
-   "edition": "2026-11-18-am",
-   "order": 0,
-   "id": "2026-11-18-am-000"
-  },
-  {
-   "topic": "mind",
-   "kind": "recall",
-   "title": "Quick retrieval: this edition",
-   "body": "Try answering before you peek. Pulling an answer out of memory strengthens it more than re-reading does.",
-   "q": "1) Which numbers did Lovelace's Note G compute? 2) How many years old was Aryabhata when he wrote the Aryabhatiya? 3) In the Lucena position, what do you build?",
-   "a": "1) Bernoulli numbers. 2) 23. 3) A bridge: the rook goes to the fourth rank to block checks.",
-   "edition": "2026-11-17-pm",
-   "order": 30,
-   "id": "2026-11-17-pm-030"
-  },
-  {
-   "topic": "writing",
-   "kind": "poem",
-   "title": "Night, the neem tree",
-   "body": "The neem keeps a few leaves awake\nto talk to the streetlight.\nThe rest have folded into the dark,\nthe way a house goes quiet room by room.\nI leave the window open a hand's width:\nenough for the tree,\nenough for me.",
-   "edition": "2026-11-17-pm",
-   "order": 29,
-   "id": "2026-11-17-pm-029"
-  },
-  {
-   "topic": "facts",
-   "kind": "fact",
-   "title": "The panda's extra 'thumb'",
-   "body": "A giant panda can grip bamboo with what looks like a sixth finger. It isn't a true thumb: it's an enlarged wrist bone, the radial sesamoid, which acts like a thumb pad the panda presses bamboo against.",
-   "q": "What is a giant panda's 'thumb' really?",
-   "a": "An enlarged wrist bone, the radial sesamoid.",
-   "edition": "2026-11-17-pm",
-   "order": 28,
-   "id": "2026-11-17-pm-028"
-  },
-  {
-   "topic": "wisdom",
-   "kind": "quote",
-   "body": "Learn thoroughly what is worth learning; and having learned it, live by it.",
-   "who": "Thirukkural 391 (own rendering)",
-   "hook": "Wonder: what did you learn this year that you're now living by?",
-   "edition": "2026-11-17-pm",
-   "order": 27,
-   "id": "2026-11-17-pm-027"
-  },
-  {
-   "topic": "ai",
-   "kind": "idea",
-   "title": "Tell the agent what 'done' looks like",
-   "body": "Agents stop either too early or never. Before you hand over a task, write two or three checks that mean it's finished: 'the tests pass', 'the page loads with no console errors', 'the summary is under 200 words'. The agent can then test its own work against them, and you can check the same list in a minute.",
-   "hook": "Wonder: what's the one check that would tell you a task is really done?",
-   "edition": "2026-11-17-pm",
-   "order": 26,
-   "id": "2026-11-17-pm-026"
-  },
-  {
-   "topic": "chess",
-   "kind": "fact",
-   "title": "The Lewis chessmen",
-   "body": "In 1831, on the Isle of Lewis in Scotland's Outer Hebrides, a hoard of carved chess pieces turned up, most of them made from walrus ivory in the 12th century, probably in Norway. The rooks are warriors biting their shields, the queens rest their cheeks on their hands. Most are now in the British Museum, the rest in the National Museum of Scotland.",
-   "hook": "Wonder: what would your own carved chess set look like?",
-   "edition": "2026-11-17-pm",
-   "order": 25,
-   "id": "2026-11-17-pm-025"
-  },
-  {
-   "topic": "computing",
-   "kind": "fact",
-   "title": "Grace Hopper's nanoseconds",
-   "body": "Rear Admiral Grace Hopper liked to hand out pieces of wire about 30 cm (11.8 inches) long. Each was the distance light travels in a nanosecond, a billionth of a second. She used them to show why signals take time and why smaller, closer components make computers faster.",
-   "q": "Roughly how far does light travel in one nanosecond?",
-   "a": "About 30 cm (just under a foot).",
-   "edition": "2026-11-17-pm",
-   "order": 24,
-   "id": "2026-11-17-pm-024"
-  },
-  {
-   "topic": "craft",
-   "kind": "idea",
-   "title": "Request coalescing: one trip for many askers",
-   "body": "When a popular cache entry expires, hundreds of requests may miss at the same moment and all hit the database for the same row. Request coalescing (Go calls it 'singleflight') lets the first request do the fetch while the others wait for its result. In Java, a ConcurrentHashMap of in-flight CompletableFutures does the job: the first caller puts the future, the rest join it.",
-   "q": "What problem does request coalescing solve?",
-   "a": "Many simultaneous cache misses for the same key all hitting the backend; only one fetch is made and shared.",
-   "edition": "2026-11-17-pm",
-   "order": 23,
-   "id": "2026-11-17-pm-023"
-  },
-  {
-   "topic": "space",
-   "kind": "fact",
-   "title": "Blue sunsets on Mars",
-   "body": "On Mars, the daytime sky is butterscotch, but sunsets glow blue around the Sun. Fine Martian dust scatters blue light forward, close to the direction of the light source, so the blue gathers around the setting Sun. NASA's Curiosity rover photographed one in 2015.",
-   "q": "What colour is the glow around the Sun at a Martian sunset?",
-   "a": "Blue.",
-   "edition": "2026-11-17-pm",
-   "order": 22,
-   "id": "2026-11-17-pm-022"
-  },
-  {
-   "topic": "adhd",
-   "kind": "tip",
-   "title": "Stop where it's easy to start",
-   "body": "End a work session just before a clear, easy next step, not at a natural finish. Leave a sentence half-written or the next function named but empty, with a note: 'next: fill this in'. Tomorrow's start is then a small, obvious action instead of a blank page, and getting going is often the hardest part.",
-   "hook": "Wonder: where could you leave today's work slightly unfinished, on purpose?",
-   "edition": "2026-11-17-pm",
-   "order": 21,
-   "id": "2026-11-17-pm-021"
-  },
-  {
-   "topic": "history",
-   "kind": "fact",
-   "title": "Aryabhata's book at twenty-three",
-   "body": "The astronomer Aryabhata wrote the Aryabhatiya in 499 CE, saying he was 23 years old. In compact Sanskrit verse it covers arithmetic, algebra, trigonometry and astronomy, gives pi as about 3.1416, and suggests that the stars' daily motion comes from Earth turning on its axis. India's first satellite, launched in 1975, was named after him.",
-   "q": "What did Aryabhata say causes the stars' daily motion?",
-   "a": "Earth spinning on its axis.",
-   "edition": "2026-11-17-pm",
-   "order": 20,
-   "id": "2026-11-17-pm-020"
   }
  ]
 }
