@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Fortress Repertoire</title>
+  <meta name="description" content="A King's Indian, Pirc and Modern repertoire for club players: what opponents actually play, a line trainer that makes you play every line, middlegame plans, and five original story games.">
+  <script>(function(){var t=null;try{t=localStorage.getItem("dml-theme");}catch(e){}if(t!=="light"&&t!=="dark")t="light";document.documentElement.setAttribute("data-theme",t);})();</script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,wght@0,400;0,500;0,700;1,400&family=Fraunces:ital,opsz,wght@0,9..144,600;0,9..144,700;1,9..144,600&family=JetBrains+Mono:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="chess.css">
+  <style>
+    .dim { color: var(--dim); } .small { font-size: 13.5px; }
+    .hero.slim { padding: 54px 0 20px; }
+    .hero.slim .hero-in { grid-template-columns: 1fr; max-width: 820px; }
+    .stats { display: grid; grid-template-columns: repeat(4, 1fr); gap: 10px; margin: 20px 0 6px; }
+    .stats div { background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 10px 12px; text-align: center; }
+    .stats b { display: block; font: 700 26px var(--font-display); color: var(--gold); }
+    .stats span { font-size: 13px; color: var(--soft); }
+    @media (max-width: 640px) { .stats { grid-template-columns: repeat(2, 1fr); } }
+
+    /* radar forks */
+    .forks { display: grid; grid-template-columns: repeat(2, 1fr); gap: 14px; }
+    @media (max-width: 760px) { .forks, .rules { grid-template-columns: 1fr !important; } }
+    .fork { background: var(--card); border: 1px solid var(--line); border-radius: 14px; padding: 14px 15px; }
+    .fork .q { font: 700 16.5px/1.3 var(--font-display); }
+    .fork .pth { font: 600 12px var(--font-mono); color: var(--dim); margin: 4px 0 10px; }
+    .frow { display: grid; grid-template-columns: 74px 1fr 96px; gap: 8px; align-items: center; width: 100%; background: none; border: 0; padding: 5px 4px; border-radius: 8px; cursor: pointer; color: var(--ink); text-align: left; }
+    .frow:hover { background: var(--card2); }
+    .frow .mv { font: 700 14px var(--font-mono); }
+    .frow .bar { height: 9px; background: var(--card2); border-radius: 99px; overflow: hidden; border: 1px solid var(--line); }
+    .frow .bar i { display: block; height: 100%; background: var(--teal); border-radius: 99px; }
+    .tier { font: 700 10.5px var(--font-mono); letter-spacing: .05em; text-transform: uppercase; padding: 2px 7px; border-radius: 99px; white-space: nowrap; }
+    .tier.t5 { background: rgba(201,42,42,.12); color: var(--red); } .tier.t4 { background: rgba(217,72,15,.12); color: var(--orange); }
+    .tier.t3 { background: rgba(168,101,10,.12); color: var(--gold); } .tier.t2 { background: rgba(11,114,133,.12); color: var(--teal); } .tier.t1 { background: rgba(103,65,217,.1); color: var(--violet); }
+
+    /* trainer */
+    .doors { display: grid; grid-template-columns: repeat(5, 1fr); gap: 8px; margin-bottom: 10px; }
+    .door { text-align: left; background: var(--card); border: 1.5px solid var(--line2); border-radius: 12px; padding: 9px 11px; cursor: pointer; color: var(--ink); font: 500 14px var(--font-body); }
+    .door b { display: block; font-size: 14.5px; } .door small { color: var(--dim); font-size: 12px; line-height: 1.3; display: block; }
+    .door.on { border-color: var(--gold); box-shadow: 0 0 0 3px rgba(168,101,10,.15); }
+    @media (max-width: 860px) { .doors { grid-template-columns: repeat(2, 1fr); } .door:last-child { grid-column: span 2; } }
+    .modes { display: flex; gap: 6px; justify-content: center; flex-wrap: wrap; margin: 6px 0 12px; }
+    .modes button { border: 1px solid var(--line2); background: var(--card2); border-radius: 99px; padding: 6px 13px; font: 600 13px var(--font-body); color: var(--soft); cursor: pointer; }
+    .modes button.on { background: var(--ink); color: var(--bg); border-color: transparent; }
+    .progress { height: 7px; background: var(--card2); border: 1px solid var(--line); border-radius: 99px; overflow: hidden; max-width: 420px; margin: 4px auto 14px; }
+    .progress i { display: block; height: 100%; background: linear-gradient(90deg, var(--teal), var(--green)); width: 0; transition: width .5s; }
+    #trLog { display: flex; flex-direction: column; gap: 6px; margin: 8px 0; }
+    #trLog .lg { font-size: 15px; line-height: 1.45; padding: 7px 10px; border-radius: 10px; background: var(--card2); border: 1px solid var(--line); animation: fadeUp .3s; }
+    #trLog .lg:not(:first-child) { opacity: .6; }
+    #trLog .lg .mv { font: 700 13.5px var(--font-mono); }
+    #trLog .who-w, #trLog .who-b { font: 700 10.5px var(--font-mono); text-transform: uppercase; letter-spacing: .1em; padding: 1px 6px; border-radius: 5px; margin-right: 2px; }
+    #trLog .who-w { background: var(--ink); color: var(--bg); } #trLog .who-b { background: var(--gold); color: #fff; }
+    .trline { font: 600 13px var(--font-mono); color: var(--soft); display: flex; flex-wrap: wrap; gap: 2px 5px; margin: 6px 0 2px; }
+    .trline .no { color: var(--dim); }
+    .planbox { display: none; margin-top: 10px; background: var(--card2); border: 1px solid var(--gold); border-radius: 14px; padding: 13px 15px; }
+    .planbox.show { display: block; animation: fadeUp .4s; }
+    .planbox .lbl, .lesson-box .lbl { font: 700 11px var(--font-mono); letter-spacing: .14em; color: var(--gold); text-transform: uppercase; }
+    .planbox h4 { font-size: 21px; margin: 4px 0 4px; }
+    .hook { font-style: italic; color: var(--soft); margin: 0 0 8px; }
+    .planbox ol, .plancard ol, .steps { margin: 0 0 10px; padding-left: 20px; font-size: 15.5px; }
+    .planbox li, .plancard li, .steps li { margin-bottom: 4px; }
+    .ctrls button.wait { animation: pulse 1.2s infinite; }
+    @keyframes pulse { 50% { opacity: .45; } }
+    .maptools { display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 8px; margin: 26px 0 8px; }
+    .mapgrp { background: var(--card); border: 1px solid var(--line); border-radius: 12px; margin-bottom: 8px; }
+    .mapgrp summary { cursor: pointer; padding: 11px 14px; list-style: none; display: flex; justify-content: space-between; gap: 8px; }
+    .mapgrp summary::-webkit-details-marker { display: none; }
+    .mapgrp .cnt { font: 700 13px var(--font-mono); color: var(--teal); }
+    .maplist { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 6px; padding: 0 10px 12px; }
+    .mapitem { display: grid; grid-template-columns: 22px 1fr; gap: 0 6px; text-align: left; background: var(--card2); border: 1px solid var(--line); border-radius: 10px; padding: 7px 9px; cursor: pointer; color: var(--ink); }
+    .mapitem:hover { border-color: var(--gold); }
+    .mapitem .ic { grid-row: span 2; font-size: 15px; color: var(--dim); } .mapitem.s1 .ic { color: var(--teal); } .mapitem.s2 .ic { color: var(--gold); }
+    .mapitem .nm { font: 700 13.5px var(--font-body); } .mapitem .pth { font: 500 11px var(--font-mono); color: var(--dim); overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+
+    /* demos + games */
+    .chips.center { justify-content: center; margin-bottom: 6px; }
+    .chip.on { background: var(--ink); color: var(--bg); border-color: transparent; }
+    .intro .story p { margin: 0 0 8px; font-size: 15.5px; }
+    .intro { margin-bottom: 8px; }
+    .tg { font: 700 11px var(--font-mono); padding: 2px 7px; border-radius: 99px; margin-left: 4px; text-transform: uppercase; letter-spacing: .05em; }
+    .tg.good { background: rgba(43,138,62,.12); color: var(--green); } .tg.bad { background: rgba(201,42,42,.12); color: var(--red); } .tg.key { background: rgba(168,101,10,.14); color: var(--gold); }
+    .movelist .m.k-good { box-shadow: inset 0 -2px 0 var(--green); } .movelist .m.k-bad { box-shadow: inset 0 -2px 0 var(--red); } .movelist .m.k-key { box-shadow: inset 0 -2px 0 var(--gold); }
+    .pq { background: rgba(168,101,10,.07); border: 1.5px dashed var(--gold); border-radius: 14px; padding: 11px 13px; margin: 6px 0 10px; animation: fadeUp .35s; }
+    .pq .q { font-weight: 700; }
+    .viewer .narr { min-height: 110px; }
+    .gdeck { display: grid; grid-template-columns: repeat(5, 1fr); gap: 8px; }
+    .gcard { text-align: left; background: var(--card); border: 1.5px solid var(--line2); border-radius: 12px; padding: 10px 12px; cursor: pointer; color: var(--ink); display: flex; flex-direction: column; gap: 2px; }
+    .gcard .n { font: 700 10.5px var(--font-mono); letter-spacing: .14em; color: var(--dim); text-transform: uppercase; }
+    .gcard b { font: 700 16px/1.2 var(--font-display); }
+    .gcard small { color: var(--soft); font-size: 12px; line-height: 1.3; } .gcard .res { color: var(--dim); }
+    .gcard.on { border-color: var(--gold); box-shadow: 0 0 0 3px rgba(168,101,10,.15); }
+    .gcard.done .n::after { content: " ✓"; color: var(--green); }
+    @media (max-width: 860px) { .gdeck { grid-template-columns: repeat(2, 1fr); } .gcard:last-child { grid-column: span 2; } }
+    .lesson-box { display: grid; gap: 10px; margin-top: 14px; animation: fadeUp .4s; }
+    .lesson-box .col { border-radius: 12px; padding: 11px 13px; border: 1px solid var(--line2); background: var(--card2); }
+    .lesson-box .col.ok { border-left: 4px solid var(--green); } .lesson-box .col.no { border-left: 4px solid var(--red); } .lesson-box .col.mem { border-left: 4px solid var(--gold); }
+    .lesson-box ul { margin: 4px 0 0; padding-left: 18px; font-size: 15px; } .lesson-box p { margin: 4px 0 0; font-size: 15px; }
+    .lesson-box .col.ok .lbl { color: var(--green); } .lesson-box .col.no .lbl { color: var(--red); }
+    .moreplans { display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: 8px; margin-top: 10px; }
+    .plancard { background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 0 14px; }
+    .plancard summary { cursor: pointer; padding: 11px 0; list-style: none; }
+    .plancard summary::-webkit-details-marker { display: none; }
+    .plancard summary b { display: block; font: 700 16px var(--font-display); } .plancard summary small { color: var(--dim); font-size: 12px; }
+    .rules { display: grid; grid-template-columns: repeat(2, 1fr); gap: 10px; margin-top: 14px; }
+    .rules div { background: var(--card); border: 1px solid var(--line); border-left: 4px solid var(--teal); border-radius: 12px; padding: 11px 13px; font-size: 15px; }
+    .rules b { display: block; font-family: var(--font-display); font-size: 16.5px; }
+  </style>
+</head>
+<body>
+
+<header class="bar">
+  <div class="bar-in">
+    <a class="home" href="../">← <span>Field Notes</span></a>
+    <span class="logo">The Fortress Repertoire</span>
+    <span class="grow"></span>
+    <a class="pill" href="fianchetto.html" title="The Fianchetto Family: the ideas">🏰<span class="hide-sm"> Ideas</span></a>
+    <a class="pill score-pill" id="scorePill" href="#trainer" title="Lines played">♞ 0</a>
+    <button class="pill" id="themebtn" type="button" aria-label="Toggle light or dark mode">☀️ Light</button>
+  </div>
+</header>
+
+<section class="hero slim">
+  <div class="wide hero-in">
+    <div>
+      <span class="eyebrow">Chess · your King's Indian, Pirc &amp; Modern repertoire · club level</span>
+      <h1>Know the road.<br><em>Then walk it.</em></h1>
+      <p class="lede">The <a href="fianchetto.html">Fianchetto Family</a> page taught you the ideas. This page turns them into a repertoire: what club opponents actually throw at you, a trainer that makes <b>you</b> play every line until your hands know it, the middlegame plan waiting at the end of each one, and five original games told as stories.</p>
+      <div class="stats">
+        <div><b id="stLines">64</b><span>lines to play</span></div>
+        <div><b>34</b><span>middlegame plans</span></div>
+        <div><b>5</b><span>story games</span></div>
+        <div><b>1</b><span>fortress for all of it</span></div>
+      </div>
+      <div class="ctas"><a class="btn" href="#trainer">Start playing lines ↓</a><a class="btn ghost" href="#radar">What they'll play</a><a class="btn ghost" href="#games">Story games</a></div>
+    </div>
+  </div>
+</section>
+
+<section class="block" id="radar" style="padding-top:40px">
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="num">01 · THE RADAR</div>
+      <h2>What they'll throw at you</h2>
+      <p>At club level (roughly 1200–1700 online blitz and rapid), most opponents choose from a small menu. Here are the four forks in the road you'll meet most. Tap any move to drill that line.</p>
+    </div>
+  </div>
+  <div class="wide"><div class="forks" id="radarForks"></div></div>
+  <div class="wrap">
+    <p class="dim small" style="text-align:center;margin-top:12px">How common each move is comes from general knowledge of club-level games, shown as rough bands, not exact percentages. I couldn't pull a live database from here, so treat the bars as a guide to what to prepare first.</p>
+    <div class="rules">
+      <div><b>Most club players play the London.</b>Against 1.d4 Nf6 2.Nf3, expect Bf4 more than anything. Your answer: …Nbd7, …Qe8, …e5.</div>
+      <div><b>Against 1.e4, the Bc4 crowd.</b>Club players love a bishop on c4. If they castle, the fork trick …Nxe4 and …d5 is waiting.</div>
+      <div><b>The 150 Attack is everywhere.</b>Be3 + Qd2 means Bh6 and h4 are coming. Don't castle into it: …c6 and …b5 first.</div>
+      <div><b>The King's Indian main road.</b>Nf3, Be2, O-O. After …e5 and d5, the storm: knight back, …f5.</div>
+    </div>
+  </div>
+</section>
+
+<section class="block" id="trainer" style="border-top:1px solid var(--line)">
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="num">02 · THE LINE TRAINER</div>
+      <h2>Play it until your hands know it</h2>
+      <p>You have Black. The computer plays White the way club players do, and you have to find each repertoire move yourself. Every line ends with its middlegame plan. <b>Explore</b> mode steers you towards lines you haven't played yet.</p>
+    </div>
+  </div>
+  <div class="wide">
+    <div class="doors" id="doors"></div>
+    <div class="modes" id="modes"><button type="button" class="on" data-m="explore">🧭 Explore new lines</button><button type="button" data-m="real">🎲 Realistic (like real games)</button></div>
+    <div class="scoreline" id="trScore"></div>
+    <div class="progress"><i id="trBar"></i></div>
+    <div class="viewer">
+      <div><div class="vb" id="trBoard"></div></div>
+      <div class="vt">
+        <div class="title" id="trTitle"></div>
+        <div class="trline" id="trLine"></div>
+        <div class="status" id="trStatus"></div>
+        <div class="ctrls">
+          <button id="trHint" type="button">💡 Hint</button>
+          <button id="trRestart" type="button">↺ Replay line</button>
+          <button id="trNew" type="button">🔀 New line</button>
+          <button id="trNext" class="main" type="button" style="display:none">Next line ▶</button>
+        </div>
+        <div id="trLog"></div>
+        <div class="planbox" id="trPlan"></div>
+      </div>
+    </div>
+    <div class="maptools"><b style="font-family:var(--font-display);font-size:20px">🗺️ The repertoire map</b><button class="btn small ghost" id="trReset" type="button">Reset progress</button></div>
+    <p class="dim small" style="margin:0 0 10px">Every line in the repertoire. ○ not played yet · ✓ played · ★ played clean (no hints, no slips). Tap a line to drill it.</p>
+    <div id="trMap"></div>
+  </div>
+</section>
+
+<section class="block" id="plans" style="border-top:1px solid var(--line)">
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="num">03 · AFTER THE OPENING</div>
+      <h2>The middlegame plans</h2>
+      <p>An opening is only a road to a middlegame. Pick a plan and step through it: the hook to remember it, three steps, and the moves themselves.</p>
+    </div>
+  </div>
+  <div class="wide">
+    <div class="chips center" id="demoChips"></div>
+    <div class="viewer" id="demoViewer"></div>
+    <h3 style="margin-top:26px">More plans in the map</h3>
+    <p class="dim small" style="margin:0">The rarer lines have their plans here, without a demo.</p>
+    <div class="moreplans" id="morePlans"></div>
+  </div>
+</section>
+
+<section class="block" id="games" style="border-top:1px solid var(--line)">
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="num">04 · STORY GAMES</div>
+      <h2>Five games to remember</h2>
+      <p>Five original games, made for this page: four wins and one painful loss. Each one stops at the big moments to ask what you'd play, and ends with what went right, what went wrong, and a story to hang it on.</p>
+    </div>
+  </div>
+  <div class="wide">
+    <div class="gdeck" id="gameDeck"></div>
+    <div class="viewer" id="gameViewer"></div>
+    <div class="pagenav"><a class="btn" href="fianchetto.html">🏰 The Fianchetto Family: the ideas</a><a class="btn ghost" href="middlegame.html">Middlegame principles</a><a class="btn ghost" href="../">← Field Notes</a></div>
+  </div>
+</section>
+
+<footer>
+  Every line, plan and game on this page was replayed move by move with python-chess and checked with Stockfish 16: every repertoire move stays within about 0.6 of a pawn of the engine's choice (one exception: after 1.d4 Nf6 2.Nc3 the engine prefers …d5, but …g6 keeps you in your fortress and is fine at club level), and every "mistake" label matches a real drop in the engine's evaluation. The engine rates most King's Indian and Pirc positions as slightly better for White; that's normal for these openings and doesn't matter much at club level.<br>
+  The five story games are original, composed for this page with engine help; they aren't real games between real players. History in outline: the Alps, Troy, Pompeii, the Maginot Line. Pieces: "cburnett" set by Colin M.L. Burnett, CC BY-SA 3.0, via lichess.org.
+</footer>
+
+<script src="board.js"></script>
+<script src="rep-data.js"></script>
+<script src="rep.js"></script>
+</body>
+</html>
