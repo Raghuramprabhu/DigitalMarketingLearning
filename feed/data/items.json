@@ -1,6 +1,344 @@
 {
- "updated": "2026-12-02T17:15:06+00:00",
+ "updated": "2026-12-03T02:16:22+00:00",
  "items": [
+  {
+   "topic": "mind",
+   "kind": "recall",
+   "title": "Quick retrieval: this edition",
+   "body": "Try these from memory before scrolling back.",
+   "q": "1) What is the generation effect? 2) What does a Bloom filter never get wrong? 3) What is the score in Geneva?",
+   "a": "1) You remember what you produce better than what you read. 2) 'Not there' is always true; no false negatives. 3) Sindarov leads Gukesh 4.5–2.5.",
+   "edition": "2026-12-03-am",
+   "order": 29,
+   "id": "2026-12-03-am-029"
+  },
+  {
+   "topic": "writing",
+   "kind": "poem",
+   "title": "Night, the last bus home",
+   "who": "Original",
+   "body": "The last bus hums along its route\nwith three of us and a sleeping driver's radio,\nlights passing over our hands like tide.\nNo one speaks. No one needs to.\nAt my stop the doors fold open,\nthe cold says good evening,\nand the bus carries its small warm room away.",
+   "edition": "2026-12-03-am",
+   "order": 28,
+   "id": "2026-12-03-am-028"
+  },
+  {
+   "topic": "history",
+   "kind": "fact",
+   "title": "Pallanguzhi, a board of fourteen pits",
+   "body": "Pallanguzhi is a traditional South Indian game of the mancala family. The board has two rows of seven pits, and players sow seeds or cowrie shells one by one around them, capturing what they can. Boards were often carved from wood, some folding like a book, and the game was a familiar way to pass a quiet afternoon at home.",
+   "hook": "Wonder: why might counting games like this have been played on every continent?",
+   "edition": "2026-12-03-am",
+   "order": 27,
+   "id": "2026-12-03-am-027"
+  },
+  {
+   "topic": "craft",
+   "kind": "idea",
+   "title": "Liveness vs readiness",
+   "body": "Kubernetes asks a service two different questions. Liveness: 'are you stuck?' If not, leave it alone; if so, restart it. Readiness: 'can you take traffic right now?' A service warming its cache is alive but not ready, so it's kept out of the load balancer without being killed. Mixing them up leads to restart loops during slow startups.",
+   "q": "A service is alive but still warming its cache. Which probe should fail?",
+   "a": "Readiness, so it gets no traffic but isn't restarted.",
+   "edition": "2026-12-03-am",
+   "order": 26,
+   "id": "2026-12-03-am-026"
+  },
+  {
+   "topic": "wisdom",
+   "kind": "quote",
+   "title": "Not the things, but the opinions",
+   "who": "Epictetus, Enchiridion 5 (tr. George Long)",
+   "body": "Men are disturbed not by the things which happen, but by the opinions about the things.",
+   "edition": "2026-12-03-am",
+   "order": 25,
+   "id": "2026-12-03-am-025"
+  },
+  {
+   "topic": "adhd",
+   "kind": "tip",
+   "title": "Move a little before the hard thing",
+   "body": "Some studies of short bouts of exercise in people with ADHD report modest, short-lived improvements in attention afterwards. You don't need a workout: a brisk five-minute walk, a few flights of stairs, or a minute of jumping jacks before a focus block is an easy experiment. Notice whether the first twenty minutes feel any smoother.",
+   "edition": "2026-12-03-am",
+   "order": 24,
+   "id": "2026-12-03-am-024"
+  },
+  {
+   "topic": "computing",
+   "kind": "fact",
+   "title": "Quicksort was born in Moscow, 1959",
+   "body": "In 1959 Tony Hoare was a visiting student in Moscow, working on machine translation from Russian, and needed to put words in order before looking them up. He came up with Quicksort: pick a pivot, move smaller items to one side and larger to the other, then sort each side the same way. He published it in 1961, and it remains one of the most widely used sorting methods.",
+   "q": "What problem was Tony Hoare working on when he devised Quicksort?",
+   "a": "Machine translation: he needed to sort words before looking them up in a dictionary.",
+   "edition": "2026-12-03-am",
+   "order": 23,
+   "id": "2026-12-03-am-023"
+  },
+  {
+   "topic": "ai",
+   "kind": "news",
+   "title": "Claude arrives on Apple Watch",
+   "body": "Anthropic has released Claude for Apple Watch. You can hold voice conversations and approve actions from connected tools right from your wrist. It needs watchOS 26 or later and a paired iPhone to set up; in Enterprise accounts an admin has to switch it on.",
+   "source": {
+    "name": "Claude Help Center",
+    "url": "https://support.claude.com/en/articles/18637277-use-claude-for-apple-watch"
+   },
+   "edition": "2026-12-03-am",
+   "order": 22,
+   "id": "2026-12-03-am-022"
+  },
+  {
+   "topic": "writing",
+   "kind": "idea",
+   "title": "Open with a small question",
+   "body": "A first line doesn't need a big hook; it needs one small unanswered thing. 'The letter had been opened and then carefully resealed.' The reader now wants to know by whom and why, and will read on to find out. Plant the question early, and answer it a little later than they expect.",
+   "edition": "2026-12-03-am",
+   "order": 21,
+   "id": "2026-12-03-am-021"
+  },
+  {
+   "topic": "chess",
+   "kind": "news",
+   "title": "Ethan Vaz, World Junior Champion at 15",
+   "body": "Ethan Vaz has won the World Junior Championship at 15, the youngest player ever to take the title. India swept the titles, with Savitha Shri winning the girls' championship.",
+   "hook": "Wonder: what does a 15-year-old's daily practice look like?",
+   "source": {
+    "name": "Chess.com",
+    "url": "https://www.chess.com/news/view/vaz-savitha-shri-win-world-junior-championship-2026"
+   },
+   "edition": "2026-12-03-am",
+   "order": 20,
+   "id": "2026-12-03-am-020"
+  },
+  {
+   "topic": "space",
+   "kind": "news",
+   "title": "New Moon next week means dark evenings",
+   "body": "The Moon is new at 00:52 UT on 9 December (06:22 in India). For several evenings either side, the sky after dusk will be free of moonlight, a good week to find a dark spot and let your eyes adjust for twenty minutes. The faint band of the winter Milky Way, running through Cassiopeia and Perseus, becomes much easier to see.",
+   "source": {
+    "name": "Royal Museums Greenwich",
+    "url": "https://www.rmg.co.uk/stories/space-astronomy/astronomy/night-sky-highlights-december-2026"
+   },
+   "edition": "2026-12-03-am",
+   "order": 19,
+   "id": "2026-12-03-am-019"
+  },
+  {
+   "topic": "facts",
+   "kind": "fact",
+   "title": "Flamingos are pink because of what they eat",
+   "body": "Flamingo chicks hatch with grey feathers. The pink comes from carotenoid pigments in the algae and small crustaceans they filter from the water. Birds whose diet is short on these pigments grow paler feathers.",
+   "q": "What colour are flamingo chicks when they hatch?",
+   "a": "Grey; the pink comes later from pigments in their food.",
+   "edition": "2026-12-03-am",
+   "order": 18,
+   "id": "2026-12-03-am-018"
+  },
+  {
+   "topic": "craft",
+   "kind": "idea",
+   "title": "Java: measure time with nanoTime",
+   "body": "System.currentTimeMillis() tells you the wall-clock time, which can jump when the system clock is corrected. For measuring how long something took, use System.nanoTime(): it only promises to move forward steadily within one JVM, which is exactly what an elapsed-time measurement needs. Its absolute value means nothing; only the difference between two readings does.",
+   "q": "Which Java call should you use to measure elapsed time?",
+   "a": "System.nanoTime(), because it isn't affected by wall-clock adjustments.",
+   "edition": "2026-12-03-am",
+   "order": 17,
+   "id": "2026-12-03-am-017"
+  },
+  {
+   "topic": "ai",
+   "kind": "idea",
+   "title": "Let the agent keep a progress file",
+   "body": "On long tasks, ask your agent to maintain a short progress file: what's done, what's next, what it learned along the way. If the session restarts or the context gets crowded, the file brings it back on track in seconds. It also gives you a calm, readable record of the work without scrolling through every step.",
+   "edition": "2026-12-03-am",
+   "order": 16,
+   "id": "2026-12-03-am-016"
+  },
+  {
+   "topic": "mind",
+   "kind": "idea",
+   "title": "Doodling while listening",
+   "body": "In a 2010 study, Jackie Andrade asked people to listen to a dull phone message. Those who shaded shapes while listening remembered about 29% more of it afterwards than those who simply listened. One explanation is that light doodling keeps the mind from drifting into daydreams, without demanding much attention itself.",
+   "hook": "Wonder: what's the difference between a doodle that helps and one that distracts?",
+   "edition": "2026-12-03-am",
+   "order": 15,
+   "id": "2026-12-03-am-015"
+  },
+  {
+   "topic": "chess",
+   "kind": "idea",
+   "title": "The Lucena position: build a bridge",
+   "body": "In a rook endgame, your king and pawn are on the seventh rank, the enemy king is cut off, and enemy checks keep coming. The famous fix is to 'build a bridge': bring your rook to the fourth rank, step the king out, and when the checks resume, interpose the rook to block them. The idea appears in Salvio's book of 1634, though it carries Luis Lucena's name.",
+   "q": "In the Lucena position, which rank does the rook go to in order to 'build a bridge'?",
+   "a": "The fourth rank, so it can later block checks.",
+   "edition": "2026-12-03-am",
+   "order": 14,
+   "id": "2026-12-03-am-014"
+  },
+  {
+   "topic": "writing",
+   "kind": "story",
+   "title": "The spare key under the pot",
+   "who": "Original",
+   "body": "Every house on the lane kept its spare key under the tulsi pot, and everyone knew it, so the keys were less a secret than a promise. When Kamala's grandson came home a day early from college, he let himself in, put the kettle on, and fell asleep on the sofa. She found him there at dusk, a cup gone cold beside him, and did not wake him. She only moved the pot back, slightly to the left, the way it always stood.",
+   "edition": "2026-12-03-am",
+   "order": 13,
+   "id": "2026-12-03-am-013"
+  },
+  {
+   "topic": "space",
+   "kind": "news",
+   "title": "Vesta pauses in Cetus",
+   "body": "The asteroid 4 Vesta stood still against the stars on 2 December, ending its backward drift and turning eastward again. It sits in Cetus, the Whale, about halfway up the southern sky in mid-evening. At around magnitude 7.6 it is just beyond the naked eye, but steady 10x50 binoculars can show it as a faint 'star' that shifts from night to night.",
+   "hook": "Wonder: how would you prove to yourself that one dot is moving?",
+   "source": {
+    "name": "Space.com",
+    "url": "https://www.space.com/stargazing/night-sky-december-2026-what-to-see-tonight"
+   },
+   "edition": "2026-12-03-am",
+   "order": 12,
+   "id": "2026-12-03-am-012"
+  },
+  {
+   "topic": "wisdom",
+   "kind": "quote",
+   "title": "Learn, then live it",
+   "who": "Thirukkural 391 (own rendering)",
+   "body": "Learn fully and without flaw what is worth learning; then stand by it, and let your life follow what you learned.",
+   "edition": "2026-12-03-am",
+   "order": 11,
+   "id": "2026-12-03-am-011"
+  },
+  {
+   "topic": "history",
+   "kind": "fact",
+   "title": "Aryabhata, aged 23",
+   "body": "The astronomer Aryabhata wrote the Aryabhatiya in 499 CE, noting in the text that he was 23 years old. In its compact verses he proposed that the Earth turns on its axis, which explains why the stars appear to move across the sky. In 1975 India named its first satellite Aryabhata in his honour.",
+   "q": "What was India's first satellite named after?",
+   "a": "The astronomer Aryabhata, author of the Aryabhatiya (499 CE).",
+   "edition": "2026-12-03-am",
+   "order": 10,
+   "id": "2026-12-03-am-010"
+  },
+  {
+   "topic": "ai",
+   "kind": "news",
+   "title": "Ai2 releases DR Tulu 2, a small open research agent",
+   "body": "The Allen Institute for AI has released DR Tulu 2, an open deep-research agent built on a 4-billion-parameter model. Ai2 reports it leads open research agents on nine of ten benchmarks it tested. It was trained with DR-Anything, a framework that lets agents practise in simulated search environments.",
+   "hook": "Wonder: how much of 'research skill' is knowing when to search again?",
+   "source": {
+    "name": "Hugging Face blog (Ai2)",
+    "url": "https://huggingface.co/blog/allenai/dr-tulu2"
+   },
+   "edition": "2026-12-03-am",
+   "order": 9,
+   "id": "2026-12-03-am-009"
+  },
+  {
+   "topic": "computing",
+   "kind": "fact",
+   "title": "Ada Lovelace's Note G, 1843",
+   "body": "Ada Lovelace, born on 10 December 1815, translated an Italian article about Charles Babbage's planned Analytical Engine and added notes three times longer than the original. In Note G she set out a step-by-step method for the engine to compute Bernoulli numbers. She also suggested such a machine might work with symbols beyond numbers, even composing music.",
+   "q": "What did Ada Lovelace's Note G show the Analytical Engine computing?",
+   "a": "Bernoulli numbers.",
+   "edition": "2026-12-03-am",
+   "order": 8,
+   "id": "2026-12-03-am-008"
+  },
+  {
+   "topic": "facts",
+   "kind": "fact",
+   "title": "Wombats make cube-shaped droppings",
+   "body": "Wombats are the only animals known to produce cube-shaped droppings. A 2018 study led by Patricia Yang at Georgia Tech found the shaping happens in the last part of the intestine, where the wall has stiffer and more flexible bands that press the droppings into corners. Wombats leave them on rocks and logs as markers.",
+   "hook": "Wonder: why would a flat-sided shape be useful for a territory marker?",
+   "edition": "2026-12-03-am",
+   "order": 7,
+   "id": "2026-12-03-am-007"
+  },
+  {
+   "topic": "adhd",
+   "kind": "tip",
+   "title": "Decide what 'done' looks like",
+   "body": "Open-ended tasks can stretch forever, because there is always one more thing to tweak. Before you start, write one line: 'Done means…' (the email is sent; the first page is drafted; the shelf is clear). When you reach that line, stop and enjoy it. Improving it can be a separate, later task.",
+   "edition": "2026-12-03-am",
+   "order": 6,
+   "id": "2026-12-03-am-006"
+  },
+  {
+   "topic": "craft",
+   "kind": "idea",
+   "title": "Bloom filters: a quick 'definitely not'",
+   "body": "A Bloom filter is a small bit array plus a few hash functions. To add an item, set the bits its hashes point to. To check an item, look at those bits: if any is 0, the item is definitely not there; if all are 1, it is probably there. Databases like Cassandra use them to skip files that can't contain a key, saving disk reads. The trade: no false negatives, a tunable rate of false positives, and you can't easily remove items.",
+   "q": "Can a Bloom filter give a false negative?",
+   "a": "No. It can give false positives ('probably there'), but 'not there' is always correct.",
+   "edition": "2026-12-03-am",
+   "order": 5,
+   "id": "2026-12-03-am-005"
+  },
+  {
+   "topic": "mind",
+   "kind": "idea",
+   "title": "The generation effect",
+   "body": "In 1978 Norman Slamecka and Peter Graf found that people remember words better when they produce them than when they simply read them. Completing 'hot – c___' leaves a stronger trace than reading 'hot – cold'. A small way to use it: before reading an answer, cover it and try to produce even part of it yourself.",
+   "q": "Which sticks better: a word you read, or a word you complete yourself?",
+   "a": "The one you complete yourself (the generation effect).",
+   "edition": "2026-12-03-am",
+   "order": 4,
+   "id": "2026-12-03-am-004"
+  },
+  {
+   "topic": "writing",
+   "kind": "poem",
+   "title": "Morning, the frost on the bike seat",
+   "who": "Original",
+   "body": "Someone's bicycle by the gate\nwears a thin white coat of frost,\nthe seat silvered, the bell gone quiet.\nBy eight the sun will find it\nand take the coat back, gently,\nthe way a mother lifts a blanket\nfrom a child who is already awake.",
+   "edition": "2026-12-03-am",
+   "order": 3,
+   "id": "2026-12-03-am-003"
+  },
+  {
+   "topic": "chess",
+   "kind": "news",
+   "title": "Geneva: Game 7 drawn, Sindarov still two clear",
+   "body": "Game 7 of the World Championship ended in a draw on Wednesday. Gukesh, with Black in an Exchange French, managed to create some chances, but Javokhir Sindarov defended accurately. Sindarov leads 4.5–2.5 in the 14-game match, where 7.5 points wins the title.",
+   "q": "How many points does a player need to win this 14-game match?",
+   "a": "7.5",
+   "source": {
+    "name": "Chess.com",
+    "url": "https://www.chess.com/news/view/2026-fide-world-chess-championship-game-7"
+   },
+   "edition": "2026-12-03-am",
+   "order": 2,
+   "id": "2026-12-03-am-002"
+  },
+  {
+   "topic": "space",
+   "kind": "news",
+   "title": "Tonight: M37, a cluster near Capella",
+   "body": "Look east a couple of hours after sunset for Capella, the bright yellowish star of Auriga. Not far from it sits M37, an open cluster of hundreds of stars. In binoculars it is a soft, grainy glow; a small telescope begins to split it into a sprinkle of tiny points.",
+   "q": "Which bright star helps you find the cluster M37?",
+   "a": "Capella, in the constellation Auriga.",
+   "source": {
+    "name": "Space.com",
+    "url": "https://www.space.com/stargazing/night-sky-december-2026-what-to-see-tonight"
+   },
+   "edition": "2026-12-03-am",
+   "order": 1,
+   "id": "2026-12-03-am-001"
+  },
+  {
+   "topic": "ai",
+   "kind": "news",
+   "title": "FrontierCS 2: can agents improve on published research code?",
+   "body": "Berkeley's AI research lab has released FrontierCS 2, a benchmark built from 48 published computer-science papers across 13 fields. Each paper's own code is removed, and an agent gets five hours to write something that does better. In the first results, Claude Opus 5.5 running in Claude Code succeeded on 28 of the 48 papers, with two Gemini 4 models close behind at 26 each.",
+   "hook": "Wonder: which kinds of papers are still out of reach, and why?",
+   "source": {
+    "name": "Berkeley AI Research blog",
+    "url": "https://bair.berkeley.edu/blog/2026/12/02/fcs2/"
+   },
+   "edition": "2026-12-03-am",
+   "order": 0,
+   "id": "2026-12-03-am-000"
+  },
   {
    "topic": "mind",
    "kind": "recall",
@@ -9754,349 +10092,6 @@
    "edition": "2026-11-18-pm",
    "order": 20,
    "id": "2026-11-18-pm-020"
-  },
-  {
-   "topic": "ai",
-   "kind": "news",
-   "title": "Perplexity starts a research group for AI that runs experiments",
-   "body": "Perplexity announced Frontier Research, an effort to build AI systems that propose hypotheses, design experiments and revise their conclusions. It plans to publish its findings, code and models openly.",
-   "source": {
-    "name": "The Neuron",
-    "url": "https://www.theneuron.ai/digest/everything-that-happened-in-ai-today-tuesday-november-17-2026/"
-   },
-   "edition": "2026-11-18-pm",
-   "order": 19,
-   "id": "2026-11-18-pm-019"
-  },
-  {
-   "topic": "writing",
-   "kind": "idea",
-   "title": "Let 'said' disappear",
-   "body": "Readers glide over 'said' almost without seeing it, which is exactly what you want in dialogue. Fancy tags like 'she exclaimed' or 'he retorted' pull attention away from the words themselves. Use 'said', or skip the tag when it's clear who's talking, and let a small action carry the tone instead: 'Fine.' She folded the letter twice.",
-   "edition": "2026-11-18-pm",
-   "order": 18,
-   "id": "2026-11-18-pm-018"
-  },
-  {
-   "topic": "mind",
-   "kind": "idea",
-   "title": "Inattentional blindness",
-   "body": "In Daniel Simons and Christopher Chabris's 1999 study, people counting basketball passes in a video often missed a person in a gorilla suit walking through the middle of the scene; roughly half didn't see it. Attention is a spotlight, not a floodlight. It's a gentle reason to look again, on purpose, at things you think you've already checked.",
-   "q": "What were viewers doing when many of them missed the gorilla?",
-   "a": "Counting passes between players.",
-   "edition": "2026-11-18-pm",
-   "order": 17,
-   "id": "2026-11-18-pm-017"
-  },
-  {
-   "topic": "facts",
-   "kind": "fact",
-   "title": "Scotland's national animal is the unicorn",
-   "body": "Scotland chose a creature that never existed. The unicorn has appeared in Scottish royal heraldry for centuries, standing for purity and strength, and it's often shown chained, a sign of its power being tamed. You can still spot unicorns on old mercat crosses and gateways across Scotland.",
-   "hook": "Wonder: what imaginary animal would you choose to stand for your city?",
-   "edition": "2026-11-18-pm",
-   "order": 16,
-   "id": "2026-11-18-pm-016"
-  },
-  {
-   "topic": "chess",
-   "kind": "news",
-   "title": "Firouzja and Giri win the first semifinal round in Budapest",
-   "body": "At the Total Chess World Championship Tour pilot in Budapest, Alireza Firouzja beat Fabiano Caruana 12–8 after building a 4–0 lead in blitz, and Anish Giri beat Maxime Vachier-Lagrave 14.5–5.5. The next semifinal round begins on 18 November; the event runs until 21 November.",
-   "q": "Who did Giri beat in the first semifinal round?",
-   "a": "Maxime Vachier-Lagrave, 14.5–5.5.",
-   "source": {
-    "name": "Chess.com",
-    "url": "https://www.chess.com/news/view/2026-total-chess-world-championship-tour-pilot-day-7"
-   },
-   "edition": "2026-11-18-pm",
-   "order": 15,
-   "id": "2026-11-18-pm-015"
-  },
-  {
-   "topic": "craft",
-   "kind": "idea",
-   "title": "Java: StringBuilder when you build in a loop",
-   "body": "Strings in Java never change, so s += piece inside a loop creates a new String every time and copies everything so far. Over many iterations that adds up. A StringBuilder grows in place: sb.append(piece) in the loop, then sb.toString() once at the end. For a single line like a + b + c, the compiler already handles it; the loop is where it matters.",
-   "q": "Why is s += piece slow inside a long loop?",
-   "a": "Each step makes a new String and copies all the previous text.",
-   "edition": "2026-11-18-pm",
-   "order": 14,
-   "id": "2026-11-18-pm-014"
-  },
-  {
-   "topic": "space",
-   "kind": "news",
-   "title": "Space dust hints at a hidden store of 'heavy water'",
-   "body": "Researchers at NASA's Johnson Space Center and UCLA studied twelve tiny dust grains collected high in Earth's atmosphere by aircraft. Their water carries extra deuterium, and the team argues it comes from a reservoir of ice beyond Neptune that never mixed with the inner Solar System. The work appears in Science Advances.",
-   "hook": "Wonder: what else is still sealed away in the cold outer edges of the Solar System?",
-   "source": {
-    "name": "Universe Today",
-    "url": "https://www.universetoday.com/articles/microscopic-space-dust-reveals-a-hidden-reservoir-of-heavy-water-beyond-neptune"
-   },
-   "edition": "2026-11-18-pm",
-   "order": 13,
-   "id": "2026-11-18-pm-013"
-  },
-  {
-   "topic": "writing",
-   "kind": "story",
-   "title": "The cyclist's pump",
-   "body": "The man at the corner fixed punctures for twenty rupees and pumped tyres for free. People asked why he didn't charge for air. 'Air isn't mine,' he said, and went back to his patch and glue. Most of the free-air cyclists came back when they did get a puncture. He never mentioned it. He just slid the tube into his bucket of water and watched for the bubbles.",
-   "edition": "2026-11-18-pm",
-   "order": 12,
-   "id": "2026-11-18-pm-012"
-  },
-  {
-   "topic": "computing",
-   "kind": "fact",
-   "title": "Garbage collection was invented for Lisp",
-   "body": "John McCarthy created Lisp in 1958. Because Lisp programs build and discard lists constantly, he needed a way to reclaim memory automatically, and his 1960 paper describes what we now call garbage collection. Every Java object you never free by hand owes something to that idea.",
-   "q": "For which language was garbage collection first devised?",
-   "a": "Lisp, by John McCarthy (described in 1960).",
-   "edition": "2026-11-18-pm",
-   "order": 11,
-   "id": "2026-11-18-pm-011"
-  },
-  {
-   "topic": "wisdom",
-   "kind": "quote",
-   "title": "We learn while we teach",
-   "body": "Men learn while they teach.",
-   "who": "Seneca, Letters to Lucilius, 7",
-   "edition": "2026-11-18-pm",
-   "order": 10,
-   "id": "2026-11-18-pm-010"
-  },
-  {
-   "topic": "ai",
-   "kind": "news",
-   "title": "OpenCode Browse lets coding agents use your real browser",
-   "body": "A new tool called OpenCode Browse runs a small server that lets coding agents drive your own Chromium browser, with the tabs, logins and extensions you already have, instead of a blank automated one. Handy for testing a site the way you actually see it; worth pairing with careful permission settings.",
-   "source": {
-    "name": "AI Agents Directory",
-    "url": "https://aiagentsdirectory.com/news/ai-agents-news-brief-november-17-2026"
-   },
-   "edition": "2026-11-18-pm",
-   "order": 9,
-   "id": "2026-11-18-pm-009"
-  },
-  {
-   "topic": "history",
-   "kind": "fact",
-   "title": "A southern script that sailed east",
-   "body": "The script used by the Pallava kings of Kanchipuram, often called Pallava Grantha, travelled with traders and scholars across the Bay of Bengal. Early inscriptions in Cambodia, Java and other parts of Southeast Asia use letter forms closely related to it, and scripts such as Khmer, Javanese and Balinese descend from that family.",
-   "q": "Which modern scripts trace part of their ancestry to the Pallava script?",
-   "a": "Khmer, Javanese and Balinese, among others.",
-   "edition": "2026-11-18-pm",
-   "order": 8,
-   "id": "2026-11-18-pm-008"
-  },
-  {
-   "topic": "adhd",
-   "kind": "tip",
-   "title": "Escape 'waiting mode'",
-   "body": "A single appointment at 2 pm can make a whole morning feel unusable: you don't want to start anything in case you miss it. Try setting two alarms, one for 'start getting ready' and one for 'leave now', then let yourself do real work until the first one rings. The alarm holds the time so your head doesn't have to.",
-   "hook": "Wonder: how many hours a week quietly go to waiting mode?",
-   "edition": "2026-11-18-pm",
-   "order": 7,
-   "id": "2026-11-18-pm-007"
-  },
-  {
-   "topic": "facts",
-   "kind": "fact",
-   "title": "Bees give directions by dancing",
-   "body": "A honeybee back from good flowers performs a 'waggle dance' on the comb. The angle of the waggle run, measured from straight up, matches the angle between the Sun and the food. The longer the waggle, the farther away it is. Karl von Frisch worked this out and shared a Nobel Prize in 1973.",
-   "q": "In the waggle dance, what does the length of the waggle run tell other bees?",
-   "a": "How far away the food is.",
-   "edition": "2026-11-18-pm",
-   "order": 6,
-   "id": "2026-11-18-pm-006"
-  },
-  {
-   "topic": "craft",
-   "kind": "idea",
-   "title": "Consistent hashing: a ring instead of a modulo",
-   "body": "With key % N, adding one server reshuffles almost every key. Consistent hashing places servers and keys on the same circle; each key belongs to the next server clockwise. Add or remove a server and only the keys in its arc move, roughly 1/N of them. Giving each server many 'virtual nodes' on the ring spreads the load more evenly.",
-   "q": "Roughly what fraction of keys move when one server joins a consistent-hash ring of N servers?",
-   "a": "About 1/N.",
-   "edition": "2026-11-18-pm",
-   "order": 5,
-   "id": "2026-11-18-pm-005"
-  },
-  {
-   "topic": "mind",
-   "kind": "idea",
-   "title": "The testing effect",
-   "body": "Pulling an idea out of memory strengthens it more than reading it again. In a 2006 study, Henry Roediger and Jeffrey Karpicke had students either reread a passage or practise recalling it. A week later, the recall group remembered noticeably more, even though rereading had felt more productive at the time.",
-   "q": "Which beat rereading after a week in Roediger and Karpicke's study?",
-   "a": "Practising recall (retrieval practice).",
-   "edition": "2026-11-18-pm",
-   "order": 4,
-   "id": "2026-11-18-pm-004"
-  },
-  {
-   "topic": "chess",
-   "kind": "news",
-   "title": "Tabatabaei's six-win finish takes Titled Tuesday",
-   "body": "GM Amin Tabatabaei won the 17 November Titled Tuesday by winning his last six games. He and Hikaru Nakamura both reached 9.5 points, and Tabatabaei took first on tiebreak. It's his second Titled Tuesday title, the first coming in August 2025.",
-   "q": "How did Tabatabaei finish the event?",
-   "a": "With six straight wins, then first place on tiebreak over Nakamura.",
-   "source": {
-    "name": "Chess.com",
-    "url": "https://www.chess.com/news/view/tabatabaei-wins-titled-tuesday-november-17-2026"
-   },
-   "edition": "2026-11-18-pm",
-   "order": 3,
-   "id": "2026-11-18-pm-003"
-  },
-  {
-   "topic": "writing",
-   "kind": "poem",
-   "title": "Wednesday, the tea strainer",
-   "body": "Rinsed and hung on its little nail,\nthe strainer drips its last brown drops\ninto the sink, one, then a pause, then one.\nIt has held back leaves all day\nand let only the warm part through.\nI'd like to learn that trick.",
-   "hook": "Wonder: what would you strain out of today, and what would you keep?",
-   "edition": "2026-11-18-pm",
-   "order": 2,
-   "id": "2026-11-18-pm-002"
-  },
-  {
-   "topic": "ai",
-   "kind": "news",
-   "title": "Liquid AI's small 'decision' models",
-   "body": "Liquid AI released d1.2 and d1.2-ultra, models built for quick, structured decisions rather than long chats: pulling fields out of documents, locating objects in images, and sorting inputs into categories, across text, images and audio. The company says the ultra version tops a decision-focused leaderboard; independent tests will tell.",
-   "q": "What kind of jobs are Liquid AI's d1.2 models aimed at?",
-   "a": "Structured decisions: document extraction, object localisation and classification.",
-   "source": {
-    "name": "The Neuron",
-    "url": "https://www.theneuron.ai/digest/everything-that-happened-in-ai-today-tuesday-november-17-2026/"
-   },
-   "edition": "2026-11-18-pm",
-   "order": 1,
-   "id": "2026-11-18-pm-001"
-  },
-  {
-   "topic": "space",
-   "kind": "news",
-   "title": "A large icy world turns up beyond Neptune",
-   "body": "Matthew Holman spotted a new object, 2026 ED138, in Vera C. Rubin Observatory data in October, and the team then found older images going back to 2016. It sits about 46 times farther from the Sun than Earth and is estimated at roughly 600 to 1,500 km across, the largest such find in about two decades. More observations will tell whether it joins Pluto, Ceres, Eris, Haumea and Makemake as a dwarf planet.",
-   "hook": "Wonder: how many quiet worlds that size are still waiting out there?",
-   "source": {
-    "name": "ScienceDaily (University of Washington)",
-    "url": "https://www.sciencedaily.com/releases/2026/11/261112230447.htm"
-   },
-   "edition": "2026-11-18-pm",
-   "order": 0,
-   "id": "2026-11-18-pm-000"
-  },
-  {
-   "topic": "mind",
-   "kind": "recall",
-   "title": "Quick retrieval: this edition",
-   "body": "Try these from memory before scrolling back: What can a Bloom filter never give? Which moon would a new lander visit? Why is the Thiruvalluvar statue 133 feet tall? What does the Philidor defender do once the pawn reaches the third rank?",
-   "q": "Which of these four could you answer without looking?",
-   "a": "Bloom filter: no false negatives. Callisto. The Kural's 133 chapters. Swing the rook back and check from behind.",
-   "edition": "2026-11-18-am",
-   "order": 29,
-   "id": "2026-11-18-am-029"
-  },
-  {
-   "topic": "writing",
-   "kind": "poem",
-   "title": "Late tea",
-   "body": "Steam lifts and leans toward the window,\nas if it, too, wants to see the street.\nNo hurry in the cup.\nThe spoon rests where I left it,\nand the evening sits down beside me\nlike an old friend who doesn't need to talk.",
-   "edition": "2026-11-18-am",
-   "order": 28,
-   "id": "2026-11-18-am-028"
-  },
-  {
-   "topic": "chess",
-   "kind": "idea",
-   "title": "A knight on the rim is dim",
-   "body": "A knight in the centre can reach up to eight squares; on the edge, four at most; in a corner, just two. That's why players try to bring knights toward the middle early, and why a knight stranded on the a- or h-file often needs two moves to get back into the game.",
-   "q": "How many squares can a knight in the corner reach?",
-   "a": "Two.",
-   "edition": "2026-11-18-am",
-   "order": 27,
-   "id": "2026-11-18-am-027"
-  },
-  {
-   "topic": "facts",
-   "kind": "fact",
-   "title": "Bananas are a tiny bit radioactive",
-   "body": "Bananas contain potassium, and a small fraction of all natural potassium is the radioactive isotope potassium-40. The dose is minuscule, far less than what you get from the natural background around you each day. Your own body carries potassium-40 too.",
-   "q": "Which isotope makes bananas slightly radioactive?",
-   "a": "Potassium-40.",
-   "edition": "2026-11-18-am",
-   "order": 26,
-   "id": "2026-11-18-am-026"
-  },
-  {
-   "topic": "wisdom",
-   "kind": "quote",
-   "title": "The lotus and the water",
-   "body": "As high as the water rises, so rises the lotus stem; as high as a person's inner drive, so rises their greatness.",
-   "who": "Thirukkural 595 (own rendering)",
-   "edition": "2026-11-18-am",
-   "order": 25,
-   "id": "2026-11-18-am-025"
-  },
-  {
-   "topic": "craft",
-   "kind": "idea",
-   "title": "Circuit breakers: stop knocking on a closed door",
-   "body": "When a downstream service keeps failing, a circuit breaker stops calling it for a while. Closed: calls pass through, failures are counted. Open: calls fail fast, without waiting. Half-open: after a pause, a few trial calls go through; if they succeed, the breaker closes again. The struggling service gets room to recover, and your threads aren't tied up waiting.",
-   "q": "What happens in the half-open state of a circuit breaker?",
-   "a": "A few trial calls are let through; success closes the breaker, failure reopens it.",
-   "edition": "2026-11-18-am",
-   "order": 24,
-   "id": "2026-11-18-am-024"
-  },
-  {
-   "topic": "adhd",
-   "kind": "tip",
-   "title": "Name tasks by their first move",
-   "body": "'Taxes' sits on a list for weeks. 'Find last year's Form 16 in the blue folder' gets done. Rename a stuck task as the first physical action, starting with a verb, and it stops being a cloud and becomes a step.",
-   "hook": "Wonder: what's the very first physical move of the task you've been avoiding?",
-   "edition": "2026-11-18-am",
-   "order": 23,
-   "id": "2026-11-18-am-023"
-  },
-  {
-   "topic": "space",
-   "kind": "news",
-   "title": "Finding your way round the Moon with shadows",
-   "body": "A new preprint by Ian Down, James McElreath and Manoranjan Majji suggests a spacecraft orbiting the Moon could work out where it is from its own solar-panel power readings: the exact moments it slips into and out of the Moon's shadow reveal its position. The idea could ease demand on NASA's busy Deep Space Network.",
-   "q": "What everyday onboard measurement does the proposed lunar-navigation trick use?",
-   "a": "The solar arrays' power output as the craft enters and leaves eclipse.",
-   "source": {
-    "name": "Universe Today",
-    "url": "https://www.universetoday.com/articles/navigating-lunar-orbit-using-nothing-but-shadows-and-a-power-meter"
-   },
-   "edition": "2026-11-18-am",
-   "order": 22,
-   "id": "2026-11-18-am-022"
-  },
-  {
-   "topic": "computing",
-   "kind": "fact",
-   "title": "The first mouse was made of wood",
-   "body": "The first computer mouse, built in the 1960s by Douglas Engelbart and Bill English at SRI, was a wooden block with two metal wheels set at right angles and a single button. Engelbart showed it to the world in his 1968 demonstration, along with hypertext and shared-screen editing.",
-   "hook": "Wonder: why two wheels at right angles?",
-   "edition": "2026-11-18-am",
-   "order": 21,
-   "id": "2026-11-18-am-021"
-  },
-  {
-   "topic": "history",
-   "kind": "fact",
-   "title": "133 feet for 133 chapters",
-   "body": "The Thiruvalluvar statue at Kanyakumari, unveiled on 1 January 2000, is 133 feet tall: a 95-foot figure standing on a 38-foot pedestal. The height honours the 133 chapters (adhikarams) of the Thirukkural, and the pedestal's 38 feet echo the 38 chapters of its first book, on virtue (aram).",
-   "q": "Why is the Thiruvalluvar statue 133 feet tall?",
-   "a": "To match the 133 chapters of the Thirukkural.",
-   "edition": "2026-11-18-am",
-   "order": 20,
-   "id": "2026-11-18-am-020"
   }
  ]
 }
