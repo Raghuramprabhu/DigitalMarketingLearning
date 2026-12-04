@@ -1,6 +1,335 @@
 {
- "updated": "2026-12-03T17:14:21+00:00",
+ "updated": "2026-12-04T02:19:49+00:00",
  "items": [
+  {
+   "topic": "mind",
+   "kind": "recall",
+   "title": "Quick retrieval: this edition",
+   "body": "Try these from memory before scrolling back.",
+   "q": "1) What did the 876 CE Gwalior inscription show? 2) What is the parent of the Geminids? 3) What did Chase and Simon find about chess masters' memory?",
+   "a": "1) Zero written as a small circle, in the number 270. 2) 3200 Phaethon. 3) They remember meaningful chunks; with random positions their advantage almost vanishes.",
+   "edition": "2026-12-04-am",
+   "order": 29,
+   "id": "2026-12-04-am-029"
+  },
+  {
+   "topic": "facts",
+   "kind": "fact",
+   "title": "Bees give directions by dancing",
+   "body": "A honeybee that finds good flowers returns to the hive and performs a 'waggle dance'. The angle of the waggle run relative to straight up tells the others the direction of the food relative to the Sun, and the length of the waggle tells them roughly how far away it is. Karl von Frisch shared a 1973 Nobel Prize for decoding it.",
+   "edition": "2026-12-04-am",
+   "order": 28,
+   "id": "2026-12-04-am-028"
+  },
+  {
+   "topic": "chess",
+   "kind": "fact",
+   "title": "The Lewis chessmen",
+   "body": "In 1831, a hoard of carved chess pieces turned up on the Isle of Lewis in Scotland. They date from the 12th century and were most likely made in Norway, mostly from walrus ivory. Some of the rooks are warriors biting the tops of their shields, and the queens sit resting their cheeks on their hands.",
+   "q": "What material were most of the Lewis chessmen carved from?",
+   "a": "Walrus ivory.",
+   "edition": "2026-12-04-am",
+   "order": 27,
+   "id": "2026-12-04-am-027"
+  },
+  {
+   "topic": "ai",
+   "kind": "idea",
+   "title": "Let the agent read before it writes",
+   "body": "Before an agent edits code, ask it to read the relevant files and tell you, in a few lines, how the pieces fit together. If its summary is wrong, you've caught the misunderstanding before it turned into a diff. If it's right, the edits that follow tend to be smaller and better placed.",
+   "edition": "2026-12-04-am",
+   "order": 26,
+   "id": "2026-12-04-am-026"
+  },
+  {
+   "topic": "wisdom",
+   "kind": "quote",
+   "title": "Then do not delay",
+   "who": "Thirukkural 671 (own rendering)",
+   "body": "Thinking things through should end in a decision; once decided, to let it linger is the fault.",
+   "edition": "2026-12-04-am",
+   "order": 25,
+   "id": "2026-12-04-am-025"
+  },
+  {
+   "topic": "craft",
+   "kind": "idea",
+   "title": "Java 14: switch expressions",
+   "body": "Since Java 14, switch can return a value: int days = switch (month) { case FEB -> 28; case APR, JUN, SEP, NOV -> 30; default -> 31; }; The arrow form doesn't fall through, so there are no forgotten breaks, and for enums the compiler checks you've covered every case or given a default.",
+   "edition": "2026-12-04-am",
+   "order": 24,
+   "id": "2026-12-04-am-024"
+  },
+  {
+   "topic": "computing",
+   "kind": "fact",
+   "title": "Ethernet began with a 1973 memo",
+   "body": "On 22 May 1973, Bob Metcalfe at Xerox PARC wrote a memo describing a way to link the lab's Alto computers on a shared cable. He named it after the 'luminiferous ether', the medium once imagined to carry light. Ethernet went on to become the most common wired network in the world.",
+   "hook": "Wonder: the cable behind your router still carries a name borrowed from 19th-century physics.",
+   "edition": "2026-12-04-am",
+   "order": 23,
+   "id": "2026-12-04-am-023"
+  },
+  {
+   "topic": "space",
+   "kind": "fact",
+   "title": "The Geminids come from a rock",
+   "body": "Most meteor showers come from comets' dust trails. The Geminids are unusual: their parent is 3200 Phaethon, a small rocky body about 5 km across that swings very close to the Sun. Heating there seems to crack and shed its surface, leaving the stream Earth passes through each December.",
+   "q": "What is the parent body of the Geminid meteor shower?",
+   "a": "3200 Phaethon, a rocky asteroid-like object.",
+   "edition": "2026-12-04-am",
+   "order": 22,
+   "id": "2026-12-04-am-022"
+  },
+  {
+   "topic": "writing",
+   "kind": "tip",
+   "title": "Name the specific thing",
+   "body": "'A bird sat on the wall' asks the reader to do the work. 'A myna sat on the compound wall' lets them see it. Specific nouns carry place, season and character for free. When a sentence feels flat, look for the general noun and ask: which one, exactly?",
+   "edition": "2026-12-04-am",
+   "order": 21,
+   "id": "2026-12-04-am-021"
+  },
+  {
+   "topic": "facts",
+   "kind": "fact",
+   "title": "Sharks are older than trees",
+   "body": "The earliest shark-like fish appear in the fossil record around 450 million years ago. The first true trees grew roughly 385 million years ago. So sharks were already swimming the seas for tens of millions of years before any forest stood on land.",
+   "hook": "Wonder: what did the land look like before trees? Low mosses, liverworts and small plants, close to the ground.",
+   "edition": "2026-12-04-am",
+   "order": 20,
+   "id": "2026-12-04-am-020"
+  },
+  {
+   "topic": "history",
+   "kind": "fact",
+   "title": "Chola bronzes and the lost-wax method",
+   "body": "The famous Chola bronzes of Tamil Nadu were made by lost-wax casting. A sculptor modelled the figure in wax, coated it in fine clay, then heated the mould so the wax ran out. Molten metal was poured into the hollow, and the clay broken away, so each figure is one of a kind. Swamimalai, near Kumbakonam, still keeps the craft alive.",
+   "q": "Why is each lost-wax casting unique?",
+   "a": "The clay mould is broken to free the figure, so it can't be reused.",
+   "edition": "2026-12-04-am",
+   "order": 19,
+   "id": "2026-12-04-am-019"
+  },
+  {
+   "topic": "adhd",
+   "kind": "tip",
+   "title": "Hold a weekly reset",
+   "body": "Pick one easy hour each week, say Sunday evening, to reset: empty the loose-notes inbox, check the calendar for the coming week, glance at the 'waiting for' list and choose three things that matter. It needn't be perfect. A short regular reset catches what slipped before it piles up.",
+   "q": "Name three things a weekly reset might cover.",
+   "a": "Empty the notes inbox, check next week's calendar, review the 'waiting for' list (and choose a few priorities).",
+   "edition": "2026-12-04-am",
+   "order": 18,
+   "id": "2026-12-04-am-018"
+  },
+  {
+   "topic": "ai",
+   "kind": "news",
+   "title": "Mistral's first physics model for car-safety tests",
+   "body": "Mistral has introduced Crashtral, its first physics model, built for automotive crash simulation. Trained on more than 40,000 simulations, it estimates how a car's front deforms in a collision in seconds, a calculation that usually takes hours, so engineers can test more design ideas early.",
+   "source": {
+    "name": "AI eNews digest",
+    "url": "https://aienews.org/digest/2026-12-03/"
+   },
+   "edition": "2026-12-04-am",
+   "order": 17,
+   "id": "2026-12-04-am-017"
+  },
+  {
+   "topic": "mind",
+   "kind": "idea",
+   "title": "The frequency illusion",
+   "body": "Learn a new word or notice a car model, and suddenly it seems to be everywhere. It hasn't become more common; your attention has started tagging it. Linguist Arnold Zwicky named this the frequency illusion. It's a nice sign that something new has a place to land in your memory.",
+   "hook": "Wonder: what did you learn this week that you'll start spotting by Sunday?",
+   "edition": "2026-12-04-am",
+   "order": 16,
+   "id": "2026-12-04-am-016"
+  },
+  {
+   "topic": "craft",
+   "kind": "idea",
+   "title": "Write-ahead logs: note it down first",
+   "body": "A database that writes changes straight into its data files can be left half-updated by a power cut. A write-ahead log fixes this: every change is first appended to a log and flushed to disk, and only then applied to the main data. After a restart, the database replays the log to finish or undo what was in progress.",
+   "q": "In a write-ahead log, what happens before a change touches the main data files?",
+   "a": "It is appended to the log and flushed to disk.",
+   "edition": "2026-12-04-am",
+   "order": 15,
+   "id": "2026-12-04-am-015"
+  },
+  {
+   "topic": "space",
+   "kind": "news",
+   "title": "The Geminids are waking up",
+   "body": "The Geminid meteor shower is now active and builds toward its peak on the night of 13–14 December, when a dark site can show over 100 meteors an hour. This year a crescent Moon sets in the evening, so the late-night peak hours stay dark. Meteors appear in any part of the sky; the best views come after midnight.",
+   "hook": "Wonder: each streak is a grain of dust, often smaller than a grain of sand, burning far above you.",
+   "source": {
+    "name": "Universe Magazine",
+    "url": "https://universemagazine.com/en/astronomical-events-in-december-2026-venus-the-years-strongest-meteor-shower-and-the-largest-full-moon/"
+   },
+   "edition": "2026-12-04-am",
+   "order": 14,
+   "id": "2026-12-04-am-014"
+  },
+  {
+   "topic": "writing",
+   "kind": "story",
+   "title": "The stationer's last notebook",
+   "who": "Original",
+   "body": "Every December the stationer kept one notebook back from the shelf. Plain cover, ruled pages, nothing special. On the last day of the year a boy came in with coins counted twice and asked for 'a big one, for next year'. The stationer handed it over and took only half the coins. 'Pay the rest,' he said, 'when it's full.' In March the boy came back with the notebook, every page written on, and the other half in his fist.",
+   "edition": "2026-12-04-am",
+   "order": 13,
+   "id": "2026-12-04-am-013"
+  },
+  {
+   "topic": "chess",
+   "kind": "idea",
+   "title": "The opposition: kings face to face",
+   "body": "When two kings stand on the same file with one square between them, the player who does NOT have to move is said to have the opposition. In king-and-pawn endings this often decides everything: the side with the opposition can make the other king step aside and let a pawn through, or block it for a draw.",
+   "q": "If the kings face each other with one square between, who 'has the opposition'?",
+   "a": "The player who is not on move.",
+   "edition": "2026-12-04-am",
+   "order": 12,
+   "id": "2026-12-04-am-012"
+  },
+  {
+   "topic": "wisdom",
+   "kind": "quote",
+   "title": "The promontory",
+   "who": "Marcus Aurelius, Meditations 4.49 (tr. George Long)",
+   "body": "Be like the promontory against which the waves continually break, but it stands firm and tames the fury of the water around it.",
+   "edition": "2026-12-04-am",
+   "order": 11,
+   "id": "2026-12-04-am-011"
+  },
+  {
+   "topic": "computing",
+   "kind": "fact",
+   "title": "Grace Hopper's nanosecond",
+   "body": "Grace Hopper liked to hand out pieces of wire about 30 cm (11.8 inches) long. That's roughly how far light travels in a billionth of a second. She used them to show why distance matters inside and between computers: every signal has to make the trip.",
+   "q": "Why was Grace Hopper's 'nanosecond' wire about 30 cm long?",
+   "a": "It's about how far light travels in one nanosecond.",
+   "edition": "2026-12-04-am",
+   "order": 10,
+   "id": "2026-12-04-am-010"
+  },
+  {
+   "topic": "ai",
+   "kind": "news",
+   "title": "Smart glasses read the room for blind students",
+   "body": "Students at the Royal National College for the Blind in Hereford, England, are trying Meta smart glasses paired with Be My Eyes. The glasses can describe what's in front of them or connect to a sighted volunteer, leaving both hands free for a cane or guide dog's harness.",
+   "source": {
+    "name": "The Neuron",
+    "url": "https://www.theneuron.ai/digest/everything-that-happened-in-ai-today-december-3-2026/"
+   },
+   "edition": "2026-12-04-am",
+   "order": 9,
+   "id": "2026-12-04-am-009"
+  },
+  {
+   "topic": "facts",
+   "kind": "fact",
+   "title": "'Ginger' has Dravidian roots",
+   "body": "The word 'ginger' travelled to English through Latin and Greek, and before that from a Prakrit word, singabera. Many etymologists trace it further back to a Dravidian source, close to Tamil 'inji ver', ginger root.",
+   "q": "Which Tamil phrase is often linked to the origin of 'ginger'?",
+   "a": "Inji ver, 'ginger root'.",
+   "edition": "2026-12-04-am",
+   "order": 8,
+   "id": "2026-12-04-am-008"
+  },
+  {
+   "topic": "mind",
+   "kind": "idea",
+   "title": "Chunking: how chess masters remember",
+   "body": "In the 1970s, William Chase and Herbert Simon showed chess positions briefly to masters and beginners. Masters rebuilt real game positions far better, because they saw familiar groups of pieces, not single pieces. With randomly scattered pieces, their advantage almost vanished. Expertise is largely a library of meaningful chunks.",
+   "hook": "Wonder: what patterns in your own work do you see at a glance that a newcomer would read piece by piece?",
+   "edition": "2026-12-04-am",
+   "order": 7,
+   "id": "2026-12-04-am-007"
+  },
+  {
+   "topic": "history",
+   "kind": "fact",
+   "title": "A zero carved in Gwalior, 876 CE",
+   "body": "On a wall of the small Chaturbhuj temple at Gwalior Fort is an inscription dated 876 CE. It records gifts, including a garden 270 hastas long, and the '0' in 270 is written as a small circle. It is one of the oldest surviving dated examples of zero written as a circle in a place-value number.",
+   "q": "In which city is the 876 CE temple inscription with an early written zero?",
+   "a": "Gwalior, at the Chaturbhuj temple.",
+   "edition": "2026-12-04-am",
+   "order": 6,
+   "id": "2026-12-04-am-006"
+  },
+  {
+   "topic": "adhd",
+   "kind": "tip",
+   "title": "Keep a 'waiting for' list",
+   "body": "Some tasks are stuck on someone else: a reply, a delivery, a signature. Put them on one short 'waiting for' list with the date you asked. Your head no longer has to hold them, and a weekly glance tells you which ones deserve a gentle nudge.",
+   "edition": "2026-12-04-am",
+   "order": 5,
+   "id": "2026-12-04-am-005"
+  },
+  {
+   "topic": "craft",
+   "kind": "idea",
+   "title": "Java 12: Collectors.teeing",
+   "body": "Collectors.teeing sends one stream into two collectors at once, then combines both results. For example, teeing(counting(), summingInt(Order::total), (n, sum) -> sum / n) computes an average in a single pass, without streaming the list twice.",
+   "q": "What does Collectors.teeing take as its third argument?",
+   "a": "A function that merges the two collectors' results into one.",
+   "edition": "2026-12-04-am",
+   "order": 4,
+   "id": "2026-12-04-am-004"
+  },
+  {
+   "topic": "space",
+   "kind": "news",
+   "title": "Webb's close-up of three pillars in Carina",
+   "body": "A new Webb close-up, released on 3 December, zooms into the region around the massive star WR 25 in the Carina Nebula, about 7,500 light-years away. In infrared it shows three cold pillars of gas with young protostars forming at their tips, plus a small globule hiding another young star.",
+   "hook": "Wonder: the light in this picture left Carina around the time farming was spreading on Earth.",
+   "source": {
+    "name": "Friends of NASA (ESA/Webb, NASA & CSA, M. Reiter)",
+    "url": "https://www.friendsofnasa.org/2026/12/stars-of-carina-nebula-james-webb-space.html"
+   },
+   "edition": "2026-12-04-am",
+   "order": 3,
+   "id": "2026-12-04-am-003"
+  },
+  {
+   "topic": "writing",
+   "kind": "poem",
+   "title": "Friday, the fishing boats come in",
+   "who": "Original",
+   "body": "Before the tea stalls open,\nthe boats come in on the same tide\nthat took them out.\nNets fold over the gunwale like grey cloth,\nand someone's grandmother\nis already choosing\nthe silver ones by the eye.",
+   "edition": "2026-12-04-am",
+   "order": 2,
+   "id": "2026-12-04-am-002"
+  },
+  {
+   "topic": "ai",
+   "kind": "news",
+   "title": "Mirai: a Mac assistant that works offline",
+   "body": "Mirai has previewed an AI assistant for Macs that runs tasks locally on Apple Silicon, including with no internet connection, so there are no per-request charges. It needs macOS 27 and is in closed beta for now.",
+   "hook": "Wonder: which of your daily tasks would you happily hand to a model that never leaves your laptop?",
+   "source": {
+    "name": "The Neuron",
+    "url": "https://www.theneuron.ai/digest/everything-that-happened-in-ai-today-december-3-2026/"
+   },
+   "edition": "2026-12-04-am",
+   "order": 1,
+   "id": "2026-12-04-am-001"
+  },
+  {
+   "topic": "chess",
+   "kind": "news",
+   "title": "Geneva: Game 9 this evening, Sindarov leads 5–3",
+   "body": "The World Championship match resumes today with Game 9 at 15:00 in Geneva (7:30 pm IST). Javokhir Sindarov leads Gukesh 5–3 with six games left in the 14-game match; the first player to 7½ points takes the title. Saturday 5 December is a rest day, and Game 10 follows on Sunday.",
+   "q": "How many points does a player need to win the 14-game title match outright?",
+   "a": "7½ points.",
+   "source": {
+    "name": "Chess Live Feed",
+    "url": "https://chesslivefeed.com/match/game/9"
+   },
+   "edition": "2026-12-04-am",
+   "order": 0,
+   "id": "2026-12-04-am-000"
+  },
   {
    "topic": "mind",
    "kind": "recall",
@@ -9752,340 +10081,6 @@
    "edition": "2026-11-19-pm",
    "order": 19,
    "id": "2026-11-19-pm-019"
-  },
-  {
-   "topic": "writing",
-   "kind": "story",
-   "title": "The tailor's chalk",
-   "body": "The tailor kept a stub of chalk no longer than a fingernail. Customers offered to buy him a new box. He only smiled.\n\nOne evening his apprentice asked why. The tailor drew a single line across blue cloth, thin and sure. 'A new piece is bold,' he said. 'It wants to be seen. This one has learned to say only what is needed.'\n\nThe apprentice pocketed the next worn stub before it could be thrown away.",
-   "edition": "2026-11-19-pm",
-   "order": 18,
-   "id": "2026-11-19-pm-018"
-  },
-  {
-   "topic": "adhd",
-   "kind": "tip",
-   "title": "Bundle the dull with the pleasant",
-   "body": "Pair a task you avoid with something you enjoy that you only allow during it — a favourite podcast only while folding laundry, a special tea only while doing paperwork. Researcher Katy Milkman calls this 'temptation bundling', and in her gym study it nudged people to show up more often.",
-   "q": "What is temptation bundling?",
-   "a": "Allowing yourself a treat only while doing a task you tend to avoid.",
-   "edition": "2026-11-19-pm",
-   "order": 17,
-   "id": "2026-11-19-pm-017"
-  },
-  {
-   "topic": "craft",
-   "kind": "idea",
-   "title": "Java 17: sealed classes",
-   "body": "A sealed class names exactly which classes may extend it: `sealed interface Shape permits Circle, Square {}`. The compiler then knows the full family, so a switch over Shape can be checked for completeness without a default branch. It turns 'I hope nobody adds a subclass' into a rule.",
-   "hook": "Wonder: which of your interfaces really has a fixed, known set of implementations?",
-   "edition": "2026-11-19-pm",
-   "order": 16,
-   "id": "2026-11-19-pm-016"
-  },
-  {
-   "topic": "chess",
-   "kind": "idea",
-   "title": "Opposite-coloured bishops: the drawish pair",
-   "body": "When each side has one bishop and they run on different colours, the defender can often build a blockade on squares the attacker's bishop can never touch. Even a pawn or two down, many such endings are drawn. But add queens or rooks and the same imbalance helps the attacker, because the defender's bishop can't guard what the attacker's bishop hits.",
-   "q": "Why are pure opposite-coloured bishop endings often drawn?",
-   "a": "The defender blockades on squares the enemy bishop can't control.",
-   "edition": "2026-11-19-pm",
-   "order": 15,
-   "id": "2026-11-19-pm-015"
-  },
-  {
-   "topic": "computing",
-   "kind": "fact",
-   "title": "Linux began as 'just a hobby'",
-   "body": "On 25 August 1991, a Finnish student named Linus Torvalds posted to a Usenet group that he was writing a free operating system for 386 PCs — a hobby, he said, nothing big or professional. That modest note grew into the kernel that now runs most servers, Android phones and supercomputers.",
-   "q": "In what year did Torvalds announce the project that became Linux?",
-   "a": "1991.",
-   "edition": "2026-11-19-pm",
-   "order": 14,
-   "id": "2026-11-19-pm-014"
-  },
-  {
-   "topic": "space",
-   "kind": "news",
-   "title": "Mars helicopter blades go supersonic",
-   "body": "NASA engineers spun test rotor blades for future Mars helicopters past the speed of sound. Mars's air is so thin that lift is hard to come by; faster-tipped blades could give roughly 30% more lift, opening the door to bigger, more capable flying explorers on the Red Planet.",
-   "q": "Why is flying on Mars hard?",
-   "a": "Its atmosphere is very thin — about 1% as dense as Earth's — so blades get little lift.",
-   "source": {
-    "name": "ScienceDaily",
-    "url": "https://www.sciencedaily.com/releases/2026/11/261117033920.htm"
-   },
-   "edition": "2026-11-19-pm",
-   "order": 13,
-   "id": "2026-11-19-pm-013"
-  },
-  {
-   "topic": "writing",
-   "kind": "idea",
-   "title": "Let them talk around it",
-   "body": "People rarely say the important thing directly. Two siblings arguing about who should keep a teapot may really be talking about their mother. Let the dialogue circle the subject while the reader quietly notices the centre. What's left unsaid often carries the scene.",
-   "hook": "Wonder: what is your character avoiding saying in their last line?",
-   "edition": "2026-11-19-pm",
-   "order": 12,
-   "id": "2026-11-19-pm-012"
-  },
-  {
-   "topic": "mind",
-   "kind": "idea",
-   "title": "The doorway effect",
-   "body": "Walked into a room and forgotten why? Experiments by Gabriel Radvansky and colleagues found that passing through a doorway makes people slightly worse at recalling what they were carrying in mind — the brain seems to treat the doorway as an 'event boundary' and file the previous scene away. Saying the purpose aloud before you go helps it travel with you.",
-   "hook": "Wonder: what other 'doorways' — a new tab, a new app — might close a mental scene?",
-   "edition": "2026-11-19-pm",
-   "order": 11,
-   "id": "2026-11-19-pm-011"
-  },
-  {
-   "topic": "ai",
-   "kind": "news",
-   "title": "Mistral's Vibe coding agent gets a desktop app",
-   "body": "Mistral released a desktop app for Vibe, its coding agent, on macOS and Windows, with Linux planned. It can run the agent locally or in a cloud sandbox, uses Git worktrees so several tasks can proceed side by side, and plugs into VS Code, JetBrains and Zed.",
-   "q": "What Git feature lets Vibe run parallel tasks without them colliding?",
-   "a": "Git worktrees.",
-   "source": {
-    "name": "Mistral AI",
-    "url": "https://mistral.ai/products/vibe/"
-   },
-   "edition": "2026-11-19-pm",
-   "order": 10,
-   "id": "2026-11-19-pm-010"
-  },
-  {
-   "topic": "wisdom",
-   "kind": "quote",
-   "title": "What our thoughts make it",
-   "body": "The universe is change; our life is what our thoughts make it.",
-   "who": "Marcus Aurelius, Meditations 4.3 (tr. George Long)",
-   "edition": "2026-11-19-pm",
-   "order": 9,
-   "id": "2026-11-19-pm-009"
-  },
-  {
-   "topic": "facts",
-   "kind": "fact",
-   "title": "A day on Venus outlasts its year",
-   "body": "Venus spins very slowly — and backwards compared with most planets. One full turn takes about 243 Earth days, while one trip around the Sun takes about 225. So a Venusian day (one rotation) is longer than its year.",
-   "q": "Which is longer on Venus: one rotation or one orbit?",
-   "a": "One rotation (~243 Earth days vs ~225 for the orbit).",
-   "edition": "2026-11-19-pm",
-   "order": 8,
-   "id": "2026-11-19-pm-008"
-  },
-  {
-   "topic": "history",
-   "kind": "fact",
-   "title": "Gangaikonda Cholapuram, a capital named for a river",
-   "body": "Around 1025 CE the Chola king Rajendra I founded a new capital and called it Gangaikonda Cholapuram — roughly, 'the town of the Chola who reached the Ganga'. Its great Shiva temple echoes his father's temple at Thanjavur but with gentler, curving lines. It is part of the UNESCO 'Great Living Chola Temples' listing.",
-   "q": "Which Chola king founded Gangaikonda Cholapuram?",
-   "a": "Rajendra Chola I.",
-   "edition": "2026-11-19-pm",
-   "order": 7,
-   "id": "2026-11-19-pm-007"
-  },
-  {
-   "topic": "adhd",
-   "kind": "tip",
-   "title": "Measure the task in songs",
-   "body": "Minutes are abstract; songs are not. Put on a short playlist and decide the task lasts 'three songs'. You can hear time passing, you know roughly where you are, and the end has a natural signal. Reusing the same playlist can also become a cue that it's work time.",
-   "hook": "Wonder: which task on your list is really only two songs long?",
-   "edition": "2026-11-19-pm",
-   "order": 6,
-   "id": "2026-11-19-pm-006"
-  },
-  {
-   "topic": "chess",
-   "kind": "news",
-   "title": "Vallejo wins the Salamanca Masters",
-   "body": "Paco Vallejo finished the Salamanca Masters with 8.5 out of 10, a point and a half clear of José Martínez. He opened with six straight wins, lost once in round seven, and steadied himself to the end. Loek van Wely took third, and 11-year-old Bodhana Sivanandan gained valuable experience in a strong field.",
-   "hook": "Wonder: what does a player do the morning after a loss that keeps the next game calm?",
-   "source": {
-    "name": "ChessBase",
-    "url": "https://en.chessbase.com/post/salamanca-festival-2026-final"
-   },
-   "edition": "2026-11-19-pm",
-   "order": 5,
-   "id": "2026-11-19-pm-005"
-  },
-  {
-   "topic": "craft",
-   "kind": "idea",
-   "title": "Little's law: queues in one line",
-   "body": "For any steady system, the average number of items inside (L) equals the arrival rate (λ) times the average time each one stays (W). If 200 requests arrive per second and each takes 50 ms, about 10 are in flight at any moment. It needs no assumptions about the shape of traffic, which is why it works for thread pools, checkout lines and kanban boards alike.",
-   "q": "200 requests/second, 50 ms each — how many in flight on average?",
-   "a": "About 10 (200 × 0.05).",
-   "edition": "2026-11-19-pm",
-   "order": 4,
-   "id": "2026-11-19-pm-004"
-  },
-  {
-   "topic": "space",
-   "kind": "news",
-   "title": "Webb watches two stars become one in Andromeda",
-   "body": "Astronomers followed a star in the Andromeda galaxy as it swelled into a bloated giant and merged with its smaller companion. Webb's infrared view let them piece together the before, during and after. The single star left behind, nicknamed Bao, may have been given a fresh lease of life by the merger.",
-   "q": "Which neighbouring galaxy hosted this star merger?",
-   "a": "Andromeda.",
-   "source": {
-    "name": "Sci.News",
-    "url": "https://www.sci.news/astronomy/webb-star-merger-andromeda-galaxy-15207.html"
-   },
-   "edition": "2026-11-19-pm",
-   "order": 3,
-   "id": "2026-11-19-pm-003"
-  },
-  {
-   "topic": "writing",
-   "kind": "poem",
-   "title": "Thursday, the night bus",
-   "body": "The bus hums the same note at every stop,\nas if it has one song and likes it.\n\nA man asleep holds his lunch box like a book.\nThe conductor counts coins without looking.\n\nOutside, the shuttered shops\nkeep their names lit for no one —\njust in case.",
-   "edition": "2026-11-19-pm",
-   "order": 2,
-   "id": "2026-11-19-pm-002"
-  },
-  {
-   "topic": "ai",
-   "kind": "news",
-   "title": "Coding agents now finish more of OpenAI's research chores",
-   "body": "OpenAI published a look at how well coding agents handle its own internal research tasks. On jobs that take a person two to four hours, agents now finish about 46% unaided, up from 23% in March. The progress is uneven — strong on monitoring training runs, weaker on serving code — which OpenAI calls a 'jagged frontier'.",
-   "hook": "Wonder: which parts of your own work are the smooth edge, and which are the jagged one?",
-   "source": {
-    "name": "OpenAI",
-    "url": "https://openai.com/index/research-acceleration-jagged-frontier/"
-   },
-   "edition": "2026-11-19-pm",
-   "order": 1,
-   "id": "2026-11-19-pm-001"
-  },
-  {
-   "topic": "mind",
-   "kind": "recall",
-   "title": "Quick retrieval: this edition",
-   "body": "Try these from memory before scrolling back: What does Little's law connect? Why do opposite-coloured bishops often draw? Which Chola king built Gangaikonda Cholapuram? Why is a day on Venus longer than its year?",
-   "q": "In Little's law L = λW, what is W?",
-   "a": "The average time each item spends in the system.",
-   "edition": "2026-11-19-pm",
-   "order": 0,
-   "id": "2026-11-19-pm-000"
-  },
-  {
-   "topic": "mind",
-   "kind": "recall",
-   "title": "Quick retrieval: this edition",
-   "body": "Try these from memory before scrolling back: What limits the biggest burst in a token bucket? What does triangulation change? Where is the Roman telescope going? Why is every Chola bronze unique?",
-   "q": "Which method casts the Chola bronzes?",
-   "a": "Lost-wax casting.",
-   "edition": "2026-11-19-am",
-   "order": 30,
-   "id": "2026-11-19-am-030"
-  },
-  {
-   "topic": "ai",
-   "kind": "idea",
-   "title": "Let the agent wait for you",
-   "body": "Not every step should be done in one sitting. Google's Agent Development Kit can pause an agent, hand back a receipt, and resume hours later when a person approves or replies. Designing agents that can wait patiently — rather than guessing to keep moving — keeps people in charge of the decisions that matter.",
-   "hook": "Wonder: which step in your work would you want an agent to pause before?",
-   "source": {
-    "name": "Towards Data Science",
-    "url": "https://towardsdatascience.com/google-adk-agents-that-pause-resume-and-wait-hours-for-a-human"
-   },
-   "edition": "2026-11-19-am",
-   "order": 29,
-   "id": "2026-11-19-am-029"
-  },
-  {
-   "topic": "writing",
-   "kind": "poem",
-   "title": "Night, the last light switch",
-   "body": "One by one the rooms go dark\nlike pages being turned.\n\nThe fan slows into its own sound.\nThe clock admits it has been talking all day.\n\nI leave the window open a hand's width —\nenough for the night\nto come in and sit down.",
-   "edition": "2026-11-19-am",
-   "order": 28,
-   "id": "2026-11-19-am-028"
-  },
-  {
-   "topic": "facts",
-   "kind": "fact",
-   "title": "The Eiffel Tower grows in summer",
-   "body": "Iron expands when it warms. On hot days the Eiffel Tower stands several centimetres taller than in winter, and its top leans very slightly away from the sun as one side heats faster than the other.",
-   "q": "Why is the Eiffel Tower taller in summer?",
-   "a": "Thermal expansion — the iron lengthens as it warms.",
-   "edition": "2026-11-19-am",
-   "order": 27,
-   "id": "2026-11-19-am-027"
-  },
-  {
-   "topic": "wisdom",
-   "kind": "quote",
-   "title": "Gather like the bees",
-   "who": "Seneca, Letters to Lucilius 84 (own rendering)",
-   "body": "We should imitate the bees: they wander from flower to flower, choose what suits honey, and then sort and arrange in their combs whatever they have gathered.",
-   "edition": "2026-11-19-am",
-   "order": 26,
-   "id": "2026-11-19-am-026"
-  },
-  {
-   "topic": "craft",
-   "kind": "idea",
-   "title": "Java: CopyOnWriteArrayList for read-mostly lists",
-   "body": "A plain ArrayList shared between threads needs locking. CopyOnWriteArrayList takes a different deal: every write copies the whole array, and every reader iterates over a snapshot that never changes underneath it — so no ConcurrentModificationException. Great for listener lists that are read constantly and changed rarely; poor for lists that change often.",
-   "q": "Why can't iterating a CopyOnWriteArrayList throw ConcurrentModificationException?",
-   "a": "The iterator walks a snapshot; writes create a new array instead of changing the old one.",
-   "edition": "2026-11-19-am",
-   "order": 25,
-   "id": "2026-11-19-am-025"
-  },
-  {
-   "topic": "chess",
-   "kind": "idea",
-   "title": "Triangulation: losing a move on purpose",
-   "body": "Sometimes the side to move is the one in trouble. A king can 'waste' a move by walking a small triangle — reaching in three moves a square it could reach in two. The position looks the same, but now it's the opponent's turn, and they must give way. It's one of the purest ideas in king-and-pawn endings.",
-   "q": "What does triangulation change in a position?",
-   "a": "Only whose turn it is — passing the move to the opponent.",
-   "edition": "2026-11-19-am",
-   "order": 24,
-   "id": "2026-11-19-am-024"
-  },
-  {
-   "topic": "computing",
-   "kind": "fact",
-   "title": "The first website is still there",
-   "body": "Tim Berners-Lee's first website, at info.cern.ch, explained what the World Wide Web was and how to use it. It went public in 1991. In 2013 CERN restored it at its original address, so you can still visit the web's first page today.",
-   "hook": "Wonder: what would the first page of your own 'web' have said?",
-   "edition": "2026-11-19-am",
-   "order": 23,
-   "id": "2026-11-19-am-023"
-  },
-  {
-   "topic": "adhd",
-   "kind": "tip",
-   "title": "Review the slip like a scientist",
-   "body": "When something slips — a missed call, a late form — skip the verdict on yourself and ask three curious questions: what was I doing when it slipped, what would have reminded me, and what's the smallest change for next time? You get a fix instead of a bad mood, and fixes add up.",
-   "edition": "2026-11-19-am",
-   "order": 22,
-   "id": "2026-11-19-am-022"
-  },
-  {
-   "topic": "history",
-   "kind": "fact",
-   "title": "Dansborg, a Danish fort on the Tamil coast",
-   "body": "At Tharangambadi (Tranquebar) on the Coromandel coast stands Dansborg, a fort built by the Danes in 1620 after an agreement with the Thanjavur Nayak ruler. For over two centuries the town was a Danish trading post. Today the fort is a museum looking out over a calm stretch of sea.",
-   "q": "Which European country built Dansborg at Tharangambadi?",
-   "a": "Denmark, in 1620.",
-   "edition": "2026-11-19-am",
-   "order": 21,
-   "id": "2026-11-19-am-021"
-  },
-  {
-   "topic": "writing",
-   "kind": "story",
-   "title": "The conductor's spare coin",
-   "body": "Every evening the conductor on the 21G kept one rupee in his shirt pocket that he never used for change. Students short by a coin would find their ticket punched anyway, the rupee moved quietly from pocket to bag. In twenty years he lost count of the rupees. On his last day, the bag rattled when he handed it in: someone had been slipping coins back in, a few at a time, for years.",
-   "edition": "2026-11-19-am",
-   "order": 20,
-   "id": "2026-11-19-am-020"
   }
  ]
 }
