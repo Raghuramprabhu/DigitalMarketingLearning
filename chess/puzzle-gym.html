@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Fortress Puzzle Gym</title>
+  <meta name="description" content="Puzzles from the King's Indian, Pirc, Modern and King's Indian Attack, each with a story, the strategic idea behind it, and one chunk to remember. Every solution checked with Stockfish.">
+  <script>(function(){var t=null;try{t=localStorage.getItem("dml-theme");}catch(e){}if(t!=="light"&&t!=="dark")t="light";document.documentElement.setAttribute("data-theme",t);})();</script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,wght@0,400;0,500;0,700;1,400&family=Fraunces:ital,opsz,wght@0,9..144,600;0,9..144,700;1,9..144,600&family=JetBrains+Mono:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="chess.css">
+  <style>
+    .dim { color: var(--dim); } .small { font-size: 13.5px; }
+    .hero.slim { padding: 50px 0 14px; }
+    .hero.slim .hero-in { grid-template-columns: 1fr; max-width: 840px; }
+    .stats { display: grid; grid-template-columns: repeat(4, 1fr); gap: 10px; margin: 20px 0 6px; }
+    .stats div { background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 10px 12px; text-align: center; }
+    .stats b { display: block; font: 700 26px var(--font-display); color: var(--gold); }
+    .stats span { font-size: 13px; color: var(--soft); }
+    @media (max-width: 640px) { .stats { grid-template-columns: repeat(2, 1fr); } }
+
+    .ritual { display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px; margin: 18px 0 4px; }
+    .ritual div { background: var(--card); border: 1px solid var(--line); border-radius: 14px; padding: 12px 14px; font-size: 15px; line-height: 1.45; }
+    .ritual b { display: block; font: 700 16px var(--font-display); margin-bottom: 2px; }
+    @media (max-width: 700px) { .ritual { grid-template-columns: 1fr; } }
+
+    /* filters */
+    .filters { display: flex; flex-direction: column; gap: 8px; align-items: center; margin: 6px 0 4px; }
+    .frow { display: flex; flex-wrap: wrap; gap: 6px; justify-content: center; align-items: center; }
+    .frow .lab { font: 700 11px var(--font-mono); letter-spacing: .12em; color: var(--dim); text-transform: uppercase; margin-right: 2px; }
+    .chip.on { background: var(--ink); color: var(--bg); border-color: transparent; }
+    .chip .ct { font: 600 11px var(--font-mono); opacity: .7; margin-left: 3px; }
+
+    /* puzzle panel */
+    .ptags { display: flex; flex-wrap: wrap; gap: 6px; align-items: center; margin: 0 0 8px; }
+    .tag.fam-kid { --c: var(--gold); } .tag.fam-pirc { --c: var(--teal); } .tag.fam-modern { --c: var(--violet); } .tag.fam-kia { --c: var(--orange); } .tag.fam-yours { --c: var(--green); }
+    .tag.danger { --c: var(--red); }
+    .road { font: 600 12.5px/1.6 var(--font-mono); color: var(--dim); margin: 4px 0 10px; }
+    .road summary { cursor: pointer; color: var(--soft); }
+    .road .mvs { margin-top: 4px; word-break: break-word; }
+    .handler { display: flex; flex-wrap: wrap; gap: 6px; align-items: center; margin: 8px 0 2px; }
+    .handler .lab { font: 700 11px var(--font-mono); letter-spacing: .1em; text-transform: uppercase; color: var(--dim); }
+    .handler button { border: 1px dashed var(--line2); background: transparent; color: var(--soft); border-radius: 99px; padding: 4px 11px; font: 600 13px var(--font-body); cursor: pointer; }
+    .handler button.done { border-style: solid; border-color: var(--teal); color: var(--teal); background: rgba(11,114,133,.07); }
+    .handler button.done::before { content: "✓ "; }
+    .solline { font: 700 14px var(--font-mono); margin: 4px 0 0; display: flex; flex-wrap: wrap; gap: 3px 8px; }
+    .solline .me { color: var(--gold); } .solline .op { color: var(--dim); font-weight: 600; }
+
+    .story { display: none; margin-top: 12px; border: 1px solid var(--gold); background: var(--card2); border-radius: 14px; padding: 14px 16px; }
+    .story.show { display: block; animation: rise .45s ease; }
+    @keyframes rise { from { opacity: 0; transform: translateY(8px); } to { opacity: 1; transform: none; } }
+    .story .lbl { font: 700 11px var(--font-mono); letter-spacing: .14em; color: var(--gold); text-transform: uppercase; }
+    .story h4 { font-size: 22px; margin: 4px 0 6px; }
+    .story p { font-size: 16px; line-height: 1.6; margin: 0 0 10px; }
+    .story .idea { border-left: 3px solid var(--teal); padding-left: 11px; }
+    .story .chunk { background: var(--card); border: 1px solid var(--line2); border-radius: 10px; padding: 9px 12px; font-weight: 700; font-size: 15.5px; margin: 0; }
+    .story .chunk::before { content: "🧩 Chunk to keep: "; color: var(--gold); }
+    .vb .boardwrap { position: relative; }
+    .flash { position: absolute; inset: 0; pointer-events: none; border-radius: 6px; box-shadow: inset 0 0 0 0 transparent; transition: box-shadow .35s; }
+    .flash.good { box-shadow: inset 0 0 0 6px var(--green); } .flash.bad { box-shadow: inset 0 0 0 6px var(--red); }
+    .navrow { display: flex; justify-content: space-between; align-items: center; gap: 8px; margin-top: 8px; font: 600 12.5px var(--font-mono); color: var(--dim); }
+    .navrow button { border: 1px solid var(--line2); background: var(--card2); color: var(--ink); border-radius: 9px; padding: 5px 11px; font: 600 13px var(--font-body); cursor: pointer; }
+
+    /* map */
+    .mapgrp { margin: 14px 0; }
+    .mapgrp h4 { font-size: 18px; margin: 0 0 8px; }
+    .cells { display: flex; flex-wrap: wrap; gap: 6px; }
+    .cell { width: 42px; height: 42px; border-radius: 10px; border: 1.5px solid var(--line2); background: var(--card); color: var(--soft); font: 700 13px var(--font-mono); cursor: pointer; position: relative; }
+    .cell.danger { border-style: dashed; }
+    .cell.clean { background: var(--green); color: #fff; border-color: transparent; }
+    .cell.help { background: rgba(168,101,10,.18); color: var(--gold); border-color: var(--gold); }
+    .cell.miss { background: rgba(201,42,42,.1); color: var(--red); border-color: var(--red); }
+    .cell.cur { box-shadow: 0 0 0 3px var(--teal); }
+    .maptools { display: flex; justify-content: space-between; align-items: center; gap: 10px; flex-wrap: wrap; margin-top: 26px; }
+    .legend { display: flex; gap: 12px; flex-wrap: wrap; font-size: 13.5px; color: var(--soft); }
+    .legend i { display: inline-block; width: 13px; height: 13px; border-radius: 4px; vertical-align: -2px; margin-right: 4px; border: 1.5px solid var(--line2); }
+  </style>
+</head>
+<body>
+<header class="bar">
+  <div class="bar-in">
+    <a class="home" href="../">← <span>Field Notes</span></a>
+    <span class="logo">The Fortress <span>Puzzle Gym</span></span>
+    <span class="grow"></span>
+    <a class="pill" href="fortress-repertoire.html" title="The Fortress Repertoire">🗺️<span class="hide-sm"> Repertoire</span></a>
+    <a class="pill score-pill" id="scorePill" href="#gym" title="Puzzles solved">♞ 0</a>
+    <button class="pill" id="themebtn" type="button" aria-label="Toggle light or dark mode">☀️ Light</button>
+  </div>
+</header>
+
+<section class="hero slim">
+  <div class="wide hero-in">
+    <div>
+      <div class="eyebrow">KING'S INDIAN · PIRC · MODERN · KING'S INDIAN ATTACK</div>
+      <h1>The <em>Puzzle Gym</em></h1>
+      <p class="lede">Every puzzle here grows out of your own openings. Each one starts with your opponent's move, the one that changed something. Your job is to notice what changed, then punish it. Solve it, and you get the story, the strategic idea behind it, and one chunk to keep.</p>
+      <div class="stats">
+        <div><b id="stTotal">0</b><span>puzzles</span></div>
+        <div><b id="stClean">0</b><span>solved clean</span></div>
+        <div><b id="stHelp">0</b><span>solved with help</span></div>
+        <div><b id="stLeft">0</b><span>still waiting</span></div>
+      </div>
+      <div class="ritual">
+        <div><b>1 · Watch the move</b>The opponent's last move plays out first. Don't skip it: that move is the clue.</div>
+        <div><b>2 · Run the handler</b>What did it change? Checks, captures, threats, for both sides. Tick them as you look.</div>
+        <div><b>3 · Narrate, then move</b>Tell yourself the story ("his queen left d1, so…") before you touch a piece.</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="block" id="gym" style="padding-top:30px">
+  <div class="wide">
+    <div class="filters">
+      <div class="frow" id="fFam"><span class="lab">Opening</span></div>
+      <div class="frow" id="fSide"><span class="lab">Seat</span></div>
+      <div class="frow" id="fDiff"><span class="lab">Level</span></div>
+      <div class="frow"><button class="chip" id="fUnsolved" type="button">Unsolved only</button><button class="chip" id="fShuffle" type="button">🔀 Shuffle</button></div>
+    </div>
+    <div class="scoreline" id="setInfo"></div>
+
+    <div class="viewer">
+      <div class="vb">
+        <div class="boardwrap"><div id="pBoard"></div><div class="flash" id="flash"></div></div>
+        <div class="who"><span class="turn" id="pTurn"></span><span id="pNum"></span></div>
+        <div class="navrow"><button id="pPrev" type="button">◀ Prev</button><span id="pPos"></span><button id="pNext2" type="button">Next ▶</button></div>
+      </div>
+      <div class="vt">
+        <div class="ptags" id="pTags"></div>
+        <div class="title" id="pTitle"></div>
+        <details class="road" id="pRoad"><summary>How we got here</summary><div class="mvs" id="pRoadMoves"></div></details>
+        <div class="status" id="pStatus"></div>
+        <div class="handler" id="pHandler"><span class="lab">Handler:</span><button type="button" data-h="c">Checks</button><button type="button" data-h="x">Captures</button><button type="button" data-h="t">Threats</button></div>
+        <div class="ctrls">
+          <button id="pHint" type="button">💡 Hint</button>
+          <button id="pRetry" type="button">↺ Retry</button>
+          <button id="pShow" type="button">👁 Show solution</button>
+          <button id="pNext" class="main" type="button">Next puzzle ▶</button>
+        </div>
+        <div class="solline" id="pSol"></div>
+        <div class="story" id="pStory">
+          <div class="lbl">The story</div>
+          <h4 id="sTitle"></h4>
+          <p id="sStory"></p>
+          <div class="lbl" style="color:var(--teal)">The strategic idea</div>
+          <p class="idea" id="sIdea"></p>
+          <p class="chunk" id="sChunk"></p>
+        </div>
+      </div>
+    </div>
+
+    <div class="maptools"><b style="font-family:var(--font-display);font-size:20px">🗺️ The puzzle map</b><button class="btn small ghost" id="pReset" type="button">Reset progress</button></div>
+    <div class="legend"><span><i></i>not tried</span><span><i style="background:var(--green);border-color:transparent"></i>clean</span><span><i style="background:rgba(168,101,10,.18);border-color:var(--gold)"></i>with help</span><span><i style="background:rgba(201,42,42,.1);border-color:var(--red)"></i>shown</span><span><i style="border-style:dashed"></i>danger drill</span></div>
+    <div id="pMap"></div>
+
+    <div class="callout gold" style="margin-top:28px"><div class="emo">🛡️</div><p><b>What's a danger drill?</b> In those puzzles you sit on the other side of the board: the side that punishes a typical mistake in your own opening. Seeing the shot from the attacker's chair is the fastest way to stop walking into it, like the c7 fork after the d-file opens.</p></div>
+    <div class="pagenav"><a class="btn" href="fortress-repertoire.html">🗺️ The Fortress Repertoire</a><a class="btn ghost" href="fianchetto.html">🏰 The Fianchetto Family</a><a class="btn ghost" href="index.html">Tactics: the story</a><a class="btn ghost" href="../">← Field Notes</a></div>
+  </div>
+</section>
+
+<footer id="foot">
+  Every position comes from an opening line in this repertoire, played on by Stockfish with a typical club-level slip mixed in. Each solution was checked with Stockfish 18 (python-chess, depth 16–18): the first move wins at least two and a half pawns' worth, every other move is clearly worse, and each later move in the solution is the only one that keeps the win. If you find another checkmate, it counts. The stories and analogies are written for this page; they're memory hooks, not history lessons.<br>
+  Pieces: "cburnett" set by Colin M.L. Burnett, CC BY-SA 3.0, via lichess.org. Rules: <a href="https://github.com/jhlywa/chess.js">chess.js</a> (BSD-2).
+</footer>
+
+<script src="board.js"></script>
+<script src="puzzles-data.js"></script>
+<script type="module" src="puzzle-gym.js"></script>
+</body>
+</html>
