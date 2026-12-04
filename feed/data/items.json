@@ -1,6 +1,347 @@
 {
- "updated": "2026-12-04T02:19:49+00:00",
+ "updated": "2026-12-04T17:13:53+00:00",
  "items": [
+  {
+   "topic": "mind",
+   "kind": "recall",
+   "title": "Quick retrieval: this edition",
+   "body": "Three quick ones from today. Try before peeking.",
+   "q": "1) What do a token bucket's two numbers control? 2) Which Sanskrit word gave us 'sugar'? 3) Who wrote the first Unix, and on what?",
+   "a": "1) Refill rate = average, bucket size = burst. 2) Śarkarā. 3) Ken Thompson, on a spare PDP-7.",
+   "edition": "2026-12-04-pm",
+   "order": 29,
+   "id": "2026-12-04-pm-029"
+  },
+  {
+   "topic": "facts",
+   "kind": "fact",
+   "title": "On Venus, a day outlasts a year",
+   "body": "Venus spins so slowly, and backwards, that one turn on its axis takes about 243 Earth days, while one trip around the Sun takes about 225. So a Venusian day is longer than its year.",
+   "hook": "Wonder: how would birthdays work if they came before sunset?",
+   "edition": "2026-12-04-pm",
+   "order": 28,
+   "id": "2026-12-04-pm-028"
+  },
+  {
+   "topic": "ai",
+   "kind": "tip",
+   "title": "Ask for TODOs, not guesses",
+   "body": "Tell the agent: 'If you're unsure about a detail, leave a clearly marked TODO instead of guessing.' You then get a short list of real open questions, rather than confident code that quietly fills gaps with assumptions.",
+   "q": "What should an agent leave instead of guessing an uncertain detail?",
+   "a": "A clearly marked TODO.",
+   "edition": "2026-12-04-pm",
+   "order": 27,
+   "id": "2026-12-04-pm-027"
+  },
+  {
+   "topic": "computing",
+   "kind": "fact",
+   "title": "Git, written in a couple of weeks",
+   "body": "In April 2005 Linus Torvalds began writing Git after the Linux kernel lost access to its previous version-control tool. Within days Git was tracking its own source code, and by June it was managing kernel releases. The name, he joked, was British slang for an unpleasant person.",
+   "hook": "Wonder: what makes a tool you write for yourself spread so far?",
+   "edition": "2026-12-04-pm",
+   "order": 26,
+   "id": "2026-12-04-pm-026"
+  },
+  {
+   "topic": "writing",
+   "kind": "story",
+   "title": "The paper-boat shop",
+   "who": "Original",
+   "body": "The shop sold nothing but folded paper boats, one rupee each. Children bought them after the rain. Old men bought them too, quietly, and walked to the gutter by the temple to set them sailing. 'Why so cheap?' a visitor asked. The shopkeeper folded another. 'They only have to reach the corner,' he said. 'After that, they belong to the water.'",
+   "edition": "2026-12-04-pm",
+   "order": 25,
+   "id": "2026-12-04-pm-025"
+  },
+  {
+   "topic": "space",
+   "kind": "news",
+   "title": "Dragonfly's rotors meet the wind tunnel",
+   "body": "NASA engineers at Langley are testing rotor blades for Dragonfly, the car-sized drone headed for Saturn's moon Titan. Titan's thick air and low gravity make flying there easier than on Earth. Dragonfly is set to launch in July 2028 and arrive in late 2034.",
+   "q": "When is Dragonfly due to reach Titan?",
+   "a": "Late 2034, after a July 2028 launch.",
+   "source": {
+    "name": "Starlust weekly recap",
+    "url": "https://starlust.org/space-weekly-recap-november-28-december-4-2026-key-stories-you-may-have-missed/"
+   },
+   "edition": "2026-12-04-pm",
+   "order": 24,
+   "id": "2026-12-04-pm-024"
+  },
+  {
+   "topic": "wisdom",
+   "kind": "quote",
+   "title": "Two eyes",
+   "who": "Thirukkural 392 (own rendering)",
+   "body": "Numbers and letters, people say, are the two eyes of all who live.",
+   "edition": "2026-12-04-pm",
+   "order": 23,
+   "id": "2026-12-04-pm-023"
+  },
+  {
+   "topic": "chess",
+   "kind": "news",
+   "title": "London Chess Classic: final round today",
+   "body": "The 16th London Chess Classic plays its ninth and final Masters round today, 4 December. Defending champion Nodirbek Abdusattorov heads a ten-player field that includes Levon Aronian, Vasyl Ivanchuk, Nihal Sarin and Michael Adams. A rapid event follows on 5 and 6 December.",
+   "source": {
+    "name": "ChessBase",
+    "url": "https://en.chessbase.com/post/london-chess-classic-abdusattorov-aronian-ivanchuk-and-the-next-generation"
+   },
+   "edition": "2026-12-04-pm",
+   "order": 22,
+   "id": "2026-12-04-pm-022"
+  },
+  {
+   "topic": "craft",
+   "kind": "idea",
+   "title": "CRDTs: counters that merge without arguing",
+   "body": "A grow-only counter (G-Counter) keeps one number per server. Each server only increases its own slot; to merge two copies you take the larger value in each slot, and the total is the sum. Merges can happen in any order, any number of times, and every replica still ends up with the same count. That's the idea behind conflict-free replicated data types.",
+   "hook": "Wonder: why does taking the maximum per slot make merges safe to repeat?",
+   "edition": "2026-12-04-pm",
+   "order": 21,
+   "id": "2026-12-04-pm-021"
+  },
+  {
+   "topic": "facts",
+   "kind": "fact",
+   "title": "Sugar and jaggery are word cousins",
+   "body": "Both words trace back to Sanskrit śarkarā. 'Sugar' travelled through Persian and Arabic (sukkar) into European languages. 'Jaggery' came into English through Portuguese, from the Malayalam chakkara, itself from the same Sanskrit root.",
+   "q": "Which Sanskrit word lies behind both 'sugar' and 'jaggery'?",
+   "a": "Śarkarā.",
+   "edition": "2026-12-04-pm",
+   "order": 20,
+   "id": "2026-12-04-pm-020"
+  },
+  {
+   "topic": "adhd",
+   "kind": "tip",
+   "title": "Rehearse the first five minutes",
+   "body": "Before a task you've been dodging, picture just its first five minutes in detail: which chair, which file, which sentence you'll type first. A clear opening scene makes starting feel familiar instead of foggy, and you don't have to plan the rest yet.",
+   "edition": "2026-12-04-pm",
+   "order": 19,
+   "id": "2026-12-04-pm-019"
+  },
+  {
+   "topic": "ai",
+   "kind": "news",
+   "title": "IBM's small models that read page layouts",
+   "body": "IBM released Granite Docling V2 in 500M and 2B sizes under the Apache 2.0 licence. They turn a picture of a page into a structured description that keeps headings, positions, reading order and table layout, which Docling can then export as Markdown, HTML or JSON. IBM openly lists its known slips, such as missing small print.",
+   "source": {
+    "name": "Sam on AI, Dec 3 brief",
+    "url": "https://samonai.substack.com/p/ai-brief-december-3-2026"
+   },
+   "edition": "2026-12-04-pm",
+   "order": 18,
+   "id": "2026-12-04-pm-018"
+  },
+  {
+   "topic": "history",
+   "kind": "fact",
+   "title": "Sanchi's gateways, carved by ivory workers",
+   "body": "The four carved stone gateways (toranas) around the Great Stupa at Sanchi in Madhya Pradesh date to about the 1st century BCE. An inscription on the southern gateway says one of its carvings was the gift of the ivory carvers of nearby Vidisha, which helps explain the fine, delicate detail cut into the sandstone.",
+   "q": "Which craftsmen does an inscription at Sanchi credit with carving part of a gateway?",
+   "a": "The ivory carvers of Vidisha.",
+   "edition": "2026-12-04-pm",
+   "order": 17,
+   "id": "2026-12-04-pm-017"
+  },
+  {
+   "topic": "writing",
+   "kind": "tip",
+   "title": "Drop 'began to' and 'started to'",
+   "body": "'She began to laugh' is almost always weaker than 'She laughed.' Keep 'began' only when the start is the point, when something interrupts it. Search a draft for began, started and proceeded; most can simply go.",
+   "hook": "Wonder: what other small words quietly slow your sentences down?",
+   "edition": "2026-12-04-pm",
+   "order": 16,
+   "id": "2026-12-04-pm-016"
+  },
+  {
+   "topic": "mind",
+   "kind": "idea",
+   "title": "The testing effect",
+   "body": "In a well-known 2006 study, Henry Roediger and Jeffrey Karpicke had students either re-read a passage or practise recalling it. Re-reading looked better after five minutes, but a week later the recall group remembered clearly more. Pulling something out of memory strengthens it more than looking at it again.",
+   "q": "After a week, which helped more: re-reading or practising recall?",
+   "a": "Practising recall.",
+   "edition": "2026-12-04-pm",
+   "order": 15,
+   "id": "2026-12-04-pm-015"
+  },
+  {
+   "topic": "space",
+   "kind": "news",
+   "title": "A cargo ship named for Jim Lovell",
+   "body": "Northrop Grumman's Cygnus XL cargo craft, named after Apollo 13 commander Jim Lovell, was caught by the space station's robotic arm Canadarm2 on 1 December. NASA astronauts Jessica Watkins and Luke Delaney ran the arm, and Anil Menon took the photo. It carried about 4,990 kg of supplies and experiments, including studies on food production and radiation sensing.",
+   "source": {
+    "name": "Space.com",
+    "url": "https://www.space.com/space-exploration/international-space-station/robotic-arm-snags-cargo-spacecraft-high-above-earth-space-photo-of-the-day-for-dec-3-2026"
+   },
+   "edition": "2026-12-04-pm",
+   "order": 14,
+   "id": "2026-12-04-pm-014"
+  },
+  {
+   "topic": "craft",
+   "kind": "tip",
+   "title": "Java 15: String.formatted",
+   "body": "Since Java 15 you can call formatted on the template itself:\n\"Hello %s, you have %d new notes\".formatted(name, count)\nIt does the same as String.format but reads left to right, and it pairs nicely with text blocks.",
+   "q": "What is the instance-method alternative to String.format added in Java 15?",
+   "a": "String.formatted(...), called on the template string.",
+   "edition": "2026-12-04-pm",
+   "order": 13,
+   "id": "2026-12-04-pm-013"
+  },
+  {
+   "topic": "ai",
+   "kind": "news",
+   "title": "MolmoWeb 2: an open agent that browses by looking",
+   "body": "The Allen Institute for AI (Ai2) released MolmoWeb 2, browser agents that work from screenshots of web pages, in 4B, 9B and 27B sizes. Unusually, it shares the weights, the training data and the code. Training began with examples and was then refined with reinforcement learning on live websites.",
+   "q": "What does Ai2 share with MolmoWeb 2 besides the model weights?",
+   "a": "The training data and the code.",
+   "source": {
+    "name": "Sam on AI, Dec 3 brief",
+    "url": "https://samonai.substack.com/p/ai-brief-december-3-2026"
+   },
+   "edition": "2026-12-04-pm",
+   "order": 12,
+   "id": "2026-12-04-pm-012"
+  },
+  {
+   "topic": "facts",
+   "kind": "fact",
+   "title": "Butterflies taste with their feet",
+   "body": "Butterflies have taste sensors on their feet. When a female lands on a leaf, she can 'taste' whether it is the right plant for her caterpillars before laying eggs.",
+   "hook": "Wonder: what would lunch be like if you tasted with your toes?",
+   "edition": "2026-12-04-pm",
+   "order": 11,
+   "id": "2026-12-04-pm-011"
+  },
+  {
+   "topic": "wisdom",
+   "kind": "quote",
+   "title": "The virtues of those who live with thee",
+   "who": "Marcus Aurelius, Meditations 6.48 (tr. George Long)",
+   "body": "When thou wishest to delight thyself, think of the virtues of those who live with thee; for instance, the activity of one, and the modesty of another, and the liberality of a third, and some other good quality of a fourth.",
+   "edition": "2026-12-04-pm",
+   "order": 10,
+   "id": "2026-12-04-pm-010"
+  },
+  {
+   "topic": "computing",
+   "kind": "fact",
+   "title": "Unix began on a spare PDP-7",
+   "body": "In 1969 Ken Thompson at Bell Labs found a little-used DEC PDP-7 and wrote the first version of what became Unix on it, with Dennis Ritchie soon working alongside him. Ideas from those early years, like small tools joined together and the hierarchical file system, still shape Linux and macOS today.",
+   "q": "On what machine was the first Unix written, and by whom?",
+   "a": "A spare DEC PDP-7 at Bell Labs, by Ken Thompson (with Dennis Ritchie), 1969.",
+   "edition": "2026-12-04-pm",
+   "order": 9,
+   "id": "2026-12-04-pm-009"
+  },
+  {
+   "topic": "chess",
+   "kind": "idea",
+   "title": "Triangulation: losing a move on purpose",
+   "body": "In some king-and-pawn endings, whoever has to move loses. If you have the move, you can sometimes 'pass' by walking your king around a small triangle of three squares and back to where it started. The defending king, with less room, can't copy the trick, so after three moves the same position appears with your opponent to move.",
+   "hook": "Wonder: in a game where every move matters, when is it best to change nothing?",
+   "edition": "2026-12-04-pm",
+   "order": 8,
+   "id": "2026-12-04-pm-008"
+  },
+  {
+   "topic": "adhd",
+   "kind": "tip",
+   "title": "Bundle the dull with the pleasant",
+   "body": "Pair a task you avoid with something you enjoy, and keep that treat only for that task: the good podcast only while folding laundry, the nice coffee only during invoices. Researchers call it temptation bundling. The pleasant part gives your brain a reason to start, which is often the hardest bit.",
+   "q": "What is temptation bundling?",
+   "a": "Allowing a treat only while doing a task you tend to avoid.",
+   "edition": "2026-12-04-pm",
+   "order": 7,
+   "id": "2026-12-04-pm-007"
+  },
+  {
+   "topic": "history",
+   "kind": "fact",
+   "title": "Letters scratched into palm leaves",
+   "body": "For centuries Tamil texts were written on dried palmyra leaves with a pointed iron stylus, the ezhuthani. The stylus scratched the letters in without ink; the scribe then rubbed the leaf with lampblack mixed with oil and wiped it, leaving the dark ink only in the grooves. That is partly why old Tamil script favours round shapes: straight lines along the grain could split the leaf.",
+   "hook": "Wonder: how does a writing surface shape the letters people invent?",
+   "edition": "2026-12-04-pm",
+   "order": 6,
+   "id": "2026-12-04-pm-006"
+  },
+  {
+   "topic": "writing",
+   "kind": "poem",
+   "title": "Night, the last page",
+   "who": "Original",
+   "body": "One page left,\nso I don't turn it.\nThe lamp hums,\nthe bookmark waits like a patient friend.\nTomorrow can have the ending.\nTonight I keep the whole story\nstill happening.",
+   "edition": "2026-12-04-pm",
+   "order": 5,
+   "id": "2026-12-04-pm-005"
+  },
+  {
+   "topic": "craft",
+   "kind": "idea",
+   "title": "Token bucket: save up for a burst",
+   "body": "Picture a bucket that gains one token every 100 ms and holds at most 20. Each request spends a token; no token, no entry (or wait). A quiet client builds up tokens and can then burst 20 requests at once, while the long-run rate never goes above 10 per second. Two numbers to tune: refill rate (the average) and bucket size (the burst you allow).",
+   "q": "In a token bucket, what do the refill rate and bucket size control?",
+   "a": "Refill rate sets the long-run average; bucket size sets the largest burst.",
+   "edition": "2026-12-04-pm",
+   "order": 4,
+   "id": "2026-12-04-pm-004"
+  },
+  {
+   "topic": "mind",
+   "kind": "idea",
+   "title": "The doorway effect",
+   "body": "Walked into a room and forgot why? Studies by Gabriel Radvansky and colleagues found that passing through a doorway makes people forget a little more than walking the same distance in one room. The doorway seems to act like an 'event boundary': the mind files the last scene away and starts a new one. A kind fix: say the errand out loud as you stand up.",
+   "q": "Why might walking through a doorway make you forget your errand?",
+   "a": "It acts as an event boundary, so the mind files the previous 'scene' away.",
+   "edition": "2026-12-04-pm",
+   "order": 3,
+   "id": "2026-12-04-pm-003"
+  },
+  {
+   "topic": "space",
+   "kind": "news",
+   "title": "The Dragon's Egg",
+   "body": "Thursday's Astronomy Picture of the Day shows NGC 6164 in the southern constellation Ara, nicknamed the Dragon's Egg. The glowing 'egg' is gas thrown off by its central star and lit up by that star's radiation. The star, HD 148937, is really two massive stars in a close pair, too close to split in an ordinary telescope; only their light's spectrum tells them apart.",
+   "hook": "Wonder: how can a spectrum reveal two stars that look like one?",
+   "source": {
+    "name": "NASA APOD, 3 Dec 2026",
+    "url": "https://science.nasa.gov/image-article/apod-2026-december-3-the-dragons-egg/"
+   },
+   "edition": "2026-12-04-pm",
+   "order": 2,
+   "id": "2026-12-04-pm-002"
+  },
+  {
+   "topic": "ai",
+   "kind": "news",
+   "title": "Gemini 4 Live answers in under half a second",
+   "body": "Google says Gemini 4 Live starts speaking about 0.39 seconds after you finish, down from over a second for the previous Live model. Developers can turn its thinking level up or down, and a Live Translate mode covers more than 70 languages. It is rolling out in AI Studio and the Live API, and is already in the Gemini app.",
+   "q": "Roughly how long does Gemini 4 Live take to start replying?",
+   "a": "About 0.39 seconds, down from over one second.",
+   "source": {
+    "name": "Sam on AI, Dec 3 brief",
+    "url": "https://samonai.substack.com/p/ai-brief-december-3-2026"
+   },
+   "edition": "2026-12-04-pm",
+   "order": 1,
+   "id": "2026-12-04-pm-001"
+  },
+  {
+   "topic": "chess",
+   "kind": "news",
+   "title": "Geneva: Game 9 tonight, Gukesh with Black",
+   "body": "The ninth game of the World Championship in Geneva is being played this Friday evening. Javokhir Sindarov leads Gukesh 5–3 after Game 8 was drawn. Gukesh has the black pieces, the colour he pressed hardest with in Games 3 and 7.",
+   "hook": "Wonder: why might a player feel freer with Black than with White?",
+   "source": {
+    "name": "ESPN",
+    "url": "https://www.espn.com/chess/story/_/id/50683423/gukesh-sindarov-live-fide-world-chess-championship-2026-game-9-latest-updates"
+   },
+   "edition": "2026-12-04-pm",
+   "order": 0,
+   "id": "2026-12-04-pm-000"
+  },
   {
    "topic": "mind",
    "kind": "recall",
@@ -9746,341 +10087,6 @@
    "edition": "2026-11-20-am",
    "order": 19,
    "id": "2026-11-20-am-019"
-  },
-  {
-   "topic": "facts",
-   "kind": "fact",
-   "title": "Apples are roses' cousins",
-   "body": "Apples belong to the rose family, Rosaceae. So do pears, plums, cherries, apricots, almonds and strawberries. Look closely at an apple blossom and you'll see the family likeness: five petals, like a wild rose.",
-   "q": "Which plant family includes apples, almonds and cherries?",
-   "a": "The rose family, Rosaceae.",
-   "edition": "2026-11-20-am",
-   "order": 18,
-   "id": "2026-11-20-am-018"
-  },
-  {
-   "topic": "adhd",
-   "kind": "tip",
-   "title": "Let the phone live in another room",
-   "body": "Even a silent phone on the desk can tug at attention, because part of you keeps checking whether to check it. For a focused block, put it in another room or a drawer, and set a timer on something else. Research on how much this helps is mixed, so treat it as an experiment: try one block with the phone away and notice how it feels.",
-   "edition": "2026-11-20-am",
-   "order": 17,
-   "id": "2026-11-20-am-017"
-  },
-  {
-   "topic": "chess",
-   "kind": "news",
-   "title": "FIDE opens a decade of its data to explore",
-   "body": "FIDE and Salesforce launched 'Chess by the Numbers', a site for browsing more than ten years of FIDE tournament, rating and player data. It has ranking charts, a tab on the share of women in chess, a World Championship history section and a head-to-head view of Gukesh and Sindarov ahead of their title match. One example it highlights: the 1984 Kasparov–Karpov match ran 48 games and was stopped without a result.",
-   "hook": "Wonder: what pattern would you look for first in ten years of ratings?",
-   "source": {
-    "name": "FIDE",
-    "url": "https://www.fide.com/chess-by-the-numbers-explore-a-decade-of-fide-data-powered-by-salesforce-agentforce/"
-   },
-   "edition": "2026-11-20-am",
-   "order": 16,
-   "id": "2026-11-20-am-016"
-  },
-  {
-   "topic": "wisdom",
-   "kind": "quote",
-   "title": "Your judgement of it",
-   "body": "If something outside you troubles you, it is not the thing itself that disturbs you but your judgement of it — and that judgement is yours to set aside, now.",
-   "who": "Marcus Aurelius, Meditations 8.47 (own rendering)",
-   "edition": "2026-11-20-am",
-   "order": 15,
-   "id": "2026-11-20-am-015"
-  },
-  {
-   "topic": "craft",
-   "kind": "idea",
-   "title": "The outbox: save the change and the message together",
-   "body": "A service often needs to update its database and publish an event. Doing them separately risks one succeeding without the other. The transactional outbox pattern writes the event into an 'outbox' table in the same database transaction as the change. A separate relay then reads the outbox and publishes. Consumers should be idempotent, because the relay may deliver a message more than once.",
-   "q": "Why put the event in the same transaction as the data change?",
-   "a": "So both are saved together or neither is.",
-   "edition": "2026-11-20-am",
-   "order": 14,
-   "id": "2026-11-20-am-014"
-  },
-  {
-   "topic": "computing",
-   "kind": "fact",
-   "title": "FORTRAN, 1957",
-   "body": "In April 1957, IBM shipped the first FORTRAN compiler, built by a team led by John Backus. The name means FORmula TRANslation: scientists could write maths almost as they would on paper, and the compiler turned it into fast machine code. It became the first widely used high-level language, and descendants of it still run weather and physics models today.",
-   "q": "What does FORTRAN stand for?",
-   "a": "FORmula TRANslation.",
-   "edition": "2026-11-20-am",
-   "order": 13,
-   "id": "2026-11-20-am-013"
-  },
-  {
-   "topic": "space",
-   "kind": "idea",
-   "title": "Why stars twinkle and planets mostly don't",
-   "body": "Stars are so far away that each is a single point of light. Moving pockets of air bend that thin beam this way and that, so the star seems to flicker. A planet shows a tiny disc instead, made of many points, and their wobbles average out — which is why planets usually shine with a steadier light.",
-   "q": "Why does a planet's light twinkle less than a star's?",
-   "a": "It shows a small disc, so the air's wobbles average out.",
-   "edition": "2026-11-20-am",
-   "order": 12,
-   "id": "2026-11-20-am-012"
-  },
-  {
-   "topic": "mind",
-   "kind": "idea",
-   "title": "Dual coding: words plus a picture",
-   "body": "Psychologist Allan Paivio proposed that we store ideas in two linked forms, verbal and visual. Pairing a definition with a simple sketch, diagram or timeline gives memory two routes back to the same idea. The picture doesn't need to be pretty; a box-and-arrow drawing you made yourself works well.",
-   "hook": "Wonder: which idea from this week could you redraw as a tiny diagram?",
-   "edition": "2026-11-20-am",
-   "order": 11,
-   "id": "2026-11-20-am-011"
-  },
-  {
-   "topic": "writing",
-   "kind": "story",
-   "title": "The ferryman's lantern",
-   "body": "Every evening the ferryman lit his lantern before the last crossing, though the river was short and he knew it blind. A boy once asked why.\n\n'It isn't for me,' he said. 'It's for whoever is waiting on the far bank. They see the light leave, and they know to put their shoes on.'\n\nThe boy grew up and moved to the city. Years later, in an office far from any river, he started sending a short message before each meeting: On my way.",
-   "edition": "2026-11-20-am",
-   "order": 10,
-   "id": "2026-11-20-am-010"
-  },
-  {
-   "topic": "facts",
-   "kind": "fact",
-   "title": "Hummingbirds can fly backwards",
-   "body": "Hummingbirds can hover in place and even fly backwards. Their wings swivel at the shoulder and trace a sideways figure-of-eight, producing lift on both the forward and the back stroke — closer to how an insect flies than most birds.",
-   "q": "What lets hummingbirds hover and fly backwards?",
-   "a": "Wings that swivel at the shoulder and make lift on both strokes.",
-   "edition": "2026-11-20-am",
-   "order": 9,
-   "id": "2026-11-20-am-009"
-  },
-  {
-   "topic": "ai",
-   "kind": "idea",
-   "title": "Checkpoint before you let the agent loose",
-   "body": "Before a coding agent starts editing, make a checkpoint: commit your work or copy the folder. Then every change it makes is a clean diff against something you trust, and if it wanders off you can roll back in one step instead of untangling edits by hand. A safe 'undo' makes it easier to let the agent try bolder ideas.",
-   "hook": "Wonder: what would you let an agent attempt if undo were free?",
-   "edition": "2026-11-20-am",
-   "order": 8,
-   "id": "2026-11-20-am-008"
-  },
-  {
-   "topic": "history",
-   "kind": "fact",
-   "title": "Arikamedu, Rome's trading post near Puducherry",
-   "body": "Just south of Puducherry, on the Ariyankuppam river, lies Arikamedu, a port that traded with the Roman world around two thousand years ago. Excavations, including Mortimer Wheeler's in 1945, turned up Roman wine jars (amphorae) and fine red Arretine pottery from Italy, alongside local bead-making. It's a quiet riverside spot that once linked Tamil country to the Mediterranean.",
-   "q": "What Roman goods were found at Arikamedu?",
-   "a": "Amphorae (wine jars) and Arretine pottery.",
-   "edition": "2026-11-20-am",
-   "order": 7,
-   "id": "2026-11-20-am-007"
-  },
-  {
-   "topic": "adhd",
-   "kind": "tip",
-   "title": "Give the task a time, not just a place on the list",
-   "body": "A to-do list says what; a calendar says when. Pick one task and put it in your calendar as a real appointment — '10:30–11:00, draft the email' — with a start time you'll actually see. When the slot arrives, the decision is already made, and you only have to begin. If it slips, just drag it to the next free slot; no penalty.",
-   "edition": "2026-11-20-am",
-   "order": 6,
-   "id": "2026-11-20-am-006"
-  },
-  {
-   "topic": "craft",
-   "kind": "tip",
-   "title": "Java: orElse vs orElseGet",
-   "body": "optional.orElse(makeDefault()) always calls makeDefault(), even when the Optional has a value — Java evaluates arguments before the call. optional.orElseGet(this::makeDefault) only runs it when the Optional is empty. For a constant, orElse is fine; for anything costly or with side effects, use orElseGet.",
-   "q": "When does orElse evaluate its argument?",
-   "a": "Always, even if the Optional holds a value.",
-   "edition": "2026-11-20-am",
-   "order": 5,
-   "id": "2026-11-20-am-005"
-  },
-  {
-   "topic": "space",
-   "kind": "news",
-   "title": "Checking a tiny twist in the oldest light",
-   "body": "Some measurements hint that the polarisation of the cosmic microwave background, the universe's oldest light, may be rotated by a small angle, roughly a third of a degree. If real, that could point to new physics. A UC San Diego team (Lonappan, Keating and Arnold) has a new way to check: compare maps made by different groups of detectors in Planck data, so a misaligned instrument can't fake the signal. The work doesn't confirm the twist; it makes the test sharper.",
-   "q": "Why compare maps from different detector groups?",
-   "a": "To rule out an instrument misalignment that could mimic the rotation.",
-   "source": {
-    "name": "ScienceDaily",
-    "url": "https://www.sciencedaily.com/releases/2026/11/261116023348.htm"
-   },
-   "edition": "2026-11-20-am",
-   "order": 4,
-   "id": "2026-11-20-am-004"
-  },
-  {
-   "topic": "chess",
-   "kind": "news",
-   "title": "Giri takes the lead in the Total Chess final",
-   "body": "In Budapest, Anish Giri won the first day of the Total Chess final against Alireza Firouzja, 11–9. They shared the rapid games and drew the fast classical game, so blitz decided the day. A win or a draw on Friday would give Giri the title without a tiebreak. In the third-place match, Fabiano Caruana leads Maxime Vachier-Lagrave 11–9.",
-   "hook": "Wonder: in a mixed-format match, which speed of chess shows a player's real strength?",
-   "source": {
-    "name": "FIDE",
-    "url": "https://www.fide.com/giri-takes-the-lead-in-total-chess-final/"
-   },
-   "edition": "2026-11-20-am",
-   "order": 3,
-   "id": "2026-11-20-am-003"
-  },
-  {
-   "topic": "writing",
-   "kind": "poem",
-   "title": "Friday, the first light on the stairs",
-   "body": "Light comes up the stairs\nbefore anyone does,\none step at a time,\nas if it, too, were careful not to wake us.\n\nBy the landing it has warmed\nthe banister.\nBy the top it is morning,\nand the week is nearly done.",
-   "edition": "2026-11-20-am",
-   "order": 2,
-   "id": "2026-11-20-am-002"
-  },
-  {
-   "topic": "ai",
-   "kind": "news",
-   "title": "Google releases Gemini 4 Neon",
-   "body": "Google released Gemini 4 Neon on 18 November. It takes up to a million tokens of context and is priced at $3 per million input tokens and $15 per million output tokens, available through Google's API and to eligible Gemini subscribers.",
-   "q": "How large is Gemini 4 Neon's context window?",
-   "a": "About one million tokens.",
-   "source": {
-    "name": "AI Weekly",
-    "url": "https://aiweekly.co/ai-news-today/edition/2026-11-19"
-   },
-   "edition": "2026-11-20-am",
-   "order": 1,
-   "id": "2026-11-20-am-001"
-  },
-  {
-   "topic": "mind",
-   "kind": "recall",
-   "title": "Quick retrieval: this edition",
-   "body": "Try these from memory before scrolling back: What does orElse do that orElseGet doesn't? Why do stars twinkle while planets mostly shine steadily? Which port near Puducherry traded with Rome? What does attention residue mean?",
-   "q": "Roughly how many seconds are in a day?",
-   "a": "86,400 — handy for turning daily counts into per-second rates.",
-   "edition": "2026-11-20-am",
-   "order": 0,
-   "id": "2026-11-20-am-000"
-  },
-  {
-   "topic": "ai",
-   "kind": "news",
-   "title": "GitHub Copilot Fusion adds models and more places to run",
-   "body": "GitHub updated Copilot Fusion, which routes work across several models. It now includes Claude Sonnet 5.5, GPT-6.1 Terra and Microsoft's MAI-Code-2 at different tiers, and is available in the web app, Visual Studio, and a mobile beta. GitHub reports a 71.2% score on the public Terminal-Bench 4.1 leaderboard.",
-   "q": "What does Copilot Fusion do with multiple models?",
-   "a": "It routes tasks across them at different tiers.",
-   "source": {
-    "name": "GitHub Changelog",
-    "url": "https://github.blog/changelog/2026-11-17-github-copilot-fusion-updates-more-availability-benchmarks-and-models/"
-   },
-   "edition": "2026-11-19-pm",
-   "order": 29,
-   "id": "2026-11-19-pm-029"
-  },
-  {
-   "topic": "writing",
-   "kind": "poem",
-   "title": "Night, the kettle cooling",
-   "body": "The kettle ticks as it cools,\na small clock running down.\n\nThe last cup is drunk.\nThe spoon rests on its saucer like an oar.\n\nNothing left to boil,\nnothing left to fix —\nthe house breathes out.",
-   "edition": "2026-11-19-pm",
-   "order": 28,
-   "id": "2026-11-19-pm-028"
-  },
-  {
-   "topic": "craft",
-   "kind": "idea",
-   "title": "Leases: a lock that expires",
-   "body": "In a distributed system, a node holding a lock might crash and never release it. A lease fixes this: the lock is granted for, say, ten seconds, and the holder must renew it to keep it. If the holder goes quiet, the lease simply runs out and someone else can take over. Pair it with a fencing token so a slow old holder can't overwrite the new one.",
-   "hook": "Wonder: which of your 'forever' locks would be safer with an expiry date?",
-   "edition": "2026-11-19-pm",
-   "order": 27,
-   "id": "2026-11-19-pm-027"
-  },
-  {
-   "topic": "computing",
-   "kind": "fact",
-   "title": "Spacewar!, 1962",
-   "body": "In 1962, Steve Russell and friends at MIT wrote Spacewar! for the PDP-1: two spaceships duelling around a star whose gravity pulled them in. It was one of the first video games, and copies spread to other labs on paper tape — a playful early sign that computers could be for fun too.",
-   "q": "Which computer was Spacewar! written for?",
-   "a": "The DEC PDP-1.",
-   "edition": "2026-11-19-pm",
-   "order": 26,
-   "id": "2026-11-19-pm-026"
-  },
-  {
-   "topic": "wisdom",
-   "kind": "quote",
-   "title": "Ripe fruit at hand",
-   "body": "To speak harsh words when kind ones are at hand is like reaching for unripe fruit while the ripe hangs within reach.",
-   "who": "Thirukkural 100 (own rendering)",
-   "edition": "2026-11-19-pm",
-   "order": 25,
-   "id": "2026-11-19-pm-025"
-  },
-  {
-   "topic": "space",
-   "kind": "idea",
-   "title": "The gegenschein, the counter-glow",
-   "body": "On a very dark night, the point in the sky directly opposite the Sun can show a faint, oval patch of light: the gegenschein (German for 'counter-shine'). It's sunlight bouncing straight back off dust in the plane of the planets, just as a field looks brightest when the Sun is behind you.",
-   "q": "Where in the sky is the gegenschein?",
-   "a": "Directly opposite the Sun.",
-   "edition": "2026-11-19-pm",
-   "order": 24,
-   "id": "2026-11-19-pm-024"
-  },
-  {
-   "topic": "mind",
-   "kind": "idea",
-   "title": "The pre-mortem",
-   "body": "Before starting a project, imagine it's six months later and it went badly. Now list the reasons why. Psychologist Gary Klein proposed this 'pre-mortem': because the failure is presented as already happened, people find it easier to name risks they'd otherwise keep quiet about. It's planning with hindsight you borrowed early.",
-   "q": "What's the key twist of a pre-mortem?",
-   "a": "You imagine the failure has already happened, then explain why.",
-   "edition": "2026-11-19-pm",
-   "order": 23,
-   "id": "2026-11-19-pm-023"
-  },
-  {
-   "topic": "chess",
-   "kind": "news",
-   "title": "World Junior Championship opens in Caracas",
-   "body": "The World Junior U20 Championship began in Caracas, Venezuela, with 136 players from 32 countries in Open and Girls sections. Each section is an 11-round Swiss with classical time controls, running until 27 November — a long, thoughtful event for the game's rising players.",
-   "hook": "Wonder: how does a nine-day classical event feel different from a single blitz evening?",
-   "source": {
-    "name": "FIDE",
-    "url": "https://www.fide.com/world-junior-u20-chess-championship-2026-begins-in-caracas-venezuela/"
-   },
-   "edition": "2026-11-19-pm",
-   "order": 22,
-   "id": "2026-11-19-pm-022"
-  },
-  {
-   "topic": "facts",
-   "kind": "fact",
-   "title": "Koalas have fingerprints",
-   "body": "Koalas have fingerprints with loops and whorls so similar to ours that they're hard to tell apart even under a microscope. It's a lovely case of convergent evolution: both species grip things with their hands, and ridged skin helps.",
-   "q": "Which marsupial has fingerprints that closely resemble human ones?",
-   "a": "The koala.",
-   "edition": "2026-11-19-pm",
-   "order": 21,
-   "id": "2026-11-19-pm-021"
-  },
-  {
-   "topic": "ai",
-   "kind": "idea",
-   "title": "Give the agent a budget",
-   "body": "An agent with no limits can wander. Give it a clear allowance — say, twenty tool calls or ten minutes — and ask it to report what it found when the budget runs out. A budget turns an open-ended hunt into a scoped task, and the summary at the end is often the most useful part.",
-   "hook": "Wonder: what budget would you give yourself for the same task?",
-   "edition": "2026-11-19-pm",
-   "order": 20,
-   "id": "2026-11-19-pm-020"
-  },
-  {
-   "topic": "history",
-   "kind": "fact",
-   "title": "Kailasanathar, Kanchipuram's sandstone temple",
-   "body": "The Kailasanathar temple at Kanchipuram was built around 700 CE under the Pallava king Narasimhavarman II, also called Rajasimha. It is among the earliest structural (built, not rock-cut) temples in South India, and its small shrines around the courtyard still carry traces of old paintings.",
-   "q": "Which dynasty built the Kailasanathar temple at Kanchipuram?",
-   "a": "The Pallavas (under Narasimhavarman II, Rajasimha).",
-   "edition": "2026-11-19-pm",
-   "order": 19,
-   "id": "2026-11-19-pm-019"
   }
  ]
 }
