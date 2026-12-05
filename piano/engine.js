@@ -13,10 +13,6 @@
 (function () {
   'use strict';
   var ac = null, master, comp, out, wet, recDest, noiseBuf, waves = {};
-  // Harmonium air: every reed voice passes through reedBus (volume) and reedTone (brightness).
-  // Steady air (the default) keeps both wide open, so the harmonium sounds exactly as it always did.
-  // With hand-pumped bellows, piano.js feeds in how full the bellows are (0 = empty .. 1 = full).
-  var reedBus, reedTone, air = { level: 1, manual: false };
   var settings = { instrument: 'piano', volume: 0.8, reverb: true,
     // stops of the 3-reed harmonium: bass = octave below, male = at pitch, male2 = at pitch tuned a little sharp, female = octave above
     reeds: { bass: true, male: true, male2: false, female: true, tremolo: false } };
@@ -54,10 +50,6 @@
     master.connect(comp); comp.connect(out); comp.connect(conv); conv.connect(wet); wet.connect(out);
     out.connect(ac.destination);
     if (ac.createMediaStreamDestination) { recDest = ac.createMediaStreamDestination(); out.connect(recDest); }
-    reedBus = ac.createGain(); reedTone = ac.createBiquadFilter();
-    reedTone.type = 'lowpass'; reedTone.Q.value = 0.5;
-    reedBus.connect(reedTone); reedTone.connect(master);
-    applyAir(true);
 
     noiseBuf = ac.createBuffer(1, ac.sampleRate * 0.1, ac.sampleRate);
     var nd = noiseBuf.getChannelData(0); for (var i = 0; i < nd.length; i++) nd[i] = Math.random() * 2 - 1;
@@ -73,20 +65,6 @@
     var reedF = [0]; for (var hf = 1; hf <= 14; hf++) reedF.push(1 / Math.pow(hf, 0.95) * (hf === 2 ? 1.2 : 1));
     waves.reedF = periodic(reedF);
   }
-
-  // Air pressure -> sound. Hard pumping = louder and brighter; as the bellows run out the reeds
-  // get quieter and duller, and with no air at all they stop speaking.
-  function applyAir(now) {
-    if (!reedBus) return;
-    var a = Math.max(0, Math.min(1, air.level));
-    var gain = air.manual ? Math.min(1.15, 1.25 * Math.pow(a, 0.65)) : 1;
-    var cut = air.manual ? 700 + 12000 * Math.pow(a, 1.3) : 20000;
-    var t = ac.currentTime;
-    if (now) { reedBus.gain.value = gain; reedTone.frequency.value = cut; return; }
-    reedBus.gain.setTargetAtTime(gain, t, 0.04);
-    reedTone.frequency.setTargetAtTime(cut, t, 0.04);
-  }
-  function setAir(level, manual) { air.level = level; air.manual = !!manual; applyAir(false); }
 
   function holdAndRelease(param, t, tc) {
     if (param.cancelAndHoldAtTime) param.cancelAndHoldAtTime(t);
@@ -179,7 +157,7 @@
       var nf = ac.createBiquadFilter(); nf.type = 'bandpass'; nf.frequency.value = Math.min(f * 4, 6000); nf.Q.value = 0.8;
       var ng = ac.createGain(); ng.gain.value = 0.05; n.connect(nf); nf.connect(ng); ng.connect(env); n.start(t);
       // bellows: pressure rises and falls slightly as the hand pumps
-      env.connect(trem); trem.connect(reedBus); trem.gain.value = 1;
+      env.connect(trem); trem.connect(master); trem.gain.value = 1;
       var lfo = osc('sine', 0.45 + Math.random() * 0.3, t), lg = ac.createGain(); lg.gain.value = 0.07; lfo.connect(lg); lg.connect(trem.gain);
       var lvl = 0.068 + vel * 0.025;
       env.gain.setValueAtTime(0, t);
@@ -213,7 +191,7 @@
       var n = ac.createBufferSource(); n.buffer = noiseBuf; n.loop = true;
       var nf = ac.createBiquadFilter(); nf.type = 'bandpass'; nf.frequency.value = Math.min(f * 4, 6000); nf.Q.value = 0.8;
       var ng = ac.createGain(); ng.gain.value = 0.04; n.connect(nf); nf.connect(ng); ng.connect(env); n.start(t); all.push(n);
-      env.connect(trem); trem.connect(reedBus); trem.gain.value = 1;
+      env.connect(trem); trem.connect(master); trem.gain.value = 1;
       var lfo = osc('sine', 0.45 + Math.random() * 0.3, t), lg = ac.createGain(); lg.gain.value = 0.07; lfo.connect(lg); lg.connect(trem.gain); all.push(lfo);
       if (R.tremolo) { // the Tremolo stop: a spinning flap that chops the air about 5–6 times a second
         var tl = osc('sine', 5.6, t), tg = ac.createGain(); tg.gain.value = 0.24; tl.connect(tg); tg.connect(trem.gain); all.push(tl);
@@ -310,7 +288,7 @@
 
   var PS = {
     init: function () { init(); PS.ctx = ac; PS.master = master; PS.wet = wet; PS.recDest = recDest; return ac; },
-    settings: settings, INSTR: INSTR, voice: voice, voiceHz: voiceHz, note: note, seq: seq, freq: freq, setAir: setAir,
+    settings: settings, INSTR: INSTR, voice: voice, voiceHz: voiceHz, note: note, seq: seq, freq: freq,
     now: function () { return ac ? ac.currentTime : 0; },
     setVolume: function (v) { settings.volume = v; if (master) master.gain.setTargetAtTime(v, ac.currentTime, 0.02); },
     setReverb: function (on) { settings.reverb = on; if (wet) wet.gain.setTargetAtTime(on ? 0.28 : 0, ac.currentTime, 0.05); }

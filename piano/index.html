@@ -60,13 +60,6 @@
         <label class="stop"><input type="checkbox" data-reed="female"><span>Female</span></label>
         <label class="stop"><input type="checkbox" data-reed="tremolo"><span>Tremolo</span></label>
       </div>
-      <label class="tool" id="bellowsTool" data-auto-hide hidden title="Steady air, or pump the bellows yourself like a real harmonium">
-        <span>Bellows</span>
-        <select id="bellows">
-          <option value="auto">Steady air (automatic)</option>
-          <option value="manual">I pump the bellows</option>
-        </select>
-      </label>
       <label class="tool">
         <span>Keys</span>
         <select id="octaves">
@@ -86,13 +79,6 @@
           <button type="button" id="octDown" aria-label="Octave down">−</button>
           <b id="octLabel">C4</b>
           <button type="button" id="octUp" aria-label="Octave up">+</button>
-        </div>
-      </div>
-      <div class="tool" id="slideTool" hidden title="Move the keyboard (and the letters) one white key. Shift + ← → does the same.">
-        <span>Slide</span>
-        <div class="seg">
-          <button type="button" id="panLeft" aria-label="Slide one white key lower (hold to keep sliding)">◀</button>
-          <button type="button" id="panRight" aria-label="Slide one white key higher (hold to keep sliding)">▶</button>
         </div>
       </div>
       <label class="tool">
@@ -116,7 +102,6 @@
         <select id="keyLayout">
           <option value="rows">Piano rows (2 octaves)</option>
           <option value="full">Full 61 keys · Shift = black</option>
-          <option value="follow">Letters follow the screen · Z = leftmost key</option>
         </select>
       </label>
       <label class="tool check">
@@ -167,15 +152,7 @@
           <div class="kmrow"><span class="kmlabel">Every C</span><code>1</code> <code>8</code> <code>t</code> (middle C) <code>s</code> <code>l</code> <code>m</code></div>
           <div class="kmrow"><span class="kmlabel">Black keys</span><code>Shift</code> + key, e.g. <code>!</code> = C♯, <code>T</code> = C♯ above middle C</div>
         </div>
-        <div data-layout="follow" hidden>
-          <p><b>Letters follow the screen:</b> <code>Z</code> is always the leftmost white key you see, and the letters carry on up the white keys. The row above holds the black keys, only in the gaps where a piano has one (so between E–F and B–C that letter stays silent). <code>Q</code> is the same note as <code>Z</code>, one octave up. To get mandra Pa Dha Ni next to Sa, slide the keyboard so G sits on the left: <code>Z X C</code> = Pa Dha Ni, <code>V</code> = Sa.</p>
-          <div class="kmrow"><span class="kmlabel">Lower row</span><code>Z X C V B N M , . /</code> white · <code>A S D F G H J K L ; '</code> black (where one exists)</div>
-          <div class="kmrow"><span class="kmlabel">Upper row</span><code>Q W E R T Y U I O P [ ]</code> white · <code>1 2 3 4 5 6 7 8 9 0 - =</code> black (where one exists)</div>
-          <div class="kmrow"><span class="kmlabel">Slide</span><code>Shift</code> + <code>←</code> <code>→</code> one white key · or the <b>◀ ▶</b> buttons · or drag sideways on the dark area above the keys</div>
-          <p class="dim">Want the old layout back? Pick <b>Piano rows</b> or <b>Full 61 keys</b> in <b>Computer keys</b> above.</p>
-        </div>
         <div class="kmrow"><span class="kmlabel">Shortcuts</span><code>Space</code> sustain pedal · <code>←</code> <code>→</code> octave · <code>Esc</code> silence everything</div>
-        <div class="kmrow"><span class="kmlabel">Bellows</span>Harmonium with <b>I pump the bellows</b>: two-finger swipe up and down on the trackpad over the keys, drag up and down on the dark area above the keys, or tap <code>`</code> (left of 1). The <b>AIR</b> gauge shows how full the bellows are.</div>
         <p class="dim">Tip for phones: rotate to landscape for more keys. On a mouse or touch screen, press nearer the bottom of a key to play louder.</p>
       </div>
     </details>
