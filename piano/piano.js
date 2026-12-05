@@ -168,6 +168,56 @@
     if (!on) { sustained.forEach(function (m) { if (!holders.has(m)) stopVoice(m); }); sustained.clear(); }
   }
 
+  /* ---------------- harmonium bellows ----------------
+     A real harmonium: the right hand plays, the left hand pumps air into a reservoir, and the reeds
+     sound only while there is air in it. Pump harder and it gets louder and brighter; stop pumping
+     and the open reeds drain it, more of them faster. 'auto' = steady air (the old behaviour). */
+  var bellows = {
+    mode: store.get('bellows', 'auto'), air: 0.6, t: 0, applied: '',
+    active: function () { return this.mode === 'manual' && /^harmonium/.test(settings.instrument); },
+    load: function () { // reed banks open right now (bigger reeds use more air)
+      var per = 2.35;
+      if (settings.instrument === 'harmonium3') {
+        var r = settings.reeds; per = (r.bass ? 1.2 : 0) + (r.male ? 1 : 0) + (r.male2 ? 1 : 0) + (r.female ? 0.6 : 0) || 1;
+      }
+      return voices.size * per;
+    },
+    pump: function (amount) { if (this.active()) this.air = Math.min(1, this.air + amount); },
+    tick: function () {
+      var t = now(), dt = this.t ? Math.min(0.1, t - this.t) : 0; this.t = t;
+      if (!this.active()) {
+        if (this.applied !== 'auto') { PS.setAir(1, false); this.applied = 'auto'; }
+        return;
+      }
+      this.air = Math.max(0, this.air - dt * (0.02 + 0.028 * this.load())); // a slow leak + what the reeds use
+      PS.setAir(this.air, true); this.applied = 'manual';
+    },
+    setMode: function (m) {
+      this.mode = m; store.set('bellows', m); this.air = 0.6;
+      if (m === 'manual') showMsg(COARSE
+        ? 'Bellows on. Pump air by dragging up and down on the dark area above the keys (your left thumb works well). Watch the AIR gauge: when it runs out, the reeds go quiet.'
+        : 'Bellows on. Pump air with a two-finger swipe up and down on the trackpad over the keyboard, by dragging up and down on the dark area above the keys, or by tapping the ` key (left of 1). Watch the AIR gauge: when it runs out, the reeds go quiet.');
+      else showMsg('');
+    }
+  };
+  var COARSE = !!(window.matchMedia && matchMedia('(pointer: coarse)').matches);
+  function drawAir() {
+    // bottom-right of the top band, just above the keys: right where you pump, and clear of the phone's banners
+    var d = L.dpr, W = L.W, pad = 16 * d, gw = Math.min(150 * d, W * 0.32), gh = 9 * d, x = W - pad - gw, y = L.rows[0].kbTop - 18 * d;
+    var a = bellows.air, col = a > 0.35 ? '#e9b44c' : a > 0.15 ? '#e8803a' : '#e5484d';
+    g2.textAlign = 'right'; g2.textBaseline = 'alphabetic';
+    g2.font = '700 ' + Math.round(11 * d) + 'px "JetBrains Mono", ui-monospace, monospace';
+    g2.fillStyle = 'rgba(255,255,255,0.7)'; g2.fillText('🪗 AIR ' + Math.round(a * 100) + '%', W - pad, y - 5 * d);
+    g2.fillStyle = 'rgba(255,255,255,0.12)'; rr(g2, x, y, gw, gh, gh / 2); g2.fill();
+    if (a > 0.004) { g2.fillStyle = col; rr(g2, x, y, Math.max(gh, gw * a), gh, gh / 2); g2.fill(); }
+    if (a < 0.2) { // nudge: show how to pump, gently blinking
+      g2.globalAlpha = 0.55 + 0.45 * Math.sin(now() * 6);
+      g2.font = '600 ' + Math.round(11 * d) + 'px "DM Sans", system-ui, sans-serif'; g2.fillStyle = col;
+      g2.fillText(COARSE ? '↕ drag here to pump' : '↕ swipe trackpad · or tap `', W - pad, y - 22 * d);
+      g2.globalAlpha = 1;
+    }
+  }
+
   /* ---------------- 4. stage ---------------- */
   var cv = $('#stage');
   // desynchronized = draw straight to screen, skipping a compositor frame of delay (Chrome/Edge)
@@ -249,14 +299,23 @@
       }
       hi = ranges[0][1];
     } else {
-      view.startC = Math.floor(view.startC / 12) * 12; // octave views start on a C (no-op on the desktop page)
+      // Octave views start on a C, except in the "letters follow the screen" typing layout,
+      // where the keyboard may start on any white key (so mandra Pa Dha Ni can sit left of Sa).
+      var anyStart = view.keyLayout === 'follow';
+      if (!anyStart) view.startC = Math.floor(view.startC / 12) * 12;
+      else if (IS_BLACK[view.startC % 12]) view.startC--;
       var per = octavesFor(r.width, nRows), oct = per * nRows;
       var semis = nRows === 1 ? spanSemis(per) : 12 * oct;
-      view.startC = Math.max(12, Math.min(Math.floor((108 - semis) / 12) * 12, view.startC));
+      if (!anyStart) view.startC = Math.max(12, Math.min(Math.floor((108 - semis) / 12) * 12, view.startC));
+      else {
+        view.startC = Math.max(LOWEST, view.startC);
+        while (view.startC > LOWEST && view.startC + semis > HIGHEST) view.startC = whiteBefore(view.startC);
+      }
       lo = view.startC;
       // One row: C up to a white key (C..C for whole octaves, C..G for x.6). Several rows: each row is C..B,
       // and row 0 (the top one) holds the highest notes.
       hi = nRows === 1 ? lo + semis : lo + 12 * oct - 1;
+      if (nRows === 1 && IS_BLACK[hi % 12]) hi++; // a non-C start can land on a black key: end on the next white
       for (var q = 0; q < nRows; q++) {
         var qlo = lo + 12 * per * (nRows - 1 - q);
         ranges.push([qlo, nRows === 1 ? hi : qlo + 12 * per - 1]);
@@ -291,13 +350,15 @@
 
   /* --- key size (+ = fewer, wider keys; − = more, narrower keys) --- */
   function syncZoomBtns() {
-    var zi = $('#zoomIn'), zo = $('#zoomOut'); if (!zi || !zo) return;
-    var fixed = view.keyLayout === 'full';
-    zi.disabled = fixed || L.perRow <= MIN_ZOOM;
-    zo.disabled = fixed || L.perRow >= L.zmax;
+    var zi = $('#zoomIn'), zo = $('#zoomOut'), fixed = view.keyLayout === 'full';
+    if (zi && zo) { zi.disabled = fixed || L.perRow <= MIN_ZOOM; zo.disabled = fixed || L.perRow >= L.zmax; }
     var pl = $('#panLeft'), pr = $('#panRight');
-    if (pl && pr) { pl.disabled = fixed || L.lo <= LOWEST; pr.disabled = fixed || lastWhiteKey() >= HIGHEST; }
+    if (pl && pr) { pl.disabled = !canSlide() || L.lo <= LOWEST; pr.disabled = !canSlide() || lastWhiteKey() >= HIGHEST; }
+    var st = $('#slideTool'); if (st) st.hidden = view.keyLayout !== 'follow'; // desktop page: ◀ ▶ only in the follow layout
   }
+  // Can the leftmost key be any white key? Always on the phone page (except the fixed 61-key layout);
+  // on the desktop page only in the "letters follow the screen" layout.
+  function canSlide() { return (ZOOM || view.keyLayout === 'follow') && view.keyLayout !== 'full'; }
   function lastWhiteKey() { var m = L.hi; while (IS_BLACK[m % 12]) m--; return m; }
   function announce(kind) {
     cv.dispatchEvent(new CustomEvent('keysize', { detail: {
@@ -306,8 +367,8 @@
   }
   // Put the leftmost key on any white key (keeping the key width). Returns false if nothing moved.
   function setStart(m, quiet) {
-    if (!ZOOM || !L.W || view.keyLayout === 'full') { if (!quiet) announce('pan'); return false; }
-    if (!(parseInt(view.zoom[L.orient], 10) > 0)) { view.zoom[L.orient] = String(L.perRow); store.set('zoom-' + L.orient, L.perRow); } // freeze today's width
+    if (!canSlide() || !L.W) { if (!quiet) announce('pan'); return false; }
+    if (ZOOM && !(parseInt(view.zoom[L.orient], 10) > 0)) { view.zoom[L.orient] = String(L.perRow); store.set('zoom-' + L.orient, L.perRow); } // freeze today's width
     if (IS_BLACK[m % 12]) m--;
     var shown = L.perRow * L.rows.length, maxStart = LOWEST;
     while (whiteAfter(maxStart, shown - 1) < HIGHEST) maxStart = whiteAfter(maxStart, 1);
@@ -502,9 +563,10 @@
       g2.fillStyle = 'hsla(' + hue(lastNote) + ',90%,70%,0.85)';
       g2.fillText(noteName(lastNote) + ' · ' + freq(lastNote).toFixed(2) + ' Hz', pad, ch ? pad + 60 * d : pad);
     }
+    if (bellows.active()) drawAir(); // part of the stage, so it shows in recordings too
   }
 
-  function loop() { draw(); recorder.tick(); requestAnimationFrame(loop); }
+  function loop() { bellows.tick(); draw(); recorder.tick(); requestAnimationFrame(loop); }
 
   /* ---------------- 5a. pointer / touch ---------------- */
   var pointers = new Map(); // pointerId -> midi currently under it
@@ -548,17 +610,30 @@
     try { cv.setPointerCapture(e.pointerId); } catch (x) { }
     var p = pt(e), k = hit(p.x, p.y);
     if (k === GUARD) return; // guarded strip: play nothing
-    if (!k) { // the dark area above the keys: drag sideways to slide the keyboard (phone page)
-      if (ZOOM && view.keyLayout !== 'full') drags.set(e.pointerId, { x0: p.x, start: view.startC, ww: L.ww });
+    if (!k) { // the dark area above the keys: drag sideways to slide the keyboard, up and down to pump the bellows
+      var slide = canSlide(), pump = bellows.active();
+      if (slide || pump) drags.set(e.pointerId, { x0: p.x, y0: p.y, lx: p.x, ly: p.y, start: view.startC, ww: L.ww, mode: null, slide: slide, pump: pump });
       return;
     }
     pointers.set(e.pointerId, k.m); noteOn(k.m, velFrom(k, p.y), 'p' + e.pointerId);
   });
-  var drags = new Map(); // pointerId -> {x0, start, ww}
+  var drags = new Map(); // pointerId -> {x0, y0, lx, ly, start, ww, mode: null | 'slide' | 'pump', slide, pump}
   cv.addEventListener('pointermove', function (e) {
     var dg = drags.get(e.pointerId);
-    if (dg) { // finger moves right -> the keys follow it right -> lower notes come in from the left
-      var steps = Math.round((pt(e).x - dg.x0) / dg.ww), m = dg.start;
+    if (dg) {
+      var q = pt(e), dx = (q.x - dg.x0) / L.dpr, dy = (q.y - dg.y0) / L.dpr;
+      if (!dg.mode) { // decide once, from the first few pixels: mostly vertical = pump, sideways = slide
+        if (dg.pump && Math.abs(dy) > 6 && Math.abs(dy) >= Math.abs(dx)) dg.mode = 'pump';
+        else if (Math.abs(dx) > 6) dg.mode = dg.slide ? 'slide' : 'pump';
+        else return;
+      }
+      if (dg.mode === 'pump') { // every pixel of stroke pushes a little air in: ~300 px of stroke fills the bellows
+        bellows.pump(Math.hypot(q.x - dg.lx, q.y - dg.ly) / L.dpr / 300);
+        dg.lx = q.x; dg.ly = q.y;
+        return;
+      }
+      // slide: finger moves right -> the keys follow it right -> lower notes come in from the left
+      var steps = Math.round((q.x - dg.x0) / dg.ww), m = dg.start;
       for (var i = 0; i < Math.abs(steps); i++) m = steps > 0 ? (m > LOWEST ? whiteBefore(m) : m) : whiteAfter(m, 1);
       setStart(m, true);
       return;
@@ -575,7 +650,7 @@
     if (k) noteOn(k.m, velFrom(k, p.y), 'p' + e.pointerId); // glissando
   });
   function pointerEnd(e) {
-    if (drags.has(e.pointerId)) { var dg = drags.get(e.pointerId); drags.delete(e.pointerId); if (view.startC !== dg.start) announce('pan'); return; }
+    if (drags.has(e.pointerId)) { var dg = drags.get(e.pointerId); drags.delete(e.pointerId); if (dg.mode === 'slide' && view.startC !== dg.start) announce('pan'); return; }
     if (!pointers.has(e.pointerId)) return;
     var cur = pointers.get(e.pointerId); pointers.delete(e.pointerId);
     if (cur !== null) noteOff(cur, 'p' + e.pointerId);
@@ -584,6 +659,14 @@
   cv.addEventListener('pointercancel', pointerEnd);
   cv.addEventListener('lostpointercapture', pointerEnd);
   cv.addEventListener('contextmenu', function (e) { e.preventDefault(); });
+  // Trackpad / mouse wheel over the keyboard pumps the bellows (a two-finger swipe up and down = pumping).
+  cv.addEventListener('wheel', function (e) {
+    if (!bellows.active()) return; // otherwise the page scrolls as usual
+    e.preventDefault();
+    var px = Math.abs(e.deltaY) + Math.abs(e.deltaX) * 0.5;
+    if (e.deltaMode === 1) px *= 16; else if (e.deltaMode === 2) px *= 400;
+    bellows.pump(px / 1000);
+  }, { passive: false });
 
   /* ---------------- 5b. computer keyboard ---------------- */
   // Uses physical key positions (e.code), so it works on any keyboard layout.
@@ -600,9 +683,38 @@
     'KeyZ', 'KeyX', 'KeyC', 'KeyV', 'KeyB', 'KeyN', 'KeyM'];
   var SHIFTED_DIGIT = { Digit1: '!', Digit2: '@', Digit3: '#', Digit4: '$', Digit5: '%', Digit6: '^', Digit7: '&', Digit8: '*', Digit9: '(', Digit0: ')' };
   var WHITE_STEPS = [0, 2, 4, 5, 7, 9, 11];
+  // "Letters follow the screen": the letter rows are just white keys in a line, starting from whatever
+  // white key is leftmost on screen; the row above each holds the black keys, but only in the gaps where
+  // a real piano has one. Index i of a *_B list = the key sitting just left of white key i (the last one = right of the last white).
+  var F_LOW_W = ['KeyZ', 'KeyX', 'KeyC', 'KeyV', 'KeyB', 'KeyN', 'KeyM', 'Comma', 'Period', 'Slash'];
+  var F_LOW_B = ['KeyA', 'KeyS', 'KeyD', 'KeyF', 'KeyG', 'KeyH', 'KeyJ', 'KeyK', 'KeyL', 'Semicolon', 'Quote'];
+  var F_UP_W = ['KeyQ', 'KeyW', 'KeyE', 'KeyR', 'KeyT', 'KeyY', 'KeyU', 'KeyI', 'KeyO', 'KeyP', 'BracketLeft', 'BracketRight'];
+  var F_UP_B = ['Digit1', 'Digit2', 'Digit3', 'Digit4', 'Digit5', 'Digit6', 'Digit7', 'Digit8', 'Digit9', 'Digit0', 'Minus', 'Equal'];
+  var F_LABEL = { Comma: ',', Period: '.', Slash: '/', Semicolon: ';', Quote: "'", BracketLeft: '[', BracketRight: ']', Minus: '-', Equal: '=' };
+  function followRow(whites, blacks, start) {
+    function put(code, m) {
+      if (m < LOWEST || m > HIGHEST) return;
+      codeMap[code] = m;
+      if (KEY_HINT[m] === undefined) KEY_HINT[m] = F_LABEL[code] || code.replace('Key', '').replace('Digit', '');
+    }
+    var m = start;
+    whites.forEach(function (code, i) {
+      if (i) m = whiteAfter(m, 1);
+      put(code, m);
+      if (IS_BLACK[(m + 11) % 12]) put(blacks[i], m - 1); // the black key just below this white, if the piano has one there
+    });
+    if (blacks[whites.length] && IS_BLACK[(m + 1) % 12]) put(blacks[whites.length], m + 1);
+  }
   var codeMap = {};
   function rebuildKeyMap() {
     codeMap = {}; KEY_HINT = {};
+    if (view.keyLayout === 'follow') {
+      // Z = the leftmost white key on screen; Q = the same note one octave up.
+      followRow(F_LOW_W, F_LOW_B, L.lo);
+      followRow(F_UP_W, F_UP_B, L.lo + 12);
+      buildLayers();
+      return;
+    }
     if (view.keyLayout === 'full') {
       FULL_WHITE.forEach(function (code, i) {
         var m = L.lo + Math.floor(i / 7) * 12 + WHITE_STEPS[i % 7];
@@ -635,9 +747,14 @@
   window.addEventListener('keydown', function (e) {
     if (typing(e) || e.metaKey || e.ctrlKey || e.altKey) return;
     if (e.code === 'Space') { e.preventDefault(); if (!e.repeat) { initAudio(); setSustain(true); } return; }
-    if (e.code === 'ArrowLeft') { e.preventDefault(); shiftOct(-1); return; }
-    if (e.code === 'ArrowRight') { e.preventDefault(); shiftOct(1); return; }
+    if (e.code === 'ArrowLeft' || e.code === 'ArrowRight') {
+      e.preventDefault();
+      var dir = e.code === 'ArrowLeft' ? -1 : 1;
+      if (e.shiftKey && view.keyLayout === 'follow') panBy(dir); else shiftOct(dir); // Shift: one white key; plain: one octave
+      return;
+    }
     if (e.code === 'Escape') { silenceAll(); return; }
+    if (e.code === 'Backquote' && bellows.active()) { e.preventDefault(); bellows.pump(e.repeat ? 0.03 : 0.16); return; } // ` = one pump stroke
     var m = (e.shiftKey && codeMap['S+' + e.code] !== undefined) ? codeMap['S+' + e.code] : codeMap[e.code];
     if (m === undefined) return;
     e.preventDefault(); if (e.repeat) return;
@@ -717,6 +834,18 @@
   function syncStops() {
     reedBoxes.forEach(function (b) { b.checked = !!settings.reeds[b.getAttribute('data-reed')]; });
     var box = $('#reedStops'); if (box && box.hasAttribute('data-auto-hide')) box.hidden = settings.instrument !== 'harmonium3';
+    var bt = $('#bellowsTool'); if (bt && bt.hasAttribute('data-auto-hide')) bt.hidden = !/^harmonium/.test(settings.instrument);
+  }
+  var bellowsSel = $('#bellows');
+  if (bellowsSel) {
+    bellowsSel.value = bellows.mode === 'manual' ? 'manual' : 'auto';
+    bellowsSel.addEventListener('change', function () {
+      this.blur();
+      if (this.value === 'manual' && !/^harmonium/.test(settings.instrument)) { // bellows only make sense on a harmonium
+        settings.instrument = 'harmonium'; sel.instrument.value = 'harmonium'; store.set('instrument', 'harmonium'); syncStops();
+      }
+      bellows.setMode(this.value);
+    });
   }
   reedBoxes.forEach(function (b) {
     b.addEventListener('change', function () {

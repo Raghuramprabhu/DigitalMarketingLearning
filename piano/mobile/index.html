@@ -143,6 +143,12 @@
         <label class="stop"><input type="checkbox" data-reed="female"><span>Female</span></label>
         <label class="stop"><input type="checkbox" data-reed="tremolo"><span>Tremolo</span></label>
       </div>
+      <label class="m-row"><span>Bellows</span>
+        <select id="bellows">
+          <option value="auto">Steady air (automatic)</option>
+          <option value="manual">I pump the bellows</option>
+        </select></label>
+      <p class="m-note"><b>Pumping the bellows:</b> on a real harmonium the left hand pumps air and the reeds sound only while there's air. With <b>I pump the bellows</b>, drag <b>up and down on the dark area above the keys</b> (your left thumb works well). Sideways still slides the keyboard. The <b>AIR</b> gauge at the top right fills as you pump. Pump harder and the sound gets louder and brighter. Stop, and the notes you hold slowly use up the air until they go quiet. More notes and more reeds use air faster. With a Bluetooth keyboard, tap <b>`</b>. <b>Steady air</b> brings back the always-full sound.</p>
       <p class="m-note">For <b>🪗 Harmonium · 3 reeds</b> (pulling a stop switches to it). <b>Bass</b> sounds an octave below, <b>Male</b> at the note, <b>Female</b> an octave above. Bass + Male + Female is the classic triple reed. <b>Male 2</b> is tuned slightly sharp and beats against Male, for the Male-Male-Female kind. <b>Tremolo</b> makes the sound flutter.</p>
     </div>
 
@@ -166,6 +172,7 @@
         <select id="keyLayout">
           <option value="rows">Piano rows (2 octaves)</option>
           <option value="full">Full 61 keys · Shift = black</option>
+          <option value="follow">Letters follow the screen · Z = leftmost key</option>
         </select></label>
       <label class="m-row m-check"><span>Show key letters</span><input type="checkbox" id="kbHints"></label>
       <div class="m-row"><span>MIDI keyboard</span><button type="button" class="pedal" id="midiBtn" hidden>🎛 Connect</button><span class="m-dim" id="noMidi">Not supported in Safari on iPhone</span></div>
@@ -180,7 +187,12 @@
             <div class="kmrow"><span class="kmlabel">White</span><code>1…0</code> <code>q…p</code> <code>a…l</code> <code>z…m</code></div>
             <div class="kmrow"><span class="kmlabel">Black</span><code>Shift</code> + the key below it</div>
           </div>
-          <div class="kmrow"><span class="kmlabel">Keys</span><code>Space</code> sustain · <code>←</code><code>→</code> octave · <code>Esc</code> silence</div>
+          <div data-layout="follow" hidden>
+            <div class="kmrow"><span class="kmlabel">Lower</span><code>Z X C V B N M , . /</code> from the leftmost key · black <code>A S D F G H J K L ; '</code> where one exists</div>
+            <div class="kmrow"><span class="kmlabel">Upper</span><code>Q W E R T Y U I O P [ ]</code> one octave up · black <code>1 2 3 … 0 - =</code></div>
+            <div class="kmrow"><span class="kmlabel">Slide</span><code>Shift</code> + <code>←</code><code>→</code> one white key (letters move with it)</div>
+          </div>
+          <div class="kmrow"><span class="kmlabel">Keys</span><code>Space</code> sustain · <code>←</code><code>→</code> octave · <code>Esc</code> silence · <code>`</code> pump bellows</div>
         </div>
       </details>
     </div>
