@@ -1,6 +1,360 @@
 {
- "updated": "2026-12-04T17:13:53+00:00",
+ "updated": "2026-12-05T02:15:55+00:00",
  "items": [
+  {
+   "topic": "mind",
+   "kind": "recall",
+   "title": "Quick retrieval: this edition",
+   "body": "Try answering before you peek:\n1. Who proposed dual coding?\n2. What does Kuruntokai mean?\n3. Which pawn push drives the minority attack?\n4. Which keyword lists a sealed class's subclasses?\n5. About how fast do most of Tycho's outer filaments move?",
+   "a": "1. Allan Paivio. 2. 'Collection of short poems'. 3. b4–b5. 4. permits. 5. About 8 million km/h.",
+   "q": "Can you answer all five from memory?",
+   "edition": "2026-12-05-am",
+   "order": 30,
+   "id": "2026-12-05-am-030"
+  },
+  {
+   "topic": "ai",
+   "kind": "idea",
+   "title": "Give the agent the 'why'",
+   "body": "'Add a retry to this call' gets you a retry. 'This call fails when the network blips; users shouldn't notice' gets you a retry plus backoff, a sensible limit, and maybe a question about idempotency. When an agent knows the goal behind a task, it can make better small choices and tell you when your suggested fix isn't the best route.",
+   "q": "Why tell an agent the reason behind a task?",
+   "a": "So it can make better small decisions and flag a better route.",
+   "edition": "2026-12-05-am",
+   "order": 29,
+   "id": "2026-12-05-am-029"
+  },
+  {
+   "topic": "writing",
+   "kind": "poem",
+   "title": "Night, the moth at the window",
+   "body": "It knocks, soft as a question,\nagainst the lit glass.\nI switch the lamp off.\nOutside, the moon\nhas been waiting all along\nto be the brighter thing.",
+   "edition": "2026-12-05-am",
+   "order": 28,
+   "id": "2026-12-05-am-028"
+  },
+  {
+   "topic": "facts",
+   "kind": "fact",
+   "title": "The Eiffel Tower grows in summer",
+   "body": "The Eiffel Tower is made of wrought iron, and iron expands as it warms. On a hot summer day the tower can stand several centimetres taller than in winter, and the side facing the sun expands more, so the top leans very slightly away from it.",
+   "hook": "Wonder: what else around you is quietly changing size with the seasons?",
+   "edition": "2026-12-05-am",
+   "order": 27,
+   "id": "2026-12-05-am-027"
+  },
+  {
+   "topic": "craft",
+   "kind": "tip",
+   "title": "Java 17: sealed classes",
+   "body": "A sealed class or interface lists exactly who may extend it: sealed interface Shape permits Circle, Square {}. Each permitted subclass must be final, sealed or non-sealed. You get a closed set of types the compiler knows about, which is handy for modelling things like payment states, where an unexpected new subtype would be a bug.",
+   "q": "Which keyword names the allowed subclasses of a sealed type?",
+   "a": "permits.",
+   "edition": "2026-12-05-am",
+   "order": 26,
+   "id": "2026-12-05-am-026"
+  },
+  {
+   "topic": "wisdom",
+   "kind": "quote",
+   "title": "Ripe fruit",
+   "body": "To speak harsh words when sweet ones are at hand is like picking unripe fruit when ripe fruit is there for the taking.",
+   "who": "Thirukkural 100 (own rendering)",
+   "edition": "2026-12-05-am",
+   "order": 25,
+   "id": "2026-12-05-am-025"
+  },
+  {
+   "topic": "space",
+   "kind": "news",
+   "title": "A telescope Galileo may have made",
+   "body": "Historian José María Moreno Madrid of the University of Limerick studied a 1666 Latin manuscript by the Dominican friar Ignacio Muñoz. It describes and draws a four-lens telescope that Muñoz said was made by Galileo. Four-lens designs are otherwise known from about 1643, so if the label is right, Galileo was experimenting with them by 1630. No surviving telescope can yet be tied to this one.",
+   "q": "Roughly when are four-lens telescopes otherwise first known?",
+   "a": "Around 1643–1645; the manuscript suggests by 1630.",
+   "source": {
+    "name": "ScienceDaily (University of Limerick)",
+    "url": "https://www.sciencedaily.com/releases/2026/11/261129061051.htm"
+   },
+   "edition": "2026-12-05-am",
+   "order": 24,
+   "id": "2026-12-05-am-024"
+  },
+  {
+   "topic": "computing",
+   "kind": "fact",
+   "title": "'Just a hobby': Linux, 1991",
+   "body": "On 25 August 1991, a Finnish student named Linus Torvalds posted to a Usenet group that he was making a free operating system for 386 PCs, adding that it was just a hobby and wouldn't be big and professional. Version 0.01 was released a few weeks later. That hobby now runs most of the world's servers, and Android phones too.",
+   "hook": "Wonder: which of your small projects might outgrow its description?",
+   "edition": "2026-12-05-am",
+   "order": 23,
+   "id": "2026-12-05-am-023"
+  },
+  {
+   "topic": "chess",
+   "kind": "idea",
+   "title": "The minority attack",
+   "body": "In some structures, like the Queen's Gambit Exchange, White has two queenside pawns against Black's three. It sounds backwards, but White can advance the smaller group (b4–b5) to trade pawns and leave Black with a weak, isolated or backward pawn to aim at. Fewer pawns, used as a battering ram, create a lasting target.",
+   "q": "In the classic minority attack, which pawn push does White aim for?",
+   "a": "b4–b5, to break up Black's queenside pawns.",
+   "edition": "2026-12-05-am",
+   "order": 22,
+   "id": "2026-12-05-am-022"
+  },
+  {
+   "topic": "mind",
+   "kind": "fact",
+   "title": "Sleep sorts the day's learning",
+   "body": "In 1924 John Jenkins and Karl Dallenbach had people learn nonsense syllables, then either sleep or stay awake. After the same number of hours, those who had slept remembered more. Later research suggests sleep helps settle new memories. A gentle takeaway: a review in the evening, then rest, is a good pairing.",
+   "hook": "Wonder: what will your sleep be sorting tonight?",
+   "edition": "2026-12-05-am",
+   "order": 21,
+   "id": "2026-12-05-am-021"
+  },
+  {
+   "topic": "writing",
+   "kind": "idea",
+   "title": "Let what's unsaid carry the scene",
+   "body": "People rarely say the thing that matters most. A couple arguing about whose turn it is to buy milk may really be arguing about being noticed. Write the surface talk, the milk, and let one small detail, a pause, a door closed a little too gently, hint at what's underneath. The reader feels clever for catching it.",
+   "q": "In a subtext scene, what does the dialogue talk about?",
+   "a": "The surface topic; small details hint at the real one.",
+   "edition": "2026-12-05-am",
+   "order": 20,
+   "id": "2026-12-05-am-020"
+  },
+  {
+   "topic": "facts",
+   "kind": "fact",
+   "title": "Hummingbirds can fly backwards",
+   "body": "Hummingbirds can hover in place and even fly backwards. Their wings swivel at the shoulder and trace a sideways figure-eight, so they make lift on both the forward and the back stroke, more like an insect than a typical bird.",
+   "q": "Why can a hummingbird make lift on both wing strokes?",
+   "a": "Its wings swivel at the shoulder and trace a figure-eight.",
+   "edition": "2026-12-05-am",
+   "order": 19,
+   "id": "2026-12-05-am-019"
+  },
+  {
+   "topic": "ai",
+   "kind": "news",
+   "title": "Pillowfort: games from a sentence",
+   "body": "Google Labs launched Pillowfort, a browser canvas where you describe a game in words and it builds a playable 2D or 3D version using the Gemini 4 family. It is a free preview in seven countries, India among them.",
+   "hook": "Wonder: what's the smallest game you'd describe, just to see what it makes?",
+   "source": {
+    "name": "SiliconANGLE",
+    "url": "https://siliconangle.com/2026/12/03/google-launches-pillowfort-a-browser-based-ai-canvas-for-building-2d-and-3d-games/"
+   },
+   "edition": "2026-12-05-am",
+   "order": 18,
+   "id": "2026-12-05-am-018"
+  },
+  {
+   "topic": "history",
+   "kind": "fact",
+   "title": "Kuruntokai, a book of very short poems",
+   "body": "Kuruntokai is one of the eight anthologies of Sangam Tamil poetry. Its name means 'collection of short poems': about four hundred love poems, most just four to eight lines long. Each one catches a single moment, a voice speaking to a friend, a mother, or a lover, with the landscape quietly carrying the mood.",
+   "q": "What does the name Kuruntokai mean?",
+   "a": "'Collection of short poems'.",
+   "edition": "2026-12-05-am",
+   "order": 17,
+   "id": "2026-12-05-am-017"
+  },
+  {
+   "topic": "adhd",
+   "kind": "tip",
+   "title": "Keep a 'for our next chat' list",
+   "body": "When a thought pops up for someone you'll see later, a colleague, a friend, your manager, add it to a running note under their name. You stop holding it in your head, you don't have to interrupt them right now, and the next conversation starts with your questions ready.",
+   "hook": "Wonder: how many thoughts are you currently holding just so you don't forget them?",
+   "edition": "2026-12-05-am",
+   "order": 16,
+   "id": "2026-12-05-am-016"
+  },
+  {
+   "topic": "craft",
+   "kind": "tip",
+   "title": "Java 12: String.indent and transform",
+   "body": "Java 12 added two small String helpers. indent(n) adds n spaces to the start of every line (or removes them if n is negative) and normalises line endings. transform(f) passes the string to any function and returns the result, so you can keep a chain reading left to right: text.strip().transform(this::wrap).indent(4).",
+   "q": "What does String.indent(-2) do?",
+   "a": "Removes up to two leading spaces from each line.",
+   "edition": "2026-12-05-am",
+   "order": 15,
+   "id": "2026-12-05-am-015"
+  },
+  {
+   "topic": "space",
+   "kind": "fact",
+   "title": "Mars slips past Jupiter on 16 December",
+   "body": "Mars and Jupiter have been sharing the morning sky. Around 16 December, Mars passes Jupiter, the two drawing close in the sky before Mars moves on. Jupiter is the brighter, creamy-white one; Mars is smaller and orange. They are not really near each other: they only line up from where we stand.",
+   "hook": "Wonder: if you stood on Mars that morning, where would Jupiter be?",
+   "source": {
+    "name": "The Orkney News: The Sky Above You, December 2026",
+    "url": "https://theorkneynews.scot/2026/12/02/the-sky-above-you-december-2026/"
+   },
+   "edition": "2026-12-05-am",
+   "order": 14,
+   "id": "2026-12-05-am-014"
+  },
+  {
+   "topic": "wisdom",
+   "kind": "quote",
+   "title": "Not yet what we may be",
+   "body": "We know what we are, but know not what we may be.",
+   "who": "William Shakespeare, Hamlet (Ophelia)",
+   "edition": "2026-12-05-am",
+   "order": 13,
+   "id": "2026-12-05-am-013"
+  },
+  {
+   "topic": "writing",
+   "kind": "story",
+   "title": "The ferry's spare oar",
+   "body": "The ferry had an engine, so nobody knew why Selvi kept an oar under the bench. Each morning she checked it the way you'd check a sleeping child. One foggy day the engine coughed and went quiet in mid-river. Selvi took out the oar, nodded at the schoolboy beside her, and the two of them rowed, slowly, while the passengers counted the strokes aloud. On the far bank the boy asked if he could come and check it tomorrow too.",
+   "edition": "2026-12-05-am",
+   "order": 12,
+   "id": "2026-12-05-am-012"
+  },
+  {
+   "topic": "computing",
+   "kind": "fact",
+   "title": "Spacewar!, 1962",
+   "body": "In 1962 Steve Russell and friends at MIT wrote Spacewar! for the DEC PDP-1. Two little spaceships, the 'needle' and the 'wedge', duelled around a star whose gravity pulled at them. Later additions gave it a real star map in the background and a hyperspace button. Copies spread to other PDP-1 sites, making it one of the first computer games played beyond a single lab.",
+   "q": "Which computer was Spacewar! written for?",
+   "a": "The DEC PDP-1, at MIT.",
+   "edition": "2026-12-05-am",
+   "order": 11,
+   "id": "2026-12-05-am-011"
+  },
+  {
+   "topic": "chess",
+   "kind": "news",
+   "title": "London: Abdusattorov wins again",
+   "body": "Nodirbek Abdusattorov won the London Chess Classic Masters with 7 points from 9 rounds, beating Luke McShane in the final round. It is his second London title in a row. Igor Samunenkov, the 17-year-old who had shared the lead, finished second on 6 points, ahead of Levon Aronian on 5.5.",
+   "hook": "Wonder: what does a 17-year-old take home from finishing ahead of Aronian?",
+   "source": {
+    "name": "Zamin.uz",
+    "url": "https://zamin.uz/en/sport/228924-nodirbek-abdusattorov-wins-london-chess-classic-2026.html"
+   },
+   "edition": "2026-12-05-am",
+   "order": 10,
+   "id": "2026-12-05-am-010"
+  },
+  {
+   "topic": "mind",
+   "kind": "idea",
+   "title": "Dual coding: words plus a picture",
+   "body": "Allan Paivio proposed that we store words and images in partly separate systems. When you learn something both ways, say a short explanation plus a simple sketch or diagram, you have two routes back to it later. You don't need to be an artist: boxes, arrows and a timeline are enough. The key is that the picture shows the idea, not just decorates it.",
+   "q": "Who proposed dual coding theory?",
+   "a": "Allan Paivio.",
+   "edition": "2026-12-05-am",
+   "order": 9,
+   "id": "2026-12-05-am-009"
+  },
+  {
+   "topic": "ai",
+   "kind": "news",
+   "title": "Salesforce's open model that hears a request and acts",
+   "body": "Salesforce released SOV-Omni-1-Mini, an open-weight voice-agent model under Apache 2.0. It pairs a speech encoder with Google's Gemma 4 so a spoken request can turn straight into either a reply or a tool call, without first going through a separate transcription step.",
+   "q": "What two kinds of output can SOV-Omni-1-Mini produce from speech?",
+   "a": "A spoken-style reply or a tool call.",
+   "source": {
+    "name": "SiliconANGLE",
+    "url": "https://siliconangle.com/2026/12/03/salesforce-open-weight-ai-model-that-turns-spoken-requests-into-actions/"
+   },
+   "edition": "2026-12-05-am",
+   "order": 8,
+   "id": "2026-12-05-am-008"
+  },
+  {
+   "topic": "history",
+   "kind": "fact",
+   "title": "Kailasanathar, Kanchipuram's sandstone temple",
+   "body": "The Kailasanathar temple in Kanchipuram was built around the start of the 8th century by the Pallava king Narasimhavarman II, also called Rajasimha. It is one of the earliest large structural stone temples in Tamil Nadu, built of sandstone rather than carved from a cliff, and its courtyard is ringed by small shrines like a row of little rooms.",
+   "hook": "Wonder: what did builders learn at Mamallapuram's rock-cut temples before they began stacking stone?",
+   "edition": "2026-12-05-am",
+   "order": 7,
+   "id": "2026-12-05-am-007"
+  },
+  {
+   "topic": "adhd",
+   "kind": "tip",
+   "title": "Schedule the start, not only the due date",
+   "body": "A deadline tells you when something must be finished, but not when to begin, so the start keeps sliding. Put a start time on the calendar too, with the first tiny step written in the event: 'Tue 10:00, open the report and write the headings.' When the reminder pops up, you only have to do that one step.",
+   "q": "What goes inside the calendar event besides the start time?",
+   "a": "The first tiny step, so there's nothing to decide when it pops up.",
+   "edition": "2026-12-05-am",
+   "order": 6,
+   "id": "2026-12-05-am-006"
+  },
+  {
+   "topic": "space",
+   "kind": "news",
+   "title": "A 30-year movie of Tycho's supernova",
+   "body": "In November 1572, Tycho Brahe watched a new star blaze in Cassiopeia. Its remains, about 8,000 to 10,000 light-years away, are still expanding. Astronomers led by P. Frank Winkler of Middlebury College combined nearly three decades of images into a movie of the blast wave and tracked 46 glowing filaments. Most race outward at around 8 million km/h, while a few have slowed, perhaps where they meet gas the star shed long ago.",
+   "hook": "Wonder: what would it take for something moving at 8 million km/h to look slow?",
+   "source": {
+    "name": "Universe Today",
+    "url": "https://www.universetoday.com/articles/a-30-year-movie-of-tychos-supernovas-expanding-blast-wave"
+   },
+   "edition": "2026-12-05-am",
+   "order": 5,
+   "id": "2026-12-05-am-005"
+  },
+  {
+   "topic": "craft",
+   "kind": "idea",
+   "title": "The outbox: save the message with the data",
+   "body": "A service that updates its database and then publishes an event has a gap: it might crash between the two. With the transactional outbox pattern, you write the event into an 'outbox' table in the same database transaction as the change. A separate relay reads the outbox and publishes the events, retrying until they go out. Either both the change and the event are saved, or neither is. Consumers should still be idempotent, since the relay may send an event twice.",
+   "q": "Why is the event written to an outbox table in the same transaction?",
+   "a": "So the data change and the event are saved together or not at all; a relay publishes it afterwards.",
+   "edition": "2026-12-05-am",
+   "order": 4,
+   "id": "2026-12-05-am-004"
+  },
+  {
+   "topic": "facts",
+   "kind": "fact",
+   "title": "Koalas have fingerprints",
+   "body": "Koalas have fingerprints with loops and whorls so like ours that, under a microscope, they are hard to tell apart from human prints. Their nearest relatives don't share them, so the ridges probably evolved separately, helping koalas grip branches and feel the leaves they choose to eat.",
+   "hook": "Wonder: why would two animals so far apart arrive at the same tiny pattern?",
+   "edition": "2026-12-05-am",
+   "order": 3,
+   "id": "2026-12-05-am-003"
+  },
+  {
+   "topic": "writing",
+   "kind": "poem",
+   "title": "Saturday, the window-seat light",
+   "body": "No bell to answer, no bus to chase.\nThe sun finds the window seat\nand settles there like a cat,\nwarming one cushion, then the next.\nI bring my tea and a book I've started twice.\nToday, the third time,\nthe light and I both stay.",
+   "edition": "2026-12-05-am",
+   "order": 2,
+   "id": "2026-12-05-am-002"
+  },
+  {
+   "topic": "ai",
+   "kind": "news",
+   "title": "Qwen4-35B-A3B: a big model that wakes up small",
+   "body": "Alibaba released Qwen4-35B-A3B with open weights under the Apache 2.0 licence. It is a mixture-of-experts model: about 35 billion parameters in total, but only around 3 billion are active for each token, which keeps it quick and light. It accepts text, images and video and has a context window of a million tokens.",
+   "hook": "Wonder: if only a tenth of a model works on each word, how does it decide which tenth?",
+   "source": {
+    "name": "The Decoder",
+    "url": "https://the-decoder.com/alibabas-new-open-qwen-model-runs-tasks-for-0-55-roughly-6x-cheaper-than-its-predecessor/"
+   },
+   "edition": "2026-12-05-am",
+   "order": 1,
+   "id": "2026-12-05-am-001"
+  },
+  {
+   "topic": "chess",
+   "kind": "news",
+   "title": "Geneva: Game 9 drawn, rest day today",
+   "body": "Game 9 of the world championship match in Geneva ended in a draw after 41 moves. Gukesh answered Sindarov's first move with 1...g6, the Modern Defence, and both players had to hurry through a lively time scramble before it settled. Sindarov leads 5.5–3.5 with five games left. Today is a rest day; Game 10 is on Sunday, with Gukesh playing White.",
+   "q": "What is the match score after Game 9?",
+   "a": "Sindarov 5.5, Gukesh 3.5, with five games left.",
+   "source": {
+    "name": "The Tribune (ANI)",
+    "url": "https://www.tribuneindia.com/news/fide/world-chess-championship-seesaw-battle-in-game-9-ends-in-draw-amid-time-scramble"
+   },
+   "edition": "2026-12-05-am",
+   "order": 0,
+   "id": "2026-12-05-am-000"
+  },
   {
    "topic": "mind",
    "kind": "recall",
@@ -9741,352 +10095,6 @@
    "edition": "2026-11-20-pm",
    "order": 19,
    "id": "2026-11-20-pm-019"
-  },
-  {
-   "topic": "ai",
-   "kind": "news",
-   "title": "OpenAI uses its models to help design chips",
-   "body": "OpenAI says its models have been helping improve the design of its own chips. In one case, an AI-suggested redesign of a multiplier shrank its estimated area by about 15% and cut a calculation from two clock cycles to one. It is also working with Synopsys to bring this into chip-design software.",
-   "source": {
-    "name": "OpenAI",
-    "url": "https://openai.com/index/advancing-chip-design-with-our-models/"
-   },
-   "edition": "2026-11-20-pm",
-   "order": 18,
-   "id": "2026-11-20-pm-018"
-  },
-  {
-   "topic": "craft",
-   "kind": "idea",
-   "title": "Sagas: undo by moving forward",
-   "body": "When one business action spans several services, a saga runs it as a series of local transactions. If a later step fails, earlier steps aren't rolled back; instead each runs a compensating action — refund the payment, release the seat. The idea comes from a 1987 paper by Hector Garcia-Molina and Kenneth Salem.",
-   "q": "What does a saga use instead of a global rollback?",
-   "a": "Compensating actions that undo each earlier step.",
-   "edition": "2026-11-20-pm",
-   "order": 17,
-   "id": "2026-11-20-pm-017"
-  },
-  {
-   "topic": "facts",
-   "kind": "fact",
-   "title": "A shrimp's heart is in its head",
-   "body": "A shrimp's heart sits in its cephalothorax, the fused head-and-chest section at the front of its body. Most of its other vital organs are packed in there too, leaving the tail mostly muscle.",
-   "hook": "Wonder: why might an animal keep nearly everything important at the front?",
-   "edition": "2026-11-20-pm",
-   "order": 16,
-   "id": "2026-11-20-pm-016"
-  },
-  {
-   "topic": "chess",
-   "kind": "news",
-   "title": "Pranav Venkatesh joins an esports team",
-   "body": "Grandmaster Pranav Venkatesh has signed with Revenant XSpark as the team's first chess player and will represent it at Google Play Arena in December. The 20-year-old recently won the World Junior Blitz title in Al Ain with 10.5 out of 13.",
-   "source": {
-    "name": "Chess.com",
-    "url": "https://www.chess.com/news/view/pranav-venkatesh-signs-revenant-xspark"
-   },
-   "edition": "2026-11-20-pm",
-   "order": 15,
-   "id": "2026-11-20-pm-015"
-  },
-  {
-   "topic": "space",
-   "kind": "news",
-   "title": "Two stars may be feeding the Milky Way's central black hole",
-   "body": "Astronomers led by the Max Planck Institute for Extraterrestrial Physics traced a gas stream near Sagittarius A* back to IRS 16SW, a close pair of massive stars whose winds collide and throw off dense clumps. Roughly one Earth's worth of gas reaching the black hole every ten years would be enough to explain its gentle present-day glow.",
-   "hook": "Wonder: how much of the galaxy's centre is shaped by just a few stars?",
-   "source": {
-    "name": "ScienceDaily",
-    "url": "https://www.sciencedaily.com/releases/2026/11/261119194605.htm"
-   },
-   "edition": "2026-11-20-pm",
-   "order": 14,
-   "id": "2026-11-20-pm-014"
-  },
-  {
-   "topic": "writing",
-   "kind": "story",
-   "title": "The tuner's last note",
-   "body": "The piano tuner finished at six and played one scale to check his work. The girl of the house watched from the doorway, too shy to ask. So he played it again, slower, and then once more with only one finger, leaving the last note for her. She pressed it. It rang true. He packed his tools and said, 'Good. Now it's finished.'",
-   "edition": "2026-11-20-pm",
-   "order": 13,
-   "id": "2026-11-20-pm-013"
-  },
-  {
-   "topic": "computing",
-   "kind": "fact",
-   "title": "Simula 67, where classes began",
-   "body": "In Oslo in the 1960s, Ole-Johan Dahl and Kristen Nygaard built Simula to model things like queues and ships. Simula 67 introduced classes, objects and inheritance. Bjarne Stroustrup brought those ideas into C++, and through C++ they shaped Java's classes too.",
-   "q": "Which language first introduced classes and inheritance?",
-   "a": "Simula 67, by Dahl and Nygaard.",
-   "edition": "2026-11-20-pm",
-   "order": 12,
-   "id": "2026-11-20-pm-012"
-  },
-  {
-   "topic": "mind",
-   "kind": "idea",
-   "title": "Desirable difficulties",
-   "body": "Psychologist Robert Bjork coined 'desirable difficulties' for practice that feels harder but sticks better: spacing sessions out, testing yourself, mixing problem types. The struggle that makes study feel slow is often the very thing doing the work. If it feels a little effortful, that can be a good sign.",
-   "hook": "Wonder: which of your easiest study habits might be the least effective?",
-   "edition": "2026-11-20-pm",
-   "order": 11,
-   "id": "2026-11-20-pm-011"
-  },
-  {
-   "topic": "wisdom",
-   "kind": "quote",
-   "title": "Two kinds of things",
-   "body": "Some things are up to us and some are not. Up to us are our opinions, our aims, our wishes and our aversions — our own doings. Not up to us are our bodies, our possessions, our reputations — whatever is not our own doing.",
-   "who": "Epictetus, Enchiridion 1 (own rendering)",
-   "edition": "2026-11-20-pm",
-   "order": 10,
-   "id": "2026-11-20-pm-010"
-  },
-  {
-   "topic": "ai",
-   "kind": "news",
-   "title": "Google Labs tries a product agent called Stitch Loop",
-   "body": "Stitch Loop is an experimental agent from Google Labs that connects to a product's codebase and its live usage metrics. The idea is that after launch it keeps looking for possible improvements and works toward goals you set. It's waitlist-only for now.",
-   "source": {
-    "name": "The Neuron (19 Nov digest)",
-    "url": "https://www.theneuron.ai/digest/everything-that-happened-in-ai-today-thursday-november-19-2026/"
-   },
-   "edition": "2026-11-20-pm",
-   "order": 9,
-   "id": "2026-11-20-pm-009"
-  },
-  {
-   "topic": "history",
-   "kind": "fact",
-   "title": "Uttiramerur's names in a pot",
-   "body": "On the walls of a temple in Uttiramerur, near Kanchipuram, inscriptions from the reign of Parantaka Chola I (around 920 CE) describe how the village assembly chose its committee members. Names were written on palm-leaf tickets, put in a pot — the kudavolai — and a young boy drew them out.",
-   "q": "What was the kudavolai?",
-   "a": "The pot of palm-leaf name tickets drawn by a young boy to pick committee members.",
-   "edition": "2026-11-20-pm",
-   "order": 8,
-   "id": "2026-11-20-pm-008"
-  },
-  {
-   "topic": "adhd",
-   "kind": "tip",
-   "title": "Write it as 'if this, then that'",
-   "body": "Psychologist Peter Gollwitzer calls them implementation intentions: plans phrased as 'If it's 9 pm, then I put my keys on the hook.' Linking the action to a cue means you don't have to remember the plan; the cue does the remembering. Studies across many groups find these simple if-then plans help people follow through.",
-   "q": "What is an implementation intention?",
-   "a": "An if-then plan that ties an action to a specific cue.",
-   "edition": "2026-11-20-pm",
-   "order": 7,
-   "id": "2026-11-20-pm-007"
-  },
-  {
-   "topic": "space",
-   "kind": "news",
-   "title": "Moon dust printed into interlocking bricks",
-   "body": "University of Arkansas researchers used a laser to fuse simulated lunar soil into small, LEGO-like bricks that click together, with no binder added. The bricks are only a few centimetres across and still weaker and more porous than binder-based versions, but the idea is to build with what the Moon already has.",
-   "hook": "Wonder: what would you build first if every brick came from the ground under your feet?",
-   "source": {
-    "name": "ScienceDaily",
-    "url": "https://www.sciencedaily.com/releases/2026/11/261119194525.htm"
-   },
-   "edition": "2026-11-20-pm",
-   "order": 6,
-   "id": "2026-11-20-pm-006"
-  },
-  {
-   "topic": "craft",
-   "kind": "tip",
-   "title": "Java 16: records for plain data",
-   "body": "record Point(int x, int y) {} gives you a final class with private final fields, a constructor, accessors x() and y(), and sensible equals, hashCode and toString — all from one line. Use records for values that are just data. You can still add a compact constructor to validate inputs.",
-   "q": "What accessor names does record Point(int x, int y) create?",
-   "a": "x() and y() — no 'get' prefix.",
-   "edition": "2026-11-20-pm",
-   "order": 5,
-   "id": "2026-11-20-pm-005"
-  },
-  {
-   "topic": "chess",
-   "kind": "news",
-   "title": "9z Globant wins a third straight Chess Club Showdown",
-   "body": "Team 9z Globant beat Team Liquid 72–28 in the Chess Club Showdown final, its third title in a row. GMs José Martínez and Faustino Oro led the way, while several of Liquid's stars were busy at the Total Chess event in Budapest.",
-   "source": {
-    "name": "Chess.com",
-    "url": "https://www.chess.com/news/view/9z-wins-3rd-straight-chess-club-showdown"
-   },
-   "edition": "2026-11-20-pm",
-   "order": 4,
-   "id": "2026-11-20-pm-004"
-  },
-  {
-   "topic": "facts",
-   "kind": "fact",
-   "title": "The dictionary word that never existed",
-   "body": "The 1934 edition of Webster's New International Dictionary listed 'dord', meaning density. It wasn't a real word: a slip marked 'D or d' (an abbreviation for density) was misread as a single word. An editor noticed in 1939, and 'dord' was quietly removed from later printings.",
-   "q": "How did 'dord' get into the dictionary?",
-   "a": "A slip reading 'D or d' (for density) was misread as one word.",
-   "edition": "2026-11-20-pm",
-   "order": 3,
-   "id": "2026-11-20-pm-003"
-  },
-  {
-   "topic": "writing",
-   "kind": "poem",
-   "title": "Friday, the auto ride home",
-   "body": "The meter ticks in rupees\nand the driver hums\nsomething older than both of us.\n\nShop shutters coming down\nlike eyelids.\nA week folds itself\ninto the back seat beside me,\nand for once\nI let it ride.",
-   "edition": "2026-11-20-pm",
-   "order": 2,
-   "id": "2026-11-20-pm-002"
-  },
-  {
-   "topic": "ai",
-   "kind": "news",
-   "title": "Genie 4 arrives in Project Genie",
-   "body": "Google DeepMind has opened Genie 4 to eligible AI Ultra subscribers through Project Genie. You describe a world in text, step into it, and can reshape the surroundings with new prompts while you explore. The update also adds an agent that builds worlds for you and a gallery for sharing them.",
-   "hook": "Wonder: what small, quiet place would you build first?",
-   "source": {
-    "name": "The Neuron (19 Nov digest)",
-    "url": "https://www.theneuron.ai/digest/everything-that-happened-in-ai-today-thursday-november-19-2026/"
-   },
-   "edition": "2026-11-20-pm",
-   "order": 1,
-   "id": "2026-11-20-pm-001"
-  },
-  {
-   "topic": "mind",
-   "kind": "recall",
-   "title": "Quick retrieval: this edition",
-   "body": "Try these from memory before scrolling back: What does a Java record write for you? What does a saga do instead of rolling back? How did Uttiramerur's assembly pick committee members? Why could Saturn, in theory, float?",
-   "q": "What was the ghost word 'dord' supposed to mean?",
-   "a": "Density — it came from a slip that read 'D or d'.",
-   "edition": "2026-11-20-pm",
-   "order": 0,
-   "id": "2026-11-20-pm-000"
-  },
-  {
-   "topic": "ai",
-   "kind": "idea",
-   "title": "Ask the agent to point to its evidence",
-   "body": "When an agent summarises a codebase or a document, ask it to name where each claim came from: a file and line, a page, a link. You won't check every one, but spot-checking two or three tells you quickly whether the summary rests on something real, and the habit nudges the agent to read rather than guess.",
-   "q": "What's a quick way to test an agent's summary?",
-   "a": "Ask it to cite sources, then spot-check a few.",
-   "edition": "2026-11-20-am",
-   "order": 30,
-   "id": "2026-11-20-am-030"
-  },
-  {
-   "topic": "writing",
-   "kind": "poem",
-   "title": "Morning, the rice measured out",
-   "body": "Two cups, levelled\nwith the back of a finger.\nWashed until the water\nruns almost clear.\n\nNo one taught me this\nin words. I watched,\nand now my hands remember\nwhat the morning needs.",
-   "edition": "2026-11-20-am",
-   "order": 29,
-   "id": "2026-11-20-am-029"
-  },
-  {
-   "topic": "facts",
-   "kind": "fact",
-   "title": "A clue was once a ball of thread",
-   "body": "'Clue' comes from 'clew', an old word for a ball of thread or yarn. In the Greek story, Theseus finds his way out of the labyrinth by following Ariadne's thread, so a clew came to mean anything that guides you through a puzzle — and the spelling later shifted to 'clue'.",
-   "q": "What did the old word 'clew' mean?",
-   "a": "A ball of thread or yarn.",
-   "edition": "2026-11-20-am",
-   "order": 28,
-   "id": "2026-11-20-am-028"
-  },
-  {
-   "topic": "chess",
-   "kind": "idea",
-   "title": "Two connected pawns on the sixth",
-   "body": "Two connected passed pawns that both reach the sixth rank are usually stronger than a lone rook, as long as the rook's king is too far away to help. Whichever pawn the rook attacks, the other steps forward, and one of them promotes. It's a neat case of teamwork beating raw power.",
-   "q": "What usually beats a lone rook if its king is far away?",
-   "a": "Two connected passed pawns on the sixth rank.",
-   "edition": "2026-11-20-am",
-   "order": 27,
-   "id": "2026-11-20-am-027"
-  },
-  {
-   "topic": "wisdom",
-   "kind": "quote",
-   "title": "The well in the sand",
-   "body": "Dig a well in sand and the deeper you go, the more water rises. So it is with learning: the more you learn, the more understanding flows.",
-   "who": "Thirukkural 396 (own rendering)",
-   "edition": "2026-11-20-am",
-   "order": 26,
-   "id": "2026-11-20-am-026"
-  },
-  {
-   "topic": "mind",
-   "kind": "idea",
-   "title": "Attention residue",
-   "body": "Researcher Sophie Leroy found that when people switch away from an unfinished task, part of their attention stays behind with it — 'attention residue' — and the next task suffers a little. A small fix: before switching, jot one line on where you stopped and what comes next. It lets the old task rest.",
-   "hook": "Wonder: what unfinished thing is quietly holding some of your attention right now?",
-   "edition": "2026-11-20-am",
-   "order": 25,
-   "id": "2026-11-20-am-025"
-  },
-  {
-   "topic": "computing",
-   "kind": "fact",
-   "title": "Where the word 'bit' came from",
-   "body": "In his 1948 paper 'A Mathematical Theory of Communication', Claude Shannon used the word 'bit', short for 'binary digit', as the unit of information — and credited the statistician John Tukey with suggesting it. A single yes-or-no answer carries one bit.",
-   "q": "Who did Shannon credit with coining 'bit'?",
-   "a": "John Tukey.",
-   "edition": "2026-11-20-am",
-   "order": 24,
-   "id": "2026-11-20-am-024"
-  },
-  {
-   "topic": "craft",
-   "kind": "tip",
-   "title": "86,400: the number for quick estimates",
-   "body": "A day has 86,400 seconds; call it roughly 100,000 for mental maths. So a million requests a day averages about 10–12 per second, and a billion a day is around 12,000 per second. Then remember traffic is uneven: peak hours often run several times the average, so size for the peak, not the mean.",
-   "q": "About how many requests per second is one million per day?",
-   "a": "Roughly 12 on average.",
-   "edition": "2026-11-20-am",
-   "order": 23,
-   "id": "2026-11-20-am-023"
-  },
-  {
-   "topic": "space",
-   "kind": "fact",
-   "title": "Earth is closest to the Sun in January",
-   "body": "Earth's orbit is slightly oval, and we pass closest to the Sun in early January (perihelion) and farthest in early July. So the northern winter happens when we're nearest the Sun. Seasons come from Earth's tilt, which changes how high the Sun climbs and how long the days last, not from distance.",
-   "q": "When is Earth closest to the Sun?",
-   "a": "In early January.",
-   "edition": "2026-11-20-am",
-   "order": 22,
-   "id": "2026-11-20-am-022"
-  },
-  {
-   "topic": "writing",
-   "kind": "idea",
-   "title": "End on an image, not an explanation",
-   "body": "When a scene or story is nearly done, resist the urge to explain what it meant. Close on something the reader can see — a lantern lit, a cup set down, a door left open — and let them do the last step themselves. The meaning lands more softly, and stays longer, when the reader finishes it.",
-   "hook": "Wonder: what image would close your current piece of writing?",
-   "edition": "2026-11-20-am",
-   "order": 21,
-   "id": "2026-11-20-am-021"
-  },
-  {
-   "topic": "history",
-   "kind": "fact",
-   "title": "Delhi's iron pillar that hardly rusts",
-   "body": "In the Qutb complex in Delhi stands an iron pillar about seven metres tall and some six tonnes in weight, made in the Gupta period around 1,600 years ago. It has stood in the open ever since with remarkably little rust. Metallurgists found that its iron is rich in phosphorus, which helps a thin, protective film form on the surface.",
-   "q": "What helps the Delhi iron pillar resist rust?",
-   "a": "Phosphorus-rich iron that forms a thin protective surface film.",
-   "edition": "2026-11-20-am",
-   "order": 20,
-   "id": "2026-11-20-am-020"
-  },
-  {
-   "topic": "ai",
-   "kind": "idea",
-   "title": "Let the agent run the tests",
-   "body": "An agent that can only write code is guessing. One that can also run the tests sees its own mistakes and fixes them in the next step. Before a coding task, make sure the agent knows the one command that checks the work, and ask it to run that command before it says it's done.",
-   "q": "What one thing should a coding agent know before it starts?",
-   "a": "The command that checks its work, such as the test suite.",
-   "edition": "2026-11-20-am",
-   "order": 19,
-   "id": "2026-11-20-am-019"
   }
  ]
 }
