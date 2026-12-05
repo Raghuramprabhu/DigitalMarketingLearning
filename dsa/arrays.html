@@ -1,0 +1,281 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Arrays, from First Principles to MAANG</title>
+  <meta name="description" content="Big O, space and time complexity, how arrays really sit in memory, the array technique toolbox, step-by-step solved playgrounds, and MAANG junior and senior problems you solve yourself in the browser.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=Fraunces:opsz,wght@9..144,600;9..144,700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../assets/css/style.css">
+  <link rel="stylesheet" href="dsa.css">
+  <link rel="stylesheet" href="arrays.css">
+</head>
+<body>
+
+  <header class="topbar">
+    <div class="wrap-wide topbar-inner">
+      <a class="brand" href="../"><span class="brand-dot"></span>Arrays → MAANG</a>
+    </div>
+    <div class="progress-bar"></div>
+  </header>
+
+  <main class="wrap">
+    <section class="hero" style="padding-bottom:10px">
+      <span class="eyebrow">DSA · chapter 2 · first principles</span>
+      <h1>Same laptop. 100 seconds or 1 millisecond.</h1>
+      <p class="lede">Your laptop does roughly <b>100 million simple steps a second</b>. Hand it 1 lakh numbers and a careless double loop: about <b>100 seconds</b>. Hand it the clever loop: about <b>1 millisecond</b>. Same machine, same answer. A DSA interview is mostly a test of whether you can see that gap <i>before</i> you write the code.</p>
+      <div class="roadmap">
+        <a href="#bigo"><b>1</b>Big O</a>
+        <a href="#space"><b>2</b>Space</a>
+        <a href="#arrays"><b>3</b>Arrays</a>
+        <a href="#toolbox"><b>4</b>Toolbox</a>
+        <a href="#solved"><b>5</b>Solved</a>
+        <a href="#junior"><b>6</b>Junior</a>
+        <a href="#senior"><b>7</b>Senior</a>
+      </div>
+    </section>
+
+    <nav class="dsa-nav" aria-label="Sections">
+      <a href="#bigo">⏱️ Big O</a><a href="#space">🧠 Space</a><a href="#arrays">🗄️ Arrays</a><a href="#toolbox">🧰 Toolbox</a><a href="#solved">▶ Solved</a><a href="#junior">🎯 Junior</a><a href="#senior">🏔️ Senior</a>
+    </nav>
+
+    <!-- ================= 1. BIG O ================= -->
+    <section class="part" id="bigo">
+      <div class="part-head"><span class="part-badge ink">1</span><h2>Big O, from scratch<small>Count steps, not seconds</small></h2></div>
+
+      <p>Seconds are a bad ruler: a gaming PC and a 2015 phone give different seconds for the same code. So we count <b>steps</b> instead, and ask just one question:</p>
+      <div class="big-q">If the input <b>doubles</b>, what happens to the work?</div>
+      <p>That's all Big O is. Not a formula, a <b>growth shape</b>. Drag the slider and watch the shapes pull apart.</p>
+
+      <div class="race" id="race">
+        <div class="race-top"><span>Input size <b>n</b></span><span id="race-n"></span></div>
+        <input type="range" id="race-slider" min="0.7" max="9" step="0.05" value="3" aria-label="Input size">
+        <div class="race-rows" id="race-rows"></div>
+        <p class="race-foot">Time assumes ~10⁸ simple steps per second, a fair rule of thumb for Java or C++ on one core.</p>
+      </div>
+
+      <h3 class="sub-h">The five rules, each from first principles</h3>
+      <div class="rules">
+        <div class="rule"><span class="rn">1</span><div><b>Drop constants.</b> <code>3n</code> and <code>n</code> both double when n doubles. Same shape, so both are O(n). The constant is the machine's business, the shape is yours.</div></div>
+        <div class="rule"><span class="rn">2</span><div><b>Keep only the biggest term.</b> At n = 10 lakh, <code>n² + n</code> is 10¹² + 10⁶. The <code>+n</code> is 0.0001% of the work. So O(n²).</div></div>
+        <div class="rule"><span class="rn">3</span><div><b>One after another → add. One inside another → multiply.</b> Two separate loops: O(n + m). A loop inside a loop: O(n × m).</div></div>
+        <div class="rule"><span class="rn">4</span><div><b>log n = "how many times can I halve n?"</b> 10 lakh halves to 1 in about 20 steps. 800 crore people, sorted by name, can be searched in 33 guesses. That's the magic of halving.</div></div>
+        <div class="rule"><span class="rn">5</span><div><b>Worst case, unless told otherwise.</b> Interviewers assume the input is your enemy. "Amortized" means the average over a long run of operations (you'll see it with ArrayList in section 3).</div></div>
+      </div>
+
+      <h3 class="sub-h">The cheat code: read the constraints</h3>
+      <p>Every LeetCode-style problem quietly tells you the expected complexity in its constraints line. Tap a size to decode it.</p>
+      <div class="decoder">
+        <div class="chips" id="decoder-chips"></div>
+        <div class="decoder-out" id="decoder-out">Tap a constraint above.</div>
+      </div>
+
+      <h3 class="sub-h">Predict the Big O</h3>
+      <p>Java snippets. Answer before you peek. Some are traps that catch experienced developers, because the cost is <b>hidden inside a library call</b>.</p>
+      <div class="qcarousel" id="bigo-quiz"></div>
+    </section>
+
+    <!-- ================= 2. SPACE ================= -->
+    <section class="part" id="space">
+      <div class="part-head"><span class="part-badge teal">2</span><h2>Space complexity<small>How much extra memory, as n grows</small></h2></div>
+      <p>Same question, different resource: <b>if the input doubles, how much more memory do I need?</b> Interviewers usually mean <b>auxiliary</b> space, the extra memory <i>you</i> create. The input doesn't count, and by convention neither does the output array you must return.</p>
+
+      <div class="space-grid">
+        <div class="space-card">
+          <div class="sc-tag good">O(1)</div>
+          <h4>A few variables</h4>
+          <pre class="mini-code">int sum = 0;
+for (int x : a) sum += x;</pre>
+          <p>One <code>sum</code>, whether a has 10 items or 10 crore.</p>
+        </div>
+        <div class="space-card">
+          <div class="sc-tag mid">O(n)</div>
+          <h4>A copy, a map, a set</h4>
+          <pre class="mini-code">Set&lt;Integer&gt; seen = new HashSet&lt;&gt;();
+for (int x : a) seen.add(x);</pre>
+          <p>The set can grow to n entries. Memory doubles when n doubles.</p>
+        </div>
+        <div class="space-card">
+          <div class="sc-tag bad">Hidden O(n)</div>
+          <h4>The call stack</h4>
+          <pre class="mini-code">int sum(int[] a, int i) {
+  if (i == a.length) return 0;
+  return a[i] + sum(a, i + 1);
+}</pre>
+          <p>No arrays created, yet n stack frames wait for each other. Recursion depth <b>is</b> memory.</p>
+        </div>
+      </div>
+
+      <div class="analogy"><span class="emo">⚖️</span><p><b>The great trade.</b> Most clever array solutions buy time with memory: a HashMap turns an O(n²) search into O(n) time by spending O(n) space. Senior interviews then ask the cruel follow-up: <i>"Now do it in O(1) extra space."</i> That's when you must make the array itself do the remembering (the senior problem below).</p></div>
+    </section>
+
+    <!-- ================= 3. ARRAYS ================= -->
+    <section class="part" id="arrays">
+      <div class="part-head"><span class="part-badge">3</span><h2>What an array really is<small>A row of identical lockers in RAM</small></h2></div>
+      <p>An <code>int[]</code> is a <b>contiguous</b> row of same-sized boxes. Java ints take 4 bytes each. Because every box is the same size and they sit back to back, the address of box <code>i</code> is pure arithmetic. <b>Tap any locker.</b></p>
+
+      <div class="lockers-box">
+        <div class="lockers" id="lockers"></div>
+        <div class="locker-readout" id="locker-readout">Tap a locker to see how the CPU finds it.</div>
+        <div class="btn-row">
+          <button class="btn ghost" type="button" id="lk-far">Jump to index 50,00,000</button>
+          <button class="btn ghost" type="button" id="lk-insert">Insert 99 at index 1</button>
+          <button class="btn ghost" type="button" id="lk-delete">Delete index 0</button>
+          <button class="btn ghost" type="button" id="lk-reset">↺ Reset</button>
+        </div>
+      </div>
+
+      <p>That one sentence explains every row of this table. Read it as consequences, not facts to memorize:</p>
+      <div class="ops-table">
+        <div class="op"><span>Read / write <code>a[i]</code></span><b class="c-good">O(1)</b><small>Address is arithmetic.</small></div>
+        <div class="op"><span>Search an unsorted array</span><b class="c-mid">O(n)</b><small>The address formula needs an index, not a value. You must look.</small></div>
+        <div class="op"><span>Search a sorted array</span><b class="c-good">O(log n)</b><small>Order lets you throw away half each look.</small></div>
+        <div class="op"><span>Insert / delete at the end</span><b class="c-good">O(1)*</b><small>Nobody needs to move. *amortized for ArrayList.</small></div>
+        <div class="op"><span>Insert / delete in the middle</span><b class="c-bad">O(n)</b><small>Contiguity has a price: everyone after must shuffle.</small></div>
+      </div>
+
+      <h3 class="sub-h">The ArrayList trick: how "growable" works on a fixed row</h3>
+      <p>RAM can't stretch a row in place. So when an <code>ArrayList</code> is full, Java rents a <b>bigger row</b> (about 1.5× in Java, 2× here for clarity) and copies everything over. Some pushes are expensive. Push a few and watch the <b>average</b>.</p>
+      <div class="dyn" id="dyn">
+        <div class="dyn-boxes" id="dyn-boxes"></div>
+        <div class="dyn-stats" id="dyn-stats"></div>
+        <div class="dyn-msg" id="dyn-msg">Capacity 1, empty. Push something.</div>
+        <div class="btn-row">
+          <button class="btn" type="button" id="dyn-1">Push 1</button>
+          <button class="btn ghost" type="button" id="dyn-10">Push 10</button>
+          <button class="btn ghost" type="button" id="dyn-reset">↺ Reset</button>
+        </div>
+      </div>
+
+      <div class="analogy"><span class="emo">🚄</span><p><b>Bonus truth Big O hides.</b> The CPU fetches memory in 64-byte chunks (16 ints at once) and guesses what you'll read next. Walking an array left to right is the easiest guess there is. That's why a "slow" O(n) scan over an array often beats a "fast" structure that hops around memory, like a LinkedList.</p></div>
+    </section>
+
+    <!-- ================= 4. TOOLBOX ================= -->
+    <section class="part" id="toolbox">
+      <div class="part-head"><span class="part-badge plum">4</span><h2>The array toolbox<small>9 moves that turn O(n²) into O(n)</small></h2></div>
+      <p>Every technique below exists for one reason: <b>stop redoing work you've already done.</b> Brute force forgets; each tool remembers something cheaply. First, learn to hear what a problem is whispering. <b>Tap a clue.</b></p>
+
+      <div class="whisper">
+        <div class="chips" id="whisper-chips"></div>
+        <div class="whisper-out" id="whisper-out">Tap a clue to light up the tool it points to.</div>
+      </div>
+
+      <div class="tools" id="tools">
+        <article class="tool" data-tool="two">
+          <div class="tool-head"><span class="tool-ico">👉👈</span><h4>Two pointers</h4><span class="cx">O(n) · O(1)</span></div>
+          <p class="remember"><b>Remembers:</b> order. In a sorted row, a sum that's too big tells you exactly which finger to move.</p>
+          <p class="when">Sorted input · pairs/triplets to a target · reverse or partition in place</p>
+          <a class="deep" href="./#tp">Deep dive with playgrounds →</a>
+        </article>
+        <article class="tool" data-tool="window">
+          <div class="tool-head"><span class="tool-ico">🪟</span><h4>Sliding window</h4><span class="cx">O(n) · O(1)–O(k)</span></div>
+          <p class="remember"><b>Remembers:</b> the running total of the current stretch, so moving one step costs one add + one remove.</p>
+          <p class="when">Contiguous subarray/substring · "longest/shortest with…" · numbers all ≥ 0</p>
+          <a class="deep" href="./#sw">Deep dive with playgrounds →</a>
+        </article>
+        <article class="tool" data-tool="prefix">
+          <div class="tool-head"><span class="tool-ico">⛰️</span><h4>Prefix sum</h4><span class="cx">O(n) build · O(1) query</span></div>
+          <p class="remember"><b>Remembers:</b> the running total from the start. Any stretch sum = total now − total then, like altitude gained on a trek.</p>
+          <p class="when">Many range-sum queries · subarray sum = k · <b>negatives allowed</b> (window breaks)</p>
+          <a class="deep" href="#ex-medium">Solved below (medium) →</a>
+        </article>
+        <article class="tool" data-tool="hash">
+          <div class="tool-head"><span class="tool-ico">📒</span><h4>Hashing</h4><span class="cx">O(n) · O(n)</span></div>
+          <p class="remember"><b>Remembers:</b> everything seen so far, in a notebook you can look up instantly. Turns "search again" into "already know".</p>
+          <p class="when">Unsorted pairs · duplicates · counting frequencies · "seen before?"</p>
+          <a class="deep" href="#ex-easy">Solved below (easy) →</a>
+        </article>
+        <article class="tool" data-tool="kadane">
+          <div class="tool-head"><span class="tool-ico">🎒</span><h4>Kadane's run</h4><span class="cx">O(n) · O(1)</span></div>
+          <p class="remember"><b>Remembers:</b> the best run ending here. Carry the past only if it helps; if it's a burden, drop it and restart.</p>
+          <p class="when">Maximum (or minimum) sum/product of a contiguous subarray</p>
+          <details><summary>Template</summary><pre class="mini-code">int cur = a[0], best = a[0];
+for (int i = 1; i &lt; a.length; i++) {
+  cur  = Math.max(a[i], cur + a[i]);
+  best = Math.max(best, cur);
+}</pre></details>
+        </article>
+        <article class="tool" data-tool="binary">
+          <div class="tool-head"><span class="tool-ico">🔪</span><h4>Binary search</h4><span class="cx">O(log n) · O(1)</span></div>
+          <p class="remember"><b>Remembers:</b> which half can't contain the answer. Works on sorted arrays, and on any yes/no question that flips once ("binary search on the answer").</p>
+          <p class="when">Sorted / rotated sorted · first or last position · "minimum X such that…"</p>
+          <details><summary>Template</summary><pre class="mini-code">int lo = 0, hi = n - 1;
+while (lo &lt;= hi) {
+  int mid = lo + (hi - lo) / 2; // no overflow
+  if (a[mid] == t) return mid;
+  if (a[mid] &lt; t) lo = mid + 1; else hi = mid - 1;
+}</pre></details>
+        </article>
+        <article class="tool" data-tool="sides">
+          <div class="tool-head"><span class="tool-ico">↔️</span><h4>Precompute both sides</h4><span class="cx">O(n) · O(1)–O(n)</span></div>
+          <p class="remember"><b>Remembers:</b> a summary of everything to the left and everything to the right, so each position is answered in O(1).</p>
+          <p class="when">"For each element, something about all the others" · rain water · products</p>
+          <a class="deep" href="#junior">Your junior problem →</a>
+        </article>
+        <article class="tool" data-tool="cyclic">
+          <div class="tool-head"><span class="tool-ico">🪑</span><h4>Index as hash (cyclic sort)</h4><span class="cx">O(n) · O(1)</span></div>
+          <p class="remember"><b>Remembers:</b> inside the array itself. If values are 1..n, value v has a natural seat: index v−1.</p>
+          <p class="when">Values in 1..n · missing/duplicate numbers · "O(1) extra space" demanded</p>
+          <a class="deep" href="#senior">Your senior problem →</a>
+        </article>
+        <article class="tool" data-tool="mono">
+          <div class="tool-head"><span class="tool-ico">📚</span><h4>Monotonic stack / deque</h4><span class="cx">O(n) · O(n)</span></div>
+          <p class="remember"><b>Remembers:</b> only the candidates that can still matter, kept in sorted order. Anyone dominated is thrown out forever.</p>
+          <p class="when">Next greater/smaller element · sliding window maximum · stock span</p>
+          <details><summary>Template</summary><pre class="mini-code">Deque&lt;Integer&gt; st = new ArrayDeque&lt;&gt;();
+for (int i = 0; i &lt; n; i++) {
+  while (!st.isEmpty() &amp;&amp; a[st.peek()] &lt; a[i])
+    nextGreater[st.pop()] = a[i];
+  st.push(i);
+}</pre></details>
+        </article>
+      </div>
+    </section>
+
+    <!-- ================= 5. SOLVED ================= -->
+    <section class="part" id="solved">
+      <div class="part-head"><span class="part-badge">5</span><h2>Solved playgrounds<small>Watch every line run</small></h2></div>
+      <p><b>How to use:</b> tap <b>Step ▶</b> to run one line at a time, or <b>Auto-run</b>. The highlighted Java line is running now; the variables panel shows what changed (in orange). Before each step, <b>guess what happens</b>. That guess is where the learning sticks.</p>
+
+      <article class="example" id="ex-easy">
+        <div class="ex-head"><span class="level easy">Easy</span><span class="tag">📒 hashing</span><span class="tag">LeetCode 1 · Two Sum</span></div>
+        <h3>The ₹900 expense claim</h3>
+        <p class="story-line">Finance wants <b>two cab receipts that add up to exactly ₹900</b>. The receipts are in a pile, unsorted. The brute way compares every receipt with every other: O(n²). The clever way reads each receipt <b>once</b> and asks a single question: <i>"Have I already seen the receipt that completes this one?"</i> A notebook (HashMap) answers that in O(1).</p>
+        <div class="task">Return the two positions. <b>Watch the "checks" counter</b> against what brute force would have done.</div>
+        <div data-pg="twosum"></div>
+        <div class="takeaway"><b>Why it works:</b> for each x, the only partner that matters is <code>target − x</code>. Instead of searching for it (O(n)), you <i>remember</i> everything behind you, so finding it is a lookup (O(1)). Total O(n) time, O(n) space: the classic trade.</div>
+      </article>
+
+      <article class="example" id="ex-medium">
+        <div class="ex-head"><span class="level medium">Medium</span><span class="tag">⛰️ prefix sum + 📒 hashing</span><span class="tag">LeetCode 560</span></div>
+        <h3>Exactly 700 m of climbing</h3>
+        <p class="story-line">On a Kodaikanal trek you log each hour's change in height, in hundreds of metres: up is +, down is −. <b>How many stretches of consecutive hours climbed exactly 700 m?</b></p>
+        <div class="why-not">
+          <b>Why not a sliding window?</b> Windows work when adding an hour always increases the total. Here a downhill hour (−7) <i>shrinks</i> it, so the window can't tell whether to grow or shrink. You need a new idea.
+        </div>
+        <div class="analogy"><span class="emo">⛰️</span><p><b>The altitude insight.</b> Climb between hour i and hour j = <b>altitude now − altitude then</b>. So if my altitude now is 10 and I want a stretch of +7, I just ask: <i>"How many times was I at altitude 3 before?"</i> Each such moment starts one valid stretch. The running altitude is the <b>prefix sum</b>; the notebook counts altitudes visited.</p></div>
+        <div data-pg="subk"></div>
+        <div class="takeaway"><b>Why <code>count.put(0, 1)</code> first?</b> You start the trek at altitude 0 before any hour is logged. Without that seed, a stretch starting at hour 0 has no "then" to subtract from, and you'd miss it. Forgetting this seed is the #1 bug in interviews on this problem.</div>
+      </article>
+    </section>
+
+    <!-- ================= 6. JUNIOR ================= -->
+    <section class="part" id="junior">
+      <div class="part-head"><span class="part-badge teal">6</span><h2>MAANG junior<small>Your turn · ~25 minutes</small></h2></div>
+      <div class="solve" data-solve="junior"></div>
+    </section>
+
+    <!-- ================= 7. SENIOR ================= -->
+    <section class="part" id="senior">
+      <div class="part-head"><span class="part-badge plum">7</span><h2>MAANG senior<small>Your turn · ~40 minutes · then the follow-ups</small></h2></div>
+      <div class="solve" data-solve="senior"></div>
+    </section>
+
+    <p class="foot-note">Previous chapter: <a href="./">Two fingers &amp; a window</a> · Code runs only in your browser; drafts are saved on this device.</p>
+  </main>
+
+  <script src="arrays.js"></script>
+</body>
+</html>
