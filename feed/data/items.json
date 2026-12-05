@@ -1,6 +1,362 @@
 {
- "updated": "2026-12-05T02:15:55+00:00",
+ "updated": "2026-12-05T17:14:15+00:00",
  "items": [
+  {
+   "topic": "mind",
+   "kind": "recall",
+   "title": "Quick retrieval: this edition",
+   "body": "Try answering before you peek:\n1. What does Fortran stand for?\n2. Who coined 'desirable difficulties'?\n3. What's Scotland's national animal?\n4. What protects Delhi's iron pillar from rust?\n5. At what time in India does Game 10 begin?",
+   "q": "Can you answer all five from memory?",
+   "a": "1. FORmula TRANslation. 2. Robert Bjork. 3. The unicorn. 4. A thin protective film, helped by high phosphorus in the iron. 5. 19:30.",
+   "edition": "2026-12-05-pm",
+   "order": 30,
+   "id": "2026-12-05-pm-030"
+  },
+  {
+   "topic": "facts",
+   "kind": "fact",
+   "title": "Pencils never had lead",
+   "body": "Pencil 'lead' is graphite mixed with clay. When a large deposit of very pure graphite was found at Borrowdale in England's Lake District in the 1500s, people thought it was a kind of lead and called it plumbago, 'lead ore'. The name stuck, though no lead has ever been involved.",
+   "hook": "Wonder: what other everyday words are fossils of old mistakes?",
+   "edition": "2026-12-05-pm",
+   "order": 29,
+   "id": "2026-12-05-pm-029"
+  },
+  {
+   "topic": "writing",
+   "kind": "poem",
+   "title": "Saturday evening, the streetlights",
+   "body": "They come on one by one,\nnot all at once,\nas if each lamp\nwere checking with its neighbour:\nis it time?\nYes, it's time.\nThe street lets out a breath of amber.",
+   "edition": "2026-12-05-pm",
+   "order": 28,
+   "id": "2026-12-05-pm-028"
+  },
+  {
+   "topic": "ai",
+   "kind": "idea",
+   "title": "One worked example beats three rules",
+   "body": "Describing a format in rules ('use short headings, keep bullets parallel, end with a summary') leaves room for interpretation. Pasting one finished example of what you want, and saying 'like this', usually gets closer on the first try. If you have a good past output, it's often the best instruction you can give an agent.",
+   "hook": "Wonder: which of your saved outputs would make the best example to hand an agent?",
+   "edition": "2026-12-05-pm",
+   "order": 27,
+   "id": "2026-12-05-pm-027"
+  },
+  {
+   "topic": "wisdom",
+   "kind": "quote",
+   "title": "In our power",
+   "body": "Of things some are in our power, and others are not.",
+   "who": "Epictetus, Enchiridion 1 (tr. George Long)",
+   "edition": "2026-12-05-pm",
+   "order": 26,
+   "id": "2026-12-05-pm-026"
+  },
+  {
+   "topic": "craft",
+   "kind": "idea",
+   "title": "Dead-letter queues: a shelf for stuck messages",
+   "body": "Some messages will fail no matter how often you retry them: a malformed payload, a missing customer ID. Rather than retrying forever and blocking the queue, move a message to a dead-letter queue after a few attempts. The main flow keeps moving, and the stuck messages wait on their own shelf, where a person or a script can inspect, fix and replay them.",
+   "q": "Where does a message go after it fails too many retries?",
+   "a": "To a dead-letter queue, for inspection and replay.",
+   "edition": "2026-12-05-pm",
+   "order": 25,
+   "id": "2026-12-05-pm-025"
+  },
+  {
+   "topic": "chess",
+   "kind": "news",
+   "title": "December's rating list",
+   "body": "FIDE's December 2026 rating list is out. Magnus Carlsen stays on top at 2804, with Fabiano Caruana and Hikaru Nakamura level on 2792 and Javokhir Sindarov fourth at 2782. Wei Yi completes the top five on 2758. This month's list also counted the 45-minute 'Fast Classic' games from Budapest toward classical ratings.",
+   "q": "Who is fourth on the December 2026 FIDE list?",
+   "a": "Javokhir Sindarov, 2782.",
+   "source": {
+    "name": "ChessBase",
+    "url": "https://en.chessbase.com/post/fide-ratings-december-2026"
+   },
+   "edition": "2026-12-05-pm",
+   "order": 24,
+   "id": "2026-12-05-pm-024"
+  },
+  {
+   "topic": "computing",
+   "kind": "fact",
+   "title": "The first website ran on a NeXT",
+   "body": "In March 1989 Tim Berners-Lee at CERN wrote a proposal for linking documents across computers; his manager Mike Sendall scribbled 'vague but exciting' on it. By the end of 1990 the first web server was running at CERN on a NeXT computer, and the first web page explained what the World Wide Web was and how to use it. Its address, info.cern.ch, still works.",
+   "q": "What did Mike Sendall write on Berners-Lee's proposal?",
+   "a": "'Vague but exciting'.",
+   "edition": "2026-12-05-pm",
+   "order": 23,
+   "id": "2026-12-05-pm-023"
+  },
+  {
+   "topic": "space",
+   "kind": "news",
+   "title": "Hubble's sea of bulge stars",
+   "body": "NASA has shared a Hubble image, taken on 25 November, of a crowded field of stars toward the Milky Way's central bulge, glowing in many colours. It belongs to a survey that will help astronomers make sense of future observations by the Nancy Grace Roman Space Telescope, which will study this same region to characterise its stars and search for planets.",
+   "hook": "Wonder: how many of those tiny coloured dots have planets of their own?",
+   "source": {
+    "name": "NASA",
+    "url": "https://www.nasa.gov/image-article/hubble-spots-sea-of-stars/"
+   },
+   "edition": "2026-12-05-pm",
+   "order": 22,
+   "id": "2026-12-05-pm-022"
+  },
+  {
+   "topic": "writing",
+   "kind": "idea",
+   "title": "Plant it early, pay it off late",
+   "body": "If something matters at the end of a story, let the reader glimpse it early, in passing, while their attention is elsewhere: the spare key, the old song, the scar on a hand. When it returns, the ending feels earned rather than convenient. The reverse also holds: anything you linger on early will make readers expect it to matter.",
+   "q": "Why mention an important object early but lightly?",
+   "a": "So its later return feels earned, not convenient.",
+   "edition": "2026-12-05-pm",
+   "order": 21,
+   "id": "2026-12-05-pm-021"
+  },
+  {
+   "topic": "adhd",
+   "kind": "tip",
+   "title": "Give the task a 'done for today' line",
+   "body": "Open-ended tasks can feel endless, which makes them hard to start. Before you begin, write one line saying where today's session stops: 'draft the first two sections' or 'sort the top shelf only'. Reaching it counts as a finished day, even if the whole project isn't. Stopping at a line you chose also makes it easier to pick up tomorrow.",
+   "hook": "Wonder: what's a small, clear stopping point for the thing you've been avoiding?",
+   "edition": "2026-12-05-pm",
+   "order": 20,
+   "id": "2026-12-05-pm-020"
+  },
+  {
+   "topic": "history",
+   "kind": "fact",
+   "title": "Madhava's endless sums",
+   "body": "Around 1400, Madhava of Sangamagrama in Kerala worked out infinite series for π, sine and cosine, including π/4 = 1 − 1/3 + 1/5 − 1/7 + …. He founded the Kerala school of astronomy and mathematics, and his results survive through students' texts such as Jyeṣṭhadeva's Yuktibhāṣā, written in Malayalam. European mathematicians found the same series about 250 years later.",
+   "q": "Which series for π is linked to Madhava?",
+   "a": "π/4 = 1 − 1/3 + 1/5 − 1/7 + … (the Madhava–Leibniz series).",
+   "edition": "2026-12-05-pm",
+   "order": 19,
+   "id": "2026-12-05-pm-019"
+  },
+  {
+   "topic": "ai",
+   "kind": "news",
+   "title": "AI tools that never leave your browser",
+   "body": "A developer has shared a free set of AI tools that run entirely inside the browser using WebGPU, so your files are never uploaded anywhere. The set covers image editing, background removal, upscaling, format conversion, audio transcription, text-to-speech, separating vocals and reducing noise. It's a small sign of how much useful AI can now run on an ordinary laptop's graphics chip.",
+   "q": "Which browser technology lets these tools run on your own GPU?",
+   "a": "WebGPU.",
+   "source": {
+    "name": "Daily AI Report, 5 Dec 2026",
+    "url": "https://dailyai.report/archive/2026-12-05"
+   },
+   "edition": "2026-12-05-pm",
+   "order": 18,
+   "id": "2026-12-05-pm-018"
+  },
+  {
+   "topic": "mind",
+   "kind": "fact",
+   "title": "The Moon illusion",
+   "body": "A full Moon rising over the horizon looks enormous, yet if you measure it, it's the same size as when it's high in the sky; it's even very slightly farther away. The air isn't magnifying it. The effect happens in the brain, and scientists still debate exactly why, though the nearby trees and rooftops seem to play a part in how big we judge it.",
+   "hook": "Wonder: next full Moon, does the illusion fade if you look at it upside down between your legs?",
+   "edition": "2026-12-05-pm",
+   "order": 17,
+   "id": "2026-12-05-pm-017"
+  },
+  {
+   "topic": "facts",
+   "kind": "fact",
+   "title": "Bananas curve towards the sky",
+   "body": "Bananas start growing pointing down along the hanging bunch, then bend upwards as they develop, turning away from gravity and towards the light. That's why they have their familiar curve. Botanists call growing against gravity negative geotropism.",
+   "q": "Why are bananas curved?",
+   "a": "They bend upward as they grow, away from gravity and towards light (negative geotropism).",
+   "edition": "2026-12-05-pm",
+   "order": 16,
+   "id": "2026-12-05-pm-016"
+  },
+  {
+   "topic": "craft",
+   "kind": "tip",
+   "title": "Java 11: the built-in HttpClient",
+   "body": "Since Java 11, java.net.http.HttpClient is part of the standard library. Build a client once, then send requests: client.send(request, BodyHandlers.ofString()) for a blocking call, or sendAsync(...) for a CompletableFuture. It speaks HTTP/2 when the server allows it. For many small services, it means one less dependency.",
+   "q": "Which method gives you a CompletableFuture instead of blocking?",
+   "a": "sendAsync.",
+   "edition": "2026-12-05-pm",
+   "order": 15,
+   "id": "2026-12-05-pm-015"
+  },
+  {
+   "topic": "chess",
+   "kind": "idea",
+   "title": "The square of the pawn",
+   "body": "Can a lone king catch a passed pawn? Draw an imaginary square: one side runs from the pawn to its promotion square, and the square extends sideways from there. If the defending king can step inside that square on its move, it catches the pawn. If not, the pawn queens. One catch: a pawn still on its starting rank can jump two squares, so count it as if it already stood one rank further.",
+   "q": "How do you adjust the square for a pawn on its starting rank?",
+   "a": "Draw it as if the pawn were one rank further up, because of the double step.",
+   "edition": "2026-12-05-pm",
+   "order": 14,
+   "id": "2026-12-05-pm-014"
+  },
+  {
+   "topic": "writing",
+   "kind": "story",
+   "title": "The lighthouse library",
+   "body": "The lighthouse keeper had read every book on the island twice. So each autumn he left one on the rocks, wrapped in oilcloth, with a note: take this, leave another. By spring there was always something new: a cookbook, a tide table, once a child's drawing of the lighthouse with far too many windows. He pinned that one by the lamp. It was, he decided, the best book of the year.",
+   "edition": "2026-12-05-pm",
+   "order": 13,
+   "id": "2026-12-05-pm-013"
+  },
+  {
+   "topic": "space",
+   "kind": "fact",
+   "title": "Saturn pauses on 11 December",
+   "body": "Saturn has been drifting westward against the stars in its yearly retrograde loop. On 11 December it appears to stand still, then turns back to its usual eastward motion. Nothing is actually stopping: Earth, on its faster inside track, is simply changing the angle we see Saturn from. Jupiter reaches its own stationary point two days later, on 13 December.",
+   "q": "Why do planets seem to stop and reverse?",
+   "a": "Earth's own motion changes our viewing angle as we overtake or round the orbit.",
+   "source": {
+    "name": "Astronomy magazine, December 2026 sky",
+    "url": "https://www.astronomy.com/observing/sky-this-month-december-2026/"
+   },
+   "edition": "2026-12-05-pm",
+   "order": 12,
+   "id": "2026-12-05-pm-012"
+  },
+  {
+   "topic": "wisdom",
+   "kind": "quote",
+   "title": "The sand-well",
+   "body": "Dig a well in the sand, and the deeper you dig, the more water rises. Learn, and the more you learn, the more understanding flows.",
+   "who": "Thirukkural 396 (own rendering)",
+   "edition": "2026-12-05-pm",
+   "order": 11,
+   "id": "2026-12-05-pm-011"
+  },
+  {
+   "topic": "ai",
+   "kind": "news",
+   "title": "Old Linux tools that box in an agent",
+   "body": "A developer's write-up shows that you don't need special AI defences to stop an agent's tool calls from running wild on a machine. Ordinary Linux features do the job: run the tools in a container with no network, a read-only root filesystem, and a seccomp filter that blocks risky system calls. Even if the agent is tricked into running bad code, there's very little it can reach.",
+   "hook": "Wonder: what's the smallest box your own agent tools could live in?",
+   "source": {
+    "name": "Daily AI Report, 5 Dec 2026",
+    "url": "https://dailyai.report/archive/2026-12-05"
+   },
+   "edition": "2026-12-05-pm",
+   "order": 10,
+   "id": "2026-12-05-pm-010"
+  },
+  {
+   "topic": "computing",
+   "kind": "fact",
+   "title": "Fortran, 1957",
+   "body": "In 1957 a team at IBM led by John Backus delivered the first Fortran compiler, for the IBM 704. The name comes from FORmula TRANslation. Many programmers doubted that a machine could turn formulas into code as fast as hand-written assembly, so the team put great effort into optimisation, and the results were good enough to win them over. Fortran is still used for scientific computing today.",
+   "q": "What does the name Fortran stand for?",
+   "a": "FORmula TRANslation.",
+   "edition": "2026-12-05-pm",
+   "order": 9,
+   "id": "2026-12-05-pm-009"
+  },
+  {
+   "topic": "mind",
+   "kind": "idea",
+   "title": "Desirable difficulties",
+   "body": "Robert Bjork coined the phrase 'desirable difficulties' in 1994 for practice that feels harder in the moment but sticks better later: spacing sessions out, mixing problem types, testing yourself instead of rereading. The smooth, easy feeling of rereading is a poor guide to what you'll remember. A little struggle while recalling is often the sign that learning is happening.",
+   "q": "Who coined 'desirable difficulties'?",
+   "a": "Robert Bjork, in 1994.",
+   "edition": "2026-12-05-pm",
+   "order": 8,
+   "id": "2026-12-05-pm-008"
+  },
+  {
+   "topic": "facts",
+   "kind": "fact",
+   "title": "Scotland's national animal is the unicorn",
+   "body": "Scotland's official national animal is the unicorn. It has appeared on Scottish royal arms since the Middle Ages, and today one of the two supporters on the royal coat of arms used in Scotland is a chained unicorn.",
+   "hook": "Wonder: what imaginary creature would you pick to stand for your town?",
+   "edition": "2026-12-05-pm",
+   "order": 7,
+   "id": "2026-12-05-pm-007"
+  },
+  {
+   "topic": "history",
+   "kind": "fact",
+   "title": "The iron pillar that won't rust",
+   "body": "In the Qutb complex in Delhi stands an iron pillar about 7 metres tall, made around 1,600 years ago; its inscription names a king Chandra, usually taken to be the Gupta ruler Chandragupta II. It has barely rusted in all that time. Metallurgists, notably R. Balasubramaniam at IIT Kanpur, traced this to its high phosphorus content, which helps a thin, tight protective film form on the surface.",
+   "hook": "Wonder: how did smiths 1,600 years ago forge six tonnes of iron in one piece?",
+   "edition": "2026-12-05-pm",
+   "order": 6,
+   "id": "2026-12-05-pm-006"
+  },
+  {
+   "topic": "craft",
+   "kind": "idea",
+   "title": "Cache stampedes and request coalescing",
+   "body": "When a popular cache entry expires, hundreds of requests can miss at once and all rush to the database for the same value. That's a cache stampede. The fix is request coalescing: the first miss fetches the value, and everyone else who asks for that key in the meantime waits for that one result instead of starting their own. Go calls its helper singleflight; in Java, a ConcurrentHashMap of CompletableFutures does the same job.",
+   "q": "What does request coalescing do on a cache miss?",
+   "a": "Lets one request fetch the value while others for the same key wait and share the result.",
+   "edition": "2026-12-05-pm",
+   "order": 5,
+   "id": "2026-12-05-pm-005"
+  },
+  {
+   "topic": "adhd",
+   "kind": "tip",
+   "title": "Write it as 'when…, then…'",
+   "body": "A plain goal ('do the expense form') waits for a moment of willpower. An if-then plan borrows a cue that already happens: 'When I put my coffee mug down after lunch, then I open the expense form.' Psychologist Peter Gollwitzer called these implementation intentions, and many studies find they help people follow through. Pick a cue you're sure to meet, and keep the 'then' tiny.",
+   "q": "What's the name for 'when X, then I'll do Y' plans?",
+   "a": "Implementation intentions.",
+   "edition": "2026-12-05-pm",
+   "order": 4,
+   "id": "2026-12-05-pm-004"
+  },
+  {
+   "topic": "space",
+   "kind": "news",
+   "title": "A Webb nebula hiding behind Carina",
+   "body": "In this month's ESA/Webb Picture of the Month, released 3 December, astronomers point out a small red planetary nebula that probably lies behind the Carina Nebula. Its tidy bowtie shape, two pointed ridges of gas with a small star at the centre, gives it away as the shed outer layers of an ageing star rather than part of Carina's star-forming clouds, which sit about 7,500 light-years away.",
+   "q": "What gave the small nebula away as a planetary nebula?",
+   "a": "Its symmetric, bowtie (bipolar) shape around a single central star.",
+   "source": {
+    "name": "ESA/Webb Picture of the Month",
+    "url": "https://esawebb.org/images/potm/archive/year/2026/"
+   },
+   "edition": "2026-12-05-pm",
+   "order": 3,
+   "id": "2026-12-05-pm-003"
+  },
+  {
+   "topic": "writing",
+   "kind": "poem",
+   "title": "Rest day",
+   "body": "No clocks are pressed today.\nThe pieces sleep in their box,\nkings lying down beside pawns,\nall of them equal in the dark.\nTomorrow they will stand and argue.\nTonight the board is only wood.",
+   "edition": "2026-12-05-pm",
+   "order": 2,
+   "id": "2026-12-05-pm-002"
+  },
+  {
+   "topic": "ai",
+   "kind": "news",
+   "title": "IBM's continued-fraction layers",
+   "body": "IBM Research has open-sourced CoFrNets, a PyTorch library that replaces some feed-forward or attention layers with layers built from continued fractions, the old mathematical form a + 1/(b + 1/(c + …)). IBM reports 30–50% fewer parameters with matching performance on GPT-2, Llama 3 and Mamba-2 setups. A trick with continuant polynomials keeps it to one division per layer, which helps training stay stable.",
+   "hook": "Wonder: which other old corner of mathematics is waiting for its turn inside a neural network?",
+   "source": {
+    "name": "Daily AI Report, 5 Dec 2026",
+    "url": "https://dailyai.report/archive/2026-12-05"
+   },
+   "edition": "2026-12-05-pm",
+   "order": 1,
+   "id": "2026-12-05-pm-001"
+  },
+  {
+   "topic": "chess",
+   "kind": "news",
+   "title": "Geneva: Game 10 tomorrow, Gukesh with White",
+   "body": "Saturday is a rest day in the world championship match. Play resumes on Sunday 6 December with Game 10 at 15:00 Geneva time, which is 19:30 in India, and Gukesh has the white pieces. Sindarov leads 5.5–3.5 after nine games. The match is scheduled for 14 classical games, and the first player to 7.5 points wins.",
+   "q": "How many points does a player need to win the 14-game match outright?",
+   "a": "7.5.",
+   "source": {
+    "name": "Gukesh vs Sindarov schedule",
+    "url": "https://gukeshvssindarov.com/en/games/"
+   },
+   "edition": "2026-12-05-pm",
+   "order": 0,
+   "id": "2026-12-05-pm-000"
+  },
   {
    "topic": "mind",
    "kind": "recall",
@@ -9752,349 +10108,6 @@
    "edition": "2026-11-21-am",
    "order": 19,
    "id": "2026-11-21-am-019"
-  },
-  {
-   "topic": "writing",
-   "kind": "story",
-   "title": "The library's returned umbrella",
-   "body": "Every monsoon the small library collected forgotten umbrellas. The librarian hung them on a hook by the door with a card: Take one if it's raining. Bring one back when it isn't. Years later the hook still held about six, though not one was the original. Nobody kept count. The rain did.",
-   "edition": "2026-11-21-am",
-   "order": 18,
-   "id": "2026-11-21-am-018"
-  },
-  {
-   "topic": "facts",
-   "kind": "fact",
-   "title": "Lightning is hotter than the Sun's surface",
-   "body": "A lightning channel can heat the air to around 30,000 kelvin for a split second, about five times hotter than the visible surface of the Sun at roughly 5,800 kelvin. That sudden heating makes the air expand so fast it booms: thunder.",
-   "q": "What causes thunder?",
-   "a": "Air heated by lightning expanding violently.",
-   "edition": "2026-11-21-am",
-   "order": 17,
-   "id": "2026-11-21-am-017"
-  },
-  {
-   "topic": "craft",
-   "kind": "idea",
-   "title": "Heartbeats: slow or gone?",
-   "body": "In a distributed system, a missing heartbeat can't tell you whether a node has crashed or the network is just slow. A timeout is always a guess: too short and you fail over healthy nodes, too long and you notice real failures late. Some systems, like Cassandra, use a 'phi accrual' detector that reports a level of suspicion instead of a yes/no.",
-   "q": "Why is a failure-detection timeout always a guess?",
-   "a": "A crashed node and a slow network look the same from outside.",
-   "edition": "2026-11-21-am",
-   "order": 16,
-   "id": "2026-11-21-am-016"
-  },
-  {
-   "topic": "chess",
-   "kind": "news",
-   "title": "Lazavik reaches the Speed Chess quarterfinals",
-   "body": "GM Denis Lazavik beat GM Dmitry Andreikin 12-8 in the Round of 16 of Chess.com's Speed Chess Championship. He won the 5+1 and 3+1 segments and narrowly lost the 1+1 bullet section, and next faces the winner of Wesley So versus Praggnanandhaa.",
-   "q": "Who will Lazavik face in the quarterfinals?",
-   "a": "The winner of So vs Praggnanandhaa.",
-   "source": {
-    "name": "Chess.com",
-    "url": "https://www.chess.com/news/view/2026-speed-chess-championship-r16-lazavik-andreikin"
-   },
-   "edition": "2026-11-21-am",
-   "order": 15,
-   "id": "2026-11-21-am-015"
-  },
-  {
-   "topic": "space",
-   "kind": "fact",
-   "title": "Olympus Mons, the gentle giant",
-   "body": "Olympus Mons on Mars is the tallest known volcano in the Solar System, about 22 kilometres high, roughly two and a half times Everest's height above sea level. It's a shield volcano with gentle slopes, around 600 kilometres wide, so if you stood on its flanks the summit would be lost beyond the horizon.",
-   "hook": "Wonder: why can volcanoes grow so much taller on Mars than on Earth?",
-   "edition": "2026-11-21-am",
-   "order": 14,
-   "id": "2026-11-21-am-014"
-  },
-  {
-   "topic": "writing",
-   "kind": "tip",
-   "title": "Let sentence length set the pace",
-   "body": "Long sentences slow the reader down; they wander, they gather detail, they let a moment breathe. Short ones land. Use a run of long sentences for calm or wonder, then a short one when something changes. Read the paragraph aloud and you'll hear where it wants to speed up.",
-   "q": "What does a short sentence after several long ones usually signal?",
-   "a": "A change, a landing, or a moment of emphasis.",
-   "edition": "2026-11-21-am",
-   "order": 13,
-   "id": "2026-11-21-am-013"
-  },
-  {
-   "topic": "ai",
-   "kind": "news",
-   "title": "Google builds a practice internet for browsing agents",
-   "body": "Google has built a large simulated internet, called Mirror Dimension, where its Chrome browsing agents can practise on realistic websites. Experiments happen in the copy, so an agent learning to fill forms or shop never touches real accounts.",
-   "hook": "Wonder: what else could you safely learn in a perfect copy of the world?",
-   "source": {
-    "name": "The Neuron",
-    "url": "https://www.theneuron.ai/digest/everything-that-happened-in-ai-today-friday-november-20-2026/"
-   },
-   "edition": "2026-11-21-am",
-   "order": 12,
-   "id": "2026-11-21-am-012"
-  },
-  {
-   "topic": "mind",
-   "kind": "idea",
-   "title": "Ask 'why would that be true?'",
-   "body": "Elaborative interrogation is a simple study habit: for each fact, ask why it makes sense and answer in your own words. Linking the new fact to what you already know gives it more hooks in memory. A 2013 review by John Dunlosky and colleagues rated it a moderately useful technique, especially when you already know a bit about the topic.",
-   "q": "What question powers elaborative interrogation?",
-   "a": "'Why would this be true?'",
-   "edition": "2026-11-21-am",
-   "order": 11,
-   "id": "2026-11-21-am-011"
-  },
-  {
-   "topic": "computing",
-   "kind": "fact",
-   "title": "The first hard drive weighed about a ton",
-   "body": "IBM's 350 disk unit, shipped with the RAMAC computer in 1956, was the first commercial hard drive. It stacked fifty platters, each 24 inches across, held about five million characters and weighed roughly a ton. Today a fingernail-sized memory card holds millions of times more.",
-   "q": "What computer came with the first commercial hard drive?",
-   "a": "IBM's RAMAC, in 1956.",
-   "edition": "2026-11-21-am",
-   "order": 10,
-   "id": "2026-11-21-am-010"
-  },
-  {
-   "topic": "wisdom",
-   "kind": "quote",
-   "title": "A lamp where no wind blows",
-   "body": "As a lamp in a windless place does not flicker, so is the steady mind of one who has learned to be still.",
-   "who": "Bhagavad Gita 6.19 (own rendering)",
-   "edition": "2026-11-21-am",
-   "order": 9,
-   "id": "2026-11-21-am-009"
-  },
-  {
-   "topic": "history",
-   "kind": "fact",
-   "title": "Jaipur's giant sundial",
-   "body": "Maharaja Sawai Jai Singh II built the Jantar Mantar observatory in Jaipur in the early 18th century. Its largest instrument, the Samrat Yantra, is a sundial about 27 metres tall, and it can tell local time to within about two seconds. The site is now a UNESCO World Heritage Site.",
-   "q": "Who built the Jantar Mantar at Jaipur?",
-   "a": "Maharaja Sawai Jai Singh II.",
-   "edition": "2026-11-21-am",
-   "order": 8,
-   "id": "2026-11-21-am-008"
-  },
-  {
-   "topic": "adhd",
-   "kind": "tip",
-   "title": "Set a stopping cue before you dive in",
-   "body": "Deep focus is a gift until it swallows lunch. Before starting something absorbing, decide how it will end: an alarm placed across the room, a song playlist of known length, or a friend's message at a set time. The cue does the remembering, so you can stay fully in the task.",
-   "edition": "2026-11-21-am",
-   "order": 7,
-   "id": "2026-11-21-am-007"
-  },
-  {
-   "topic": "facts",
-   "kind": "fact",
-   "title": "Peanuts plant themselves",
-   "body": "Peanuts aren't nuts; they're legumes, cousins of peas and beans. After a peanut flower is pollinated, a stalk called a peg grows down and pushes into the soil, and the pod ripens underground. Botanists call fruiting below ground 'geocarpy'.",
-   "hook": "Wonder: why would a plant bury its own fruit?",
-   "edition": "2026-11-21-am",
-   "order": 6,
-   "id": "2026-11-21-am-006"
-  },
-  {
-   "topic": "craft",
-   "kind": "tip",
-   "title": "Java 11: Files.readString",
-   "body": "Since Java 11, reading a small text file is one line: String text = Files.readString(Path.of(\"notes.txt\")); and writing is Files.writeString(path, text). Both use UTF-8 by default. For big files, stream lines with Files.lines instead of loading everything at once.",
-   "q": "What charset do Files.readString and writeString use by default?",
-   "a": "UTF-8.",
-   "edition": "2026-11-21-am",
-   "order": 5,
-   "id": "2026-11-21-am-005"
-  },
-  {
-   "topic": "space",
-   "kind": "news",
-   "title": "A hidden white dwarf, 27.6 light-years away",
-   "body": "A team led by Étienne Artigau of the Université de Montréal was hunting for planets with the SPIRou spectrograph when a nearby red dwarf showed a slow wobble. Imaging with Gemini North found the cause: a faint white dwarf circling it every 9.8 years. A second white dwarf orbits much farther out, making a three-star family nicknamed Welopō'ai.",
-   "hook": "Wonder: how many quiet companions are still hiding next to stars we think we know?",
-   "source": {
-    "name": "Sci.News",
-    "url": "https://www.sci.news/astronomy/welopoai-hierarchical-triple-system-15210.html"
-   },
-   "edition": "2026-11-21-am",
-   "order": 4,
-   "id": "2026-11-21-am-004"
-  },
-  {
-   "topic": "chess",
-   "kind": "news",
-   "title": "Sklokin-Bagiyan, 13, wins Freestyle Friday",
-   "body": "Thirteen-year-old IM Sergey Sklokin-Bagiyan won Chess.com's 20 November Freestyle Friday with 9.5 points, half a point ahead of GM Jeffery Xiong. After a sixth-round loss to GM Alexey Sarana, he won his last five games in a row.",
-   "q": "How did Sklokin-Bagiyan respond to his round-six loss?",
-   "a": "He won his remaining five games.",
-   "source": {
-    "name": "Chess.com",
-    "url": "https://www.chess.com/news/view/sklokin-bagiyan-wins-freestyle-friday-november-20-2026"
-   },
-   "edition": "2026-11-21-am",
-   "order": 3,
-   "id": "2026-11-21-am-003"
-  },
-  {
-   "topic": "writing",
-   "kind": "poem",
-   "title": "Saturday, nobody's alarm",
-   "body": "No alarm today.\nThe house wakes the old way:\nthe milk van, a crow,\nthe neighbour's tap running.\n\nI lie still and let\nthe light decide.\nThere is nowhere\nthe morning has to be.",
-   "hook": "Wonder: which sound tells you it's the weekend before you open your eyes?",
-   "edition": "2026-11-21-am",
-   "order": 2,
-   "id": "2026-11-21-am-002"
-  },
-  {
-   "topic": "ai",
-   "kind": "news",
-   "title": "OpenAI lets coding agents chase down slowdowns",
-   "body": "OpenAI described a 'Performance Factory' in which Codex agents look into ChatGPT slowdowns, suggest fixes and then check that things recovered after a fix ships. It reports more than 1,700 automated investigations and over 600 root causes found in about three months.",
-   "q": "What do the agents in OpenAI's Performance Factory investigate?",
-   "a": "Slowdowns in ChatGPT, from cause to verified fix.",
-   "source": {
-    "name": "The Neuron",
-    "url": "https://www.theneuron.ai/digest/everything-that-happened-in-ai-today-friday-november-20-2026/"
-   },
-   "edition": "2026-11-21-am",
-   "order": 1,
-   "id": "2026-11-21-am-001"
-  },
-  {
-   "topic": "mind",
-   "kind": "recall",
-   "title": "Quick retrieval: this edition",
-   "body": "Try these from memory before scrolling back: What were the five landscapes of Sangam love poetry? Why can't a node tell a crashed peer from a slow one? What did the first ARPANET message say? What does WOOP stand for?",
-   "q": "Roughly how far does the Moon drift from Earth each year?",
-   "a": "About 3.8 centimetres, measured by bouncing lasers off mirrors on the Moon.",
-   "edition": "2026-11-21-am",
-   "order": 0,
-   "id": "2026-11-21-am-000"
-  },
-  {
-   "topic": "writing",
-   "kind": "poem",
-   "title": "Night, the clothes on the line",
-   "body": "The shirts have stopped\ntheir afternoon waving.\nThey hang now like people\nwho've finished talking.\n\nI leave them out\none more hour.\nLet the night air\nhave a turn with them.",
-   "edition": "2026-11-20-pm",
-   "order": 30,
-   "id": "2026-11-20-pm-030"
-  },
-  {
-   "topic": "facts",
-   "kind": "fact",
-   "title": "Bamboo is a very fast grass",
-   "body": "Bamboo is a grass, and some species are among the fastest-growing plants on Earth: certain kinds have been measured growing close to 90 centimetres in a single day. On a quiet day, you could almost watch it.",
-   "hook": "Wonder: how does a plant grow that fast without collapsing?",
-   "edition": "2026-11-20-pm",
-   "order": 29,
-   "id": "2026-11-20-pm-029"
-  },
-  {
-   "topic": "craft",
-   "kind": "tip",
-   "title": "Java 9: Map.of is strict",
-   "body": "Map.of(\"a\", 1, \"b\", 2) gives a compact, unmodifiable map. It throws if you pass a null key or value, or the same key twice, and its iteration order is not guaranteed. It takes up to ten pairs; for more, use Map.ofEntries(Map.entry(k, v), ...).",
-   "q": "What happens if you pass a null value to Map.of?",
-   "a": "It throws a NullPointerException.",
-   "edition": "2026-11-20-pm",
-   "order": 28,
-   "id": "2026-11-20-pm-028"
-  },
-  {
-   "topic": "wisdom",
-   "kind": "quote",
-   "title": "Books in the running brooks",
-   "body": "And this our life, exempt from public haunt,\nFinds tongues in trees, books in the running brooks,\nSermons in stones, and good in every thing.",
-   "who": "Shakespeare, As You Like It, Act 2 Scene 1",
-   "edition": "2026-11-20-pm",
-   "order": 27,
-   "id": "2026-11-20-pm-027"
-  },
-  {
-   "topic": "chess",
-   "kind": "idea",
-   "title": "The bishop pair",
-   "body": "Two bishops working together cover both colours and sweep across open boards. In open positions they are usually a small but real edge; Larry Kaufman's study of master games valued the pair at about half a pawn. In closed positions with locked pawns, knights often catch up.",
-   "q": "In what kind of position does the bishop pair shine?",
-   "a": "Open positions with clear diagonals.",
-   "edition": "2026-11-20-pm",
-   "order": 26,
-   "id": "2026-11-20-pm-026"
-  },
-  {
-   "topic": "ai",
-   "kind": "idea",
-   "title": "Ask for the plan before the code",
-   "body": "Before a bigger change, ask the agent to write a short plan: which files it will touch, in what order, and how it will check the result. Reading a plan takes a minute; untangling a wrong turn takes much longer. Approve the plan, then let it work.",
-   "q": "What should an agent produce before a large change?",
-   "a": "A short plan: files, order and how it will verify the work.",
-   "edition": "2026-11-20-pm",
-   "order": 25,
-   "id": "2026-11-20-pm-025"
-  },
-  {
-   "topic": "computing",
-   "kind": "fact",
-   "title": "Logo and the turtle",
-   "body": "In 1967 Wally Feurzeig, Seymour Papert and Cynthia Solomon created Logo, a programming language meant for children. Its famous 'turtle' — first a small robot on the floor, later a cursor on screen — drew lines as kids typed commands like FORWARD 50 and RIGHT 90, turning geometry into something you could steer.",
-   "q": "What did children steer in Logo?",
-   "a": "A 'turtle' that drew lines as it moved.",
-   "edition": "2026-11-20-pm",
-   "order": 24,
-   "id": "2026-11-20-pm-024"
-  },
-  {
-   "topic": "mind",
-   "kind": "idea",
-   "title": "The spotlight effect",
-   "body": "In a 2000 study, Thomas Gilovich and colleagues had students walk into a room wearing an embarrassing T-shirt. The wearers guessed that about half the room noticed; in fact only about a quarter did. We tend to overestimate how much others watch us, which is a gentle reason to worry less about small slips.",
-   "hook": "Wonder: who noticed your last small mistake — besides you?",
-   "edition": "2026-11-20-pm",
-   "order": 23,
-   "id": "2026-11-20-pm-023"
-  },
-  {
-   "topic": "space",
-   "kind": "fact",
-   "title": "Saturn is lighter than water",
-   "body": "Saturn's average density is about 0.69 grams per cubic centimetre, less than water's 1.0. So, the old joke goes, it would float in a big enough bathtub. In reality it's a ball of mostly hydrogen and helium with no surface to float on, but the number is real.",
-   "q": "Which planet's average density is less than water's?",
-   "a": "Saturn, at about 0.69 g/cm³.",
-   "edition": "2026-11-20-pm",
-   "order": 22,
-   "id": "2026-11-20-pm-022"
-  },
-  {
-   "topic": "adhd",
-   "kind": "tip",
-   "title": "Let yourself move while you think",
-   "body": "A 2015 study of children with ADHD found that those who moved more during a working-memory task tended to do better on it. Movement isn't always a distraction; for some brains it helps. A fidget, a standing desk or pacing during a phone call can be a tool, not a fault.",
-   "edition": "2026-11-20-pm",
-   "order": 21,
-   "id": "2026-11-20-pm-021"
-  },
-  {
-   "topic": "history",
-   "kind": "fact",
-   "title": "The cat in Arjuna's Penance",
-   "body": "At Mamallapuram, Pallava sculptors of the 7th century carved a vast relief across two giant boulders, with a natural cleft down the middle that may once have carried water like a river. Gods, people, elephants and a sage in penance fill the rock. Look closely and you'll find a cat standing on its hind legs, copying the sage, with mice gathered round it. Scholars still debate whether the scene shows Arjuna's penance or the descent of the Ganga.",
-   "hook": "Wonder: why would sculptors tuck a joke into a sacred scene?",
-   "edition": "2026-11-20-pm",
-   "order": 20,
-   "id": "2026-11-20-pm-020"
-  },
-  {
-   "topic": "writing",
-   "kind": "tip",
-   "title": "Let the scene turn",
-   "body": "A useful check for any scene: is something different at the end than at the start? A hope rises or falls, a secret moves from one person to another, a door that was open closes. If nothing turns, the scene may be a pause rather than a scene — fine sometimes, but worth knowing.",
-   "q": "What's a quick test of whether a scene is working?",
-   "a": "Check that something has changed between its start and its end.",
-   "edition": "2026-11-20-pm",
-   "order": 19,
-   "id": "2026-11-20-pm-019"
   }
  ]
 }
