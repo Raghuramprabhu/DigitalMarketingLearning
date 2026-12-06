@@ -1,6 +1,341 @@
 {
- "updated": "2026-12-05T17:14:15+00:00",
+ "updated": "2026-12-06T02:13:53+00:00",
  "items": [
+  {
+   "topic": "mind",
+   "kind": "recall",
+   "title": "Quick retrieval: this edition",
+   "body": "Try to answer from memory before scrolling back: What is a pawn island? Who coined 'serendipity'? What does a saga do when a step fails? Where was Arikamedu?",
+   "q": "What makes a square a knight outpost?",
+   "a": "No enemy pawn can ever attack it.",
+   "edition": "2026-12-06-am",
+   "order": 29,
+   "id": "2026-12-06-am-029"
+  },
+  {
+   "topic": "facts",
+   "kind": "fact",
+   "title": "Peanuts aren't nuts",
+   "body": "Peanuts are legumes, cousins of peas and beans. The plant's flower stalk bends down and pushes into the soil, and the pods ripen underground.",
+   "q": "Where do peanut pods ripen?",
+   "a": "Underground; the peanut is a legume.",
+   "edition": "2026-12-06-am",
+   "order": 28,
+   "id": "2026-12-06-am-028"
+  },
+  {
+   "topic": "wisdom",
+   "kind": "quote",
+   "title": "All within yourself",
+   "body": "Very little is needed to make a happy life; it is all within yourself, in your way of thinking.",
+   "who": "Marcus Aurelius, Meditations",
+   "edition": "2026-12-06-am",
+   "order": 27,
+   "id": "2026-12-06-am-027"
+  },
+  {
+   "topic": "ai",
+   "kind": "idea",
+   "title": "Ask for the smallest useful change first",
+   "body": "Before a big refactor, ask the agent: 'What is the smallest change that would prove this approach works?' A small first step is easy to review, easy to undo, and tells you early whether the bigger plan is sound.",
+   "edition": "2026-12-06-am",
+   "order": 26,
+   "id": "2026-12-06-am-026"
+  },
+  {
+   "topic": "computing",
+   "kind": "fact",
+   "title": "Simula 67, where objects began",
+   "body": "In Oslo, Ole-Johan Dahl and Kristen Nygaard created Simula to write simulations. Its 1967 version introduced classes, objects and inheritance, ideas that later shaped Smalltalk, C++ and Java.",
+   "q": "Which 1960s Norwegian language introduced classes and objects?",
+   "a": "Simula 67.",
+   "edition": "2026-12-06-am",
+   "order": 25,
+   "id": "2026-12-06-am-025"
+  },
+  {
+   "topic": "adhd",
+   "kind": "tip",
+   "title": "Narrow the choice to two",
+   "body": "When a menu of options freezes you, cross out all but two and flip a coin. If you feel a little 'oh no' at the result, take the other one. Either way, you are moving within a minute.",
+   "edition": "2026-12-06-am",
+   "order": 24,
+   "id": "2026-12-06-am-024"
+  },
+  {
+   "topic": "space",
+   "kind": "news",
+   "title": "Help NASA catch a kilonova",
+   "body": "NASA's Kilonova Catcher project invites volunteers to help search the sky after gravitational-wave detections. A kilonova is the brief glow when two neutron stars merge, and spotting it quickly lets astronomers study where heavy elements like gold come from.",
+   "hook": "Wonder: is some of the gold on Earth older than the Sun?",
+   "source": {
+    "name": "Starlust",
+    "url": "https://starlust.org/you-can-help-nasa-discover-fleeting-cosmic-events-with-its-kilonova-catcher-project-heres-how/"
+   },
+   "edition": "2026-12-06-am",
+   "order": 23,
+   "id": "2026-12-06-am-023"
+  },
+  {
+   "topic": "craft",
+   "kind": "idea",
+   "title": "Java 9: Collectors.filtering",
+   "body": "When grouping, filter inside each group instead of before it: `groupingBy(Order::city, filtering(o -> o.total() > 100, toList()))`. Cities with no large orders still appear, with an empty list, rather than vanishing from the map.",
+   "q": "Why use Collectors.filtering inside groupingBy instead of filtering first?",
+   "a": "Groups with no matches still appear, with empty results.",
+   "edition": "2026-12-06-am",
+   "order": 22,
+   "id": "2026-12-06-am-022"
+  },
+  {
+   "topic": "writing",
+   "kind": "idea",
+   "title": "Tell the season by what people are doing",
+   "body": "Instead of 'It was December', show someone drawing a kolam before dawn while their breath clouds, or a tailor stacking wool shawls in the window. A season felt through a task lands more warmly than a date, and it shows us the character at the same time.",
+   "edition": "2026-12-06-am",
+   "order": 21,
+   "id": "2026-12-06-am-021"
+  },
+  {
+   "topic": "chess",
+   "kind": "idea",
+   "title": "Outposts for knights",
+   "body": "An outpost is a square, usually in the opponent's half, that no enemy pawn can ever attack. A knight planted there, ideally supported by your own pawn, can sit for the whole game, poking at every weakness around it.",
+   "hook": "Wonder: in your last game, was there a square no pawn could ever reach?",
+   "edition": "2026-12-06-am",
+   "order": 20,
+   "id": "2026-12-06-am-020"
+  },
+  {
+   "topic": "history",
+   "kind": "fact",
+   "title": "Arikamedu, the bead town by the sea",
+   "body": "Just south of Puducherry, Arikamedu was a busy trading port about two thousand years ago. Excavations found Roman pottery and amphorae beside local workshops that made glass and stone beads by the thousand. It shows the Tamil coast trading across the Indian Ocean in the Sangam age.",
+   "q": "What craft was Arikamedu known for?",
+   "a": "Bead-making, in glass and stone.",
+   "edition": "2026-12-06-am",
+   "order": 19,
+   "id": "2026-12-06-am-019"
+  },
+  {
+   "topic": "facts",
+   "kind": "fact",
+   "title": "Some bamboo grows almost a metre a day",
+   "body": "Certain bamboo species can grow close to 90 cm in a single day, among the fastest growth of any plant. Bamboo is a grass, not a tree, and its shoots emerge already the full width they will ever be; they only grow taller.",
+   "hook": "Wonder: could you see a bamboo shoot grow if you sat and watched?",
+   "edition": "2026-12-06-am",
+   "order": 18,
+   "id": "2026-12-06-am-018"
+  },
+  {
+   "topic": "ai",
+   "kind": "news",
+   "title": "A robot brain that fits on a small board",
+   "body": "Multiverse Computing released Ash, compressed robot-control models that run on an 8 GB Jetson Orin Nano Super, making a decision in roughly 230 milliseconds. The weights are downloadable, with limits on commercial use.",
+   "q": "Roughly how long does Ash take to make one decision on the small board?",
+   "a": "About 230 milliseconds.",
+   "source": {
+    "name": "Hugging Face blog",
+    "url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model"
+   },
+   "edition": "2026-12-06-am",
+   "order": 17,
+   "id": "2026-12-06-am-017"
+  },
+  {
+   "topic": "mind",
+   "kind": "idea",
+   "title": "The cocktail party effect",
+   "body": "In a noisy room you can follow one voice and tune the others out, yet if someone across the room says your name, you often notice. Attention filters most sound but keeps a quiet watch for what matters to you. Colin Cherry studied this in the 1950s.",
+   "hook": "Wonder: what else, besides your name, is your attention quietly listening for?",
+   "edition": "2026-12-06-am",
+   "order": 16,
+   "id": "2026-12-06-am-016"
+  },
+  {
+   "topic": "craft",
+   "kind": "idea",
+   "title": "Sagas: undo with a kind word",
+   "body": "A saga splits a long transaction across services into steps, each with a matching compensating step. Book flight, book hotel, charge card; if the card fails, run 'cancel hotel', then 'cancel flight'. No global lock is held, and the system ends up consistent by politely undoing what was done.",
+   "q": "What does a saga run when a later step fails?",
+   "a": "Compensating steps for the earlier ones, in reverse order.",
+   "edition": "2026-12-06-am",
+   "order": 15,
+   "id": "2026-12-06-am-015"
+  },
+  {
+   "topic": "writing",
+   "kind": "story",
+   "title": "The radio mender's spare knob",
+   "body": "Every radio Selvam fixed went home with one extra knob taped inside the back cover. 'Knobs get lost,' he said, 'radios don't.' Thirty years later, a young woman brought in her grandfather's set. She opened the back, peeled off the yellowed tape, and laughed. The spare was still there, waiting, exactly as promised.",
+   "edition": "2026-12-06-am",
+   "order": 14,
+   "id": "2026-12-06-am-014"
+  },
+  {
+   "topic": "space",
+   "kind": "fact",
+   "title": "Mercury's north pole, seen from BepiColombo",
+   "body": "Friday's Astronomy Picture of the Day was a spacecraft 'selfie': BepiColombo's monitoring camera caught Mercury's northern regions beside one of its solar arrays during its sixth flyby in January 2025. Some crater floors near the pole sit in permanent shadow. Now in orbit around Mercury, the mission is due to separate into its two orbiters, ESA's and JAXA's, this month.",
+   "hook": "Wonder: how can ice survive on the planet closest to the Sun?",
+   "source": {
+    "name": "NASA APOD",
+    "url": "https://science.nasa.gov/image-article/apod-2026-december-4-northern-mercury-from-bepicolombo/"
+   },
+   "edition": "2026-12-06-am",
+   "order": 13,
+   "id": "2026-12-06-am-013"
+  },
+  {
+   "topic": "wisdom",
+   "kind": "quote",
+   "title": "The tortoise and the five senses",
+   "body": "Like a tortoise drawing in its five limbs, one who learns in a single life to gather in the five senses finds shelter that lasts through seven births.",
+   "who": "Thirukkural 126 (own rendering)",
+   "edition": "2026-12-06-am",
+   "order": 12,
+   "id": "2026-12-06-am-012"
+  },
+  {
+   "topic": "computing",
+   "kind": "fact",
+   "title": "Lisp, 1958",
+   "body": "John McCarthy designed Lisp at MIT in 1958, which makes it one of the oldest programming languages still in use. It treated code as lists that programs could build and change, and it brought ideas like garbage collection and the if-then-else expression into wide use.",
+   "hook": "Wonder: what would it feel like if your program could read its own source as ordinary data?",
+   "edition": "2026-12-06-am",
+   "order": 11,
+   "id": "2026-12-06-am-011"
+  },
+  {
+   "topic": "chess",
+   "kind": "idea",
+   "title": "Pawn islands",
+   "body": "A pawn island is a group of pawns on neighbouring files with no friendly pawns beside it. Fewer islands usually means a healthier structure, because every island needs its own protection. Capablanca's rule of thumb: the side with fewer pawn islands tends to have the easier endgame.",
+   "q": "Is it generally better to have more or fewer pawn islands?",
+   "a": "Fewer.",
+   "edition": "2026-12-06-am",
+   "order": 10,
+   "id": "2026-12-06-am-010"
+  },
+  {
+   "topic": "adhd",
+   "kind": "tip",
+   "title": "Sort tasks by energy, not only by priority",
+   "body": "Next to each task, jot a little label: high, medium or low energy. When your battery is low, pick from the low list (filing, replying, tidying) instead of staring at the big task. You still make progress, and the big task waits for a better hour.",
+   "q": "What do you pick when your energy is low?",
+   "a": "Something from the low-energy list, so progress continues.",
+   "edition": "2026-12-06-am",
+   "order": 9,
+   "id": "2026-12-06-am-009"
+  },
+  {
+   "topic": "ai",
+   "kind": "news",
+   "title": "MiniMax M4 arrives with a million-token window",
+   "body": "MiniMax made its M4 model available through its API, with a context window of one million tokens. The open weights are marked 'coming soon', so for now it can only be used as a hosted service.",
+   "source": {
+    "name": "MiniMax",
+    "url": "https://www.minimax.io/blog/m4"
+   },
+   "edition": "2026-12-06-am",
+   "order": 8,
+   "id": "2026-12-06-am-008"
+  },
+  {
+   "topic": "history",
+   "kind": "fact",
+   "title": "Jantar Mantar, a sundial the size of a building",
+   "body": "In the 1720s and 1730s, Sawai Jai Singh II built stone observatories in Jaipur, Delhi, Ujjain, Varanasi and Mathura. Jaipur's Samrat Yantra is a giant sundial whose shadow moves visibly across its curved scale, letting local time be read to within a few seconds. The Jaipur site is a UNESCO World Heritage Site.",
+   "hook": "Wonder: why does a bigger sundial tell time more precisely?",
+   "edition": "2026-12-06-am",
+   "order": 7,
+   "id": "2026-12-06-am-007"
+  },
+  {
+   "topic": "facts",
+   "kind": "fact",
+   "title": "'Serendipity' was coined in a letter",
+   "body": "Horace Walpole invented the word 'serendipity' in a 1754 letter, inspired by a Persian fairy tale, The Three Princes of Serendip, whose heroes kept discovering things they weren't looking for. Serendip is an old name for Sri Lanka.",
+   "q": "Serendip is an old name for which island?",
+   "a": "Sri Lanka.",
+   "edition": "2026-12-06-am",
+   "order": 6,
+   "id": "2026-12-06-am-006"
+  },
+  {
+   "topic": "mind",
+   "kind": "idea",
+   "title": "Elaborative interrogation: ask 'why would that be true?'",
+   "body": "When you read a fact, pause and ask why it makes sense, then answer in your own words. Studies on this 'elaborative interrogation' find it helps facts stick, because it ties the new fact to things you already know. It works best when you already have a little background in the subject.",
+   "hook": "Wonder: which fact from today could you explain the 'why' of, right now?",
+   "edition": "2026-12-06-am",
+   "order": 5,
+   "id": "2026-12-06-am-005"
+  },
+  {
+   "topic": "craft",
+   "kind": "idea",
+   "title": "Java 16: records",
+   "body": "A record is a class whose whole job is to carry data. Write `record Point(int x, int y) {}` and Java gives you the constructor, the accessors x() and y(), equals, hashCode and a readable toString. Fields are final, so a record is a natural fit for values you pass around but never change.",
+   "q": "Which methods does a Java record generate for you?",
+   "a": "A constructor, accessors, equals, hashCode and toString.",
+   "edition": "2026-12-06-am",
+   "order": 4,
+   "id": "2026-12-06-am-004"
+  },
+  {
+   "topic": "writing",
+   "kind": "poem",
+   "title": "Sunday, the courtyard broom",
+   "body": "The coconut-rib broom\nwrites long soft lines in the dust,\nthen erases them.\n\nNo one reads the courtyard's letter.\nIt is sent anyway, every morning,\nto the sun.",
+   "edition": "2026-12-06-am",
+   "order": 3,
+   "id": "2026-12-06-am-003"
+  },
+  {
+   "topic": "space",
+   "kind": "news",
+   "title": "Europa Clipper's flyby went to plan",
+   "body": "NASA's Europa Clipper made its closest pass of Earth at 3:14 p.m. EST on 3 December, about 3,228 km (2,006 miles) up. The spacecraft is healthy, used the pass to calibrate its instruments, and remains on course to reach Jupiter's moon Europa in 2030.",
+   "q": "Roughly how high above Earth did Europa Clipper pass on 3 December?",
+   "a": "About 3,228 km (2,006 miles).",
+   "source": {
+    "name": "NASA",
+    "url": "https://science.nasa.gov/blogs/europa-clipper/2026/12/03/nasas-europa-clipper-successfully-completes-earth-gravity-assist/"
+   },
+   "edition": "2026-12-06-am",
+   "order": 2,
+   "id": "2026-12-06-am-002"
+  },
+  {
+   "topic": "ai",
+   "kind": "news",
+   "title": "Copilot Fusion borrows everyone's models",
+   "body": "Copilot Fusion reached the top of Artificial Analysis's Coding Agent Index. Its trick is routing: rather than relying on one model, it sends each request to whichever Anthropic or OpenAI model suits it.",
+   "hook": "Wonder: when a team of models beats each member alone, is the skill in the models or in the dispatcher?",
+   "source": {
+    "name": "daily.dev",
+    "url": "https://daily.dev/posts/copilot-fusion-tops-the-coding-agent-index-by-borrowing-everyone-s-models-ftyh9w0fe"
+   },
+   "edition": "2026-12-06-am",
+   "order": 1,
+   "id": "2026-12-06-am-001"
+  },
+  {
+   "topic": "chess",
+   "kind": "news",
+   "title": "Geneva: Game 10 today, Gukesh with White",
+   "body": "Sunday brings Game 10 of the world championship match in Geneva. Javokhir Sindarov leads D. Gukesh 5.5–3.5 after Gukesh held a difficult Game 9, and Gukesh has the white pieces today. The match is scheduled for 14 games, so four would remain after this one.",
+   "q": "In a 14-game match, how many games remain after Game 10?",
+   "a": "Four.",
+   "source": {
+    "name": "Lichess broadcast",
+    "url": "https://lichess.org/broadcast/fide-world-chess-championship-2026/game-10/NhfhTSep/nC4lSdLF"
+   },
+   "edition": "2026-12-06-am",
+   "order": 0,
+   "id": "2026-12-06-am-000"
+  },
   {
    "topic": "mind",
    "kind": "recall",
@@ -9773,341 +10108,6 @@
    "edition": "2026-11-21-pm",
    "order": 18,
    "id": "2026-11-21-pm-018"
-  },
-  {
-   "topic": "writing",
-   "kind": "idea",
-   "title": "Try cutting your first paragraph",
-   "body": "Many drafts begin with the writer warming up: weather, background, a running start. Read your piece from the second paragraph. If nothing important is lost, the story really starts there. Keep any single detail from the cut paragraph that you'll miss, and drop it in later.",
-   "edition": "2026-11-21-pm",
-   "order": 17,
-   "id": "2026-11-21-pm-017"
-  },
-  {
-   "topic": "mind",
-   "kind": "idea",
-   "title": "Cold water and the Mpemba puzzle",
-   "body": "For centuries people have reported that hot water sometimes freezes faster than cold, now called the Mpemba effect after Erasto Mpemba, a Tanzanian student who asked about it in the 1960s. Careful experiments disagree: some see it under particular conditions, others find it disappears when the setup is controlled. It's a nice lesson in how a vivid story can outrun the evidence, and how science keeps the question open instead of guessing.",
-   "hook": "Wonder: what small detail of a freezer could make the hot cup win?",
-   "edition": "2026-11-21-pm",
-   "order": 16,
-   "id": "2026-11-21-pm-016"
-  },
-  {
-   "topic": "chess",
-   "kind": "idea",
-   "title": "Rooks belong behind passed pawns",
-   "body": "Tarrasch's old rule: put rooks behind passed pawns, yours or your opponent's. Behind your own pawn, the rook's reach grows with every step the pawn takes. Behind the enemy pawn, the rook keeps watch and gains scope as the pawn advances. A rook in front of a pawn gets more cramped the further the pawn goes.",
-   "q": "Why does a rook behind its own passed pawn get stronger as the pawn advances?",
-   "a": "Each step the pawn takes opens more squares for the rook to control.",
-   "edition": "2026-11-21-pm",
-   "order": 15,
-   "id": "2026-11-21-pm-015"
-  },
-  {
-   "topic": "craft",
-   "kind": "idea",
-   "title": "Dead-letter queues: a quiet shelf for stuck messages",
-   "body": "Sometimes a message in a queue can't be processed no matter how often you retry: bad data, a missing record. Instead of retrying forever and blocking the line, move it after a few attempts to a separate dead-letter queue. The main flow keeps moving, and someone can inspect the shelf later, fix the cause and replay the messages.",
-   "hook": "Wonder: how many retries should a message get before it's set aside?",
-   "edition": "2026-11-21-pm",
-   "order": 14,
-   "id": "2026-11-21-pm-014"
-  },
-  {
-   "topic": "space",
-   "kind": "news",
-   "title": "The Horsehead, shot from 2,000 km away",
-   "body": "Thursday's Astronomy Picture of the Day shows the Horsehead Nebula, a dark cloud of dust about five light-years tall and roughly 1,500 light-years away, outlined against red glowing hydrogen. Beside it glows the orange Flame Nebula, and the bright star near the centre is Alnitak, the eastern end of Orion's Belt. Mark E. Killion gathered nearly six hours of data with a telescope in Utah while running it from Illinois, more than 2,000 km away.",
-   "q": "Which bright star sits near the Horsehead and Flame nebulas?",
-   "a": "Alnitak, the easternmost star of Orion's Belt.",
-   "source": {
-    "name": "NASA APOD, 19 Nov 2026",
-    "url": "https://science.nasa.gov/image-article/apod-2026-november-19-the-horsehead-and-flame-nebulas/"
-   },
-   "edition": "2026-11-21-pm",
-   "order": 13,
-   "id": "2026-11-21-pm-013"
-  },
-  {
-   "topic": "wisdom",
-   "kind": "quote",
-   "title": "Wish for what happens",
-   "body": "Seek not that the things which happen should happen as you wish; but wish the things which happen to be as they are, and you will have a tranquil flow of life.",
-   "who": "Epictetus, Enchiridion 8 (tr. George Long)",
-   "edition": "2026-11-21-pm",
-   "order": 12,
-   "id": "2026-11-21-pm-012"
-  },
-  {
-   "topic": "computing",
-   "kind": "fact",
-   "title": "A loom that read punched cards",
-   "body": "In 1804 Joseph-Marie Jacquard showed a loom in France that wove patterns from a chain of punched cards: a hole let a hook lift a thread, no hole kept it down. Change the cards and the same loom wove a new design. Charles Babbage later planned to feed his Analytical Engine with cards borrowed from this idea.",
-   "q": "What did the holes in Jacquard's cards control?",
-   "a": "Which threads were lifted, and so the woven pattern.",
-   "edition": "2026-11-21-pm",
-   "order": 11,
-   "id": "2026-11-21-pm-011"
-  },
-  {
-   "topic": "writing",
-   "kind": "story",
-   "title": "The garland seller's last string",
-   "body": "At closing time she always had one jasmine string left, too short to sell. She'd tie it to the temple gate's iron bar and walk home. Nobody knew who took it each night. Years later a schoolteacher stopped at her stall and said, 'My mother wore it in her hair on the way back from the late shift. She said the gate smelled like someone was expecting her.' The seller measured out the next string a little shorter, on purpose.",
-   "edition": "2026-11-21-pm",
-   "order": 10,
-   "id": "2026-11-21-pm-010"
-  },
-  {
-   "topic": "ai",
-   "kind": "news",
-   "title": "Open AI models in Wolof",
-   "body": "Orange has released five language models for Wolof, a language spoken by millions in Senegal and neighbouring countries. They're built on Alibaba's open Qwen3 models and are free for non-commercial use on Hugging Face. Small, focused releases like this help AI tools work in languages the big models often handle poorly.",
-   "hook": "Wonder: what does it take to teach a model a language with little text online?",
-   "source": {
-    "name": "The Neuron, 20 Nov 2026",
-    "url": "https://www.theneuron.ai/digest/everything-that-happened-in-ai-today-friday-november-20-2026/"
-   },
-   "edition": "2026-11-21-pm",
-   "order": 9,
-   "id": "2026-11-21-pm-009"
-  },
-  {
-   "topic": "adhd",
-   "kind": "tip",
-   "title": "Stop where it's easy to start again",
-   "body": "When you pause a task, don't stop at a clean finish. Stop in the middle of something obvious: half a sentence, a test you know how to fix, a form with the next field in view. Write one line saying what comes next. Tomorrow, the first step is already warm, and starting stops being the hard part.",
-   "edition": "2026-11-21-pm",
-   "order": 8,
-   "id": "2026-11-21-pm-008"
-  },
-  {
-   "topic": "facts",
-   "kind": "fact",
-   "title": "Oxford is older than the Aztec capital",
-   "body": "Teaching was already happening at Oxford by 1096. Tenochtitlan, the island city that became the Aztec capital, was founded around 1325, more than two centuries later. Our mental timelines often put 'ancient America' far behind 'medieval Europe', but they overlapped.",
-   "q": "Which came first: teaching at Oxford or the founding of Tenochtitlan?",
-   "a": "Oxford, by over two centuries (by 1096 vs about 1325).",
-   "edition": "2026-11-21-pm",
-   "order": 7,
-   "id": "2026-11-21-pm-007"
-  },
-  {
-   "topic": "history",
-   "kind": "fact",
-   "title": "Thirumalai Nayak's palace in Madurai",
-   "body": "Thirumalai Nayak, the best-known ruler of the Madurai Nayak dynasty, built his palace around 1636. Its giant round pillars and arches blend South Indian temple tradition with Islamic architectural ideas. What visitors walk through today is only a part of the original complex; the great courtyard and the dance hall remain, and in the evenings the halls host a sound-and-light show.",
-   "hook": "Wonder: how large was the palace when all of it still stood?",
-   "edition": "2026-11-21-pm",
-   "order": 6,
-   "id": "2026-11-21-pm-006"
-  },
-  {
-   "topic": "mind",
-   "kind": "idea",
-   "title": "The Feynman check",
-   "body": "To test whether you understand something, explain it in plain words as if to a curious twelve-year-old, on paper. Where you reach for jargon or wave your hands, that's the gap. Go back to the source for just that piece, then explain it again. It's named after physicist Richard Feynman, who was famous for clear explanations.",
-   "q": "In the Feynman check, what signals a gap in your understanding?",
-   "a": "The spot where you fall back on jargon or vague hand-waving.",
-   "edition": "2026-11-21-pm",
-   "order": 5,
-   "id": "2026-11-21-pm-005"
-  },
-  {
-   "topic": "chess",
-   "kind": "news",
-   "title": "Firouzja wins the Total Chess pilot in Budapest",
-   "body": "Alireza Firouzja won the Total Chess World Championship Tour Pilot in Budapest, which ran from 10 to 20 November. His final against Anish Giri went all the way to an Armageddon game, which Firouzja drew with Black to take the title. Giri finished second, Fabiano Caruana third and Maxime Vachier-Lagrave fourth. The event was a trial run for a 2027 tour that will crown the first FIDE World Combined Champion, mixing blitz, rapid and a faster classical game.",
-   "hook": "Wonder: how do you prepare for a match where the time control keeps changing?",
-   "source": {
-    "name": "FIDE",
-    "url": "https://www.fide.com/alireza-firouzja-wins-total-chess-budapest-pilot/"
-   },
-   "edition": "2026-11-21-pm",
-   "order": 4,
-   "id": "2026-11-21-pm-004"
-  },
-  {
-   "topic": "craft",
-   "kind": "tip",
-   "title": "Java: computeIfAbsent for grouping",
-   "body": "Grouping words by first letter used to take an if-null-then-put dance. With Map.computeIfAbsent it's one line:\n\nmap.computeIfAbsent(word.charAt(0), k -> new ArrayList<>()).add(word);\n\nIf the key is missing, the lambda creates the list and stores it; either way you get the list back to add to. One caution: don't modify the same map from inside that lambda.",
-   "q": "What does computeIfAbsent return?",
-   "a": "The existing value, or the newly created one it just stored.",
-   "edition": "2026-11-21-pm",
-   "order": 3,
-   "id": "2026-11-21-pm-003"
-  },
-  {
-   "topic": "space",
-   "kind": "news",
-   "title": "A supernova at its brightest this week",
-   "body": "SN 2026ahvu, a Type Ia supernova found by the ATLAS survey on 2 November, sits in the barred spiral galaxy NGC 1433, about 50 million light-years away in the southern constellation Horologium. It was expected to peak between 18 and 23 November at roughly magnitude 10.5 to 12, within reach of a small or medium telescope from the southern sky. Because Type Ia explosions have a well-known true brightness, how bright this one looks helps astronomers measure distance and how fast the universe is expanding.",
-   "q": "Why are Type Ia supernovae useful for measuring cosmic distances?",
-   "a": "Their true brightness is well known, so how bright they look tells you how far away they are.",
-   "source": {
-    "name": "BBC Sky at Night Magazine",
-    "url": "https://www.skyatnightmagazine.com/news/supernova-sn-2026ahvu"
-   },
-   "edition": "2026-11-21-pm",
-   "order": 2,
-   "id": "2026-11-21-pm-002"
-  },
-  {
-   "topic": "writing",
-   "kind": "poem",
-   "title": "Saturday, the last bus stop",
-   "body": "The shutters come down one by one,\nthe tea stall rinses its last glass.\nA dog decides the bench is his.\n\nThe bus arrives half-empty, kind,\nits lit windows a row of small rooms\ncarrying the week home.",
-   "edition": "2026-11-21-pm",
-   "order": 1,
-   "id": "2026-11-21-pm-001"
-  },
-  {
-   "topic": "ai",
-   "kind": "news",
-   "title": "ChatGPT shows your words as you speak them",
-   "body": "OpenAI has started rolling out Live Dictation in ChatGPT. As you talk, the transcript appears on screen, and you can fix a word before you send it rather than after. The update also drops the old ten-minute cap on a single recording, so a long, rambling thought can now be captured in one go.",
-   "hook": "Wonder: do you think differently when you can see your words appear?",
-   "source": {
-    "name": "The Neuron, 20 Nov 2026",
-    "url": "https://www.theneuron.ai/digest/everything-that-happened-in-ai-today-friday-november-20-2026/"
-   },
-   "edition": "2026-11-21-pm",
-   "order": 0,
-   "id": "2026-11-21-pm-000"
-  },
-  {
-   "topic": "ai",
-   "kind": "idea",
-   "title": "Ask the agent to restate the task",
-   "body": "Before an agent starts a bigger job, ask it to say back, in two or three lines, what it thinks you want and what it won't touch. Misunderstandings show up in the restatement, where they cost seconds to fix, instead of in the finished work.",
-   "q": "Why have an agent restate the task first?",
-   "a": "Misunderstandings surface early, when they're cheap to fix.",
-   "edition": "2026-11-21-am",
-   "order": 30,
-   "id": "2026-11-21-am-030"
-  },
-  {
-   "topic": "writing",
-   "kind": "poem",
-   "title": "Morning, the coconut grater",
-   "body": "The grater's teeth\nmake their small rain\ninto the steel plate,\nwhite and sweet-smelling.\n\nSomeone in the kitchen\nis humming half a song.\nI don't ask the rest.\nThe half is enough.",
-   "edition": "2026-11-21-am",
-   "order": 29,
-   "id": "2026-11-21-am-029"
-  },
-  {
-   "topic": "facts",
-   "kind": "fact",
-   "title": "A fortnight is fourteen nights",
-   "body": "'Fortnight' comes from Old English feowertyne niht, 'fourteen nights'. Early Germanic peoples often counted time in nights rather than days, and the word has kept that habit for over a thousand years. 'Sennight', for a week, once existed too.",
-   "q": "What did 'sennight' mean?",
-   "a": "A week: seven nights.",
-   "edition": "2026-11-21-am",
-   "order": 28,
-   "id": "2026-11-21-am-028"
-  },
-  {
-   "topic": "craft",
-   "kind": "idea",
-   "title": "Sharding: by range or by hash?",
-   "body": "Range sharding keeps keys in order (A–F here, G–M there), which makes range scans cheap but can pile new writes onto one shard, such as the latest timestamps. Hash sharding scatters keys evenly but turns a range query into a visit to every shard. Many systems pick based on the most common query.",
-   "q": "What's the main trade-off of hash sharding?",
-   "a": "Even load, but range queries must hit every shard.",
-   "edition": "2026-11-21-am",
-   "order": 27,
-   "id": "2026-11-21-am-027"
-  },
-  {
-   "topic": "space",
-   "kind": "fact",
-   "title": "The Moon is drifting away, slowly",
-   "body": "Lasers fired at mirrors left on the Moon by Apollo astronauts and Soviet Lunokhod rovers show it moving away from Earth by about 3.8 centimetres a year, roughly the speed your fingernails grow. Tides are the reason: Earth's spin slowly hands energy to the Moon's orbit.",
-   "hook": "Wonder: what did eclipses look like when the Moon was closer?",
-   "edition": "2026-11-21-am",
-   "order": 26,
-   "id": "2026-11-21-am-026"
-  },
-  {
-   "topic": "chess",
-   "kind": "news",
-   "title": "A docuseries on India's Candidates story begins",
-   "body": "'Candidates: India's Chess Story', a free six-part series on YouTube, follows Praggnanandhaa, Gukesh, Arjun Erigaisi, Vaishali and Vidit at the 2024 Candidates Tournament. Filmed over more than two years in nine countries, its first episode premieres on 22 November at 7 pm IST.",
-   "hook": "Wonder: what does a great player do in the quiet hours between rounds?",
-   "source": {
-    "name": "Chess.com",
-    "url": "https://www.chess.com/news/view/candidates-indias-chess-story-documentary"
-   },
-   "edition": "2026-11-21-am",
-   "order": 25,
-   "id": "2026-11-21-am-025"
-  },
-  {
-   "topic": "ai",
-   "kind": "news",
-   "title": "Gemini can now use your Mac",
-   "body": "Google has given Gemini the ability to work on a Mac: organising local files, filling in forms and operating apps while you carry on with something else. It launched in English in the US for Google AI Plus, Pro and Ultra subscribers.",
-   "source": {
-    "name": "The Neuron",
-    "url": "https://www.theneuron.ai/digest/everything-that-happened-in-ai-today-friday-november-20-2026/"
-   },
-   "edition": "2026-11-21-am",
-   "order": 24,
-   "id": "2026-11-21-am-024"
-  },
-  {
-   "topic": "mind",
-   "kind": "tip",
-   "title": "WOOP: wish, outcome, obstacle, plan",
-   "body": "Psychologist Gabriele Oettingen's research found that daydreaming about a goal alone can sap the drive to pursue it. Her method, WOOP, adds a step: name your Wish, picture the best Outcome, then honestly name the inner Obstacle, and make a Plan for it. Pairing the dream with the obstacle tends to work better than either alone.",
-   "q": "What does WOOP stand for?",
-   "a": "Wish, Outcome, Obstacle, Plan.",
-   "edition": "2026-11-21-am",
-   "order": 23,
-   "id": "2026-11-21-am-023"
-  },
-  {
-   "topic": "wisdom",
-   "kind": "quote",
-   "title": "Who is really poor",
-   "body": "It is not the man who has too little, but the man who craves more, that is poor.",
-   "who": "Seneca, Letters to Lucilius 2",
-   "edition": "2026-11-21-am",
-   "order": 22,
-   "id": "2026-11-21-am-022"
-  },
-  {
-   "topic": "computing",
-   "kind": "fact",
-   "title": "The internet's first word was 'LO'",
-   "body": "On 29 October 1969, student programmer Charley Kline at UCLA, in Leonard Kleinrock's lab, tried to log in to a computer at the Stanford Research Institute over ARPANET. He typed L, then O, and the system crashed before the G. So the first message ever sent over the network was 'LO'. They got the full login working about an hour later.",
-   "q": "Why was the first ARPANET message just 'LO'?",
-   "a": "The system crashed while 'LOGIN' was being typed.",
-   "edition": "2026-11-21-am",
-   "order": 21,
-   "id": "2026-11-21-am-021"
-  },
-  {
-   "topic": "adhd",
-   "kind": "tip",
-   "title": "Find your best hours",
-   "body": "Attention and energy often rise and fall in a pattern through the day. For one week, jot down a quick 1-to-5 focus score every couple of hours. Then guard your best window for the task that needs the most thought, and move email and errands into the dips.",
-   "hook": "Wonder: when in the day does your mind feel the clearest?",
-   "edition": "2026-11-21-am",
-   "order": 20,
-   "id": "2026-11-21-am-020"
-  },
-  {
-   "topic": "history",
-   "kind": "idea",
-   "title": "Five landscapes of Sangam love poetry",
-   "body": "Old Tamil love poems set every mood in a landscape, or tinai, each named after a flower: kurinji for the mountains and lovers meeting, mullai for forests and patient waiting, marutam for farmland and lovers' quarrels, neytal for the seashore and longing, and palai for dry wasteland and separation. A single flower in a poem could tell listeners the whole emotional weather.",
-   "q": "Which tinai stands for patient waiting?",
-   "a": "Mullai, the forest landscape.",
-   "edition": "2026-11-21-am",
-   "order": 19,
-   "id": "2026-11-21-am-019"
   }
  ]
 }
