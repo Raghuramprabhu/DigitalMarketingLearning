@@ -1,6 +1,343 @@
 {
- "updated": "2026-12-06T17:14:49+00:00",
+ "updated": "2026-12-07T02:15:01+00:00",
  "items": [
+  {
+   "topic": "facts",
+   "kind": "fact",
+   "title": "Lightning outshines the Sun's surface",
+   "body": "A lightning channel can briefly heat the air to around 30,000 °C, several times hotter than the Sun's visible surface at about 5,500 °C. The heating is so sudden that the air expands explosively, and that shock is the thunder we hear.",
+   "q": "What causes thunder?",
+   "a": "Air heated suddenly by lightning expanding explosively.",
+   "edition": "2026-12-07-am",
+   "order": 30,
+   "id": "2026-12-07-am-030"
+  },
+  {
+   "topic": "ai",
+   "kind": "idea",
+   "title": "Ask the agent to name the files first",
+   "body": "Before a coding agent edits anything, ask it to list the files it plans to change and one line on why for each. It's a cheap check: if a file surprises you, you can redirect before any work is done, and the list doubles as a map for your review afterwards.",
+   "edition": "2026-12-07-am",
+   "order": 29,
+   "id": "2026-12-07-am-029"
+  },
+  {
+   "topic": "mind",
+   "kind": "idea",
+   "title": "Successive relearning",
+   "body": "Researchers Katherine Rawson and John Dunlosky combine two strong habits: practise recalling each item until you get it right once, then come back on later days and do it again. Each return takes less time, and memory lasts far longer than with a single session. Spacing plus retrieval, repeated, is the whole method.",
+   "q": "What two habits does successive relearning combine?",
+   "a": "Retrieval practice to a correct answer, and spaced return sessions.",
+   "edition": "2026-12-07-am",
+   "order": 28,
+   "id": "2026-12-07-am-028"
+  },
+  {
+   "topic": "writing",
+   "kind": "poem",
+   "title": "Morning, the curd setting",
+   "body": "Last night's milk, a spoon of yesterday,\nleft covered by the stove.\nNo one watched it change.\nBy morning it holds its shape,\nquietly finished with its work.",
+   "edition": "2026-12-07-am",
+   "order": 27,
+   "id": "2026-12-07-am-027"
+  },
+  {
+   "topic": "craft",
+   "kind": "idea",
+   "title": "Java 12: compact number formatting",
+   "body": "Java 12 added NumberFormat.getCompactNumberInstance, which turns numbers into short, human-friendly forms. With Locale.US and NumberFormat.Style.SHORT, 1_200 becomes \"1K\"; call setMaximumFractionDigits(1) and it becomes \"1.2K\". It respects locales too, which is handy for dashboards.",
+   "edition": "2026-12-07-am",
+   "order": 26,
+   "id": "2026-12-07-am-026"
+  },
+  {
+   "topic": "chess",
+   "kind": "fact",
+   "title": "The Immortal Game, 1851",
+   "body": "In London in 1851, Adolf Anderssen played a casual game against Lionel Kieseritzky in which he gave away both rooks, a bishop and finally his queen, then checkmated with his three remaining minor pieces. Admirers soon named it 'the Immortal Game', and it's still a favourite for showing how activity can outweigh material.",
+   "hook": "Wonder: in your own games, when did a piece count for more than its points?",
+   "edition": "2026-12-07-am",
+   "order": 25,
+   "id": "2026-12-07-am-025"
+  },
+  {
+   "topic": "facts",
+   "kind": "fact",
+   "title": "A clue was once a ball of thread",
+   "body": "'Clue' comes from 'clew', an old word for a ball of yarn. In the Greek myth, Theseus unwound a clew of thread to find his way back out of the labyrinth, so a clew came to mean anything that guides you through a puzzle.",
+   "hook": "Wonder: what thread are you following through today's labyrinth?",
+   "edition": "2026-12-07-am",
+   "order": 24,
+   "id": "2026-12-07-am-024"
+  },
+  {
+   "topic": "computing",
+   "kind": "fact",
+   "title": "Codd's relational model, 1970",
+   "body": "In 1970, IBM researcher Edgar F. Codd published 'A Relational Model of Data for Large Shared Data Banks'. Instead of following pointers through stored records, you'd ask for data by describing it as tables and relations. The idea led to SQL and to the relational databases still running most of the world's records.",
+   "q": "Who proposed the relational model of data in 1970?",
+   "a": "Edgar F. Codd, at IBM.",
+   "edition": "2026-12-07-am",
+   "order": 23,
+   "id": "2026-12-07-am-023"
+  },
+  {
+   "topic": "space",
+   "kind": "fact",
+   "title": "Olympus Mons, the gentle giant",
+   "body": "Olympus Mons on Mars stands roughly 22 kilometres above its surroundings, about two and a half times the height of Everest above sea level. Yet its slopes are so gentle and its base so wide, about the size of Poland, that someone standing on it might not realise they were on a mountain at all.",
+   "q": "About how tall is Olympus Mons compared with Everest?",
+   "a": "Roughly two and a half times as tall.",
+   "edition": "2026-12-07-am",
+   "order": 22,
+   "id": "2026-12-07-am-022"
+  },
+  {
+   "topic": "mind",
+   "kind": "idea",
+   "title": "The jam study, re-read",
+   "body": "A famous 2000 study found shoppers offered 6 jams were far more likely to buy than those offered 24, and 'too much choice' became a popular idea. Later reviews pooling many studies found the effect varies a lot and often vanishes. Choice overload seems to bite mainly when options are hard to compare or you don't yet know what you want.",
+   "hook": "Wonder: when do extra options feel like freedom, and when do they feel like homework?",
+   "edition": "2026-12-07-am",
+   "order": 21,
+   "id": "2026-12-07-am-021"
+  },
+  {
+   "topic": "history",
+   "kind": "fact",
+   "title": "Athangudi tiles",
+   "body": "In the village of Athangudi in Chettinad, Tamil Nadu, floor tiles are still made by hand. Craftspeople pour coloured cement into patterned moulds on a sheet of glass, back it with sand and cement, and let it cure in water. The glass gives the tiles their natural shine, so they need no firing in a kiln.",
+   "q": "What gives Athangudi tiles their shine without a kiln?",
+   "a": "They're cast on a sheet of glass.",
+   "edition": "2026-12-07-am",
+   "order": 20,
+   "id": "2026-12-07-am-020"
+  },
+  {
+   "topic": "writing",
+   "kind": "story",
+   "title": "The bookstall lamp",
+   "body": "The bookstall by the bus stand closed at nine, but the old man always left one bulb burning over the poetry shelf. 'For whoever misses the last bus,' he said. Most nights nobody came. On the night the rain came sideways, a schoolteacher stood under that bulb for an hour and read a whole slim book of Bharathi. In the morning there was a coin on the shelf, and the book was back in its place, its corner gently turned.",
+   "edition": "2026-12-07-am",
+   "order": 19,
+   "id": "2026-12-07-am-019"
+  },
+  {
+   "topic": "adhd",
+   "kind": "tip",
+   "title": "Give the phone its own room",
+   "body": "For your first focus block of the day, leave the phone charging in another room rather than face-down on the desk. Out of reach means each urge to check costs a short walk, which is often enough to let the urge pass. Bring it back for the break, as a small reward.",
+   "hook": "Wonder: how many times does your hand reach for the phone before your mind decides to?",
+   "edition": "2026-12-07-am",
+   "order": 18,
+   "id": "2026-12-07-am-018"
+  },
+  {
+   "topic": "ai",
+   "kind": "news",
+   "title": "Google previews Antigravity Computer Use",
+   "body": "Google has previewed a computer-use feature for Antigravity in which AI sub-agents can operate several Mac apps at once, clicking and typing across them to carry a task from one app to the next. It's an early preview, so expect rough edges while it's tested.",
+   "hook": "Wonder: which three-app chore of yours would you hand over first, and which would you keep?",
+   "source": {
+    "name": "AI Agents Directory",
+    "url": "https://aiagentsdirectory.com/news/ai-agents-see-widespread-adoption-significant-investment-and-evolving-security-needs"
+   },
+   "edition": "2026-12-07-am",
+   "order": 17,
+   "id": "2026-12-07-am-017"
+  },
+  {
+   "topic": "wisdom",
+   "kind": "quote",
+   "title": "Have more than thou showest",
+   "body": "Have more than thou showest,\nSpeak less than thou knowest.",
+   "who": "William Shakespeare, King Lear (the Fool)",
+   "edition": "2026-12-07-am",
+   "order": 16,
+   "id": "2026-12-07-am-016"
+  },
+  {
+   "topic": "craft",
+   "kind": "idea",
+   "title": "Retries need jitter",
+   "body": "When a service hiccups, many clients retry. With plain exponential backoff they all wait 1s, 2s, 4s… and so arrive together in waves, knocking it over again. Adding jitter, a random wait between zero and the backoff limit, spreads retries out so the service can recover. AWS's 'full jitter' approach is a common default.",
+   "q": "Why add randomness to retry backoff?",
+   "a": "So clients don't retry in synchronised waves that overload the recovering service.",
+   "edition": "2026-12-07-am",
+   "order": 15,
+   "id": "2026-12-07-am-015"
+  },
+  {
+   "topic": "chess",
+   "kind": "idea",
+   "title": "Cut the king off",
+   "body": "In rook endgames, one of the strongest quiet moves is to use your rook to cut the enemy king off along a file or rank. A king that is kept two or three files away from a passed pawn often can't get back in time to stop it. Before chasing checks, ask: which line can my rook hold to keep their king out?",
+   "q": "In a rook endgame, what is the rook doing when it 'cuts off' the king?",
+   "a": "Controlling a whole file or rank so the enemy king can't cross it.",
+   "edition": "2026-12-07-am",
+   "order": 14,
+   "id": "2026-12-07-am-014"
+  },
+  {
+   "topic": "writing",
+   "kind": "tip",
+   "title": "Try cutting your first paragraph",
+   "body": "Many drafts warm up before they begin: a paragraph of weather, background or throat-clearing. Try deleting the first paragraph and reading from the second. If nothing important is lost, the story now starts where it really starts, and any needed detail can be slipped in later.",
+   "edition": "2026-12-07-am",
+   "order": 13,
+   "id": "2026-12-07-am-013"
+  },
+  {
+   "topic": "space",
+   "kind": "fact",
+   "title": "Sunlight's slow start",
+   "body": "Light leaving the Sun's surface reaches us in about eight minutes, but the energy behind it had a much longer trip. Deep inside the Sun it is absorbed and re-emitted countless times, wandering outward in a zig-zag. Estimates for that journey from the core range from tens of thousands to over a hundred thousand years.",
+   "hook": "Wonder: what was happening on Earth when the energy in today's sunshine set off from the Sun's core?",
+   "edition": "2026-12-07-am",
+   "order": 12,
+   "id": "2026-12-07-am-012"
+  },
+  {
+   "topic": "computing",
+   "kind": "fact",
+   "title": "The Harvard Mark I, 1944",
+   "body": "The Harvard Mark I, designed by Howard Aiken and built by IBM, started work in 1944. It was about 15 metres long, read its instructions from punched paper tape and could do roughly three additions a second. Grace Hopper was one of its first programmers, and the machine kept running until 1959.",
+   "hook": "Wonder: how would your day feel if your computer added three numbers a second?",
+   "edition": "2026-12-07-am",
+   "order": 11,
+   "id": "2026-12-07-am-011"
+  },
+  {
+   "topic": "mind",
+   "kind": "idea",
+   "title": "Mental contrasting",
+   "body": "Psychologist Gabriele Oettingen found that simply picturing a happy outcome can leave people feeling as if they've already arrived. What helps more is mental contrasting: picture the wish, then name the main obstacle inside you, then plan what you'll do when it shows up. Her short version is WOOP: Wish, Outcome, Obstacle, Plan.",
+   "q": "What do the letters in WOOP stand for?",
+   "a": "Wish, Outcome, Obstacle, Plan.",
+   "edition": "2026-12-07-am",
+   "order": 10,
+   "id": "2026-12-07-am-010"
+  },
+  {
+   "topic": "facts",
+   "kind": "fact",
+   "title": "Crows remember faces",
+   "body": "In studies at the University of Washington, researchers wore a particular mask while briefly catching and banding crows. For years afterwards, crows scolded anyone wearing that mask, including birds that had never been caught themselves, while ignoring people in other masks. They seem to learn faces from each other.",
+   "hook": "Wonder: what else might crows be quietly teaching their neighbours?",
+   "edition": "2026-12-07-am",
+   "order": 9,
+   "id": "2026-12-07-am-009"
+  },
+  {
+   "topic": "ai",
+   "kind": "news",
+   "title": "Thinking Machines releases Inkling 2 Mini",
+   "body": "Thinking Machines has released Inkling 2 Mini, an open-weight model that handles more than just text. It has about 26.4 billion parameters and comes under the Apache 2.0 licence, so people can download it, run it on their own hardware and build on it.",
+   "q": "Under which licence was Inkling 2 Mini released?",
+   "a": "Apache 2.0.",
+   "source": {
+    "name": "MarketingProfs AI Update",
+    "url": "https://www.marketingprofs.com/opinions/2026/56500/ai-update-december-4-2026-ai-news-and-views-from-the-past-two-weeks"
+   },
+   "edition": "2026-12-07-am",
+   "order": 8,
+   "id": "2026-12-07-am-008"
+  },
+  {
+   "topic": "history",
+   "kind": "fact",
+   "title": "Gangaikonda Cholapuram",
+   "body": "Around 1035 CE, Rajendra Chola I built a new capital called Gangaikonda Cholapuram, 'the town of the Chola who took the Ganga', after his northern campaign. Its great Shiva temple echoes his father's Big Temple at Thanjavur, with a slightly shorter tower whose gentler curves many visitors find more graceful. The temple is part of the UNESCO 'Great Living Chola Temples' site.",
+   "q": "Which Chola king built Gangaikonda Cholapuram?",
+   "a": "Rajendra Chola I, son of Rajaraja I.",
+   "edition": "2026-12-07-am",
+   "order": 7,
+   "id": "2026-12-07-am-007"
+  },
+  {
+   "topic": "adhd",
+   "kind": "tip",
+   "title": "A five-minute start with permission to stop",
+   "body": "When a task feels heavy, set a timer for five minutes and tell yourself it's genuinely fine to stop when it rings. Often you'll keep going because the hardest part, beginning, is already done. If you do stop, you still made progress and the task is no longer untouched.",
+   "hook": "Wonder: is it the task that feels heavy, or only the first minute of it?",
+   "edition": "2026-12-07-am",
+   "order": 6,
+   "id": "2026-12-07-am-006"
+  },
+  {
+   "topic": "craft",
+   "kind": "idea",
+   "title": "Quorums: R + W > N",
+   "body": "In a store that keeps N copies of each value, a write can wait for W copies to confirm and a read can ask R copies. If R + W > N, every read set overlaps every write set by at least one copy, so a read always touches someone who saw the latest write. With N = 3, picking W = 2 and R = 2 is the classic balance; W = 3, R = 1 makes reads fast and writes slow.",
+   "q": "With 3 replicas and writes confirmed by 2, how many replicas must a read ask to be sure of overlapping?",
+   "a": "2, because 2 + 2 > 3.",
+   "edition": "2026-12-07-am",
+   "order": 5,
+   "id": "2026-12-07-am-005"
+  },
+  {
+   "topic": "writing",
+   "kind": "poem",
+   "title": "Monday, the gate latch",
+   "body": "The latch lifts with its small iron cough,\nthe same note it has made for years.\nSomeone is leaving for the week;\nsomeone else will hear it close\nand know the day has properly begun.",
+   "edition": "2026-12-07-am",
+   "order": 4,
+   "id": "2026-12-07-am-004"
+  },
+  {
+   "topic": "chess",
+   "kind": "news",
+   "title": "Geneva: Game 10 drawn, Game 11 today",
+   "body": "Game 10 in Geneva ended in a draw after 43 moves on Sunday. Gukesh, with White, offered material early and had what commentators called his best winning chances of the match, but Sindarov found his way out and the game finished with a perpetual check. Sindarov leads 6–4 with four games left, and Game 11 is today with Sindarov holding White.",
+   "q": "What's the score in Geneva after ten games?",
+   "a": "Sindarov 6, Gukesh 4.",
+   "source": {
+    "name": "World Chess",
+    "url": "https://worldchess.com/news/gukesh-misses-win-sindarov-world-championship-game-10"
+   },
+   "edition": "2026-12-07-am",
+   "order": 3,
+   "id": "2026-12-07-am-003"
+  },
+  {
+   "topic": "ai",
+   "kind": "news",
+   "title": "Agents lend a hand with a 1984 maths puzzle",
+   "body": "A daily agents digest reports that Google DeepMind's Gemini 4 agents helped work out a case of the Cohen–Lenstra heuristics, a 1984 conjecture about how certain number-theory structures are distributed. The formal proof in the Lean proof assistant hasn't been released yet, so mathematicians are waiting to check it line by line before calling it settled.",
+   "q": "Which proof assistant would let mathematicians check the agents' result step by step?",
+   "a": "Lean.",
+   "source": {
+    "name": "AI Agents Directory",
+    "url": "https://aiagentsdirectory.com/news/ai-agents-see-widespread-adoption-significant-investment-and-evolving-security-needs"
+   },
+   "edition": "2026-12-07-am",
+   "order": 2,
+   "id": "2026-12-07-am-002"
+  },
+  {
+   "topic": "wisdom",
+   "kind": "quote",
+   "title": "Joy lives in the doing",
+   "body": "Things won are done; joy's soul lies in the doing.",
+   "who": "William Shakespeare, Troilus and Cressida",
+   "edition": "2026-12-07-am",
+   "order": 1,
+   "id": "2026-12-07-am-001"
+  },
+  {
+   "topic": "space",
+   "kind": "news",
+   "title": "Roman's first pictures arrive today",
+   "body": "NASA plans to show the first images from the Nancy Grace Roman Space Telescope on Monday 7 December at 3:30 p.m. US Eastern time (about 2:00 a.m. Tuesday in India), live from a science meeting in San Francisco. Roman launched on 30 August on a Falcon Heavy. Its main camera has a 300-megapixel focal plane and was built to survey the sky far faster than Hubble. NASA has only said to expect deep, wide views linked to dark energy, dark matter and planets around other stars.",
+   "hook": "Wonder: what will a 300-megapixel snapshot of the deep sky look like when you zoom all the way in?",
+   "source": {
+    "name": "Telescope Advisor",
+    "url": "https://telescopeadvisor.com/roman-space-telescope-first-images"
+   },
+   "edition": "2026-12-07-am",
+   "order": 0,
+   "id": "2026-12-07-am-000"
+  },
   {
    "topic": "mind",
    "kind": "recall",
@@ -9768,345 +10105,6 @@
    "edition": "2026-11-22-pm",
    "order": 18,
    "id": "2026-11-22-pm-018"
-  },
-  {
-   "topic": "ai",
-   "kind": "idea",
-   "title": "Ask for the test that would have caught it",
-   "body": "After an agent fixes a bug, ask it for one more thing: a small test that fails on the old code and passes on the new. It proves the fix is real, guards against the bug returning, and quietly checks that the agent understood the cause rather than the symptom.",
-   "edition": "2026-11-22-pm",
-   "order": 17,
-   "id": "2026-11-22-pm-017"
-  },
-  {
-   "topic": "mind",
-   "kind": "idea",
-   "title": "Abstract ideas need a concrete hook",
-   "body": "Learning research consistently finds that concrete examples help abstract ideas stick — and that two or three varied examples beat one, because they show what the examples have in common and what's just incidental. When you learn a principle, pause and write your own example from your own world.",
-   "hook": "Wonder: what's a concrete example of 'backpressure' from your kitchen or your commute?",
-   "edition": "2026-11-22-pm",
-   "order": 16,
-   "id": "2026-11-22-pm-016"
-  },
-  {
-   "topic": "craft",
-   "kind": "idea",
-   "title": "Competing consumers vs fan-out",
-   "body": "Two queue shapes look alike but do opposite jobs. Competing consumers: many workers read from one queue and each message goes to exactly one of them — good for spreading work. Fan-out (publish/subscribe): each subscriber gets its own copy of every message — good when several services must react to the same event. Ask: should this message be handled once, or seen by everyone?",
-   "q": "You want an 'order placed' event to reach billing, email and analytics. Competing consumers or fan-out?",
-   "a": "Fan-out: each service needs its own copy. Within each service, several workers can then compete on that service's queue.",
-   "edition": "2026-11-22-pm",
-   "order": 15,
-   "id": "2026-11-22-pm-015"
-  },
-  {
-   "topic": "wisdom",
-   "kind": "quote",
-   "body": "How far that little candle throws his beams!\nSo shines a good deed in a naughty world.",
-   "who": "William Shakespeare, The Merchant of Venice (V.i)",
-   "edition": "2026-11-22-pm",
-   "order": 14,
-   "id": "2026-11-22-pm-014"
-  },
-  {
-   "topic": "chess",
-   "kind": "news",
-   "title": "Bekbol and Borisova take the Asian Amateur blitz titles",
-   "body": "The Asian Amateur Championships opened in Bangkok with blitz. Kazakhstan's Ibrahim Bekbol won the open blitz with 8/9, half a point ahead of Rolly Parondo of the Philippines and India's R Sham. In the women's event FM Ekaterina Borisova scored a perfect 9/9. Rapid starts on 22 November and the classical event the day after.",
-   "source": {
-    "name": "FIDE",
-    "url": "https://www.fide.com/asian-amateur-chess-championships-2026-bekbol-and-borisova-claim-blitz-titles-in-bangkok/"
-   },
-   "edition": "2026-11-22-pm",
-   "order": 13,
-   "id": "2026-11-22-pm-013"
-  },
-  {
-   "topic": "computing",
-   "kind": "fact",
-   "title": "Where 'hello, world' came from",
-   "body": "The phrase 'hello, world' as a first program appears in Brian Kernighan's 1972 'A Tutorial Introduction to the Language B' at Bell Labs. It became famous through The C Programming Language (1978) by Kernighan and Dennis Ritchie, and has been the traditional first program in countless languages ever since.",
-   "q": "In which language's tutorial did 'hello, world' first appear?",
-   "a": "B, in Brian Kernighan's 1972 tutorial at Bell Labs.",
-   "edition": "2026-11-22-pm",
-   "order": 12,
-   "id": "2026-11-22-pm-012"
-  },
-  {
-   "topic": "space",
-   "kind": "fact",
-   "title": "The Sun is almost everything",
-   "body": "The Sun holds about 99.8% of all the mass in the solar system. Jupiter takes most of what's left; Earth, the Moon, the other planets, the asteroids and comets together share crumbs. Yet the planets carry most of the solar system's angular momentum — the Sun's spin accounts for only a few percent of it.",
-   "hook": "Wonder: why would the heaviest thing spin so lazily compared with what orbits it?",
-   "edition": "2026-11-22-pm",
-   "order": 11,
-   "id": "2026-11-22-pm-011"
-  },
-  {
-   "topic": "writing",
-   "kind": "story",
-   "title": "The flower-market scale",
-   "body": "Every morning Selvi weighed the marigolds on a brass scale older than her stall. Customers trusted it more than the digital one next door, though it was slower. When her nephew offered to replace it, she let him try weighing a single flower. The needle didn't move. 'It doesn't bother with one,' she said. 'Neither do I. A garland is a hundred small things agreeing.' He left the scale where it was.",
-   "edition": "2026-11-22-pm",
-   "order": 10,
-   "id": "2026-11-22-pm-010"
-  },
-  {
-   "topic": "facts",
-   "kind": "fact",
-   "title": "The Great Wall isn't visible from the Moon",
-   "body": "A popular myth says the Great Wall of China is the only human-made thing visible from the Moon. It isn't — from the Moon, about 384,000 km away, no individual structure can be seen with the naked eye. Even from low Earth orbit the wall is very hard to pick out, because it is narrow and close in colour to the land around it.",
-   "q": "Can you see the Great Wall of China from the Moon with the naked eye?",
-   "a": "No. No single human structure is visible from that distance.",
-   "edition": "2026-11-22-pm",
-   "order": 9,
-   "id": "2026-11-22-pm-009"
-  },
-  {
-   "topic": "ai",
-   "kind": "news",
-   "title": "OpenAI tests 'Dots', agents that keep going between chats",
-   "body": "OpenAI has begun a limited test of Dots: persistent agents that keep running between conversations and can connect to apps. According to this weekly roundup, a small group of ChatGPT Plus users has access, with eligible Business workspaces also getting it.",
-   "hook": "Wonder: what's one small chore you'd trust a patient, always-on helper with first?",
-   "source": {
-    "name": "AI Agent Store weekly news",
-    "url": "https://aiagentstore.ai/ai-agent-news/this-week"
-   },
-   "edition": "2026-11-22-pm",
-   "order": 8,
-   "id": "2026-11-22-pm-008"
-  },
-  {
-   "topic": "history",
-   "kind": "fact",
-   "title": "Gingee, a fort on three hills",
-   "body": "Gingee (Senji) Fort in Tamil Nadu's Villupuram district spreads across three hills — Rajagiri, Krishnagiri and Chandrayandurg — joined by walls into one large stronghold. Much of what stands today was built up under the Gingee Nayaks in the 16th century. Climbing Rajagiri still means passing through a series of gateways stacked up the rock.",
-   "q": "Name the three hills that make up Gingee Fort.",
-   "a": "Rajagiri, Krishnagiri and Chandrayandurg.",
-   "edition": "2026-11-22-pm",
-   "order": 7,
-   "id": "2026-11-22-pm-007"
-  },
-  {
-   "topic": "adhd",
-   "kind": "tip",
-   "title": "Leave yourself a breadcrumb",
-   "body": "When something interrupts you mid-task, take ten seconds to write one line before you switch: what you were doing and the very next step ('checking row 40 — next: fix the date format'). Coming back then costs a glance instead of a fresh climb. A sticky note on the laptop lid works fine.",
-   "edition": "2026-11-22-pm",
-   "order": 6,
-   "id": "2026-11-22-pm-006"
-  },
-  {
-   "topic": "craft",
-   "kind": "tip",
-   "title": "Java 10: List.copyOf for a safe snapshot",
-   "body": "List.copyOf(list) returns an unmodifiable copy. If the input is already an unmodifiable list from List.of or copyOf, it may return the same object instead of copying. Unlike Collections.unmodifiableList, later changes to the original won't show through, and null elements are rejected with a NullPointerException. Handy when a record or constructor stores a list it was handed.",
-   "q": "How does List.copyOf differ from Collections.unmodifiableList?",
-   "a": "copyOf makes a real snapshot (changes to the original don't show through) and rejects nulls; unmodifiableList is just a read-only view of the original.",
-   "edition": "2026-11-22-pm",
-   "order": 5,
-   "id": "2026-11-22-pm-005"
-  },
-  {
-   "topic": "mind",
-   "kind": "fact",
-   "title": "A walk loosens ideas",
-   "body": "In 2014 Stanford researchers Marily Oppezzo and Daniel Schwartz found that people came up with more creative uses for everyday objects while walking — even on a treadmill facing a blank wall — than while sitting. The boost lingered a little after they sat down again. It helped idea generation, not careful single-answer reasoning, so walk to brainstorm, then sit to decide.",
-   "hook": "Wonder: which stuck problem would you take for a ten-minute walk today?",
-   "edition": "2026-11-22-pm",
-   "order": 4,
-   "id": "2026-11-22-pm-004"
-  },
-  {
-   "topic": "writing",
-   "kind": "poem",
-   "title": "Sunday, the late temple bell",
-   "body": "The bell rings once\nafter the lamps are lit,\nlate, as if it had\nsomething small to add.\n\nThe street pauses\nthe way a sentence does\nat a comma —\nthen goes on, gentler.",
-   "edition": "2026-11-22-pm",
-   "order": 3,
-   "id": "2026-11-22-pm-003"
-  },
-  {
-   "topic": "chess",
-   "kind": "news",
-   "title": "Nakamura's 75th Bullet Brawl",
-   "body": "Hikaru Nakamura won Chess.com's Bullet Brawl on Saturday, 21 November, with 183 points — his 75th title in the series. Arjun Erigaisi was second on 168, IM Yoseph Taher third and Jeffery Xiong fourth.",
-   "q": "Who finished second behind Nakamura in the 21 November Bullet Brawl?",
-   "a": "Arjun Erigaisi, with 168 points.",
-   "source": {
-    "name": "Chess.com",
-    "url": "https://www.chess.com/news/view/hikaru-nakamura-wins-bullet-brawl-nov-21-2026"
-   },
-   "edition": "2026-11-22-pm",
-   "order": 2,
-   "id": "2026-11-22-pm-002"
-  },
-  {
-   "topic": "space",
-   "kind": "fact",
-   "title": "BepiColombo's slow arrival at Mercury",
-   "body": "After eight years and nine planetary flybys (one of Earth, two of Venus, six of Mercury), the European-Japanese BepiColombo stack was set to slip into Mercury orbit on 21 November. Arrival is a season, not a moment: the Japanese orbiter Mio is due to separate around 9 December, a sunshield is dropped on 16 December, Europe's orbiter reaches its final polar orbit in March, and science begins in April 2027.",
-   "q": "When is BepiColombo's science phase scheduled to begin?",
-   "a": "April 2027, after months of separations and orbit-shaping manoeuvres.",
-   "source": {
-    "name": "Space.com",
-    "url": "https://www.space.com/space-exploration/missions/a-new-mission-starting-today-8-years-after-launch-bepicolombo-begins-mercury-arrival"
-   },
-   "edition": "2026-11-22-pm",
-   "order": 1,
-   "id": "2026-11-22-pm-001"
-  },
-  {
-   "topic": "ai",
-   "kind": "news",
-   "title": "LangSmith's Tool Gateway: one front door for an agent's tools",
-   "body": "LangChain put a Tool Gateway into public beta on 19 November. Instead of every agent holding its own keys, tool calls go through one managed layer that handles credentials, who the agent is acting as (the user or itself), deny and approval rules, and a trace of each call. It ships with built-in connectors such as Google, Microsoft, Salesforce, GitHub and Linear, and you can add any MCP server by URL.",
-   "hook": "Wonder: if every tool call passes one gate, what becomes easy to answer that used to be hard?",
-   "source": {
-    "name": "LangChain blog",
-    "url": "https://langchain.com/blog/langsmith-tool-gateway"
-   },
-   "edition": "2026-11-22-pm",
-   "order": 0,
-   "id": "2026-11-22-pm-000"
-  },
-  {
-   "topic": "mind",
-   "kind": "recall",
-   "title": "Quick retrieval: this edition",
-   "body": "Try to answer from memory before you scroll back.\n1. Roughly how far is Voyager 1 in light-time?\n2. In a quorum system, what inequality makes reads see the latest write?\n3. Who expanded the Saraswathi Mahal Library?\n4. Which program was the first spreadsheet?",
-   "q": "Answers?",
-   "a": "1. About one light-day. 2. R + W > N. 3. Serfoji II. 4. VisiCalc (1979).",
-   "edition": "2026-11-22-am",
-   "order": 30,
-   "id": "2026-11-22-am-030"
-  },
-  {
-   "topic": "writing",
-   "kind": "poem",
-   "title": "Evening, the kolam fades",
-   "body": "By dusk the white lines on the step\nhave walked away on many feet,\na loop here, half a petal there.\nTomorrow's hands will start again.\nNothing is lost. The pattern lives\nin the fingers, not the floor.",
-   "edition": "2026-11-22-am",
-   "order": 29,
-   "id": "2026-11-22-am-029"
-  },
-  {
-   "topic": "facts",
-   "kind": "fact",
-   "title": "Tardigrades survived open space",
-   "body": "In 2007, tiny tardigrades ('water bears') rode on the outside of a FOTON-M3 capsule, exposed to the vacuum of space. After returning to Earth, many of the dried-out animals revived and some went on to lay eggs that hatched.",
-   "hook": "Wonder: what is it like to wait out the cold, dried and patient?",
-   "edition": "2026-11-22-am",
-   "order": 28,
-   "id": "2026-11-22-am-028"
-  },
-  {
-   "topic": "ai",
-   "kind": "idea",
-   "title": "Ask the agent to reproduce the bug first",
-   "body": "Before letting an agent fix a bug, ask it to show the bug happening: a failing test, a command, a log line. A fix without a reproduction is a guess. With one, you also gain a check that tells you, and the agent, when the problem is truly gone.",
-   "q": "Why ask an agent to reproduce a bug before fixing it?",
-   "a": "A reproduction confirms the real cause and becomes a test that proves the fix worked.",
-   "edition": "2026-11-22-am",
-   "order": 27,
-   "id": "2026-11-22-am-027"
-  },
-  {
-   "topic": "wisdom",
-   "kind": "quote",
-   "title": "Our doubts are traitors",
-   "body": "Our doubts are traitors,\nAnd make us lose the good we oft might win\nBy fearing to attempt.",
-   "who": "William Shakespeare, Measure for Measure (Act I, Scene 4)",
-   "edition": "2026-11-22-am",
-   "order": 26,
-   "id": "2026-11-22-am-026"
-  },
-  {
-   "topic": "computing",
-   "kind": "fact",
-   "title": "The Dynabook, a tablet imagined in 1972",
-   "body": "In 1972, Alan Kay described the Dynabook: a book-sized personal computer for children of all ages, with a screen and a way to draw, write and program. The hardware of the day couldn't build it, but the idea helped shape Xerox PARC's work on windows, overlapping graphics and Smalltalk.",
-   "hook": "Wonder: which device in your bag was a dream in 1972?",
-   "edition": "2026-11-22-am",
-   "order": 25,
-   "id": "2026-11-22-am-025"
-  },
-  {
-   "topic": "craft",
-   "kind": "idea",
-   "title": "Deadlines that travel with the request",
-   "body": "Instead of each service having its own fixed timeout, pass a deadline along with the request: 'answer by 12:00:00.250'. Each hop checks how much time is left and gives up early if it can't finish. No service wastes effort on work whose caller has already stopped waiting. gRPC builds this in.",
-   "q": "What's the benefit of propagating a deadline instead of fixed per-service timeouts?",
-   "a": "Downstream services know how much time is really left and can stop early, avoiding wasted work after the caller has given up.",
-   "edition": "2026-11-22-am",
-   "order": 24,
-   "id": "2026-11-22-am-024"
-  },
-  {
-   "topic": "chess",
-   "kind": "news",
-   "title": "A film about Sindarov before the title match",
-   "body": "Chess.com has released the first part of a behind-the-scenes documentary on Javokhir Sindarov, the challenger in the 2026 FIDE World Championship against Gukesh. A slow, human look at how a top player prepares.",
-   "source": {
-    "name": "Chess.com",
-    "url": "https://www.chess.com/news/view/sindarov-documentary-salesforce-2026-fide-world-championship"
-   },
-   "edition": "2026-11-22-am",
-   "order": 23,
-   "id": "2026-11-22-am-023"
-  },
-  {
-   "topic": "writing",
-   "kind": "story",
-   "title": "The barber's radio",
-   "body": "Every Sunday the barber tuned his radio to the old film songs and never touched the dial again. Customers learned to arrive by song, not by clock: 'I'll come after the third one.' When the radio finally died, nobody knew what time it was. So he hummed the songs himself, a little off-key, and the queue kept its order.",
-   "edition": "2026-11-22-am",
-   "order": 22,
-   "id": "2026-11-22-am-022"
-  },
-  {
-   "topic": "space",
-   "kind": "fact",
-   "title": "A hexagon on Saturn",
-   "body": "Around Saturn's north pole, a jet stream runs in a near-perfect six-sided shape, each side wider than Earth. Voyager first glimpsed it in the 1980s and Cassini watched it for years. Lab experiments with spinning fluids can make similar polygons.",
-   "hook": "Wonder: how many other neat shapes does nature make simply by spinning?",
-   "edition": "2026-11-22-am",
-   "order": 21,
-   "id": "2026-11-22-am-021"
-  },
-  {
-   "topic": "history",
-   "kind": "fact",
-   "title": "The Saraswathi Mahal Library, Thanjavur",
-   "body": "Begun under the Nayak rulers of Thanjavur and greatly enriched by the Maratha king Serfoji II in the early 1800s, the Saraswathi Mahal Library holds palm-leaf and paper manuscripts in Tamil, Sanskrit, Marathi and other languages. It is one of the oldest libraries in Asia still open to readers.",
-   "q": "Which Maratha king greatly expanded Thanjavur's Saraswathi Mahal Library?",
-   "a": "Serfoji II, in the early 19th century.",
-   "edition": "2026-11-22-am",
-   "order": 20,
-   "id": "2026-11-22-am-020"
-  },
-  {
-   "topic": "mind",
-   "kind": "idea",
-   "title": "Not too tense, not too slack",
-   "body": "The old Yerkes–Dodson idea says performance tends to rise with arousal up to a point, then fall. For simple tasks you can handle more pressure; for complex ones, a calmer state usually works better. It's a rough curve, not a precise law, but a useful nudge: before tricky work, lower the volume a little.",
-   "hook": "Wonder: is today's task one that wants more energy, or less?",
-   "edition": "2026-11-22-am",
-   "order": 19,
-   "id": "2026-11-22-am-019"
-  },
-  {
-   "topic": "ai",
-   "kind": "news",
-   "title": "An agent that designs robot grippers from a sentence",
-   "body": "At Formnext 2026, Siemens and AGIBOT showed an AI agent workflow that takes a text description of a gripper for a humanoid robot and produces a 3D-printable design. The agent uses the Model Context Protocol (MCP) to drive the engineering tools step by step.",
-   "source": {
-    "name": "3D Printing Industry",
-    "url": "https://3dprintingindustry.com/news/siemens-and-agibot-show-ai-agent-that-designs-3d-printed-humanoid-robot-grippers-from-a-text-prompt-256961/"
-   },
-   "edition": "2026-11-22-am",
-   "order": 18,
-   "id": "2026-11-22-am-018"
   }
  ]
 }
