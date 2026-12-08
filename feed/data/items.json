@@ -1,6 +1,347 @@
 {
- "updated": "2026-12-08T02:18:27+00:00",
+ "updated": "2026-12-08T17:15:26+00:00",
  "items": [
+  {
+   "topic": "mind",
+   "kind": "recall",
+   "title": "Quick retrieval: this edition",
+   "body": "Three quick ones from today. Try before peeking.",
+   "q": "1) What does L = λW say? 2) What is the dot over an i called? 3) What does 'fianchetto' mean?",
+   "a": "1) Items in a system = arrival rate × time each spends inside (Little's Law). 2) A tittle. 3) 'Little flank' in Italian.",
+   "edition": "2026-12-08-pm",
+   "order": 30,
+   "id": "2026-12-08-pm-030"
+  },
+  {
+   "topic": "writing",
+   "kind": "poem",
+   "title": "Evening, the last bus home",
+   "body": "The bus is mostly windows now,\nmostly the city sliding past\nin squares of yellow light.\n\nSomeone's tiffin box, someone's sleep,\na conductor humming one tune twice.\n\nWe are strangers\ngoing the same way,\nwhich, for tonight, is enough.",
+   "edition": "2026-12-08-pm",
+   "order": 29,
+   "id": "2026-12-08-pm-029"
+  },
+  {
+   "topic": "facts",
+   "kind": "fact",
+   "title": "The ampersand was once a letter of the alphabet",
+   "body": "In 19th-century schoolrooms, children reciting the alphabet ended with '&' after Z. Single letters that were also words were said with 'per se', Latin for 'by itself', so the ending went: 'X, Y, Z, and per se and.' Said quickly, 'and per se and' blurred into 'ampersand'.",
+   "hook": "Wonder: what other words were born from people saying something quickly?",
+   "edition": "2026-12-08-pm",
+   "order": 28,
+   "id": "2026-12-08-pm-028"
+  },
+  {
+   "topic": "craft",
+   "kind": "idea",
+   "title": "Java 21: Character.isEmoji",
+   "body": "Java 21 added a set of emoji checks to java.lang.Character: isEmoji, isEmojiPresentation, isEmojiModifier, isEmojiModifierBase, isEmojiComponent and isExtendedPictographic. They take an int code point, not a char, because most emoji live outside the 16-bit range. So loop with text.codePoints(), not charAt(), or you'll be looking at half an emoji.",
+   "q": "Why do the Java 21 emoji methods take an int and not a char?",
+   "a": "Most emoji are outside the Basic Multilingual Plane, so they need a full code point; a char holds only half of a surrogate pair.",
+   "edition": "2026-12-08-pm",
+   "order": 27,
+   "id": "2026-12-08-pm-027"
+  },
+  {
+   "topic": "wisdom",
+   "kind": "quote",
+   "title": "Let it flower first",
+   "body": "No great thing is produced suddenly, since not even the grape or the fig is. If you say to me now that you want a fig, I will answer to you that it requires time: let it flower first, then put forth fruit, and then ripen.",
+   "who": "Epictetus, Discourses 1.15 (tr. George Long)",
+   "edition": "2026-12-08-pm",
+   "order": 26,
+   "id": "2026-12-08-pm-026"
+  },
+  {
+   "topic": "chess",
+   "kind": "idea",
+   "title": "Fianchetto: the little flank",
+   "body": "Fianchetto is Italian for 'little flank'. You push the knight's pawn one square (g3 or b3 for White) and tuck the bishop behind it on g2 or b2. From there it looks down the long diagonal across the whole board. It's a calm, patient setup: the bishop doesn't attack at once, it simply watches from far away.",
+   "q": "Where does a fianchettoed bishop usually aim?",
+   "a": "Along the long diagonal, for example from g2 towards a8.",
+   "edition": "2026-12-08-pm",
+   "order": 25,
+   "id": "2026-12-08-pm-025"
+  },
+  {
+   "topic": "ai",
+   "kind": "tip",
+   "title": "Ask the agent to stop at the first surprise",
+   "body": "Agents can be very good at pushing ahead. When something doesn't match the plan (a file isn't where expected, a test already fails, an API returns a different shape), carrying on usually stacks guesses on guesses. Add one line to your instructions: 'If anything surprises you, stop and tell me what you expected and what you found.' The pause is cheap; untangling a long chain of quiet guesses isn't.",
+   "hook": "Wonder: what would your own work look like with the same rule?",
+   "edition": "2026-12-08-pm",
+   "order": 24,
+   "id": "2026-12-08-pm-024"
+  },
+  {
+   "topic": "history",
+   "kind": "fact",
+   "title": "Madras began with a strip of sand, 1639",
+   "body": "On 22 August 1639, the English East India Company's Francis Day and Andrew Cogan received a narrow strip of coastal land from the local Nayak rulers. Building of Fort St George began the next year. It became the Company's first fortified settlement in India, and the town that grew around it became Madras, now Chennai. Since 2004, 22 August has been celebrated as Madras Day.",
+   "q": "Which date is celebrated as Madras Day, and why?",
+   "a": "22 August, the day in 1639 when the land grant that led to Fort St George was made.",
+   "edition": "2026-12-08-pm",
+   "order": 23,
+   "id": "2026-12-08-pm-023"
+  },
+  {
+   "topic": "writing",
+   "kind": "idea",
+   "title": "Trade an adjective for a better noun",
+   "body": "'A big old tree' asks the reader to do the work. 'A banyan' does it for them: size, age, roots dropping from branches, all in one word. When a sentence leans on adjectives, try finding the noun that already contains them. Specific nouns make pictures; adjectives only describe them.",
+   "hook": "Wonder: which noun in your last paragraph could carry three adjectives' worth of meaning?",
+   "edition": "2026-12-08-pm",
+   "order": 22,
+   "id": "2026-12-08-pm-022"
+  },
+  {
+   "topic": "space",
+   "kind": "fact",
+   "title": "Footprints that could outlast us",
+   "body": "The Moon has no wind, no rain and no flowing water to smooth its dust. The bootprints left by the Apollo astronauts could stay crisp for a very long time, perhaps millions of years. The main thing that will slowly soften them is a gentle, endless drizzle of tiny micrometeorites.",
+   "q": "What will slowly wear away the Apollo footprints on the Moon?",
+   "a": "A steady rain of tiny micrometeorites; there's no wind or water.",
+   "edition": "2026-12-08-pm",
+   "order": 21,
+   "id": "2026-12-08-pm-021"
+  },
+  {
+   "topic": "adhd",
+   "kind": "tip",
+   "title": "Put the note where the action happens",
+   "body": "A reminder in an app needs you to open the app. A reminder on the thing itself is waiting for you. Stick 'Check pockets' on the washing machine lid, or 'Plug me in' on the laptop lid. ADHD brains often respond to what's in front of them, so let the environment do the remembering.",
+   "hook": "Wonder: which object in your home could be holding a reminder for you right now?",
+   "edition": "2026-12-08-pm",
+   "order": 20,
+   "id": "2026-12-08-pm-020"
+  },
+  {
+   "topic": "computing",
+   "kind": "fact",
+   "title": "Why email uses @",
+   "body": "In 1971, Ray Tomlinson at BBN sent the first email between two separate computers on the ARPANET. They sat side by side in the same room. He needed a symbol to split a person's name from their machine's name, and picked @ because it read naturally ('user at host') and appeared in no one's name. He later said he couldn't remember what the first message said, probably something like QWERTYUIOP.",
+   "hook": "Wonder: which everyday symbol on your keyboard has the most surprising backstory?",
+   "edition": "2026-12-08-pm",
+   "order": 19,
+   "id": "2026-12-08-pm-019"
+  },
+  {
+   "topic": "facts",
+   "kind": "fact",
+   "title": "Water can boil and freeze at once",
+   "body": "At exactly 0.01 °C and a very low pressure (about 0.6% of normal air pressure), water reaches its triple point: ice, liquid water and vapour can all exist together in balance. In a lab flask at that point, you can watch water gently boil and freeze at the same time.",
+   "q": "What is special about water's triple point?",
+   "a": "At 0.01 °C and about 611 pascals, ice, liquid and vapour coexist together.",
+   "edition": "2026-12-08-pm",
+   "order": 18,
+   "id": "2026-12-08-pm-018"
+  },
+  {
+   "topic": "ai",
+   "kind": "news",
+   "title": "SealKV squeezes an AI model's short-term memory",
+   "body": "When a language model reads a long prompt, it keeps a 'KV cache': notes on every token so far. On long contexts this cache can outgrow the model itself. A new paper, SealKV (Yang, Dao and Netravali), stores it at 3 bits per number with effectively no loss in quality, cuts memory by up to 6.6× at 2 bits, and speeds up decoding in vLLM by as much as 3.44× at 64K tokens.",
+   "q": "What is a KV cache in a language model?",
+   "a": "Saved key and value vectors for every token already read, so the model doesn't recompute them for each new token.",
+   "source": {
+    "name": "Mind & Machine Weekly, 6 Dec 2026",
+    "url": "https://mindandmachineweekly.substack.com/p/mind-and-machine-weekly-6-december"
+   },
+   "edition": "2026-12-08-pm",
+   "order": 17,
+   "id": "2026-12-08-pm-017"
+  },
+  {
+   "topic": "mind",
+   "kind": "tip",
+   "title": "If–then plans",
+   "body": "Psychologist Peter Gollwitzer studied 'implementation intentions': plans written as 'If X happens, then I will do Y.' For example, 'If I sit down after dinner, then I open the notebook to page one.' A 2006 review of nearly 100 studies by Gollwitzer and Sheeran found these plans help people follow through noticeably more than a plain goal. The 'if' hands the decision to the moment, so you don't have to remember it.",
+   "hook": "Wonder: what is one 'if' in your evening that could carry a small 'then'?",
+   "edition": "2026-12-08-pm",
+   "order": 16,
+   "id": "2026-12-08-pm-016"
+  },
+  {
+   "topic": "craft",
+   "kind": "idea",
+   "title": "Little's Law: the queue in one line",
+   "body": "L = λW. The average number of items in a system (L) equals the arrival rate (λ) times the average time each item spends inside (W). It holds for almost any stable queue: a coffee shop, a thread pool, a Kafka consumer. If a service handles 200 requests a second and each takes 50 ms, about 10 are in flight at once. Want fewer in flight? Make each one faster, or let fewer in.",
+   "q": "A service gets 100 requests/s and each takes 0.2 s. How many are in flight on average?",
+   "a": "L = 100 × 0.2 = 20.",
+   "edition": "2026-12-08-pm",
+   "order": 15,
+   "id": "2026-12-08-pm-015"
+  },
+  {
+   "topic": "writing",
+   "kind": "story",
+   "title": "The umbrella at the bus stop",
+   "body": "Every morning that week, the same black umbrella hung on the bus-stop rail, dry and folded.\n\nOn Friday it rained. A schoolgirl took it, used it to the corner, and hung it back.\n\nOn Saturday there were two umbrellas on the rail.\n\nNobody ever said who started it. By the monsoon, the rail had a small sign in careful handwriting: 'Borrow. Return. Repeat.'",
+   "edition": "2026-12-08-pm",
+   "order": 14,
+   "id": "2026-12-08-pm-014"
+  },
+  {
+   "topic": "chess",
+   "kind": "fact",
+   "title": "Where 'checkmate' comes from",
+   "body": "'Checkmate' comes from the Persian shāh māt. Shāh means king; māt is usually read as 'helpless' or 'at a loss'. It's often translated as 'the king is dead', but the king is never actually captured in chess. The game simply stops when he has nowhere left to go. 'Check' itself comes from the same shāh.",
+   "hook": "Wonder: why might a game choose to leave its king standing, even at the very end?",
+   "edition": "2026-12-08-pm",
+   "order": 13,
+   "id": "2026-12-08-pm-013"
+  },
+  {
+   "topic": "space",
+   "kind": "fact",
+   "title": "Pluto hasn't finished a lap since we found it",
+   "body": "Clyde Tombaugh discovered Pluto in February 1930. Pluto takes about 248 Earth years to go once around the Sun, so it has covered only around a third of a single orbit since then. It will complete its first full lap 'in our company' in the late 2170s.",
+   "q": "Roughly how long is one Pluto year?",
+   "a": "About 248 Earth years.",
+   "edition": "2026-12-08-pm",
+   "order": 12,
+   "id": "2026-12-08-pm-012"
+  },
+  {
+   "topic": "wisdom",
+   "kind": "quote",
+   "title": "Be one",
+   "body": "No longer talk at all about the kind of man that a good man ought to be, but be such.",
+   "who": "Marcus Aurelius, Meditations 10.16 (tr. George Long)",
+   "edition": "2026-12-08-pm",
+   "order": 11,
+   "id": "2026-12-08-pm-011"
+  },
+  {
+   "topic": "history",
+   "kind": "fact",
+   "title": "Grantha, a script for two languages",
+   "body": "Around the Pallava period, scribes in the Tamil country developed the Grantha script to write Sanskrit, which has sounds the Tamil script did not mark. Grantha later shaped the Malayalam script. A few Grantha letters still live inside everyday Tamil writing today, such as ஜ (ja), ஷ (sha), ஸ (sa) and ஹ (ha).",
+   "q": "Why was the Grantha script created in the Tamil region?",
+   "a": "To write Sanskrit, whose sounds the Tamil script didn't fully mark. Some Grantha letters (ஜ, ஷ, ஸ, ஹ) are still used in Tamil.",
+   "edition": "2026-12-08-pm",
+   "order": 10,
+   "id": "2026-12-08-pm-010"
+  },
+  {
+   "topic": "ai",
+   "kind": "news",
+   "title": "Freehand: give the model a shell and let it keep its own notes",
+   "body": "The Decoder reports on Freehand, an agent harness that hands a language model a plain Bash shell and lets it manage its own memory, instead of wrapping it in many custom tools. In tests with top models from OpenAI, Anthropic and Google, it beat each developer's own harness in all 11 comparisons, at about half the average cost per task. It echoes Rich Sutton's 'bitter lesson': simple, general methods tend to win as models grow.",
+   "hook": "Wonder: if fewer, simpler tools work better, what else are we over-building?",
+   "source": {
+    "name": "AI eNews digest (via The Decoder)",
+    "url": "https://aienews.org/digest/2026-12-06/"
+   },
+   "edition": "2026-12-08-pm",
+   "order": 9,
+   "id": "2026-12-08-pm-009"
+  },
+  {
+   "topic": "facts",
+   "kind": "fact",
+   "title": "The dot on an i has a name",
+   "body": "The little dot over a lowercase i or j is called a tittle. The word goes back to Latin titulus, a small mark. It survives in the old phrase 'to a T' (some say from 'to a tittle'), meaning exactly, down to the tiniest detail.",
+   "hook": "Wonder: what other tiny marks on a page have names you've never heard?",
+   "edition": "2026-12-08-pm",
+   "order": 8,
+   "id": "2026-12-08-pm-008"
+  },
+  {
+   "topic": "computing",
+   "kind": "fact",
+   "title": "Apollo's memory was woven by hand",
+   "body": "The Apollo Guidance Computer stored its programs in core rope memory. Wires were threaded either through or around tiny magnetic rings; through meant a 1, around meant a 0. Skilled workers, many of them women from the textile and watch industries, wove it by hand at Raytheon. Engineers nicknamed it 'LOL memory', for 'little old ladies'. Once woven, the software literally could not be changed, which made it very sturdy.",
+   "q": "In core rope memory, how was a 1 told apart from a 0?",
+   "a": "By whether a wire passed through a magnetic core (1) or went around it (0).",
+   "edition": "2026-12-08-pm",
+   "order": 7,
+   "id": "2026-12-08-pm-007"
+  },
+  {
+   "topic": "adhd",
+   "kind": "tip",
+   "title": "Make time visible",
+   "body": "Many people with ADHD describe time as 'now' and 'not now'. A clock with numbers asks you to do arithmetic to feel time passing. A visual timer, the kind where a coloured disc shrinks, shows the remaining time as a shape you can see from across the room. Set it for the chunk you're working on and let your eyes, not your memory, keep track.",
+   "hook": "Wonder: why does a shrinking red disc feel more real than '25:00'?",
+   "edition": "2026-12-08-pm",
+   "order": 6,
+   "id": "2026-12-08-pm-006"
+  },
+  {
+   "topic": "craft",
+   "kind": "idea",
+   "title": "Java 21: SequencedCollection",
+   "body": "Before Java 21, getting the last element meant list.get(list.size() - 1), deque.getLast(), or awkward iteration for a LinkedHashSet. JEP 431 added SequencedCollection, a shared interface for collections with a defined order. It brings getFirst(), getLast(), addFirst(), addLast(), removeFirst(), removeLast() and reversed(), which returns a reversed view, not a copy. List, Deque and LinkedHashSet all fit in, and SequencedMap does the same for LinkedHashMap.",
+   "q": "Does reversed() on a SequencedCollection copy the elements?",
+   "a": "No. It returns a view in reverse order; changes show through.",
+   "edition": "2026-12-08-pm",
+   "order": 5,
+   "id": "2026-12-08-pm-005"
+  },
+  {
+   "topic": "mind",
+   "kind": "idea",
+   "title": "Explain it to yourself",
+   "body": "In a classic 1989 study, Michelene Chi and colleagues watched students learn physics from worked examples. The ones who learned most kept pausing to explain each step to themselves: why this line follows from the last one. Later studies found that simply prompting people to self-explain helps too. It's quiet, free, and works best with a whisper rather than a highlighter.",
+   "q": "What is 'self-explanation' in learning?",
+   "a": "Pausing at each step of an example to explain, in your own words, why it follows. It beats re-reading.",
+   "edition": "2026-12-08-pm",
+   "order": 4,
+   "id": "2026-12-08-pm-004"
+  },
+  {
+   "topic": "space",
+   "kind": "news",
+   "title": "A baby galaxy hiding a warm, busy heart",
+   "body": "Astronomers led by Tom Bakx at Chalmers used ALMA's highest-frequency receiver to look at MACS0416_Y1, a galaxy we see as it was about 600 million years after the Big Bang. Its dust glows warm, around 90 kelvin, and that warmth suggests it is forming roughly 170 Suns' worth of stars a year. Most of that activity is hidden behind dust, which is why ultraviolet views had missed much of it. One galaxy can't say how common this is, but it is a lovely reminder that the early universe was busier than it looks.",
+   "hook": "Wonder: how can dust make a galaxy look quieter than it really is?",
+   "source": {
+    "name": "The Brighter Side of News",
+    "url": "https://www.thebrighterside.news/post/warm-dust-reveals-hidden-star-formation-in-ancient-galaxy-y1/"
+   },
+   "edition": "2026-12-08-pm",
+   "order": 3,
+   "id": "2026-12-08-pm-003"
+  },
+  {
+   "topic": "writing",
+   "kind": "poem",
+   "title": "Tuesday night, the filter coffee tin",
+   "body": "The tin is lighter than this morning.\nI shake it, listen:\nenough for one more dawn.\n\nSome evenings the whole plan\nis just that—\nsomething small saved for the morning,\nand the faith to sleep on it.",
+   "edition": "2026-12-08-pm",
+   "order": 2,
+   "id": "2026-12-08-pm-002"
+  },
+  {
+   "topic": "ai",
+   "kind": "news",
+   "title": "Baidu open-sources a model that turns pictures into SVG",
+   "body": "Baidu has open-sourced Unlimited SVG, a 3-billion-parameter model that takes an ordinary image and writes it out as SVG, the vector format made of shapes and paths. A vector version can be scaled to any size without going blurry, and edited line by line like text.",
+   "q": "Why does an SVG stay sharp when you zoom in, while a photo gets blocky?",
+   "a": "An SVG stores shapes as instructions (draw this curve, fill this path), so it is redrawn at any size. A photo stores a fixed grid of pixels.",
+   "source": {
+    "name": "AI eNews digest, 6 Dec 2026",
+    "url": "https://aienews.org/digest/2026-12-06/"
+   },
+   "edition": "2026-12-08-pm",
+   "order": 1,
+   "id": "2026-12-08-pm-001"
+  },
+  {
+   "topic": "chess",
+   "kind": "news",
+   "title": "Geneva: Game 12 opens with a Petrov",
+   "body": "Game 12 of the World Championship began this evening in Geneva with Gukesh on White. Sindarov answered 1.e4 with the Petrov Defence, and Gukesh stepped off the beaten path with 8.Qd5, a new move in this position. Both earlier Petrovs in the match were drawn. After tonight comes a rest day on Wednesday, then Game 13 on Thursday.",
+   "hook": "Wonder: why would a player choose to bring the queen out early, when every beginner is told not to?",
+   "source": {
+    "name": "ChessBase India",
+    "url": "https://chessbase.in/news-bites/game-12-starts-sindarov-goes-for-the-petrov-defence"
+   },
+   "edition": "2026-12-08-pm",
+   "order": 0,
+   "id": "2026-12-08-pm-000"
+  },
   {
    "topic": "mind",
    "kind": "recall",
@@ -9752,366 +10093,6 @@
    "edition": "2026-11-24-am",
    "order": 20,
    "id": "2026-11-24-am-020"
-  },
-  {
-   "topic": "writing",
-   "kind": "idea",
-   "title": "Show a character being good at something",
-   "body": "Readers warm to competence. Let a character do one ordinary task with quiet skill: the tailor who measures by eye, the cook who knows the oil is ready by its sound. A few lines of someone being good at their work tell us who they are faster than a paragraph of description.",
-   "hook": "Wonder: what small skill would reveal your main character?",
-   "edition": "2026-11-24-am",
-   "order": 19,
-   "id": "2026-11-24-am-019"
-  },
-  {
-   "topic": "ai",
-   "kind": "news",
-   "title": "Show-Context: see what a coding agent reads",
-   "body": "A new open-source tool called Show-Context displays which files and data Claude Code looks at during a coding session. It's a small transparency aid: you can see what the agent drew on before trusting its suggestion.",
-   "source": {
-    "name": "AI Agents Directory, 23 Nov 2026",
-    "url": "https://aiagentsdirectory.com/news/ai-agents-news-brief-november-23-2026"
-   },
-   "edition": "2026-11-24-am",
-   "order": 18,
-   "id": "2026-11-24-am-018"
-  },
-  {
-   "topic": "history",
-   "kind": "fact",
-   "title": "Ramappa, the temple named for its sculptor",
-   "body": "The Rudreshwara temple at Palampet in Telangana was built in the early 13th century under the Kakatiyas, yet it's known by the name of its chief sculptor, Ramappa. Its carved dancers and polished pillars helped it become a UNESCO World Heritage Site in 2021. Its tower is said to use bricks so light they float on water.",
-   "q": "Whose name does the Ramappa temple carry?",
-   "a": "Its chief sculptor, Ramappa.",
-   "edition": "2026-11-24-am",
-   "order": 17,
-   "id": "2026-11-24-am-017"
-  },
-  {
-   "topic": "mind",
-   "kind": "idea",
-   "title": "Context comes along with the memory",
-   "body": "In a 1975 study, Godden and Baddeley had divers learn word lists either on land or underwater. Recall tended to be better in the same setting where the words were learned. Later studies find the effect is often smaller, but there's a usable takeaway: if you can't return to the place, picturing it in detail can help bring the memory back.",
-   "q": "What were the divers in Godden and Baddeley's study asked to do?",
-   "a": "Learn and recall word lists on land or underwater.",
-   "edition": "2026-11-24-am",
-   "order": 16,
-   "id": "2026-11-24-am-016"
-  },
-  {
-   "topic": "craft",
-   "kind": "idea",
-   "title": "Merkle trees: compare a summary, then zoom in",
-   "body": "To check whether two replicas hold the same data, hash small ranges of keys, then hash those hashes in pairs, up to a single root. If the roots match, the replicas agree. If not, compare the children and walk down only the branches that differ. Dynamo-style stores such as Cassandra use this for anti-entropy repair, so they move just the out-of-sync ranges instead of everything.",
-   "q": "What do two replicas compare first in a Merkle-tree check?",
-   "a": "The root hash; they descend only into branches that differ.",
-   "edition": "2026-11-24-am",
-   "order": 15,
-   "id": "2026-11-24-am-015"
-  },
-  {
-   "topic": "space",
-   "kind": "news",
-   "title": "Mars meets Regulus in Leo",
-   "body": "From 24 to 27 November, reddish Mars sits close to blue-white Regulus, the brightest star in Leo. They're under two degrees apart, closest on 26 November, and fit together in one binocular view. Look late at night and before dawn; the colour contrast is the treat.",
-   "hook": "Wonder: which is farther away, and by how much?",
-   "source": {
-    "name": "Star Walk, Sky Tonight",
-    "url": "https://starwalk.space/en/news/night-sky-tonight"
-   },
-   "edition": "2026-11-24-am",
-   "order": 14,
-   "id": "2026-11-24-am-014"
-  },
-  {
-   "topic": "writing",
-   "kind": "story",
-   "title": "The barber's chessboard",
-   "body": "The barber kept a chessboard on the bench for customers who had to wait. Nobody finished a game; each one played a few moves and left when called. By evening the position was a mess no grandmaster would recognise. He studied it while sweeping up, made one move for the next morning's first customer, and switched off the light.",
-   "who": "Original",
-   "edition": "2026-11-24-am",
-   "order": 13,
-   "id": "2026-11-24-am-013"
-  },
-  {
-   "topic": "ai",
-   "kind": "news",
-   "title": "OpenAI's MedChemBench",
-   "body": "OpenAI has released MedChemBench, a benchmark of 99 problems drawn from real medicinal-chemistry research. It checks whether models can read molecular evidence and suggest compounds worth testing next, the kind of judgement a chemist makes before stepping into the lab.",
-   "q": "How many problems are in MedChemBench?",
-   "a": "99, drawn from medicinal-chemistry research.",
-   "source": {
-    "name": "The Neuron, 23 Nov 2026",
-    "url": "https://www.theneuron.ai/digest/everything-that-happened-in-ai-today-monday-november-23-2026/"
-   },
-   "edition": "2026-11-24-am",
-   "order": 12,
-   "id": "2026-11-24-am-012"
-  },
-  {
-   "topic": "wisdom",
-   "kind": "quote",
-   "title": "Dyed by thought",
-   "body": "Such as are thy habitual thoughts, such also will be the character of thy mind; for the soul is dyed by the thoughts.",
-   "who": "Marcus Aurelius, Meditations 5.16 (tr. George Long)",
-   "edition": "2026-11-24-am",
-   "order": 11,
-   "id": "2026-11-24-am-011"
-  },
-  {
-   "topic": "computing",
-   "kind": "fact",
-   "title": "Tennis for Two, 1958",
-   "body": "In October 1958 physicist William Higinbotham set up a game for visitors' day at Brookhaven National Laboratory in New York. An analog computer drew a ball bouncing over a net on an oscilloscope screen, and two players used small controllers to hit it. Visitors queued to play, and it's often counted among the first video games.",
-   "hook": "Wonder: what would a 1958 visitor have made of a phone game today?",
-   "edition": "2026-11-24-am",
-   "order": 10,
-   "id": "2026-11-24-am-010"
-  },
-  {
-   "topic": "facts",
-   "kind": "fact",
-   "title": "A giraffe's neck has seven bones",
-   "body": "A giraffe has seven neck vertebrae, the same number as a human and almost every other mammal. Theirs are simply very long, each roughly 25 cm. Length came from stretching the bones, not adding more of them.",
-   "q": "How many neck vertebrae does a giraffe have?",
-   "a": "Seven, the same as you.",
-   "edition": "2026-11-24-am",
-   "order": 9,
-   "id": "2026-11-24-am-009"
-  },
-  {
-   "topic": "chess",
-   "kind": "news",
-   "title": "Muzychuk takes the blitz in the Women's Tour Grand Final",
-   "body": "Anna Muzychuk won the blitz section of the WR Women's Chess Tour Grand Final on 22 November, beating Kateryna Lagno 2½–1½ in the final. She leads the standings going into the rapid knockout that follows.",
-   "q": "Whom did Anna Muzychuk beat in the blitz final?",
-   "a": "Kateryna Lagno, 2½–1½.",
-   "source": {
-    "name": "Chess.com News",
-    "url": "https://www.chess.com/news/view/2026-wr-womens-chess-tour-grand-final-day-1"
-   },
-   "edition": "2026-11-24-am",
-   "order": 8,
-   "id": "2026-11-24-am-008"
-  },
-  {
-   "topic": "adhd",
-   "kind": "tip",
-   "title": "Decide the 'B-minus' version first",
-   "body": "Before starting, write down what a good-enough version looks like: three bullet points instead of a polished page, one tidy shelf instead of the whole cupboard. Having a modest bar you're allowed to stop at makes it easier to begin, and anything beyond it becomes a bonus.",
-   "q": "What is the 'B-minus version' of a task?",
-   "a": "A good-enough finish you decide on in advance and are allowed to stop at.",
-   "edition": "2026-11-24-am",
-   "order": 7,
-   "id": "2026-11-24-am-007"
-  },
-  {
-   "topic": "history",
-   "kind": "fact",
-   "title": "The Five Rathas of Mamallapuram",
-   "body": "The Pancha Rathas at Mamallapuram were cut from a long granite outcrop in the 7th century, under the Pallavas. Each 'chariot' shows a different style of temple roof and tower, almost like a set of stone models. They are popularly named after the five Pandavas and Draupadi, though those names came much later.",
-   "hook": "Wonder: were the Rathas a showroom of designs for future temples?",
-   "edition": "2026-11-24-am",
-   "order": 6,
-   "id": "2026-11-24-am-006"
-  },
-  {
-   "topic": "craft",
-   "kind": "tip",
-   "title": "Java 11: String.lines and isBlank",
-   "body": "To process text line by line without splitting on \"\\n\" yourself:\n\ntext.lines().filter(l -> !l.isBlank()).map(String::strip).toList()\n\nlines() returns a Stream<String> and understands \\n, \\r and \\r\\n. isBlank() is true for an empty string or one that is only whitespace.",
-   "q": "What does \"  \".isBlank() return?",
-   "a": "true. Whitespace-only strings count as blank.",
-   "edition": "2026-11-24-am",
-   "order": 5,
-   "id": "2026-11-24-am-005"
-  },
-  {
-   "topic": "mind",
-   "kind": "idea",
-   "title": "The memory palace",
-   "body": "The method of loci links things to remember with places along a route you know well: the gate, the shoe rack, the kitchen. To recall, you walk the route in your mind and 'see' each item where you left it. Legend credits the Greek poet Simonides with the idea, and memory competitors still rely on it today.",
-   "q": "What does the method of loci attach memories to?",
-   "a": "Places along a familiar route, walked in the mind.",
-   "hook": "Wonder: which room in your home would hold a list best?",
-   "edition": "2026-11-24-am",
-   "order": 4,
-   "id": "2026-11-24-am-004"
-  },
-  {
-   "topic": "writing",
-   "kind": "poem",
-   "title": "Tuesday, the big moon",
-   "body": "The moon came up too large for the lane,\nso it rested a while on the water tank,\nlet the dogs have a look,\nthen climbed on, a little smaller, a little ours.",
-   "who": "Original",
-   "edition": "2026-11-24-am",
-   "order": 3,
-   "id": "2026-11-24-am-003"
-  },
-  {
-   "topic": "ai",
-   "kind": "news",
-   "title": "AI agents sketch out a new CPU",
-   "body": "Startup Architect Labs says AI agents designed a general-purpose CPU, called Frostbite, with its own new instruction set. In simulated tests of a 7-nanometre design across 25 workloads, it reported about 4.6 times the performance per watt of a similar-sized conventional in-order CPU, and about 3.8 times on the 15 workloads with no AI-specific tuning. No physical chip has been made yet, so these are simulation numbers.",
-   "q": "Has the Frostbite CPU been built as a physical chip?",
-   "a": "Not yet; its results come from pre-silicon simulation.",
-   "source": {
-    "name": "The Neuron, 23 Nov 2026",
-    "url": "https://www.theneuron.ai/digest/everything-that-happened-in-ai-today-monday-november-23-2026/"
-   },
-   "edition": "2026-11-24-am",
-   "order": 2,
-   "id": "2026-11-24-am-002"
-  },
-  {
-   "topic": "space",
-   "kind": "news",
-   "title": "Tonight's Beaver Supermoon",
-   "body": "The Full Moon on the evening of 24 November is also a supermoon, appearing about 6.5% larger and 13.5% brighter than an average Full Moon. Look just after moonrise, when it sits low and can glow golden-orange. It also passes close to the Pleiades over these few nights.",
-   "hook": "Wonder: why does a low Moon look bigger, even though it isn't?",
-   "source": {
-    "name": "Star Walk, Sky Tonight",
-    "url": "https://starwalk.space/en/news/night-sky-tonight"
-   },
-   "edition": "2026-11-24-am",
-   "order": 1,
-   "id": "2026-11-24-am-001"
-  },
-  {
-   "topic": "chess",
-   "kind": "news",
-   "title": "Game 1 in Geneva: Sindarov with White, Gukesh with Black",
-   "body": "The World Championship's first game is today, 24 November, at the Fondation Martin Bodmer in Cologny, near Geneva. Gukesh and Javokhir Sindarov are both 20, making this the youngest title match ever played. There are up to 14 classical games; the first to 7½ points wins. Each player gets 120 minutes for the first 40 moves, then 30 more, with 30 seconds added per move from move 41.",
-   "q": "How many points does a player need to win the 2026 title match?",
-   "a": "7½ out of a possible 14.",
-   "source": {
-    "name": "Al Jazeera",
-    "url": "https://www.aljazeera.com/sports/2026/11/22/gukesh-vs-sindarov-the-youngest-world-chess-championship-in-history"
-   },
-   "edition": "2026-11-24-am",
-   "order": 0,
-   "id": "2026-11-24-am-000"
-  },
-  {
-   "topic": "mind",
-   "kind": "recall",
-   "title": "Quick retrieval: this edition",
-   "body": "Try these before scrolling back up.",
-   "q": "1) What does Stream.takeWhile do at the first failing element? 2) Which Pandya rock-cut temple was carved from the top down? 3) Who sent the first SMS, and what did it say?",
-   "a": "1) It stops, ignoring everything after. 2) Vettuvan Koil at Kalugumalai. 3) Neil Papworth: 'Merry Christmas'.",
-   "edition": "2026-11-23-pm",
-   "order": 29,
-   "id": "2026-11-23-pm-029"
-  },
-  {
-   "topic": "ai",
-   "kind": "tip",
-   "title": "Ask for two approaches, then choose",
-   "body": "Before an agent starts building, ask it for two different ways to do the job and the main trade-off of each. Choosing between options takes a minute and often surfaces a simpler path, or a constraint you forgot to mention.",
-   "q": "What should you ask an agent for before it builds?",
-   "a": "Two approaches and the trade-off of each, so you can choose.",
-   "edition": "2026-11-23-pm",
-   "order": 28,
-   "id": "2026-11-23-pm-028"
-  },
-  {
-   "topic": "writing",
-   "kind": "poem",
-   "title": "Night, the lift going down",
-   "body": "The lift hums down from the ninth floor\ncarrying nobody,\nlike a well bucket lowered\njust to remember the water.",
-   "who": "Original",
-   "edition": "2026-11-23-pm",
-   "order": 27,
-   "id": "2026-11-23-pm-027"
-  },
-  {
-   "topic": "craft",
-   "kind": "tip",
-   "title": "Java 9: Optional.stream",
-   "body": "To turn a stream of Optionals into just the present values:\n\nids.stream().map(repo::findById).flatMap(Optional::stream).toList()\n\nOptional.stream() gives a one-element stream when a value is present and an empty stream otherwise, so the empties simply drop out.",
-   "edition": "2026-11-23-pm",
-   "order": 26,
-   "id": "2026-11-23-pm-026"
-  },
-  {
-   "topic": "chess",
-   "kind": "fact",
-   "title": "Caïssa, the goddess invented in 1763",
-   "body": "Chess's patron goddess, Caïssa, comes from a 1763 poem by the young English scholar William Jones, inspired by an older Latin chess poem. Jones later moved to Calcutta and founded the Asiatic Society in 1784. Her name still turns up on chess clubs and magazines around the world.",
-   "q": "Who invented the chess goddess Caïssa?",
-   "a": "William Jones, in a 1763 poem.",
-   "edition": "2026-11-23-pm",
-   "order": 25,
-   "id": "2026-11-23-pm-025"
-  },
-  {
-   "topic": "wisdom",
-   "kind": "quote",
-   "title": "Better than bearing",
-   "body": "To bear with another's excess is always good; to forget it altogether is better still.",
-   "who": "Thirukkural 152 (own rendering)",
-   "edition": "2026-11-23-pm",
-   "order": 24,
-   "id": "2026-11-23-pm-024"
-  },
-  {
-   "topic": "ai",
-   "kind": "news",
-   "title": "CompAct asks how well models compress their own memory",
-   "body": "A new preprint, CompAct, tests how well models can condense an agent's working history and still let it finish the job. With history cut to a tenth of its length, task completion across 12 models averaged about 57%, with the best near 69%. It's a useful reminder that what an agent chooses to remember shapes what it can do.",
-   "source": {
-    "name": "Sam on AI, AI Brief 22 Nov 2026",
-    "url": "https://samonai.substack.com/p/ai-brief-november-22-2026"
-   },
-   "edition": "2026-11-23-pm",
-   "order": 23,
-   "id": "2026-11-23-pm-023"
-  },
-  {
-   "topic": "computing",
-   "kind": "fact",
-   "title": "The first text message said 'Merry Christmas'",
-   "body": "On 3 December 1992, engineer Neil Papworth sent 'Merry Christmas' from a computer to a mobile phone on the Vodafone network in the UK. It's widely counted as the first SMS. Phones then couldn't type messages, so the recipient couldn't reply in kind.",
-   "hook": "Wonder: what would your first-ever text have said?",
-   "edition": "2026-11-23-pm",
-   "order": 22,
-   "id": "2026-11-23-pm-022"
-  },
-  {
-   "topic": "adhd",
-   "kind": "tip",
-   "title": "Keep a 'next time' note in the box",
-   "body": "For tasks you do every few weeks (filing a form, cleaning the filter), keep a short note with the steps and where things are, stored right with the stuff. Next time you don't have to rebuild the plan from memory, which is often the hardest part of starting.",
-   "q": "Where should a 'next time' note live?",
-   "a": "Right with the things the task uses, so you find it when you start.",
-   "edition": "2026-11-23-pm",
-   "order": 21,
-   "id": "2026-11-23-pm-021"
-  },
-  {
-   "topic": "writing",
-   "kind": "idea",
-   "title": "Let an object change hands",
-   "body": "A small object passed between characters can carry a whole relationship: a borrowed pen that's never returned, an umbrella left on purpose. Each time it changes hands, the reader feels the balance between them shift, and you don't have to explain it.",
-   "hook": "Wonder: what object would carry the story you're writing now?",
-   "edition": "2026-11-23-pm",
-   "order": 20,
-   "id": "2026-11-23-pm-020"
-  },
-  {
-   "topic": "space",
-   "kind": "news",
-   "title": "Neptune and Triton, as Voyager 2 saw them",
-   "body": "The 21 November Astronomy Picture of the Day is a composite by Rolf Olsen showing Neptune, its moon Triton and faint rings, built from Voyager 2 data. Voyager 2 flew past Neptune on 25 August 1989 and is still the only spacecraft to visit it.",
-   "q": "When did Voyager 2 fly past Neptune?",
-   "a": "25 August 1989.",
-   "source": {
-    "name": "NASA APOD",
-    "url": "https://science.nasa.gov/image-article/apod-2026-november-21-voyagers-neptune/"
-   },
-   "edition": "2026-11-23-pm",
-   "order": 19,
-   "id": "2026-11-23-pm-019"
   }
  ]
 }
