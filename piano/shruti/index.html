@@ -1,0 +1,485 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Shruti Monitor</title>
+<meta name="description" content="Pick your Sa, sing with a shruti box drone, and see your pitch traced like an ECG.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;800&display=swap" rel="stylesheet">
+<style>
+/* VOICE: encouraging practice tool with the precision of a medical monitor
+   IDEA: an ECG strip for your voice, with a shruti box breathing beside it
+   PICTURE: the strip itself, trace coloured green / amber / red by accuracy
+   COLOUR and TYPE: white ground, near-black ink, ECG-paper pink, crimson record, reed-wood brown; Manrope
+   LAYOUT: title, strip + readout + actions, shruti box, settings, results, how it works */
+:root{color-scheme:light;--bg:#fff;--ink:#14161f;--mut:#5b6070;--line:#ebe6e8;--paper:#fff8f9;--red:#d1123f;--ok:#0f8a5f;--warn:#c27a00;--wood:#7a4a26;--woodL:#fbf4ee}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Manrope,system-ui,sans-serif;overflow-x:clip}
+.wrap{max-width:980px;margin:0 auto;padding:clamp(14px,3vw,32px) max(4vw,14px) 60px}
+h1{font-size:clamp(30px,6vw,44px);line-height:1.05;margin:0 0 6px;font-weight:800;letter-spacing:-.02em;text-wrap:balance}
+h2{font-size:20px;margin:0 0 12px;font-weight:800}
+p{margin:0}.mut{color:var(--mut)}
+a{color:inherit}
+button,.btn{font:600 16px Manrope,system-ui,sans-serif;min-height:44px;border-radius:12px;border:1.5px solid var(--line);background:#fff;color:var(--ink);padding:0 16px;cursor:pointer;display:inline-flex;align-items:center;justify-content:center;gap:8px;text-decoration:none}
+button:focus-visible,.btn:focus-visible,label.btn:focus-within,input:focus-visible+span,input[type=range]:focus-visible{outline:3px solid #2b6cff;outline-offset:2px}
+button:disabled{opacity:.45;cursor:default}
+[hidden]{display:none!important}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style></head><body><div class="wrap">
+
+<header style="margin-bottom:18px">
+<a href="../../" class="mut" style="font-size:15px;text-decoration:none;display:inline-block;min-height:32px">← Home</a>
+<h1>Shruti Monitor</h1>
+<p class="mut">Pick your Sa, switch on the shruti box, sing for up to a minute, and see your pitch traced like a heartbeat: green when you're locked in, red where you wandered.</p>
+</header>
+
+<style>
+.mon{border:1.5px solid var(--line);border-radius:18px;overflow:hidden;background:#fff}
+.read{display:flex;align-items:flex-end;justify-content:space-between;gap:12px;padding:14px 16px 10px;flex-wrap:wrap}
+.big{font-size:40px;font-weight:800;line-height:1;letter-spacing:-.02em}
+.big small{font-size:18px;color:var(--mut);font-weight:600;margin-left:6px}
+.cents{font-size:22px;font-weight:800;font-variant-numeric:tabular-nums}
+.meter{position:relative;height:8px;border-radius:4px;background:linear-gradient(90deg,var(--red),var(--warn) 30%,var(--ok) 42%,var(--ok) 58%,var(--warn) 70%,var(--red));margin:0 16px 10px;opacity:.85}
+.meter i{position:absolute;top:-5px;width:4px;height:18px;border-radius:2px;background:var(--ink);left:50%;transform:translateX(-50%);transition:left .08s}
+.fig{position:relative;height:clamp(200px,34vw,280px)}
+.fig canvas{position:absolute;inset:0;width:100%;height:100%;touch-action:manipulation;cursor:pointer}
+.tag{position:absolute;right:12px;top:10px;font-size:13px;background:#fff;border:1px solid var(--line);border-radius:8px;padding:2px 8px;color:var(--mut)}
+.tag:empty{display:none}
+.act{display:flex;gap:10px;flex-wrap:wrap;align-items:center;padding:12px 16px 14px;border-top:1.5px solid var(--line)}
+.rec{background:var(--red);border-color:var(--red);color:#fff;min-width:140px}
+.rec.on{background:#fff;color:var(--red)}
+.dot{width:12px;height:12px;border-radius:50%;background:currentColor}
+.rec.on .dot{border-radius:2px;animation:pulse 1s infinite}
+@keyframes pulse{50%{opacity:.3}}
+.time{margin-left:auto;font-variant-numeric:tabular-nums;color:var(--mut);white-space:nowrap}
+.pb{display:flex;gap:10px;flex-wrap:wrap;align-items:center;padding:0 16px 14px}
+#st{padding:0 16px 12px;font-size:14px;color:var(--mut)}
+#st.err{color:var(--red)}
+#st:empty{display:none}
+</style>
+<section class="mon" aria-label="Pitch monitor">
+ <div class="read">
+  <div><div class="big" id="note">Sa<small id="noteW">C</small></div><div class="mut" style="font-size:14px;margin-top:4px">Target pitch</div></div>
+  <div style="text-align:right"><div class="cents" id="cents">±0¢</div><div class="mut" style="font-size:14px">sharp ↑ · flat ↓</div></div>
+ </div>
+ <div class="meter" aria-hidden="true"><i id="needle"></i></div>
+ <div class="fig"><canvas id="cv" aria-label="Pitch trace over time"></canvas><span class="tag" id="tag">Sample trace</span></div>
+ <div class="act">
+  <button class="rec" id="recB"><span class="dot"></span><span id="recL">Record</span></button>
+  <label class="btn" for="file">Upload a recording<input type="file" id="file" accept="audio/*" hidden></label>
+  <button id="playB" disabled>▶ Play</button>
+  <span class="time" id="time">0:00 / 0:24</span>
+ </div>
+ <div class="pb" id="pbRow" hidden>
+  <div class="seg" id="pbs" style="flex:0 1 auto"></div>
+  <a class="btn" id="dl" download>↓ Save take</a>
+ </div>
+ <p id="st"></p>
+</section>
+
+<style>
+.box{margin-top:22px;border-radius:18px;background:var(--woodL);border:1.5px solid #eadccf;padding:16px}
+.boxH{display:flex;align-items:center;gap:14px;flex-wrap:wrap;margin-bottom:14px}
+.boxH h2{margin:0;flex:1 1 auto}
+.sh{background:var(--wood);border-color:var(--wood);color:#fff;min-width:170px}
+.sh.on{background:#fff;color:var(--wood)}
+.bel{display:inline-flex;gap:2px;align-items:flex-end;height:18px}
+.bel i{width:3px;height:6px;background:currentColor;border-radius:2px}
+.sh.on .bel i{animation:breathe 2.6s ease-in-out infinite}
+.sh.on .bel i:nth-child(2){animation-delay:.25s}.sh.on .bel i:nth-child(3){animation-delay:.5s}
+@keyframes breathe{50%{height:18px}}
+.grid2{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:18px 28px}
+@media(max-width:700px){.grid2{grid-template-columns:minmax(0,1fr)}}
+.lab{font-weight:700;font-size:15px;margin-bottom:8px;display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap}
+.lab span{font-weight:400;color:var(--mut);font-size:14px}
+.keys{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:6px}
+.seg{display:flex;gap:6px;flex-wrap:wrap}
+.opt{position:relative}
+.opt input{position:absolute;opacity:0;pointer-events:none}
+.opt span{display:flex;flex-direction:column;align-items:center;justify-content:center;min-height:44px;padding:4px 12px;border:1.5px solid var(--line);border-radius:10px;font-weight:600;cursor:pointer;text-align:center;line-height:1.2;background:#fff}
+.opt span em{font-style:normal;font-weight:400;font-size:13px;color:var(--mut)}
+.opt input:checked+span{background:var(--ink);border-color:var(--ink);color:#fff}
+.opt input:checked+span em{color:#d9dbe3}
+.seg .opt{flex:1 1 auto}
+input[type=range]{width:100%;height:44px;accent-color:var(--wood)}
+</style>
+<section class="box" aria-label="Your Sa and shruti box">
+ <div class="boxH">
+  <h2>Your Sa and shruti box</h2>
+  <button class="sh" id="shB"><span class="bel" aria-hidden="true"><i></i><i></i><i></i></span><span id="shL">Shruti box: off</span></button>
+ </div>
+ <div class="grid2">
+  <div>
+   <div class="lab">Sa (tonic) <span>any octave you sing counts</span></div>
+   <div class="keys" id="keys"></div>
+  </div>
+  <div style="display:grid;gap:14px">
+   <div><div class="lab">Reeds</div><div class="seg" id="sets"></div></div>
+   <div><div class="lab">Drone range <span id="octH"></span></div><div class="seg" id="octs"></div></div>
+   <div><div class="lab">Volume <span id="volH"></span></div><input type="range" id="vol" min="0" max="100" aria-label="Shruti box volume"></div>
+  </div>
+ </div>
+ <p class="mut" style="font-size:14px;margin-top:12px">The shruti box keeps playing while you record, and your saved take has the shruti mixed in. The pitch reading comes from your mic only, so <b>earphones</b> give the truest trace. Without them the mic hears the drone too, and the page measures the room for a moment before each take to tell the two apart.</p>
+</section>
+
+<style>
+.set{margin-top:22px}
+</style>
+<section class="set grid2" aria-label="Practice settings">
+ <div><div class="lab">What are you singing?</div><div class="seg" id="modes"></div></div>
+ <div><div class="lab">Strictness <span id="tol"></span></div><div class="seg" id="stricts"></div></div>
+</section>
+
+<style>
+.res{margin-top:30px;padding-top:24px;border-top:1.5px solid var(--line)}
+.stats{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px 24px;margin-bottom:22px}
+@media(max-width:640px){.stats{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.stat b{display:block;font-size:clamp(28px,5vw,36px);line-height:1.1;font-weight:800;font-variant-numeric:tabular-nums}
+.stat span{font-size:14px;color:var(--mut)}
+.evs{display:flex;flex-wrap:wrap;gap:8px}
+.ev{min-height:44px;border-radius:10px;padding:6px 12px;text-align:left;display:inline-flex;flex-direction:column;align-items:flex-start;gap:0;line-height:1.25}
+.ev b{font-size:15px}.ev span{font-size:13px;color:var(--mut);font-weight:400}
+.ev.sharp{border-color:#f0b9c5;background:#fff5f7}.ev.flat{border-color:#c6d4f4;background:#f5f8ff}
+</style>
+<section class="res" aria-label="Results">
+ <h2 id="resH">How the sample went</h2>
+ <div class="stats" id="stats"></div>
+ <div class="lab">Where you veered off <span>tap one to hear it</span></div>
+ <div class="evs" id="evs"></div>
+</section>
+
+<style>
+details{margin-top:30px;border-top:1.5px solid var(--line);padding-top:14px}
+summary{font-weight:800;font-size:18px;cursor:pointer;min-height:44px;display:flex;align-items:center}
+details p{max-width:66ch;margin-top:12px}
+</style>
+<details>
+ <summary>How does a web page hear pitch?</summary>
+ <p><b>A sung note is a wave that repeats.</b> Sa at 261.6 Hz means the same wiggle happens 261.6 times a second. So the page slides a copy of your sound against itself and asks: <i>at what shift does it line up with itself best?</i> That shift is one period, and 1 ÷ period is your pitch. This is the YIN algorithm, done 50 times a second.</p>
+ <p><b>Why "cents" and not Hz?</b> Your ear hears ratios, not differences: 220→440 Hz feels like the same leap as 440→880 Hz (one octave each). So pitch is measured on a log scale. An octave is 1200 cents and a semitone is 100. Most listeners notice when you're 10–20 cents off.</p>
+ <p><b>Why any octave counts:</b> the page folds every pitch into one octave (it keeps only the remainder after dividing by 1200 cents). So a man's Sa and a woman's Sa an octave up both land on zero.</p>
+ <p><b>Why it "listens to the room" first:</b> before each take it measures how loud the room already is, including the shruti box coming back through the mic. Anything quieter than about twice that level is treated as background, not you.</p>
+ <p><b>How the shruti box is made:</b> each reed is two slightly mistuned buzzy waves (that tiny mistuning is what makes real reeds shimmer), softened by a filter and swelled by a slow "bellows" wave about every five seconds.</p>
+ <p class="mut" style="font-size:14px">Something to think about: why does a held note with vibrato still <i>sound</i> in tune even though the trace swings ±20¢? Hint: your brain averages.</p>
+</details>
+</div>
+
+<script>
+{
+/*CORE*/
+const STRICT={relaxed:[25,45],normal:[15,35],strict:[8,20]};
+const MAJOR=[0,2,4,5,7,9,11];
+const ALL=[0,1,2,3,4,5,6,7,8,9,10,11];
+// c = cents relative to A4 (440 Hz); tonic = semitone index from C
+function target(c,tonic,mode){
+  const rel=(((c-(tonic-9)*100)%1200)+1200)%1200;
+  const degs=mode==='hold'?[0]:mode==='major'?MAJOR:ALL;
+  let deg=0,dev=1e9;
+  for(const d of degs)for(const o of[-1200,0,1200]){const v=rel-(d*100+o);if(Math.abs(v)<Math.abs(dev)){dev=v;deg=d;}}
+  return{dev,deg};
+}
+function yin(x,off,W,sr,tMin,tMax,d){
+  let run=0;d[0]=1;
+  for(let t=1;t<=tMax;t++){let s=0;for(let j=0;j<W;j++){const v=x[off+j]-x[off+j+t];s+=v*v;}run+=s;d[t]=run>0?s*t/run:1;}
+  let tau=-1;
+  for(let t=tMin;t<=tMax;t++){if(d[t]<0.2){while(t<tMax&&d[t+1]<d[t])t++;tau=t;break;}}
+  if(tau<0)return null;
+  let b=tau;
+  if(tau>1&&tau<tMax){const a=d[tau-1],c=d[tau+1],den=a+c-2*d[tau];if(den>0)b=tau+(a-c)/(2*den);}
+  return sr/b;
+}
+function decimate(x,k){if(k<=1)return x;const n=Math.floor(x.length/k),y=new Float32Array(n);for(let i=0;i<n;i++){let s=0;for(let j=0;j<k;j++)s+=x[i*k+j];y[i]=s/k;}return y;}
+async function analyze(x,sr,prog,floor){
+  const hop=Math.round(sr*.02),W=Math.round(sr*.03),tMin=Math.floor(sr/1000),tMax=Math.ceil(sr/70);
+  const n=Math.max(0,Math.floor((x.length-W-tMax-1)/hop));
+  const d=new Float32Array(tMax+2),rms=new Float32Array(n);let peak=0;
+  for(let i=0;i<n;i++){let s=0;const o=i*hop;for(let j=0;j<W;j++)s+=x[o+j]*x[o+j];rms[i]=Math.sqrt(s/W);if(rms[i]>peak)peak=rms[i];}
+  const gate=Math.max(.004,peak*.07,(floor||0)*2),raw=[];
+  for(let i=0;i<n;i++){
+    let c=null;
+    if(rms[i]>gate){const f=yin(x,i*hop,W,sr,tMin,tMax,d);if(f&&f>65&&f<1100)c=1200*Math.log2(f/440);}
+    raw.push({t:(i*hop+W/2)/sr,c});
+    if(prog&&i%150===0){prog(i/n);await new Promise(r=>setTimeout(r,0));}
+  }
+  // median of 5 over voiced neighbours removes octave blips
+  const out=raw.map((f,i)=>{if(f.c==null)return f;const v=[];for(let j=i-2;j<=i+2;j++)if(raw[j]&&raw[j].c!=null)v.push(raw[j].c);v.sort((a,b)=>a-b);return{t:f.t,c:v[v.length>>1]};});
+  // drop voiced islands shorter than 80 ms
+  for(let i=0;i<out.length;){if(out[i].c==null){i++;continue;}let j=i;while(j<out.length&&out[j].c!=null)j++;if(j-i<4)for(let k=i;k<j;k++)out[k]={t:out[k].t,c:null};i=j;}
+  return out;
+}
+function summarize(frames,tonic,mode,strict){
+  const[gd,wn]=STRICT[strict];
+  const v=frames.filter(f=>f.c!=null).map(f=>({t:f.t,...target(f.c,tonic,mode)}));
+  if(!v.length)return null;
+  const inT=v.filter(p=>Math.abs(p.dev)<=gd).length/v.length;
+  const mean=v.reduce((s,p)=>s+p.dev,0)/v.length;
+  const sd=Math.sqrt(v.reduce((s,p)=>s+(p.dev-mean)**2,0)/v.length);
+  let best=0,cur=0,last=null;
+  for(const p of v){if(Math.abs(p.dev)<=gd){if(last!=null&&p.t-last<=.25)cur+=p.t-last;else cur=0;last=p.t;if(cur>best)best=cur;}else{last=null;cur=0;}}
+  const evs=[];let e=null;
+  for(const p of v){
+    if(Math.abs(p.dev)<=wn)continue;
+    if(e&&p.t-e.end<=.15){e.end=p.t;e.sum+=p.dev;e.n++;e.degs[p.deg]=(e.degs[p.deg]||0)+1;}
+    else{if(e)evs.push(e);e={start:p.t,end:p.t,sum:p.dev,n:1,degs:{[p.deg]:1}};}
+  }
+  if(e)evs.push(e);
+  const events=evs.filter(e=>e.end-e.start>=.25).map(e=>({start:e.start,end:e.end,dev:e.sum/e.n,deg:+Object.entries(e.degs).sort((a,b)=>b[1]-a[1])[0][0]}));
+  return{inT,mean,sd,best,events};
+}
+/*END CORE*/
+
+const $=id=>document.getElementById(id);
+const NOTES=['C','C♯','D','D♯','E','F','F♯','G','G♯','A','A♯','B'];
+const SW=['Sa','re','Re','ga','Ga','Ma','Ma♯','Pa','dha','Dha','ni','Ni'];
+const COL=['#0f8a5f','#c27a00','#d1123f'];
+const SETS={pa:{n:'Sa · Pa · Sa′',c:[-500,0,1200],h:'most ragas'},ma:{n:'Sa · Ma · Sa′',c:[-700,0,1200],h:'ragas without Pa'},sa:{n:'Sa · Sa′',c:[0,1200],h:'pure tonic'}};
+const MAXS=60,YR=60;
+const S={tonic:0,mode:'hold',strict:'normal',set:'pa',oct:3,vol:55,pb:'mix'};
+try{Object.assign(S,JSON.parse(localStorage.getItem('shrutiMon')||'{}'))}catch(e){}
+const save=()=>{try{localStorage.setItem('shrutiMon',JSON.stringify(S))}catch(e){}};
+let ac=null,frames=[],dur=24,isDemo=true,audio=null,audioV=null,audioM=null,urls=[],live=false,phase=null,stream=null,an=null,srcN=null,mixDest=null,recs=[],t0=0,floor=0;
+const hz=o=>440*2**((S.tonic-9)/12+(o-4));
+const fmt=s=>{s=Math.max(0,s);return Math.floor(s/60)+':'+String(Math.floor(s%60)).padStart(2,'0');};
+const cls=d=>{const[g,w]=STRICT[S.strict];d=Math.abs(d);return d<=g?0:d<=w?1:2;};
+const tg=c=>target(c,S.tonic,S.mode);
+const swName=deg=>SW[deg]+' ('+NOTES[(S.tonic+deg)%12]+')';
+function status(m,err){$('st').textContent=m||'';$('st').className=err?'err':'';}
+function getAC(){if(!ac)ac=new(window.AudioContext||window.webkitAudioContext)();if(ac.state==='suspended')ac.resume();return ac;}
+const radios=(el,name,items)=>{$(el).innerHTML=items.map(([v,a,b])=>`<label class="opt"><input type="radio" name="${name}" value="${v}"><span>${a}${b?`<em>${b}</em>`:''}</span></label>`).join('');};
+
+/* ---------- shruti box: reeds = two detuned buzzy waves, filtered, swelled by slow bellows ---------- */
+const sh={on:false,bus:null,bel:null,voices:[],ducked:false};
+function shBus(){
+  if(sh.bus)return sh.bus;
+  const a=getAC();
+  sh.bus=a.createGain();sh.bus.gain.value=0;sh.bus.connect(a.destination);
+  const lp=a.createBiquadFilter();lp.type='lowpass';lp.frequency.value=1700;lp.Q.value=.6;
+  const body=a.createBiquadFilter();body.type='peaking';body.frequency.value=650;body.Q.value=1;body.gain.value=5;
+  sh.bel=a.createGain();sh.bel.gain.value=.88;
+  const lfo=a.createOscillator(),depth=a.createGain();lfo.frequency.value=.19;depth.gain.value=.12;lfo.connect(depth);depth.connect(sh.bel.gain);lfo.start();
+  sh.bel.connect(lp);lp.connect(body);body.connect(sh.bus);
+  return sh.bus;
+}
+function shVoices(){
+  const a=getAC();shBus();
+  const old=sh.voices;sh.voices=[];
+  old.forEach(v=>{v.g.gain.setTargetAtTime(0,a.currentTime,.06);setTimeout(()=>v.o.forEach(o=>{try{o.stop()}catch(e){}}),500);});
+  if(!sh.on)return;
+  const cs=SETS[S.set].c,base=hz(S.oct);
+  cs.forEach(c=>{
+    const f=base*2**(c/1200),g=a.createGain();g.gain.value=0;
+    const o=[['sawtooth',-3,.55],['square',3,.25]].map(([type,det,lv])=>{const o=a.createOscillator(),og=a.createGain();o.type=type;o.frequency.value=f;o.detune.value=det;og.gain.value=lv;o.connect(og);og.connect(g);o.start();return o;});
+    g.connect(sh.bel);g.gain.setTargetAtTime((c===0?1:.75)/cs.length,a.currentTime,.12);
+    sh.voices.push({g,o});
+  });
+}
+function shLevel(){if(!sh.bus)return;sh.bus.gain.setTargetAtTime(sh.on&&!sh.ducked?(S.vol/100)*.45:0,ac.currentTime,.08);}
+function shUI(){$('shB').classList.toggle('on',sh.on);$('shL').textContent=sh.on?'Shruti box: on':'Shruti box: off';}
+$('shB').onclick=()=>{sh.on=!sh.on;shVoices();shLevel();shUI();};
+
+/* ---------- settings ---------- */
+radios('keys','k',NOTES.map((n,i)=>[i,n]));
+radios('sets','r',Object.entries(SETS).map(([k,v])=>[k,v.n,v.h]));
+radios('octs','o',[[2,'Lower'],[3,'Middle'],[4,'Higher']]);
+radios('modes','m',[['hold','Hold Sa','one long note'],['major','Major scale','Sa Re Ga Ma Pa Dha Ni'],['chrom','Any note','all 12 swaras']]);
+radios('stricts','s',Object.keys(STRICT).map(v=>[v,v[0].toUpperCase()+v.slice(1)]));
+radios('pbs','p',[['mix','Voice + shruti'],['voice','Voice only']]);
+function syncInputs(){
+  const pick=(n,v)=>{const el=document.querySelector(`input[name=${n}][value="${v}"]`);if(el)el.checked=true;};
+  pick('k',S.tonic);pick('r',S.set);pick('o',S.oct);pick('m',S.mode);pick('s',S.strict);pick('p',S.pb);
+  $('vol').value=S.vol;$('volH').textContent=S.vol+'%';
+  const[g,w]=STRICT[S.strict];$('tol').textContent=`green within ±${g}¢, red past ±${w}¢`;
+  $('octH').textContent='Sa = '+NOTES[S.tonic]+S.oct+' · '+hz(S.oct).toFixed(1)+' Hz';
+  $('noteW').textContent=NOTES[S.tonic];
+}
+document.addEventListener('change',e=>{
+  const t=e.target,n=t.name;if(!['k','r','o','m','s','p'].includes(n))return;
+  if(n==='k')S.tonic=+t.value;if(n==='r')S.set=t.value;if(n==='o')S.oct=+t.value;if(n==='m')S.mode=t.value;if(n==='s')S.strict=t.value;
+  if(n==='p'){S.pb=t.value;save();pickAudio();return;}
+  save();syncInputs();
+  if(sh.on&&(n==='k'||n==='r'||n==='o'))shVoices();
+  if(isDemo)makeDemo();
+  draw();results();
+});
+$('vol').addEventListener('input',e=>{S.vol=+e.target.value;$('volH').textContent=S.vol+'%';shLevel();save();});
+
+/* sample trace: a held Sa with vibrato, one flat sag and one sharp wobble */
+function makeDemo(){
+  frames=[];dur=24;const base=(S.tonic-9)*100-1200;
+  for(let t=0;t<dur;t+=.02){
+    const gap=(t>7.4&&t<7.9)||(t>15.2&&t<15.8)||t<.3||t>23.6;
+    let off=6*Math.sin(t*2*Math.PI*5.5)+3*Math.sin(t*1.3);
+    if(t>9&&t<11.5)off-=38*Math.sin((t-9)/2.5*Math.PI);
+    if(t>18&&t<19.4)off+=44*Math.sin((t-18)/1.4*Math.PI)+8*Math.sin(t*19);
+    if(t>3&&t<5)off+=6;
+    frames.push({t,c:gap?null:base+off});
+  }
+}
+
+/* ---------- the ECG strip ---------- */
+function draw(){
+  const cv=$('cv'),W=cv.clientWidth,H=cv.clientHeight,dpr=window.devicePixelRatio||1;
+  if(!W||!H)return;
+  if(cv.width!==Math.round(W*dpr)||cv.height!==Math.round(H*dpr)){cv.width=Math.round(W*dpr);cv.height=Math.round(H*dpr);}
+  const g=cv.getContext('2d');g.setTransform(dpr,0,0,dpr,0,0);g.clearRect(0,0,W,H);
+  const L=W<420?40:48,R=12,T=10,B=26,pw=W-L-R,ph=H-T-B,span=live?MAXS:Math.max(dur,1);
+  const X=t=>L+t/span*pw,Y=v=>T+ph/2-Math.max(-YR,Math.min(YR,v))/YR*(ph/2);
+  const ln=(a,b,c,d)=>{g.beginPath();g.moveTo(a,b);g.lineTo(c,d);g.stroke();};
+  g.fillStyle='#fff8f9';g.fillRect(L,T,pw,ph);
+  const[gd]=STRICT[S.strict];g.fillStyle='rgba(15,138,95,.09)';g.fillRect(L,Y(gd),pw,Y(-gd)-Y(gd));
+  g.lineWidth=1;
+  const pxs=pw/span,minor=pxs>=10?1:pxs>=4?2:5,major=minor*5;
+  for(let s=0;s<=span+1e-6;s+=minor){g.strokeStyle=Math.round(s/minor)%5===0?'#eeacbb':'#f8dbe1';ln(X(s),T,X(s),T+ph);}
+  for(let v=-YR;v<=YR;v+=10){g.strokeStyle=v===0?'#c7798b':v%50===0?'#eeacbb':'#f8dbe1';g.lineWidth=v===0?1.4:1;ln(L,Y(v),L+pw,Y(v));}
+  g.fillStyle='#5b6070';g.font='12px Manrope,system-ui,sans-serif';g.textAlign='right';g.textBaseline='middle';
+  [[50,'+50¢'],[0,'0'],[-50,'−50¢']].forEach(([v,s])=>g.fillText(s,L-6,Y(v)));
+  g.textAlign='center';g.textBaseline='top';
+  const lab=[1,2,5,10,15,30].find(v=>v*pxs>=56)||30;
+  for(let s=0;s<=span+1e-6;s+=lab){const x=X(s);if(x<W-16)g.fillText(fmt(s),x,T+ph+7);}
+  g.lineWidth=2.2;g.lineCap='round';g.lineJoin='round';
+  let p=null;
+  for(const f of frames){
+    if(f.c==null){p=null;continue;}
+    const d=tg(f.c).dev;
+    if(p&&f.t-p.t<.1&&Math.abs(d-p.d)<60){g.strokeStyle=COL[cls(d)];ln(X(p.t),Y(p.d),X(f.t),Y(d));}
+    else{g.fillStyle=COL[cls(d)];g.beginPath();g.arc(X(f.t),Y(d),1.2,0,7);g.fill();}
+    p={t:f.t,d};
+  }
+  if(live&&p){g.fillStyle=COL[cls(p.d)];g.beginPath();g.arc(X(p.t),Y(p.d),5,0,7);g.fill();}
+  if(audio&&!live&&!isDemo){const x=X(Math.min(audio.currentTime,span));g.strokeStyle='#14161f';g.lineWidth=2;ln(x,T,x,T+ph);}
+}
+const strip=new ResizeObserver(()=>draw());strip.observe($('cv'));
+
+function readout(c){
+  if(c==null){$('cents').textContent='—';$('cents').style.color='';$('needle').style.left='50%';return;}
+  const{dev,deg}=tg(c);
+  $('note').firstChild.textContent=SW[deg];$('noteW').textContent=NOTES[(S.tonic+deg)%12];
+  $('cents').textContent=(dev>=0?'+':'−')+Math.abs(Math.round(dev))+'¢';$('cents').style.color=COL[cls(dev)];
+  $('needle').style.left=(50+Math.max(-50,Math.min(50,dev/YR*50)))+'%';
+}
+
+/* ---------- results ---------- */
+function results(){
+  const r=summarize(frames,S.tonic,S.mode,S.strict);
+  $('resH').textContent=isDemo?'How the sample went':'How you did';
+  if(!r){$('stats').innerHTML='<p class="mut" style="grid-column:1/-1">No singing detected. Try again closer to the mic, lower the shruti volume, or use earphones.</p>';$('evs').innerHTML='';return;}
+  const m=Math.round(r.mean),tend=Math.abs(m)<5?'centred':m>0?`sharp by ${m}¢`:`flat by ${-m}¢`;
+  const st=[[Math.round(r.inT*100)+'%','of sung time in the green'],[tend,'average lean'],['±'+Math.round(r.sd)+'¢','wobble (lower is steadier)'],[r.best.toFixed(1)+'s','longest locked stretch']];
+  $('stats').innerHTML=st.map(([a,b],i)=>`<div class="stat"><b style="${i===0?'color:'+COL[r.inT>.7?0:r.inT>.4?1:2]:''}${i===1?';font-size:clamp(22px,4vw,28px)':''}">${a}</b><span>${b}</span></div>`).join('');
+  $('evs').innerHTML=r.events.length?r.events.slice(0,24).map(e=>`<button class="ev ${e.dev>0?'sharp':'flat'}" data-t="${e.start}"><b>${fmt(e.start)} · ${swName(e.deg)}</b><span>${Math.abs(Math.round(e.dev))}¢ ${e.dev>0?'sharp ↑':'flat ↓'} for ${(e.end-e.start).toFixed(1)}s</span></button>`).join(''):'<p class="mut">Nothing went past the red line. Clean run!</p>';
+}
+$('evs').addEventListener('click',e=>{const b=e.target.closest('.ev');if(!b)return;if(isDemo){status('That one is from the sample. Record or upload to hear your own.');return;}seek(+b.dataset.t-.4,true);});
+
+/* ---------- playback ---------- */
+function seek(t,play){if(!audio)return;audio.currentTime=Math.max(0,Math.min(t,dur));draw();tick();if(play&&audio.paused)togglePlay();}
+function tick(){$('time').textContent=fmt(audio?audio.currentTime:0)+' / '+fmt(dur);}
+function playLoop(){if(!audio||audio.paused)return;draw();tick();const cur=frames.find(f=>f.t>=audio.currentTime);if(cur)readout(cur.c);requestAnimationFrame(playLoop);}
+function setDuck(on){sh.ducked=on;shLevel();}
+function togglePlay(){
+  if(!audio)return;
+  if(audio.paused){
+    if(audio===audioM)setDuck(true); // the take already has the shruti in it
+    audio.play().then(()=>{$('playB').textContent='❚❚ Pause';playLoop();}).catch(()=>{setDuck(false);status('Playback was blocked. Tap Play again.',true);});
+  }else{audio.pause();setDuck(false);$('playB').textContent='▶ Play';}
+}
+function pickAudio(){
+  if(!audioV)return;
+  const t=audio?audio.currentTime:0,was=audio&&!audio.paused;
+  if(audio){audio.pause();setDuck(false);}
+  audio=S.pb==='mix'&&audioM?audioM:audioV;
+  try{audio.currentTime=t;}catch(e){}
+  $('playB').textContent='▶ Play';if(was)togglePlay();
+}
+$('playB').onclick=togglePlay;
+$('cv').addEventListener('pointerdown',e=>{if(!audio||live||isDemo)return;const r=$('cv').getBoundingClientRect(),L=r.width<420?40:48;seek((e.clientX-r.left-L)/(r.width-L-12)*dur,false);});
+
+/* ---------- recording ---------- */
+const lbuf=new Float32Array(2048);let ld=null;
+function micPitch(gate){
+  an.getFloatTimeDomainData(lbuf);
+  const k=Math.max(1,Math.round(ac.sampleRate/16000)),y=decimate(lbuf,k),sr=ac.sampleRate/k;
+  let s=0;for(let i=0;i<y.length;i++)s+=y[i]*y[i];
+  const rms=Math.sqrt(s/y.length);let c=null;
+  if(gate!=null&&rms>gate){const tMax=Math.ceil(sr/70);if(!ld||ld.length<tMax+2)ld=new Float32Array(tMax+2);const f=yin(y,0,y.length-tMax-1,sr,Math.floor(sr/1000),tMax,ld);if(f&&f>65&&f<1100)c=1200*Math.log2(f/440);}
+  return{rms,c};
+}
+function cleanup(){
+  if(stream)stream.getTracks().forEach(t=>t.stop());
+  try{srcN&&srcN.disconnect();}catch(e){}
+  try{sh.bus&&mixDest&&sh.bus.disconnect(mixDest);}catch(e){}
+  stream=srcN=mixDest=null;
+}
+function recUI(on,label){$('recB').classList.toggle('on',on);$('recL').textContent=label;}
+async function startRec(){
+  if(audio&&!audio.paused)togglePlay();
+  try{stream=await navigator.mediaDevices.getUserMedia({audio:{echoCancellation:false,noiseSuppression:false,autoGainControl:false}});}
+  catch(e){status('The microphone isn\'t available. Allow mic access for this site, or use "Upload a recording".',true);return;}
+  if(typeof MediaRecorder==='undefined'){cleanup();status('This browser can\'t record audio. Try Chrome or Safari, or upload a recording.',true);return;}
+  const a=getAC();srcN=a.createMediaStreamSource(stream);an=a.createAnalyser();an.fftSize=2048;srcN.connect(an);
+  // 1. listen to the room (and the shruti coming back through the mic)
+  phase='cal';recUI(true,'Cancel');$('playB').disabled=true;
+  const lv=[],c0=performance.now();
+  await new Promise(res=>{(function cal(){
+    if(phase!=='cal')return res();
+    const el=(performance.now()-c0)/1000;lv.push(micPitch(null).rms);
+    status('Listening to the room… '+Math.max(1,Math.ceil(1.5-el))+'  (stay quiet)');
+    el<1.5?requestAnimationFrame(cal):res();
+  })();});
+  if(phase!=='cal'){cleanup();return;}
+  lv.sort((p,q)=>p-q);floor=lv[Math.floor(lv.length*.9)]||0;
+  // 2. record: voice-only for analysis, voice + shruti for listening
+  mixDest=a.createMediaStreamDestination();srcN.connect(mixDest);shBus().connect(mixDest);
+  const takes={};recs=[];
+  const mk=(st,key)=>{try{const r=new MediaRecorder(st),ch=[];r.ondataavailable=e=>{if(e.data.size)ch.push(e.data);};r.onstop=()=>{takes[key]=new Blob(ch,{type:r.mimeType||'audio/webm'});finish();};r.start(250);recs.push(r);}catch(e){}};
+  const finish=()=>{if(Object.keys(takes).length<recs.length)return;if(!takes.v){cleanup();status('Recording failed in this browser. Try uploading instead.',true);return;}cleanup();loadTake(takes.v,takes.m||null,true);};
+  mk(stream,'v');mk(mixDest.stream,'m');
+  if(!recs.length){cleanup();phase=null;recUI(false,'Record');status('This browser can\'t record audio. Try uploading instead.',true);return;}
+  phase='rec';live=true;isDemo=false;frames=[];dur=0;$('tag').textContent='Recording';recUI(true,'Stop');
+  status(floor>.03?'The mic hears the shruti loudly. Lower its volume or use earphones for a cleaner reading. Sing!':'Sing! Recording stops by itself at one minute.');
+  t0=performance.now();liveLoop();
+}
+function liveLoop(){
+  if(!live)return;
+  const el=(performance.now()-t0)/1000;
+  if(el>=MAXS){stopRec();return;}
+  const last=frames.length?frames[frames.length-1].t:-1;
+  if(el-last>=.02){const r=micPitch(Math.max(.01,floor*2));frames.push({t:el,c:r.c});readout(r.c);}
+  $('time').textContent=fmt(el)+' / 1:00';draw();requestAnimationFrame(liveLoop);
+}
+function stopRec(){
+  if(phase==='cal'){phase=null;recUI(false,'Record');status('');$('playB').disabled=!audio;return;}
+  live=false;phase=null;recUI(false,'Record');
+  recs.forEach(r=>{if(r.state!=='inactive')r.stop();});
+}
+$('recB').onclick=()=>phase?stopRec():startRec();
+$('file').onchange=e=>{const f=e.target.files[0];e.target.value='';if(f){if(audio&&!audio.paused)togglePlay();floor=0;loadTake(f,null,false);}};
+
+async function loadTake(voice,mix,fromMic){
+  status('Analysing…');$('tag').textContent='Analysing';
+  try{
+    const arr=await voice.arrayBuffer(),a=getAC();
+    const buf=await new Promise((res,rej)=>{const p=a.decodeAudioData(arr,res,rej);if(p&&p.then)p.then(res,rej);});
+    const len=Math.min(buf.duration,MAXS);let x=null,sr=0;
+    for(const r of[16000,22050]){try{const oc=new OfflineAudioContext(1,Math.ceil(len*r),r),s=oc.createBufferSource();s.buffer=buf;s.connect(oc.destination);s.start();x=(await oc.startRendering()).getChannelData(0);sr=r;break;}catch(e){}}
+    if(!x){const k=Math.max(1,Math.round(buf.sampleRate/16000));x=decimate(buf.getChannelData(0).subarray(0,Math.floor(len*buf.sampleRate)),k);sr=buf.sampleRate/k;}
+    frames=await analyze(x,sr,p=>status('Analysing… '+Math.round(p*100)+'%'),fromMic?floor:0);
+    dur=len;isDemo=false;
+    if(audio){audio.pause();setDuck(false);}
+    urls.forEach(u=>URL.revokeObjectURL(u));urls=[];
+    const mkA=b=>{const u=URL.createObjectURL(b);urls.push(u);const el=new Audio(u);el.onended=()=>{setDuck(false);$('playB').textContent='▶ Play';draw();};return{el,u};};
+    const v=mkA(voice);audioV=v.el;audioM=null;
+    let keep=v.u,kb=voice;
+    if(mix){const m=mkA(mix);audioM=m.el;keep=m.u;kb=mix;}
+    audio=null;pickAudio();
+    $('pbRow').hidden=!fromMic;$('pbs').hidden=!audioM;
+    const ext=/mp4|aac|m4a/.test(kb.type)?'m4a':/ogg/.test(kb.type)?'ogg':'webm';
+    $('dl').href=keep;$('dl').download='shruti-take-'+NOTES[S.tonic].replace('♯','sharp')+'.'+ext;
+    $('playB').disabled=false;$('tag').textContent=fromMic?'Your take':'Your recording';
+    status(buf.duration>MAXS+.5?'Only the first minute was analysed. Tap the strip to jump anywhere.':'Tap the strip to jump anywhere, then press Play.');
+    readout(null);tick();draw();results();
+  }catch(e){status('Couldn\'t read that audio. Try an MP3, M4A or WAV file.',true);$('tag').textContent=isDemo?'Sample trace':'';}
+}
+
+syncInputs();shUI();makeDemo();draw();results();
+}
+</script>
+</body></html>
