@@ -1,6 +1,342 @@
 {
- "updated": "2026-12-08T17:15:26+00:00",
+ "updated": "2026-12-09T02:15:08+00:00",
  "items": [
+  {
+   "topic": "facts",
+   "kind": "fact",
+   "title": "Why a 'jiffy' is a real time",
+   "body": "'In a jiffy' sounds vague, but scientists have borrowed it as a unit. In physics, the chemist Gilbert Lewis proposed a jiffy as the time light takes to travel one centimetre, about 33 picoseconds. In computing, a jiffy is one tick of a system's timer interrupt, which in Linux is often 1, 4 or 10 milliseconds depending on configuration.",
+   "q": "What is a jiffy in Linux?",
+   "a": "One tick of the kernel's timer interrupt.",
+   "edition": "2026-12-09-am",
+   "order": 29,
+   "id": "2026-12-09-am-029"
+  },
+  {
+   "topic": "chess",
+   "kind": "idea",
+   "title": "Rest days are part of the match",
+   "body": "World Championship matches build in rest days, and players use them differently: some prepare openings for hours, others walk, sleep or play football. After a loss, a rest day is a chance to reset as much as to study. Chess is long enough that calm decision-making matters as much as preparation.",
+   "hook": "Wonder: what would a 'rest day' between your own hard tasks look like?",
+   "edition": "2026-12-09-am",
+   "order": 28,
+   "id": "2026-12-09-am-028"
+  },
+  {
+   "topic": "mind",
+   "kind": "recall",
+   "title": "Quick retrieval: this edition",
+   "body": "Try answering before you peek: 1. In Raft, who accepts writes? 2. Who set up a private observatory in Madras in 1786? 3. What are the four parts of kishōtenketsu? 4. Where should you look for the Geminid radiant? 5. What did Hedy Lamarr co-patent in 1942?",
+   "q": "Answers",
+   "a": "1. The leader. 2. William Petrie. 3. Ki, shō, ten, ketsu. 4. Near Castor in Gemini. 5. Frequency hopping.",
+   "edition": "2026-12-09-am",
+   "order": 27,
+   "id": "2026-12-09-am-027"
+  },
+  {
+   "topic": "wisdom",
+   "kind": "quote",
+   "title": "Saying and doing",
+   "who": "Thirukkural 664 (own rendering)",
+   "body": "To say a thing is easy for anyone; to do it the way you said it is the hard part.",
+   "edition": "2026-12-09-am",
+   "order": 26,
+   "id": "2026-12-09-am-026"
+  },
+  {
+   "topic": "writing",
+   "kind": "poem",
+   "title": "Morning, the newspaper on the step",
+   "who": "Original",
+   "body": "It lands with a soft slap,\nrolled tight, rubber-banded,\nthe whole world folded small enough\nto carry in one hand.\nI leave it for a while.\nThe tea first.\nThe sky first.\nThe world can wait\nuntil the kettle sings.",
+   "edition": "2026-12-09-am",
+   "order": 25,
+   "id": "2026-12-09-am-025"
+  },
+  {
+   "topic": "craft",
+   "kind": "idea",
+   "title": "Amdahl's law: the part you can't speed up",
+   "body": "If 90% of a job can run in parallel and 10% must run one step at a time, even infinite processors can't make it more than 10× faster, because that serial 10% remains. Gene Amdahl made this point in 1967. Before adding more machines or threads, find the serial part: a single lock, one database, one queue. That's where the ceiling lives.",
+   "q": "If 10% of a task is serial, what's the maximum speed-up from parallelism?",
+   "a": "10×.",
+   "edition": "2026-12-09-am",
+   "order": 24,
+   "id": "2026-12-09-am-024"
+  },
+  {
+   "topic": "space",
+   "kind": "fact",
+   "title": "The Pale Blue Dot",
+   "body": "On 14 February 1990, Voyager 1, about 6 billion kilometres away, turned its camera back toward home at Carl Sagan's suggestion. In the photo, Earth is a speck less than a single pixel across, sitting in a band of scattered sunlight. Every place anyone has ever known fits inside that dot.",
+   "hook": "Wonder: what feels big today that would fit inside that pixel?",
+   "edition": "2026-12-09-am",
+   "order": 23,
+   "id": "2026-12-09-am-023"
+  },
+  {
+   "topic": "computing",
+   "kind": "fact",
+   "title": "Jacquard's loom read punched cards, 1804",
+   "body": "Around 1804 Joseph Marie Jacquard in France built a loom controlled by a chain of punched cards. Each card's holes decided which threads lifted for one row of the pattern, so a complex design became a stack of cards. Charles Babbage later planned to use cards like these to feed instructions and numbers to his Analytical Engine.",
+   "q": "What did each Jacquard card control?",
+   "a": "Which threads were lifted for one row of the weave.",
+   "edition": "2026-12-09-am",
+   "order": 22,
+   "id": "2026-12-09-am-022"
+  },
+  {
+   "topic": "adhd",
+   "kind": "tip",
+   "title": "Stop in the middle on purpose",
+   "body": "Ending a work session at a neat finish line makes tomorrow's start feel blank. Try stopping mid-step instead: half-way through a paragraph, or with the next line of code written as a comment. Tomorrow you'll start with something obvious to do, which is the hardest part of getting going.",
+   "q": "Why stop mid-step at the end of a session?",
+   "a": "So the next session starts with an obvious first action.",
+   "edition": "2026-12-09-am",
+   "order": 21,
+   "id": "2026-12-09-am-021"
+  },
+  {
+   "topic": "facts",
+   "kind": "fact",
+   "title": "Cats can't taste sweetness",
+   "body": "Cats lack a working version of one of the two genes needed for the sweet-taste receptor, so sugar likely tastes like nothing much to them. That fits their diet: as strict meat-eaters, they never needed to find ripe fruit. A cat's interest in your ice cream is probably about the fat and the smell.",
+   "hook": "Wonder: what flavours might exist that our own tongues can't detect?",
+   "edition": "2026-12-09-am",
+   "order": 20,
+   "id": "2026-12-09-am-020"
+  },
+  {
+   "topic": "ai",
+   "kind": "news",
+   "title": "Lumine2: an open agent that plays games by watching the screen",
+   "body": "Lumine Research released Lumine2, a 10-billion-parameter open model that plays video games from screenshots alone, sending a keyboard or mouse action every 200 milliseconds. The team reports it finished long story games in about a day of play time and runs in real time on one high-end consumer GPU. Weights and thousands of hours of gameplay data are out under Apache 2.0. Because it controls real input, the authors suggest running it on a separate machine or virtual machine.",
+   "source": {
+    "name": "AI Weekly",
+    "url": "https://aiweekly.co/alerts/lumine2-opens-10b-game-agent-that-beats-cyberpunk-in-237h"
+   },
+   "edition": "2026-12-09-am",
+   "order": 19,
+   "id": "2026-12-09-am-019"
+  },
+  {
+   "topic": "history",
+   "kind": "fact",
+   "title": "Madras Observatory began at home, 1786",
+   "body": "In 1786 William Petrie, an East India Company officer, set up a private observatory at his home in Madras. When he left, the Company took over his instruments, and from 1792 it ran as the Madras Observatory, used for timekeeping, mapping and star positions. Over a century later, its solar work moved to the hills of Kodaikanal, where the skies were clearer.",
+   "q": "Who started the private observatory that became the Madras Observatory?",
+   "a": "William Petrie, in 1786.",
+   "edition": "2026-12-09-am",
+   "order": 18,
+   "id": "2026-12-09-am-018"
+  },
+  {
+   "topic": "writing",
+   "kind": "idea",
+   "title": "Kishōtenketsu: a story without a fight",
+   "body": "Kishōtenketsu is a four-part structure from Chinese and Japanese poetry. Ki introduces, shō develops, ten brings an unexpected turn, and ketsu draws things together. The turn isn't a conflict; it's a shift in view, a new element that changes how you see the first two parts. It's a gentle way to build a story where nobody has to lose.",
+   "q": "What happens in the 'ten' part of kishōtenketsu?",
+   "a": "An unexpected turn or shift in perspective, not necessarily a conflict.",
+   "edition": "2026-12-09-am",
+   "order": 17,
+   "id": "2026-12-09-am-017"
+  },
+  {
+   "topic": "mind",
+   "kind": "idea",
+   "title": "Incubation: the answer in the shower",
+   "body": "Psychologists call it incubation: stepping away from a stuck problem and coming back often helps. Reviews of many experiments find a real, modest effect, strongest when the break involves a light, undemanding activity rather than another hard task. A walk, the dishes or a shower gives your mind room to drop the wrong path it was stuck on.",
+   "hook": "Wonder: which problem have you been staring at that might need a walk instead?",
+   "edition": "2026-12-09-am",
+   "order": 16,
+   "id": "2026-12-09-am-016"
+  },
+  {
+   "topic": "space",
+   "kind": "news",
+   "title": "Geminids from India: stay up past midnight",
+   "body": "The Geminids peak around 7:30 pm IST on 14 December, but from India that's too early: the shower's radiant, near Castor in Gemini, is barely rising then (and hasn't yet risen in Mumbai or Chennai). It climbs high by around 11 pm and is nearly overhead around 2 am, so the nights of 13 and 14 December after midnight are the ones to watch. The crescent Moon sets in the evening, leaving the sky dark.",
+   "q": "Why is the official Geminid peak time poor for viewers in India?",
+   "a": "The radiant is still very low or below the horizon at 7:30 pm IST.",
+   "source": {
+    "name": "Business Today",
+    "url": "https://www.businesstoday.in/science/photo/up-to-150-meteors-an-hour-when-to-watch-the-geminids-from-delhi-mumbai-and-chennai-570309-2026-11-30"
+   },
+   "edition": "2026-12-09-am",
+   "order": 15,
+   "id": "2026-12-09-am-015"
+  },
+  {
+   "topic": "craft",
+   "kind": "tip",
+   "title": "Java 8: computeIfAbsent for grouping",
+   "body": "Instead of checking whether a key exists, creating a list and putting it back, write: map.computeIfAbsent(key, k -> new ArrayList<>()).add(value). It returns the existing list or creates and stores a new one in a single call. One caution: don't modify the same map from inside the function you pass in.",
+   "q": "What does computeIfAbsent return when the key is already present?",
+   "a": "The existing value, without calling the function.",
+   "edition": "2026-12-09-am",
+   "order": 14,
+   "id": "2026-12-09-am-014"
+  },
+  {
+   "topic": "wisdom",
+   "kind": "quote",
+   "title": "Within is the fountain",
+   "who": "Marcus Aurelius, Meditations 7.59 (tr. George Long)",
+   "body": "Look within. Within is the fountain of good, and it will ever bubble up, if thou wilt ever dig.",
+   "edition": "2026-12-09-am",
+   "order": 13,
+   "id": "2026-12-09-am-013"
+  },
+  {
+   "topic": "ai",
+   "kind": "news",
+   "title": "Claris lets coding agents build FileMaker apps",
+   "body": "Claris, Apple's software subsidiary, opened early access on 2 December to an Agentic Development Kit for FileMaker Pro. It lets coding agents such as Claude Code and OpenAI's Codex open FileMaker files and change tables, layouts and scripts from plain-language requests. Changes come back as readable scripts a developer can review before shipping. The preview build runs beside the normal app; general release is planned for early 2027.",
+   "source": {
+    "name": "The Outpost",
+    "url": "https://theoutpost.ai/news-story/apple-s-claris-lets-ai-coding-agents-build-filemaker-apps-34494/"
+   },
+   "edition": "2026-12-09-am",
+   "order": 12,
+   "id": "2026-12-09-am-012"
+  },
+  {
+   "topic": "writing",
+   "kind": "story",
+   "title": "The tailor's last button",
+   "who": "Original",
+   "body": "Every shirt Ramesh stitched came with one spare button sewn inside the hem. 'Buttons get lost,' he said, 'and lost things make people feel careless.' Years later, a man returned with a shirt soft from washing. 'I never needed it,' he said, 'but every time I saw it, I felt someone had thought ahead for me.' Ramesh smiled and threaded his needle. That was the whole idea.",
+   "edition": "2026-12-09-am",
+   "order": 11,
+   "id": "2026-12-09-am-011"
+  },
+  {
+   "topic": "computing",
+   "kind": "fact",
+   "title": "Hedy Lamarr's hopping signal",
+   "body": "In 1942 the film actress Hedy Lamarr and composer George Antheil received a US patent for 'frequency hopping': a radio signal that jumps between frequencies in a pattern known to sender and receiver, making it hard to jam. Their design used a paper roll, like a player piano's, to keep both ends in step. The idea of spreading a signal across many frequencies later became part of the background to technologies like Bluetooth.",
+   "hook": "Wonder: what idea from your hobby might solve a problem in your work?",
+   "edition": "2026-12-09-am",
+   "order": 10,
+   "id": "2026-12-09-am-010"
+  },
+  {
+   "topic": "facts",
+   "kind": "fact",
+   "title": "Benford's law: why 1 leads so often",
+   "body": "In many real-world lists of numbers, such as river lengths, town populations and street addresses, about 30% start with the digit 1, and only about 5% start with 9. This is Benford's law, noticed by Simon Newcomb in 1881 and studied by Frank Benford in 1938. It shows up when numbers span several orders of magnitude: to grow from 1 to 2 takes doubling, but from 9 to 10 is just an 11% step.",
+   "q": "Roughly what share of numbers in such datasets start with 1?",
+   "a": "About 30%.",
+   "edition": "2026-12-09-am",
+   "order": 9,
+   "id": "2026-12-09-am-009"
+  },
+  {
+   "topic": "chess",
+   "kind": "idea",
+   "title": "A knight on the rim",
+   "body": "'A knight on the rim is dim' is an old coaching rhyme. In the centre a knight can reach up to eight squares; on the edge only four, and in a corner just two. Knights are slow travellers, so a misplaced one takes several moves to return. The exceptions are real: sometimes a rim knight is heading somewhere useful. But it's a good question to ask before every Na3 or Nh6: where does this knight go next?",
+   "edition": "2026-12-09-am",
+   "order": 8,
+   "id": "2026-12-09-am-008"
+  },
+  {
+   "topic": "mind",
+   "kind": "idea",
+   "title": "The pre-mortem",
+   "body": "Psychologist Gary Klein suggested a simple step before starting a project: imagine it's six months later and the project has failed, then everyone writes down why. Picturing the failure as already happened makes it easier to name problems that politeness or optimism would hide. You end up with a list of risks to fix while they're still cheap.",
+   "q": "What do you imagine in a pre-mortem?",
+   "a": "That the project has already failed, then you list the reasons.",
+   "edition": "2026-12-09-am",
+   "order": 7,
+   "id": "2026-12-09-am-007"
+  },
+  {
+   "topic": "history",
+   "kind": "fact",
+   "title": "Dholavira, a city that saved its rain",
+   "body": "On Khadir island in the Rann of Kutch, the Harappan city of Dholavira caught water from two seasonal streams and led it into a chain of large reservoirs, some cut into the rock. In a dry land, its people planned for the monsoon rather than waiting on it. A signboard of ten large Harappan signs was also found near its northern gate. UNESCO named Dholavira a World Heritage Site in 2021.",
+   "hook": "Wonder: what would your week look like if you built 'reservoirs' for the good days?",
+   "edition": "2026-12-09-am",
+   "order": 6,
+   "id": "2026-12-09-am-006"
+  },
+  {
+   "topic": "craft",
+   "kind": "idea",
+   "title": "Raft: agree by following one leader",
+   "body": "Raft (Ongaro and Ousterhout, 2014) was designed to be an understandable consensus algorithm. The servers elect one leader per numbered 'term'. Only the leader accepts writes; it appends them to its log and copies them to the followers. An entry counts as committed once a majority has stored it. If followers stop hearing heartbeats, one waits a random timeout, asks for votes, and becomes the next leader. The random timeouts are what keep elections from colliding forever.",
+   "q": "In Raft, when is a log entry considered committed?",
+   "a": "When a majority of servers have stored it.",
+   "edition": "2026-12-09-am",
+   "order": 5,
+   "id": "2026-12-09-am-005"
+  },
+  {
+   "topic": "adhd",
+   "kind": "tip",
+   "title": "Bend the tomato timer to fit you",
+   "body": "The Pomodoro method (Francesco Cirillo, late 1980s) uses 25 minutes of work and a 5-minute break. Twenty-five is a suggestion, not a law. If your attention fades at 12 minutes, use 12, and stop while it still feels doable. A short block you actually finish beats a long one you dread. Grow the length only when the short one starts to feel easy.",
+   "q": "How long is a classic Pomodoro work block?",
+   "a": "25 minutes, then a 5-minute break.",
+   "edition": "2026-12-09-am",
+   "order": 4,
+   "id": "2026-12-09-am-004"
+  },
+  {
+   "topic": "space",
+   "kind": "news",
+   "title": "Roman's nine-hour look at Fornax A",
+   "body": "One of the Roman Space Telescope's first images is a single nine-hour frame of Fornax A (NGC 1316), a big galaxy roughly 60–65 million light-years away, with the spiral NGC 1317 sitting just beside it. Around Fornax A you can see faint shells and a soft haze of stars. Those ripples are the leftovers of smaller galaxies it swallowed long ago, like rings that stay on a pond after stones fall in.",
+   "q": "What do the faint shells around Fornax A tell astronomers?",
+   "a": "That it has merged with smaller galaxies in the past.",
+   "source": {
+    "name": "NASA Science",
+    "url": "https://science.nasa.gov/asset/roman/fornax-a/"
+   },
+   "edition": "2026-12-09-am",
+   "order": 3,
+   "id": "2026-12-09-am-003"
+  },
+  {
+   "topic": "ai",
+   "kind": "news",
+   "title": "Truss: a language that expects AI to write the code",
+   "body": "Bret Taylor has put an open-source prototype language called Truss on GitHub under the Apache 2.0 licence. The idea: agents write the code, humans check the promises. You state a 'contract' (what a function must do), and any implementation must ship a proof that it keeps the contract. Checking a proof is much cheaper than making one, so libraries prove things once and everyone downstream reuses the result. Taylor calls it 'just a prototype': no production users, no stability promise yet.",
+   "hook": "Wonder: if machines write most code, should our languages be designed for the reader who verifies rather than the writer who types?",
+   "source": {
+    "name": "The Outpost",
+    "url": "https://theoutpost.ai/news-story/a-new-programming-language-assumes-ai-wrote-the-code-34511/"
+   },
+   "edition": "2026-12-09-am",
+   "order": 2,
+   "id": "2026-12-09-am-002"
+  },
+  {
+   "topic": "writing",
+   "kind": "poem",
+   "title": "Wednesday, the steel tumbler",
+   "who": "Original",
+   "body": "Filter coffee poured high,\nfrom tumbler to davara and back,\na brown ribbon in the air\nthat never quite spills.\nI am learning to do the day like this —\nlift, pour, cool a little,\nand trust the hand to find the cup.",
+   "edition": "2026-12-09-am",
+   "order": 1,
+   "id": "2026-12-09-am-001"
+  },
+  {
+   "topic": "chess",
+   "kind": "news",
+   "title": "Geneva: Sindarov wins Game 12 on his birthday, leads 7–5",
+   "body": "Game 12 began with a Petrov Defence and Gukesh, with White, tried a fresh idea early. Later the e-file slipped from his grip, Black's bishops grew strong, and Sindarov finished with a queen sacrifice on e2. Gukesh resigned after 33 moves. Sindarov played it on his birthday and called it the best day of his life. He now leads 7–5 and needs half a point more. Today, 9 December, is a rest day; Game 13 is on Thursday with Gukesh playing Black.",
+   "q": "After Game 12, how many more points does Sindarov need to win the match?",
+   "a": "Half a point (he leads 7–5; 7.5 wins).",
+   "source": {
+    "name": "FIDE",
+    "url": "https://www.fide.com/salesforce-fide-world-championship-match-2026-game-12-sindarov-scores-crucial-birthday-victory/"
+   },
+   "edition": "2026-12-09-am",
+   "order": 0,
+   "id": "2026-12-09-am-000"
+  },
   {
    "topic": "mind",
    "kind": "recall",
@@ -9752,347 +10088,6 @@
    "edition": "2026-11-24-pm",
    "order": 20,
    "id": "2026-11-24-pm-020"
-  },
-  {
-   "topic": "facts",
-   "kind": "fact",
-   "title": "A pineapple is many fruits at once",
-   "body": "A pineapple grows from a cluster of over a hundred small flowers. Each flower forms a little fruit, and they all fuse around a central stem into one. The diamond pattern on the skin is the map: every 'eye' was once its own flower.",
-   "q": "What is each 'eye' on a pineapple's skin?",
-   "a": "A separate flower's fruit, fused with the others.",
-   "edition": "2026-11-24-pm",
-   "order": 19,
-   "id": "2026-11-24-pm-019"
-  },
-  {
-   "topic": "writing",
-   "kind": "idea",
-   "title": "Give the character a small want in every scene",
-   "body": "Even in a quiet scene, let someone want something small: a seat by the window, the last biscuit, to leave before the rain. A small want gives the scene direction, and the reader leans in to see whether they'll get it. Big goals carry a story; small wants carry a page.",
-   "hook": "Wonder: what does your character want in the next five minutes?",
-   "edition": "2026-11-24-pm",
-   "order": 18,
-   "id": "2026-11-24-pm-018"
-  },
-  {
-   "topic": "craft",
-   "kind": "idea",
-   "title": "Fencing tokens: proof you still hold the lock",
-   "body": "A lease can expire while a worker is paused, say during a long garbage-collection stop, and then two workers both think they own the lock. Fencing tokens fix this. Each time the lock is granted, the lock service hands out a number that always goes up. The worker sends it with every write, and the storage rejects any write carrying a number older than one it has already seen.",
-   "q": "What does storage do with a write carrying an old fencing token?",
-   "a": "Rejects it, because a newer lock holder has already written.",
-   "edition": "2026-11-24-pm",
-   "order": 17,
-   "id": "2026-11-24-pm-017"
-  },
-  {
-   "topic": "wisdom",
-   "kind": "quote",
-   "title": "Small help, at the right time",
-   "body": "Help given in the hour of need, however small, is larger than the whole world.",
-   "who": "Thirukkural 102 (own rendering)",
-   "edition": "2026-11-24-pm",
-   "order": 16,
-   "id": "2026-11-24-pm-016"
-  },
-  {
-   "topic": "chess",
-   "kind": "idea",
-   "title": "The Berlin Wall",
-   "body": "The Berlin Defence is old, but it became famous in 2000, when Vladimir Kramnik used it against Garry Kasparov in their World Championship match in London. Kasparov's 1.e4 kept running into it and never broke through. Kramnik won the match without losing a game, and the opening earned the nickname 'the Berlin Wall'. Its trick is an early queen trade: White gets a small edge, Black gets a very solid position.",
-   "q": "Who made the Berlin Defence famous, and against whom?",
-   "a": "Kramnik, against Kasparov in the 2000 World Championship.",
-   "edition": "2026-11-24-pm",
-   "order": 15,
-   "id": "2026-11-24-pm-015"
-  },
-  {
-   "topic": "space",
-   "kind": "news",
-   "title": "A shock wave in the Milky Way's bar",
-   "body": "A University of Sydney team led by Hillary Davis used simulations and the positions of masers (natural microwave 'lasers' in gas clouds) to study the bar of stars at our galaxy's centre. They suggest the bar drives shock fronts that squeeze gas and set off star formation, and that part of what we call the Norma arm may really be a star-forming lane along the bar's edge. They estimate the bar stretches about 14,000 light-years.",
-   "hook": "Wonder: how do you map a galaxy you can only see from the inside?",
-   "source": {
-    "name": "ScienceDaily, 23 Nov 2026",
-    "url": "https://www.sciencedaily.com/releases/2026/11/261122060329.htm"
-   },
-   "edition": "2026-11-24-pm",
-   "order": 14,
-   "id": "2026-11-24-pm-014"
-  },
-  {
-   "topic": "mind",
-   "kind": "idea",
-   "title": "Practise the way you'll use it",
-   "body": "Psychologists call it transfer-appropriate processing: memory works best when the way you learn matches the way you'll later need the knowledge. In a 1977 study, people who studied words by their sounds did better on a rhyming test than people who studied meanings, and the other way round. So if you'll need to explain a design aloud, practise explaining it aloud, not just re-reading notes.",
-   "q": "What is transfer-appropriate processing?",
-   "a": "Memory works best when learning matches the way it'll be used later.",
-   "edition": "2026-11-24-pm",
-   "order": 13,
-   "id": "2026-11-24-pm-013"
-  },
-  {
-   "topic": "ai",
-   "kind": "news",
-   "title": "A question-answering model that fits on a floppy",
-   "body": "A hobby project called Tiny 2.1 is a question-answering model with about 367,000 parameters, small enough to fit on a floppy disk and run on old 486 and Pentium PCs. It's a playful reminder that 'language model' covers a huge range of sizes, from data-centre giants to something your 1995 computer could load.",
-   "hook": "Wonder: what's the smallest useful thing a model could know?",
-   "source": {
-    "name": "The Neuron, 23 Nov 2026",
-    "url": "https://www.theneuron.ai/digest/everything-that-happened-in-ai-today-monday-november-23-2026/"
-   },
-   "edition": "2026-11-24-pm",
-   "order": 12,
-   "id": "2026-11-24-pm-012"
-  },
-  {
-   "topic": "history",
-   "kind": "fact",
-   "title": "Sittanavasal's painted lotus pond",
-   "body": "Near Pudukkottai in Tamil Nadu, a small rock-cut Jain cave temple at Sittanavasal still holds traces of old murals on its ceiling, often dated to around the 9th century. The best-known shows a lotus pond: fish, ducks, elephants and people gathering flowers, painted in soft earthy colours. It's one of the rare places where early Tamil painting survives at all.",
-   "q": "What is the famous painting on Sittanavasal's ceiling?",
-   "a": "A lotus pond with fish, ducks, elephants and flower gatherers.",
-   "edition": "2026-11-24-pm",
-   "order": 11,
-   "id": "2026-11-24-pm-011"
-  },
-  {
-   "topic": "writing",
-   "kind": "story",
-   "title": "The bookbinder's thread",
-   "body": "Every evening the bookbinder sewed one old book back together. Tonight it was a school atlas, its pages loose as leaves. Inside the back cover a child had once drawn a road between two countries that weren't neighbours, and labelled it 'my bridge'. He sewed carefully around the drawing, so the road would stay exactly where it was, and left the atlas on the counter for morning.",
-   "who": "Original",
-   "edition": "2026-11-24-pm",
-   "order": 10,
-   "id": "2026-11-24-pm-010"
-  },
-  {
-   "topic": "adhd",
-   "kind": "tip",
-   "title": "Put the reward right after the step",
-   "body": "Rewards that arrive 'at the end of the month' often feel weightless to an ADHD brain, which tends to favour what's close in time. So shrink the gap: the tea comes right after the first email, the walk right after the form is sent. A small reward now often does more than a big one later.",
-   "hook": "Wonder: what tiny treat could sit right after your next dull task?",
-   "edition": "2026-11-24-pm",
-   "order": 9,
-   "id": "2026-11-24-pm-009"
-  },
-  {
-   "topic": "craft",
-   "kind": "tip",
-   "title": "Java 8: Map.merge for counting",
-   "body": "Counting words used to mean a get, a null check and a put. Map.merge does it in one line:\n\ncounts.merge(word, 1, Integer::sum);\n\nIf the key is missing, the value 1 is put in. If it's there, the old and new values are combined with Integer::sum. And if your function ever returns null, the key is removed.",
-   "q": "What happens in Map.merge if the remapping function returns null?",
-   "a": "The key is removed from the map.",
-   "edition": "2026-11-24-pm",
-   "order": 8,
-   "id": "2026-11-24-pm-008"
-  },
-  {
-   "topic": "facts",
-   "kind": "fact",
-   "title": "Dolphins sleep with half a brain",
-   "body": "Bottlenose dolphins rest one half of their brain at a time while the other half stays alert, often keeping one eye open. It lets them keep surfacing to breathe and keep track of their group. Scientists call it unihemispheric sleep; some birds do it too.",
-   "q": "How do dolphins sleep without forgetting to breathe?",
-   "a": "One brain half rests while the other stays awake.",
-   "edition": "2026-11-24-pm",
-   "order": 7,
-   "id": "2026-11-24-pm-007"
-  },
-  {
-   "topic": "chess",
-   "kind": "news",
-   "title": "Game 1 in Geneva opens with a Berlin",
-   "body": "The World Championship match between Gukesh and Javokhir Sindarov began on Tuesday at the Fondation Martin Bodmer near Geneva. Sindarov, with White, opened 1.e4, and Gukesh answered with the Berlin Defence of the Ruy Lopez (1.e4 e5 2.Nf3 Nc6 3.Bb5 Nf6), one of the most solid replies in chess. The match runs up to 14 games, first to 7½ points.",
-   "hook": "Wonder: why would a player choose the quietest defence in the very first game?",
-   "source": {
-    "name": "ChessBase India, live coverage, 24 Nov 2026",
-    "url": "https://chessbase.in/live/fide-world-championship-2026-2"
-   },
-   "edition": "2026-11-24-pm",
-   "order": 6,
-   "id": "2026-11-24-pm-006"
-  },
-  {
-   "topic": "space",
-   "kind": "news",
-   "title": "Europa's sodium cloud seems to come from its ocean",
-   "body": "Europa, Jupiter's icy moon, is wrapped in a faint cloud of sodium tens of thousands of kilometres across. Using about two decades of observations from the Keck telescopes, a team led by Emma Lovett at Boston University found the cloud stays remarkably steady even when Io's volcanoes and Jupiter's surroundings change. Their conclusion: the sodium most likely comes up from Europa's own salty ocean beneath the ice. They are now looking for magnesium with Hubble.",
-   "q": "Where does Europa's sodium most likely come from?",
-   "a": "Its salty ocean under the ice, rather than from Io.",
-   "source": {
-    "name": "Universe Today, 23 Nov 2026",
-    "url": "https://www.universetoday.com/articles/new-research-reveals-europas-sodium-cloud-originated-from-its-interior-ocean"
-   },
-   "edition": "2026-11-24-pm",
-   "order": 5,
-   "id": "2026-11-24-pm-005"
-  },
-  {
-   "topic": "computing",
-   "kind": "fact",
-   "title": "176 tiny pictures, 1999",
-   "body": "In 1999 Shigetaka Kurita designed a set of 176 emoji for NTT DoCoMo's i-mode phone service in Japan. Each was drawn on a grid of just 12 by 12 pixels: a sun, a cloud, a heart, a little umbrella. It wasn't the very first emoji set, but it was the one that made them popular, and in 2016 New York's Museum of Modern Art added it to its collection.",
-   "hook": "Wonder: which feeling would you find hardest to draw in 144 pixels?",
-   "edition": "2026-11-24-pm",
-   "order": 4,
-   "id": "2026-11-24-pm-004"
-  },
-  {
-   "topic": "wisdom",
-   "kind": "quote",
-   "title": "Not how long, but how well",
-   "body": "As with a play, so with a life: what matters is not how long it runs, but how well it is acted.",
-   "who": "Seneca, Letters 77 (own rendering)",
-   "edition": "2026-11-24-pm",
-   "order": 3,
-   "id": "2026-11-24-pm-003"
-  },
-  {
-   "topic": "ai",
-   "kind": "news",
-   "title": "Google lets a judge model check an agent's tool calls",
-   "body": "Google has put 'semantic governance policies' into preview on its Gemini agent platform. You write the rules in plain language, and a separate judge model checks every tool call an agent proposes against those rules and the user's actual request, stopping it before it runs if it doesn't fit. Verdicts are logged, and Google suggests watching them in a dry-run mode for a while before switching enforcement on.",
-   "q": "When does the judge model check an agent's action?",
-   "a": "Before the tool call runs, against plain-language rules and the user's request.",
-   "source": {
-    "name": "Help Net Security, 23 Nov 2026",
-    "url": "https://www.helpnetsecurity.com/2026/11/23/google-semantic-governance-policies/"
-   },
-   "edition": "2026-11-24-pm",
-   "order": 2,
-   "id": "2026-11-24-pm-002"
-  },
-  {
-   "topic": "writing",
-   "kind": "poem",
-   "title": "Evening, the chess clock",
-   "body": "Two buttons, two small hills of time.\nOne sinks, the other rises,\nlike a see-saw in a park after dark\nwhere only patient people come to play.",
-   "who": "Original",
-   "edition": "2026-11-24-pm",
-   "order": 1,
-   "id": "2026-11-24-pm-001"
-  },
-  {
-   "topic": "mind",
-   "kind": "recall",
-   "title": "Quick retrieval: this edition",
-   "body": "Try these before scrolling back up.",
-   "q": "1) Which opening did Game 1 in Geneva begin with? 2) Where does Europa's sodium cloud seem to come from? 3) What does Java's Map.merge do when the key is missing?",
-   "a": "1) The Berlin Defence (Ruy Lopez). 2) Its salty interior ocean. 3) It simply puts the value you gave it.",
-   "edition": "2026-11-24-pm",
-   "order": 0,
-   "id": "2026-11-24-pm-000"
-  },
-  {
-   "topic": "mind",
-   "kind": "recall",
-   "title": "Quick retrieval: this edition",
-   "body": "Try these before scrolling back up.",
-   "q": "1) How many neck vertebrae does a giraffe have? 2) In a Merkle-tree check, what is compared first? 3) Which planet reaches opposition on 25 November?",
-   "a": "1) Seven. 2) The root hash. 3) Uranus.",
-   "edition": "2026-11-24-am",
-   "order": 29,
-   "id": "2026-11-24-am-029"
-  },
-  {
-   "topic": "writing",
-   "kind": "poem",
-   "title": "Morning, the newspaper on the gate",
-   "body": "Rolled tight, tucked in the grille,\nit waits like a letter nobody's in a hurry to open.\nThe crow inspects it, finds no news worth eating,\nand goes back to the sky.",
-   "who": "Original",
-   "edition": "2026-11-24-am",
-   "order": 28,
-   "id": "2026-11-24-am-028"
-  },
-  {
-   "topic": "ai",
-   "kind": "tip",
-   "title": "Paste the error, not your summary",
-   "body": "When an agent's change breaks something, give it the exact error message and the command that produced it, not 'it doesn't work'. The full text carries line numbers, types and names that point straight at the cause, and it saves a round of guessing.",
-   "q": "What should you give an agent when something breaks?",
-   "a": "The exact error text and the command that produced it.",
-   "edition": "2026-11-24-am",
-   "order": 27,
-   "id": "2026-11-24-am-027"
-  },
-  {
-   "topic": "wisdom",
-   "kind": "quote",
-   "title": "Think, then begin",
-   "body": "Weigh it well, then begin. To begin and weigh it afterwards is the mistake.",
-   "who": "Thirukkural 467 (own rendering)",
-   "edition": "2026-11-24-am",
-   "order": 26,
-   "id": "2026-11-24-am-026"
-  },
-  {
-   "topic": "computing",
-   "kind": "fact",
-   "title": "The first floppy disk, 1971",
-   "body": "IBM introduced the 8-inch floppy disk in 1971, first to load start-up instructions into its large mainframes. The original disks were read-only and held about 80 kilobytes. Smaller, writable versions followed, and the floppy became how a generation carried files around.",
-   "q": "How big was the first floppy disk?",
-   "a": "8 inches across, holding about 80 KB.",
-   "edition": "2026-11-24-am",
-   "order": 25,
-   "id": "2026-11-24-am-025"
-  },
-  {
-   "topic": "craft",
-   "kind": "tip",
-   "title": "Java 9: Optional.or for a fallback lookup",
-   "body": "When the fallback is itself an Optional, use or() instead of nesting:\n\nfindInCache(id).or(() -> findInDb(id))\n\nIf the first Optional has a value it's returned as is; otherwise the supplier runs and its Optional is returned. Unlike orElseGet, the result stays an Optional, so you can chain another or().",
-   "q": "How does Optional.or differ from orElseGet?",
-   "a": "or() takes a supplier of an Optional and returns an Optional; orElseGet returns a plain value.",
-   "edition": "2026-11-24-am",
-   "order": 24,
-   "id": "2026-11-24-am-024"
-  },
-  {
-   "topic": "chess",
-   "kind": "idea",
-   "title": "The principle of two weaknesses",
-   "body": "One weakness in a position can often be defended. The classic plan is to create a second weakness on the other side of the board. The defender can't guard both at once, and when their pieces shuttle back and forth, something eventually gives. It's patient chess: stretch, then strike.",
-   "q": "Why create a second weakness?",
-   "a": "A single weakness can be defended; two far apart overstretch the defence.",
-   "edition": "2026-11-24-am",
-   "order": 23,
-   "id": "2026-11-24-am-023"
-  },
-  {
-   "topic": "facts",
-   "kind": "fact",
-   "title": "'Goodbye' was once a blessing",
-   "body": "'Goodbye' is a squeezed-down form of 'God be with ye', a parting phrase from the late 1500s. Over time it was reshaped by greetings like 'good day' and 'good night', and the 'good' took over.",
-   "hook": "Wonder: what will today's 'see ya' have worn down to in 400 years?",
-   "edition": "2026-11-24-am",
-   "order": 22,
-   "id": "2026-11-24-am-022"
-  },
-  {
-   "topic": "space",
-   "kind": "news",
-   "title": "Uranus at opposition",
-   "body": "Uranus reaches opposition on 25 November, sitting opposite the Sun in Taurus and up all night. At about magnitude 5.6 it's technically at the edge of naked-eye visibility, but this week's bright Moon makes binoculars or a small telescope the better bet. Look for a tiny, steady blue-green dot.",
-   "q": "In which constellation is Uranus at this opposition?",
-   "a": "Taurus.",
-   "source": {
-    "name": "Star Walk, Sky Tonight",
-    "url": "https://starwalk.space/en/news/night-sky-tonight"
-   },
-   "edition": "2026-11-24-am",
-   "order": 21,
-   "id": "2026-11-24-am-021"
-  },
-  {
-   "topic": "adhd",
-   "kind": "tip",
-   "title": "Give small decisions a short deadline",
-   "body": "For low-stakes choices (which notebook, which recipe, which reply first), set a five-minute timer and pick when it rings. Most small decisions have several fine answers, and the time spent comparing them can eat the energy meant for the task itself.",
-   "q": "Why time-box small decisions?",
-   "a": "Several options are usually fine, and long deliberation drains energy for the actual task.",
-   "edition": "2026-11-24-am",
-   "order": 20,
-   "id": "2026-11-24-am-020"
   }
  ]
 }
