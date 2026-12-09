@@ -40,8 +40,15 @@ button:disabled{opacity:.45;cursor:default}
 .cents{font-size:22px;font-weight:800;font-variant-numeric:tabular-nums}
 .meter{position:relative;height:8px;border-radius:4px;background:linear-gradient(90deg,var(--red),var(--warn) 30%,var(--ok) 42%,var(--ok) 58%,var(--warn) 70%,var(--red));margin:0 16px 10px;opacity:.85}
 .meter i{position:absolute;top:-5px;width:4px;height:18px;border-radius:2px;background:var(--ink);left:50%;transform:translateX(-50%);transition:left .08s}
-.fig{position:relative;height:clamp(200px,34vw,280px)}
-.fig canvas{position:absolute;inset:0;width:100%;height:100%;touch-action:manipulation;cursor:pointer}
+.fig{position:relative;height:clamp(230px,38vw,300px)}
+.fig canvas{position:absolute;inset:0;width:100%;height:100%;touch-action:pan-y;cursor:pointer}
+.leg{display:flex;flex-wrap:wrap;gap:6px 14px;align-items:center;padding:8px 16px 12px;font-size:13px;color:var(--mut)}
+.leg>span{display:inline-flex;align-items:center;gap:6px;white-space:nowrap}
+.leg i{width:14px;height:4px;border-radius:2px;display:inline-block}
+.leg i.dash{background:repeating-linear-gradient(90deg,var(--ink) 0 4px,transparent 4px 7px);height:2px}
+.leg i.heat{background:linear-gradient(90deg,#d1123f,#c27a00,#0f8a5f);height:6px}
+.vw{margin-left:auto;flex:0 0 auto!important}
+.vw .opt span{min-height:36px;font-size:14px;padding:2px 10px}
 .tag{position:absolute;right:12px;top:10px;font-size:13px;background:#fff;border:1px solid var(--line);border-radius:8px;padding:2px 8px;color:var(--mut)}
 .tag:empty{display:none}
 .act{display:flex;gap:10px;flex-wrap:wrap;align-items:center;padding:12px 16px 14px;border-top:1.5px solid var(--line)}
@@ -63,6 +70,7 @@ button:disabled{opacity:.45;cursor:default}
  </div>
  <div class="meter" aria-hidden="true"><i id="needle"></i></div>
  <div class="fig"><canvas id="cv" aria-label="Pitch trace over time"></canvas><span class="tag" id="tag">Sample trace</span></div>
+ <div class="leg"><span><i style="background:#0f8a5f"></i>in tune</span><span><i style="background:#c27a00"></i>drifting</span><span><i style="background:#d1123f"></i>off</span><span><i class="dash"></i>1-second average</span><span><i class="heat"></i>score over time</span><div class="seg vw" id="vws"></div></div>
  <div class="act">
   <button class="rec" id="recB"><span class="dot"></span><span id="recL">Record</span></button>
   <label class="btn" for="file">Upload a recording<input type="file" id="file" accept="audio/*" hidden></label>
@@ -118,7 +126,7 @@ input[type=range]{width:100%;height:44px;accent-color:var(--wood)}
    <div><div class="lab">Volume <span id="volH"></span></div><input type="range" id="vol" min="0" max="100" aria-label="Shruti box volume"></div>
   </div>
  </div>
- <p class="mut" style="font-size:14px;margin-top:12px">The shruti box keeps playing while you record, and your saved take has the shruti mixed in. The pitch reading comes from your mic only, so <b>earphones</b> give the truest trace. Without them the mic hears the drone too, and the page measures the room for a moment before each take to tell the two apart.</p>
+ <p class="mut" style="font-size:14px;margin-top:12px">Picking a Sa starts the drone. On iPhone it plays even with silent mode on. It keeps playing while you record, and your saved take has the shruti mixed in. The pitch reading comes from your mic only, so <b>earphones</b> give the truest trace. Without them the mic hears the drone too, and the page measures the room for a moment before each take to tell the two apart.</p>
 </section>
 
 <style>
@@ -131,6 +139,12 @@ input[type=range]{width:100%;height:44px;accent-color:var(--wood)}
 
 <style>
 .res{margin-top:30px;padding-top:24px;border-top:1.5px solid var(--line)}
+.score{display:flex;align-items:center;gap:18px;margin-bottom:22px;flex-wrap:wrap}
+.ring{--p:0;--c:#0f8a5f;width:112px;height:112px;border-radius:50%;flex:none;display:grid;place-items:center;background:conic-gradient(var(--c) calc(var(--p)*1%),#f1edef 0)}
+.ring b{width:88px;height:88px;border-radius:50%;background:#fff;display:grid;place-items:center;font-size:34px;font-weight:800;line-height:1;font-variant-numeric:tabular-nums}
+.ring b small{display:block;font-size:12px;color:var(--mut);font-weight:600;margin-top:-18px}
+.score h3{margin:0 0 4px;font-size:22px;font-weight:800}
+.score p{max-width:48ch}
 .stats{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px 24px;margin-bottom:22px}
 @media(max-width:640px){.stats{grid-template-columns:repeat(2,minmax(0,1fr))}}
 .stat b{display:block;font-size:clamp(28px,5vw,36px);line-height:1.1;font-weight:800;font-variant-numeric:tabular-nums}
@@ -142,6 +156,7 @@ input[type=range]{width:100%;height:44px;accent-color:var(--wood)}
 </style>
 <section class="res" aria-label="Results">
  <h2 id="resH">How the sample went</h2>
+ <div class="score" id="score"></div>
  <div class="stats" id="stats"></div>
  <div class="lab">Where you veered off <span>tap one to hear it</span></div>
  <div class="evs" id="evs"></div>
@@ -206,13 +221,17 @@ async function analyze(x,sr,prog,floor){
   for(let i=0;i<out.length;){if(out[i].c==null){i++;continue;}let j=i;while(j<out.length&&out[j].c!=null)j++;if(j-i<4)for(let k=i;k<j;k++)out[k]={t:out[k].t,c:null};i=j;}
   return out;
 }
+// 1 at dead centre, 0.85 at the green edge, 0.25 at the red line, 0 far beyond
+function frameScore(d,g,w){d=Math.abs(d);return d<=g?1-.15*d/g:d<=w?.85-.6*(d-g)/(w-g):Math.max(0,.25-.25*(d-w)/w);}
 function summarize(frames,tonic,mode,strict){
   const[gd,wn]=STRICT[strict];
   const v=frames.filter(f=>f.c!=null).map(f=>({t:f.t,...target(f.c,tonic,mode)}));
   if(!v.length)return null;
   const inT=v.filter(p=>Math.abs(p.dev)<=gd).length/v.length;
-  const mean=v.reduce((s,p)=>s+p.dev,0)/v.length;
-  const sd=Math.sqrt(v.reduce((s,p)=>s+(p.dev-mean)**2,0)/v.length);
+  // median and MAD: a cough or click can't drag the lean or the wobble
+  const med=a=>{const b=[...a].sort((x,y)=>x-y),m=b.length>>1;return b.length%2?b[m]:(b[m-1]+b[m])/2;};
+  const mean=med(v.map(p=>p.dev));
+  const sd=1.4826*med(v.map(p=>Math.abs(p.dev-mean)));
   let best=0,cur=0,last=null;
   for(const p of v){if(Math.abs(p.dev)<=gd){if(last!=null&&p.t-last<=.25)cur+=p.t-last;else cur=0;last=p.t;if(cur>best)best=cur;}else{last=null;cur=0;}}
   const evs=[];let e=null;
@@ -223,7 +242,8 @@ function summarize(frames,tonic,mode,strict){
   }
   if(e)evs.push(e);
   const events=evs.filter(e=>e.end-e.start>=.25).map(e=>({start:e.start,end:e.end,dev:e.sum/e.n,deg:+Object.entries(e.degs).sort((a,b)=>b[1]-a[1])[0][0]}));
-  return{inT,mean,sd,best,events};
+  const score=Math.round(100*v.reduce((s,p)=>s+frameScore(p.dev,gd,wn),0)/v.length);
+  return{inT,mean,sd,best,events,score};
 }
 /*END CORE*/
 
@@ -233,10 +253,10 @@ const SW=['Sa','re','Re','ga','Ga','Ma','Ma♯','Pa','dha','Dha','ni','Ni'];
 const COL=['#0f8a5f','#c27a00','#d1123f'];
 const SETS={pa:{n:'Sa · Pa · Sa′',c:[-500,0,1200],h:'most ragas'},ma:{n:'Sa · Ma · Sa′',c:[-700,0,1200],h:'ragas without Pa'},sa:{n:'Sa · Sa′',c:[0,1200],h:'pure tonic'}};
 const MAXS=60,YR=60;
-const S={tonic:0,mode:'hold',strict:'normal',set:'pa',oct:3,vol:55,pb:'mix'};
+const S={tonic:0,mode:'hold',strict:'normal',set:'pa',oct:3,vol:55,pb:'mix',zoom:'fit'};
 try{Object.assign(S,JSON.parse(localStorage.getItem('shrutiMon')||'{}'))}catch(e){}
 const save=()=>{try{localStorage.setItem('shrutiMon',JSON.stringify(S))}catch(e){}};
-let ac=null,frames=[],dur=24,isDemo=true,audio=null,audioV=null,audioM=null,urls=[],live=false,phase=null,stream=null,an=null,srcN=null,mixDest=null,recs=[],t0=0,floor=0;
+let ac=null,frames=[],dur=24,isDemo=true,audio=null,audioV=null,audioM=null,urls=[],live=false,phase=null,stream=null,an=null,srcN=null,mixDest=null,recs=[],t0=0,floor=0,lastR=null,live$={n:0,s:0};
 const hz=o=>440*2**((S.tonic-9)/12+(o-4));
 const fmt=s=>{s=Math.max(0,s);return Math.floor(s/60)+':'+String(Math.floor(s%60)).padStart(2,'0');};
 const cls=d=>{const[g,w]=STRICT[S.strict];d=Math.abs(d);return d<=g?0:d<=w?1:2;};
@@ -273,8 +293,21 @@ function shVoices(){
   });
 }
 function shLevel(){if(!sh.bus)return;sh.bus.gain.setTargetAtTime(sh.on&&!sh.ducked?(S.vol/100)*.45:0,ac.currentTime,.08);}
+// iPhone mutes Web Audio in silent mode unless the page asks for 'playback' audio
+function setSession(t){try{if(navigator.audioSession)navigator.audioSession.type=t;}catch(e){}}
+let silentEl=null;
+function unlockAudio(){
+  setSession(phase?'play-and-record':'playback');
+  if(navigator.audioSession)return;
+  // older iOS: a looping silent <audio> moves the page into the playback category
+  try{if(!silentEl){const n=800,b=new ArrayBuffer(44+n*2),v=new DataView(b),w=(o,t)=>[...t].forEach((c,i)=>v.setUint8(o+i,c.charCodeAt(0)));
+    w(0,'RIFF');v.setUint32(4,36+n*2,true);w(8,'WAVE');w(12,'fmt ');v.setUint32(16,16,true);v.setUint16(20,1,true);v.setUint16(22,1,true);v.setUint32(24,8000,true);v.setUint32(28,16000,true);v.setUint16(32,2,true);v.setUint16(34,16,true);w(36,'data');v.setUint32(40,n*2,true);
+    silentEl=new Audio(URL.createObjectURL(new Blob([b],{type:'audio/wav'})));silentEl.loop=true;}
+    silentEl.play().catch(()=>{});}catch(e){}
+}
+function shSet(on){sh.on=on;if(on)unlockAudio();else if(silentEl)silentEl.pause();shVoices();shLevel();shUI();}
 function shUI(){$('shB').classList.toggle('on',sh.on);$('shL').textContent=sh.on?'Shruti box: on':'Shruti box: off';}
-$('shB').onclick=()=>{sh.on=!sh.on;shVoices();shLevel();shUI();};
+$('shB').onclick=()=>shSet(!sh.on);
 
 /* ---------- settings ---------- */
 radios('keys','k',NOTES.map((n,i)=>[i,n]));
@@ -283,22 +316,24 @@ radios('octs','o',[[2,'Lower'],[3,'Middle'],[4,'Higher']]);
 radios('modes','m',[['hold','Hold Sa','one long note'],['major','Major scale','Sa Re Ga Ma Pa Dha Ni'],['chrom','Any note','all 12 swaras']]);
 radios('stricts','s',Object.keys(STRICT).map(v=>[v,v[0].toUpperCase()+v.slice(1)]));
 radios('pbs','p',[['mix','Voice + shruti'],['voice','Voice only']]);
+radios('vws','z',[['fit','Whole take'],['zoom','10 s view']]);
 function syncInputs(){
   const pick=(n,v)=>{const el=document.querySelector(`input[name=${n}][value="${v}"]`);if(el)el.checked=true;};
-  pick('k',S.tonic);pick('r',S.set);pick('o',S.oct);pick('m',S.mode);pick('s',S.strict);pick('p',S.pb);
+  pick('k',S.tonic);pick('r',S.set);pick('o',S.oct);pick('m',S.mode);pick('s',S.strict);pick('p',S.pb);pick('z',S.zoom);
   $('vol').value=S.vol;$('volH').textContent=S.vol+'%';
   const[g,w]=STRICT[S.strict];$('tol').textContent=`green within ±${g}¢, red past ±${w}¢`;
   $('octH').textContent='Sa = '+NOTES[S.tonic]+S.oct+' · '+hz(S.oct).toFixed(1)+' Hz';
   $('noteW').textContent=NOTES[S.tonic];
 }
 document.addEventListener('change',e=>{
-  const t=e.target,n=t.name;if(!['k','r','o','m','s','p'].includes(n))return;
+  const t=e.target,n=t.name;if(!['k','r','o','m','s','p','z'].includes(n))return;
+  if(n==='z'){S.zoom=t.value;save();draw();return;}
   if(n==='k')S.tonic=+t.value;if(n==='r')S.set=t.value;if(n==='o')S.oct=+t.value;if(n==='m')S.mode=t.value;if(n==='s')S.strict=t.value;
   if(n==='p'){S.pb=t.value;save();pickAudio();return;}
   save();syncInputs();
-  if(sh.on&&(n==='k'||n==='r'||n==='o'))shVoices();
+  if(n==='k'||n==='r'||n==='o'){if(sh.on)shVoices();else shSet(true);}
   if(isDemo)makeDemo();
-  draw();results();
+  results();draw();
 });
 $('vol').addEventListener('input',e=>{S.vol=+e.target.value;$('volH').textContent=S.vol+'%';shLevel();save();});
 
@@ -316,36 +351,69 @@ function makeDemo(){
 }
 
 /* ---------- the ECG strip ---------- */
+const WIN=10;let v0=0,view=null;
+const heat=x=>`hsl(${Math.round(x*140)},62%,${x>.5?36:44}%)`;
 function draw(){
   const cv=$('cv'),W=cv.clientWidth,H=cv.clientHeight,dpr=window.devicePixelRatio||1;
   if(!W||!H)return;
   if(cv.width!==Math.round(W*dpr)||cv.height!==Math.round(H*dpr)){cv.width=Math.round(W*dpr);cv.height=Math.round(H*dpr);}
   const g=cv.getContext('2d');g.setTransform(dpr,0,0,dpr,0,0);g.clearRect(0,0,W,H);
-  const L=W<420?40:48,R=12,T=10,B=26,pw=W-L-R,ph=H-T-B,span=live?MAXS:Math.max(dur,1);
-  const X=t=>L+t/span*pw,Y=v=>T+ph/2-Math.max(-YR,Math.min(YR,v))/YR*(ph/2);
+  const L=W<420?40:48,R=12,T=8,B=40,pw=W-L-R,ph=H-T-B;
+  const full=live?MAXS:Math.max(dur,1);let win=full;
+  if(live){win=WIN;v0=Math.max(0,(frames.length?frames[frames.length-1].t:0)-WIN*.8);}
+  else if(S.zoom==='zoom'&&full>WIN){win=WIN;if(audio&&!audio.paused){const c=audio.currentTime;if(c>v0+win*.8||c<v0)v0=c-win*.2;}v0=Math.max(0,Math.min(v0,full-win));}
+  else v0=0;
+  const v1=v0+win;view={v0,win,L,pw};
+  const X=t=>L+(t-v0)/win*pw,Y=v=>T+ph/2-Math.max(-YR,Math.min(YR,v))/YR*(ph/2);
   const ln=(a,b,c,d)=>{g.beginPath();g.moveTo(a,b);g.lineTo(c,d);g.stroke();};
+  const[gd,wn]=STRICT[S.strict];
+  // deviation points and a 1-second rolling average (drift without the vibrato)
+  const V=[];for(const f of frames)if(f.c!=null)V.push({t:f.t,d:tg(f.c).dev});
+  const P=[0];V.forEach(p=>P.push(P[P.length-1]+p.d));
+  let lo=0,hi=0;V.forEach((p,i)=>{while(V[lo].t<p.t-.5)lo++;if(hi<i)hi=i;while(hi+1<V.length&&V[hi+1].t<=p.t+.5)hi++;p.m=(P[hi+1]-P[lo])/(hi-lo+1);});
+  g.save();g.beginPath();g.rect(L,T,pw,ph);g.clip();
   g.fillStyle='#fff8f9';g.fillRect(L,T,pw,ph);
-  const[gd]=STRICT[S.strict];g.fillStyle='rgba(15,138,95,.09)';g.fillRect(L,Y(gd),pw,Y(-gd)-Y(gd));
+  g.fillStyle='rgba(15,138,95,.09)';g.fillRect(L,Y(gd),pw,Y(-gd)-Y(gd));
   g.lineWidth=1;
-  const pxs=pw/span,minor=pxs>=10?1:pxs>=4?2:5,major=minor*5;
-  for(let s=0;s<=span+1e-6;s+=minor){g.strokeStyle=Math.round(s/minor)%5===0?'#eeacbb':'#f8dbe1';ln(X(s),T,X(s),T+ph);}
+  const pxs=pw/win,minor=pxs>=10?1:pxs>=4?2:5;
+  for(let s=Math.ceil(v0/minor)*minor;s<=v1+1e-6;s+=minor){g.strokeStyle=Math.round(s/minor)%5===0?'#eeacbb':'#f8dbe1';ln(X(s),T,X(s),T+ph);}
   for(let v=-YR;v<=YR;v+=10){g.strokeStyle=v===0?'#c7798b':v%50===0?'#eeacbb':'#f8dbe1';g.lineWidth=v===0?1.4:1;ln(L,Y(v),L+pw,Y(v));}
+  // slip bands
+  const evs=!live&&lastR?lastR.events.filter(e=>e.end>=v0&&e.start<=v1):[];
+  evs.forEach(e=>{g.fillStyle=e.dev>0?'rgba(209,18,63,.08)':'rgba(43,90,200,.08)';g.fillRect(X(e.start-.1),T,Math.max(3,X(e.end+.1)-X(e.start-.1)),ph);});
+  // shaded deviation from the target line, then the trace
+  const seg=[];let p=null;
+  for(const q of V){if(q.t<v0-.2||q.t>v1+.2){p=null;continue;}if(p&&q.t-p.t<.1&&Math.abs(q.d-p.d)<60)seg.push([p,q]);p=q;}
+  seg.forEach(([a,b])=>{g.fillStyle=COL[cls(b.d)]+'2e';g.beginPath();g.moveTo(X(a.t),Y(0));g.lineTo(X(a.t),Y(a.d));g.lineTo(X(b.t),Y(b.d));g.lineTo(X(b.t),Y(0));g.fill();});
+  g.lineWidth=2;g.lineCap='round';g.lineJoin='round';
+  seg.forEach(([a,b])=>{g.strokeStyle=COL[cls(b.d)];ln(X(a.t),Y(a.d),X(b.t),Y(b.d));});
+  // points beyond the scale get an arrow at the edge
+  g.fillStyle='#d1123f';
+  V.forEach((q,i)=>{if(Math.abs(q.d)<=YR||q.t<v0||q.t>v1||i%10)return;const x=X(q.t),y=q.d>0?T+2:T+ph-2,s=q.d>0?1:-1;g.beginPath();g.moveTo(x,y);g.lineTo(x-4,y+7*s);g.lineTo(x+4,y+7*s);g.fill();});
+  // drift line
+  g.strokeStyle='#14161f';g.lineWidth=1.5;g.setLineDash([5,4]);g.beginPath();p=null;
+  for(const q of V){if(q.t<v0-.6||q.t>v1+.6){p=null;continue;}if(p&&q.t-p.t<.3)g.lineTo(X(q.t),Y(q.m));else g.moveTo(X(q.t),Y(q.m));p=q;}
+  g.stroke();g.setLineDash([]);
+  // slip labels
+  g.font='700 12px Manrope,system-ui,sans-serif';g.textAlign='center';g.textBaseline='middle';let lx=-99;
+  evs.forEach(e=>{const x=Math.max(L+24,Math.min(L+pw-24,X((e.start+e.end)/2)));if(x-lx<50)return;lx=x;const t=(e.dev>0?'+':'−')+Math.abs(Math.round(e.dev))+'¢',y=e.dev>0?T+14:T+ph-14,w=g.measureText(t).width+12;
+    g.fillStyle='#fff';g.strokeStyle=e.dev>0?'#f0b9c5':'#c6d4f4';g.lineWidth=1;g.beginPath();g.roundRect?g.roundRect(x-w/2,y-9,w,18,9):g.rect(x-w/2,y-9,w,18);g.fill();g.stroke();g.fillStyle=e.dev>0?'#d1123f':'#2b5ac8';g.fillText(t,x,y);});
+  const last=V[V.length-1];
+  if(live&&last){g.fillStyle=COL[cls(last.d)];g.beginPath();g.arc(X(last.t),Y(last.d),5,0,7);g.fill();}
+  if(audio&&!live&&!isDemo){const x=X(Math.min(audio.currentTime,full));g.strokeStyle='#14161f';g.lineWidth=2;ln(x,T,x,T+ph);}
+  g.restore();
+  // y labels
   g.fillStyle='#5b6070';g.font='12px Manrope,system-ui,sans-serif';g.textAlign='right';g.textBaseline='middle';
-  [[50,'+50¢'],[0,'0'],[-50,'−50¢']].forEach(([v,s])=>g.fillText(s,L-6,Y(v)));
-  g.textAlign='center';g.textBaseline='top';
+  [[50,'+50¢'],[0,'0'],[-50,'−50¢']].forEach(([v,t])=>g.fillText(t,L-6,Y(v)));
+  g.save();g.font='600 11px Manrope,system-ui,sans-serif';g.fillStyle='#9a9fae';g.fillText('sharp',L-6,Y(28));g.fillText('flat',L-6,Y(-28));g.restore();
+  // score-over-time strip: half-second buckets
+  const bs=win>30?1:.5,yb=T+ph+4,sum={},cnt={};
+  V.forEach(q=>{if(q.t<v0||q.t>v1)return;const k=Math.floor(q.t/bs);sum[k]=(sum[k]||0)+frameScore(q.d,gd,wn);cnt[k]=(cnt[k]||0)+1;});
+  for(let k=Math.floor(v0/bs);k*bs<v1;k++){const x0=Math.max(L,X(k*bs)),x1=Math.min(L+pw,X((k+1)*bs));if(x1<=x0)continue;g.fillStyle=cnt[k]>=5?heat(sum[k]/cnt[k]):'#efeced';g.fillRect(x0,yb,Math.max(1,x1-x0-(pxs*bs>6?1:0)),7);}
+  // time labels
+  g.textAlign='center';g.textBaseline='top';g.fillStyle='#5b6070';
   const lab=[1,2,5,10,15,30].find(v=>v*pxs>=56)||30;
-  for(let s=0;s<=span+1e-6;s+=lab){const x=X(s);if(x<W-16)g.fillText(fmt(s),x,T+ph+7);}
-  g.lineWidth=2.2;g.lineCap='round';g.lineJoin='round';
-  let p=null;
-  for(const f of frames){
-    if(f.c==null){p=null;continue;}
-    const d=tg(f.c).dev;
-    if(p&&f.t-p.t<.1&&Math.abs(d-p.d)<60){g.strokeStyle=COL[cls(d)];ln(X(p.t),Y(p.d),X(f.t),Y(d));}
-    else{g.fillStyle=COL[cls(d)];g.beginPath();g.arc(X(f.t),Y(d),1.2,0,7);g.fill();}
-    p={t:f.t,d};
-  }
-  if(live&&p){g.fillStyle=COL[cls(p.d)];g.beginPath();g.arc(X(p.t),Y(p.d),5,0,7);g.fill();}
-  if(audio&&!live&&!isDemo){const x=X(Math.min(audio.currentTime,span));g.strokeStyle='#14161f';g.lineWidth=2;ln(x,T,x,T+ph);}
+  for(let s=Math.ceil(v0/lab)*lab;s<=v1+1e-6;s+=lab){const x=X(s);if(x<W-16&&x>L-20)g.fillText(fmt(s),x,yb+12);}
 }
 const strip=new ResizeObserver(()=>draw());strip.observe($('cv'));
 
@@ -359,15 +427,27 @@ function readout(c){
 
 /* ---------- results ---------- */
 function results(){
-  const r=summarize(frames,S.tonic,S.mode,S.strict);
+  const r=summarize(frames,S.tonic,S.mode,S.strict);lastR=r;
   $('resH').textContent=isDemo?'How the sample went':'How you did';
+  $('score').innerHTML=r?scoreHTML(r):'';
   if(!r){$('stats').innerHTML='<p class="mut" style="grid-column:1/-1">No singing detected. Try again closer to the mic, lower the shruti volume, or use earphones.</p>';$('evs').innerHTML='';return;}
   const m=Math.round(r.mean),tend=Math.abs(m)<5?'centred':m>0?`sharp by ${m}¢`:`flat by ${-m}¢`;
-  const st=[[Math.round(r.inT*100)+'%','of sung time in the green'],[tend,'average lean'],['±'+Math.round(r.sd)+'¢','wobble (lower is steadier)'],[r.best.toFixed(1)+'s','longest locked stretch']];
+  const st=[[Math.round(r.inT*100)+'%','of sung time in the green'],[tend,'typical lean'],['±'+Math.round(r.sd)+'¢','wobble (lower is steadier)'],[r.best.toFixed(1)+'s','longest locked stretch']];
   $('stats').innerHTML=st.map(([a,b],i)=>`<div class="stat"><b style="${i===0?'color:'+COL[r.inT>.7?0:r.inT>.4?1:2]:''}${i===1?';font-size:clamp(22px,4vw,28px)':''}">${a}</b><span>${b}</span></div>`).join('');
   $('evs').innerHTML=r.events.length?r.events.slice(0,24).map(e=>`<button class="ev ${e.dev>0?'sharp':'flat'}" data-t="${e.start}"><b>${fmt(e.start)} · ${swName(e.deg)}</b><span>${Math.abs(Math.round(e.dev))}¢ ${e.dev>0?'sharp ↑':'flat ↓'} for ${(e.end-e.start).toFixed(1)}s</span></button>`).join(''):'<p class="mut">Nothing went past the red line. Clean run!</p>';
 }
-$('evs').addEventListener('click',e=>{const b=e.target.closest('.ev');if(!b)return;if(isDemo){status('That one is from the sample. Record or upload to hear your own.');return;}seek(+b.dataset.t-.4,true);});
+$('evs').addEventListener('click',e=>{const b=e.target.closest('.ev');if(!b)return;if(isDemo){status('That one is from the sample. Record or upload to hear your own.');return;}v0=+b.dataset.t-2;seek(+b.dataset.t-.4,true);});
+
+function scoreHTML(r){
+  const sc=r.score,grade=sc>=90?'Shruti-perfect':sc>=75?'Strong':sc>=60?'Getting there':sc>=40?'Wobbly':'Keep practising';
+  const m=Math.round(r.mean);
+  const why=Math.abs(m)>=60?`You're about ${(Math.abs(m)/100).toFixed(1)} semitones ${m<0?'below':'above'} the target the whole time, which looks like a different note rather than a drift. Check that the Sa key above matches the Sa you're singing.`
+    :Math.abs(m)>=8?`You lean ${m<0?'flat':'sharp'} overall by about ${Math.abs(m)}¢. Aim a hair ${m<0?'higher':'lower'} and the whole trace moves into the green.`
+    :r.sd>22?`You're centred on average, but the pitch wobbles ±${Math.round(r.sd)}¢. Steadier breath support will tighten it.`
+    :r.events.length?`Steady and centred, with ${r.events.length} slip${r.events.length>1?'s':''} to fix. Tap them below to hear where.`
+    :'Steady and centred the whole way. Try Strict next.';
+  return `<div class="ring" style="--p:${sc};--c:${heat(sc/100)}"><b>${sc}<small>/ 100</small></b></div><div><h3>${grade}</h3><p class="mut">${why}</p></div>`;
+}
 
 /* ---------- playback ---------- */
 function seek(t,play){if(!audio)return;audio.currentTime=Math.max(0,Math.min(t,dur));draw();tick();if(play&&audio.paused)togglePlay();}
@@ -390,7 +470,11 @@ function pickAudio(){
   $('playB').textContent='▶ Play';if(was)togglePlay();
 }
 $('playB').onclick=togglePlay;
-$('cv').addEventListener('pointerdown',e=>{if(!audio||live||isDemo)return;const r=$('cv').getBoundingClientRect(),L=r.width<420?40:48;seek((e.clientX-r.left-L)/(r.width-L-12)*dur,false);});
+let drag=null;
+$('cv').addEventListener('pointerdown',e=>{if(live||!view)return;drag={x:e.clientX,v:view.v0,moved:false};});
+$('cv').addEventListener('pointermove',e=>{if(!drag||S.zoom!=='zoom'||dur<=WIN)return;const dx=e.clientX-drag.x;if(Math.abs(dx)>6){drag.moved=true;v0=drag.v-dx/view.pw*view.win;draw();}});
+$('cv').addEventListener('pointerup',e=>{if(!drag)return;const d=drag;drag=null;if(d.moved||!audio||isDemo)return;const r=$('cv').getBoundingClientRect();seek(view.v0+(e.clientX-r.left-view.L)/view.pw*view.win,false);});
+$('cv').addEventListener('pointercancel',()=>{drag=null;});
 
 /* ---------- recording ---------- */
 const lbuf=new Float32Array(2048);let ld=null;
@@ -407,12 +491,14 @@ function cleanup(){
   try{srcN&&srcN.disconnect();}catch(e){}
   try{sh.bus&&mixDest&&sh.bus.disconnect(mixDest);}catch(e){}
   stream=srcN=mixDest=null;
+  setSession(sh.on?'playback':'auto');
 }
 function recUI(on,label){$('recB').classList.toggle('on',on);$('recL').textContent=label;}
 async function startRec(){
   if(audio&&!audio.paused)togglePlay();
+  setSession('play-and-record');
   try{stream=await navigator.mediaDevices.getUserMedia({audio:{echoCancellation:false,noiseSuppression:false,autoGainControl:false}});}
-  catch(e){status('The microphone isn\'t available. Allow mic access for this site, or use "Upload a recording".',true);return;}
+  catch(e){setSession(sh.on?'playback':'auto');status('The microphone isn\'t available. Allow mic access for this site, or use "Upload a recording".',true);return;}
   if(typeof MediaRecorder==='undefined'){cleanup();status('This browser can\'t record audio. Try Chrome or Safari, or upload a recording.',true);return;}
   const a=getAC();srcN=a.createMediaStreamSource(stream);an=a.createAnalyser();an.fftSize=2048;srcN.connect(an);
   // 1. listen to the room (and the shruti coming back through the mic)
@@ -433,7 +519,7 @@ async function startRec(){
   const finish=()=>{if(Object.keys(takes).length<recs.length)return;if(!takes.v){cleanup();status('Recording failed in this browser. Try uploading instead.',true);return;}cleanup();loadTake(takes.v,takes.m||null,true);};
   mk(stream,'v');mk(mixDest.stream,'m');
   if(!recs.length){cleanup();phase=null;recUI(false,'Record');status('This browser can\'t record audio. Try uploading instead.',true);return;}
-  phase='rec';live=true;isDemo=false;frames=[];dur=0;$('tag').textContent='Recording';recUI(true,'Stop');
+  phase='rec';live=true;isDemo=false;frames=[];dur=0;live$={n:0,s:0};lastR=null;$('tag').textContent='Recording';recUI(true,'Stop');
   status(floor>.03?'The mic hears the shruti loudly. Lower its volume or use earphones for a cleaner reading. Sing!':'Sing! Recording stops by itself at one minute.');
   t0=performance.now();liveLoop();
 }
@@ -442,7 +528,8 @@ function liveLoop(){
   const el=(performance.now()-t0)/1000;
   if(el>=MAXS){stopRec();return;}
   const last=frames.length?frames[frames.length-1].t:-1;
-  if(el-last>=.02){const r=micPitch(Math.max(.01,floor*2));frames.push({t:el,c:r.c});readout(r.c);}
+  if(el-last>=.02){const r=micPitch(Math.max(.01,floor*2));frames.push({t:el,c:r.c});readout(r.c);
+    if(r.c!=null){const[g2,w2]=STRICT[S.strict];live$.n++;live$.s+=frameScore(tg(r.c).dev,g2,w2);$('tag').textContent='Recording · score '+Math.round(100*live$.s/live$.n);}}
   $('time').textContent=fmt(el)+' / 1:00';draw();requestAnimationFrame(liveLoop);
 }
 function stopRec(){
@@ -475,11 +562,11 @@ async function loadTake(voice,mix,fromMic){
     $('dl').href=keep;$('dl').download='shruti-take-'+NOTES[S.tonic].replace('♯','sharp')+'.'+ext;
     $('playB').disabled=false;$('tag').textContent=fromMic?'Your take':'Your recording';
     status(buf.duration>MAXS+.5?'Only the first minute was analysed. Tap the strip to jump anywhere.':'Tap the strip to jump anywhere, then press Play.');
-    readout(null);tick();draw();results();
+    v0=0;readout(null);tick();results();draw();
   }catch(e){status('Couldn\'t read that audio. Try an MP3, M4A or WAV file.',true);$('tag').textContent=isDemo?'Sample trace':'';}
 }
 
-syncInputs();shUI();makeDemo();draw();results();
+syncInputs();shUI();makeDemo();results();draw();
 }
 </script>
 </body></html>
