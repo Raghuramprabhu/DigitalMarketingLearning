@@ -1,6 +1,364 @@
 {
- "updated": "2026-12-09T02:15:08+00:00",
+ "updated": "2026-12-09T17:20:23+00:00",
  "items": [
+  {
+   "topic": "mind",
+   "kind": "recall",
+   "title": "Quick retrieval: this edition",
+   "body": "Try answering before you peek: 1. Who coined the word 'byte', and why the y? 2. Which three cities name the books of Silappatikaram? 3. Why can't the Two Generals ever be sure? 4. What protects a wood frog's cells when it freezes? 5. Which comes first: the earliest sunset or the solstice?",
+   "q": "Answers",
+   "a": "1. Werner Buchholz, so it wouldn't be confused with 'bit'. 2. Puhar, Madurai and Vanji. 3. The last message can always be lost. 4. Glucose. 5. The earliest sunset.",
+   "edition": "2026-12-09-pm",
+   "order": 30,
+   "id": "2026-12-09-pm-030"
+  },
+  {
+   "topic": "writing",
+   "kind": "poem",
+   "title": "Night, the clothes on the line",
+   "body": "Forgotten on the terrace line,\na shirt, two towels, a sari's shine\nof border, lifting in the dark\nas if to dance without remark.\nBy morning they'll be stiff and cool.\nTonight they breathe. No other rule.",
+   "edition": "2026-12-09-pm",
+   "order": 29,
+   "id": "2026-12-09-pm-029"
+  },
+  {
+   "topic": "craft",
+   "kind": "idea",
+   "title": "Fencing tokens: a number that outranks old bosses",
+   "body": "A lock with a timeout can still go wrong: a client pauses (say, a long garbage collection), its lock expires, someone else takes over, and then the first client wakes up and writes anyway. The fix: each time the lock service grants the lock, it hands out a number that only goes up. The storage remembers the highest number it has seen and rejects writes carrying an older one. The stale client is politely turned away.",
+   "q": "What does the storage do with a write carrying an older fencing token?",
+   "a": "Rejects it.",
+   "edition": "2026-12-09-pm",
+   "order": 28,
+   "id": "2026-12-09-pm-028"
+  },
+  {
+   "topic": "facts",
+   "kind": "fact",
+   "title": "A frog that freezes for winter",
+   "body": "The North American wood frog can spend winter partly frozen. Ice forms in its body cavity and under its skin, its heart stops and it stops breathing. Its liver floods its cells with glucose, which works like antifreeze and protects them. When spring warms the leaf litter, it thaws, its heart starts again, and it hops off to find a pond.",
+   "q": "What does the wood frog use as antifreeze?",
+   "a": "Glucose, made by its liver.",
+   "edition": "2026-12-09-pm",
+   "order": 27,
+   "id": "2026-12-09-pm-027"
+  },
+  {
+   "topic": "wisdom",
+   "kind": "quote",
+   "title": "Find the true thing",
+   "who": "Thirukkural 423 (own rendering)",
+   "body": "Whatever you hear, and from whomever you hear it, wisdom is seeing the true thing within it.",
+   "edition": "2026-12-09-pm",
+   "order": 26,
+   "id": "2026-12-09-pm-026"
+  },
+  {
+   "topic": "computing",
+   "kind": "fact",
+   "title": "VisiCalc, the blackboard that recalculated itself",
+   "body": "Dan Bricklin, a Harvard business student, watched a lecturer change one number in a table on the blackboard and then erase and redo every cell that depended on it. He imagined a screen that would do that by itself. With programmer Bob Frankston he built VisiCalc, released in 1979 for the Apple II. It was the first electronic spreadsheet for personal computers, and many people bought an Apple II just to run it.",
+   "hook": "Wonder: which everyday chore of yours is still an 'erase and redo every cell' blackboard?",
+   "edition": "2026-12-09-pm",
+   "order": 25,
+   "id": "2026-12-09-pm-025"
+  },
+  {
+   "topic": "ai",
+   "kind": "idea",
+   "title": "Ask for a 'checked' and 'not checked' list",
+   "body": "When an agent finishes, ask it to split its claims into two short lists: things it actually verified (ran a test, read the file, opened the source) and things it believes but didn't check. The second list is where your attention belongs. It turns a confident-sounding report into a map of where the real uncertainty lives.",
+   "q": "Which of an agent's two lists deserves your attention first?",
+   "a": "The 'believed but not checked' list.",
+   "edition": "2026-12-09-pm",
+   "order": 24,
+   "id": "2026-12-09-pm-024"
+  },
+  {
+   "topic": "chess",
+   "kind": "fact",
+   "title": "When the queen learned to fly",
+   "body": "In older chess the queen's ancestor, the fers or counsellor, moved just one square diagonally, and was one of the weakest pieces. In late 15th-century Spain she suddenly gained her modern range; one of the earliest records is a Catalan poem from Valencia, Scachs d'amor, from about 1475. Games sped up so much that the new style was nicknamed in Italy 'alla rabiosa', rabid chess.",
+   "q": "How did the queen's predecessor move?",
+   "a": "One square diagonally.",
+   "edition": "2026-12-09-pm",
+   "order": 23,
+   "id": "2026-12-09-pm-023"
+  },
+  {
+   "topic": "mind",
+   "kind": "tip",
+   "title": "End on a gentle note",
+   "body": "The peak-end rule suggests a practical trick: finish study sessions on something you can do. Close with an easy recall question you know, or a problem you've just mastered. You'll remember the session more kindly, and that memory makes it easier to come back tomorrow.",
+   "hook": "Wonder: what's an easy win you could save for the last five minutes?",
+   "edition": "2026-12-09-pm",
+   "order": 22,
+   "id": "2026-12-09-pm-022"
+  },
+  {
+   "topic": "history",
+   "kind": "fact",
+   "title": "Sittanavasal's painted ceiling",
+   "body": "Near Pudukkottai in Tamil Nadu, the rock-cut Jain cave temple of Sittanavasal still holds fragments of old paintings on its ceiling: a lotus pond with lilies, fish, ducks, elephants and people gathering flowers. They are mostly dated to around the 9th century, under the Pandyas. Close by, on the hill, are rock beds once used by Jain monks, some carved with inscriptions in Tamil-Brahmi script.",
+   "q": "What scene is painted on the ceiling at Sittanavasal?",
+   "a": "A lotus pond with fish, ducks, elephants and people gathering flowers.",
+   "edition": "2026-12-09-pm",
+   "order": 21,
+   "id": "2026-12-09-pm-021"
+  },
+  {
+   "topic": "writing",
+   "kind": "idea",
+   "title": "Let white space carry the time",
+   "body": "You don't need 'three years later' to move time forward. A blank line between scenes tells the reader that time has passed, and the first concrete detail after it says how much: the mango tree is taller, the child now walks to school alone. Let the gap do the work and let the details measure it.",
+   "hook": "Wonder: what single detail could tell a reader ten years have passed?",
+   "edition": "2026-12-09-pm",
+   "order": 20,
+   "id": "2026-12-09-pm-020"
+  },
+  {
+   "topic": "space",
+   "kind": "news",
+   "title": "Tianwen-2 picks up a piece of a tiny asteroid",
+   "body": "On 5 December, China's Tianwen-2 probe collected a sample from Kamo'oalewa (2016 HO3), an asteroid only about 27 metres across that travels near Earth's orbit. It hovered about 30 metres above the surface, descended, and gathered material using brushes and a burst of gas. China becomes the third country to sample an asteroid, after Japan and the US. The capsule is due home in April 2027, and the probe then heads on to the comet-like object 311P/PanSTARRS.",
+   "q": "Which countries had sampled an asteroid before China?",
+   "a": "Japan and the United States.",
+   "source": {
+    "name": "EarthSky",
+    "url": "https://earthsky.org/space/asteroid-sample-china-2016-ho3-kamooalewa/"
+   },
+   "edition": "2026-12-09-pm",
+   "order": 19,
+   "id": "2026-12-09-pm-019"
+  },
+  {
+   "topic": "adhd",
+   "kind": "tip",
+   "title": "Change rooms to change gears",
+   "body": "Switching tasks in the same chair can feel like trying to start a new chapter on the same page. A small move helps the brain mark the change: take the reading to the balcony, do calls standing in the kitchen, keep the bed for rest. Places become cues. Over time, sitting in the 'writing spot' starts the writing for you.",
+   "hook": "Wonder: which task in your day would benefit from having its own spot?",
+   "edition": "2026-12-09-pm",
+   "order": 18,
+   "id": "2026-12-09-pm-018"
+  },
+  {
+   "topic": "facts",
+   "kind": "fact",
+   "title": "A small cloud weighs about 500 tonnes",
+   "body": "A fair-weather cumulus cloud about a kilometre across holds roughly half a gram of water in each cubic metre. A cubic kilometre has a billion cubic metres, so the cloud carries around 500 tonnes of water, roughly the weight of 80 elephants. It floats because those droplets are tiny and spread out, and the air beneath them, rising and slightly warmer, holds them up.",
+   "q": "About how much water does a small cumulus cloud hold?",
+   "a": "Around 500 tonnes.",
+   "edition": "2026-12-09-pm",
+   "order": 17,
+   "id": "2026-12-09-pm-017"
+  },
+  {
+   "topic": "ai",
+   "kind": "news",
+   "title": "Ai2's Vernier turns a weather forecast into 100-metre detail",
+   "body": "The Allen Institute for AI released Vernier, an open research model that 'downscales' weather forecasts. It takes the US NOAA HRRR forecast and redraws it as 100-metre maps of near-surface wind, temperature and dew point, with both a single-answer version and a probabilistic one that gives a range.",
+   "hook": "Wonder: how much would a 100-metre forecast change when you hang the washing out?",
+   "source": {
+    "name": "NoCode.MBA AI release tracker",
+    "url": "https://www.nocode.mba/ai-release-tracker/2026/12"
+   },
+   "edition": "2026-12-09-pm",
+   "order": 16,
+   "id": "2026-12-09-pm-016"
+  },
+  {
+   "topic": "craft",
+   "kind": "tip",
+   "title": "Java 9: List.of is truly unmodifiable",
+   "body": "List.of(\"a\", \"b\") gives a list you can't change: add, remove and set all throw UnsupportedOperationException. It also refuses nulls, throwing NullPointerException at creation. That's a feature: you can hand it to other code without defensive copies. Need an unmodifiable copy of an existing list? Java 10 added List.copyOf(list).",
+   "q": "What happens if you put null into List.of(...)?",
+   "a": "It throws a NullPointerException.",
+   "edition": "2026-12-09-pm",
+   "order": 15,
+   "id": "2026-12-09-pm-015"
+  },
+  {
+   "topic": "writing",
+   "kind": "story",
+   "title": "The sign-painter's last letter",
+   "body": "Murugan painted shop signs by hand, and he always left the last letter for the owner. 'Your shop, your stroke,' he said, holding out the brush. The tea stall's K wobbled. The tailor's S leaned like a man laughing. Years later, when the street went over to printed boards, people still pointed at the old signs and said, 'That one, the crooked letter, that's his.' They meant the owner. Murugan never corrected them.",
+   "edition": "2026-12-09-pm",
+   "order": 14,
+   "id": "2026-12-09-pm-014"
+  },
+  {
+   "topic": "computing",
+   "kind": "fact",
+   "title": "'Byte' was spelled with a y on purpose",
+   "body": "In 1956, while designing the IBM Stretch computer, Werner Buchholz coined the word 'byte' for a group of bits handled together. He spelled it with a 'y' so it wouldn't be misread, or mistyped, as 'bit'. Early bytes could vary in size; the 8-bit byte became the norm with IBM's System/360 in 1964.",
+   "q": "Why is 'byte' spelled with a y?",
+   "a": "So it couldn't be confused with 'bit'.",
+   "edition": "2026-12-09-pm",
+   "order": 13,
+   "id": "2026-12-09-pm-013"
+  },
+  {
+   "topic": "wisdom",
+   "kind": "quote",
+   "title": "The soul is dyed",
+   "who": "Marcus Aurelius, Meditations 5.16 (tr. George Long)",
+   "body": "Such as are thy habitual thoughts, such also will be the character of thy mind; for the soul is dyed by the thoughts.",
+   "edition": "2026-12-09-pm",
+   "order": 12,
+   "id": "2026-12-09-pm-012"
+  },
+  {
+   "topic": "chess",
+   "kind": "idea",
+   "title": "Opposite-coloured bishops",
+   "body": "When each side has one bishop and they run on different colours, the endgame often ends in a draw, even with a pawn or two extra. The defender's bishop guards squares the attacker's bishop can never touch, so a blockade on the right colour holds. Curiously, the same imbalance in the middlegame helps the attacker: each bishop strikes squares the other can't defend.",
+   "q": "Why are opposite-coloured bishop endgames so drawish?",
+   "a": "The defending bishop controls squares the other bishop can never contest, so a blockade holds.",
+   "edition": "2026-12-09-pm",
+   "order": 11,
+   "id": "2026-12-09-pm-011"
+  },
+  {
+   "topic": "space",
+   "kind": "news",
+   "title": "Enceladus's ice grains sort themselves",
+   "body": "A team including Frank Postberg (Freie Universität Berlin) and Fabian Klenner (UC Riverside) looked again at nearly 1,000 ice grains caught by Cassini's dust analyser as it flew through the plumes of Saturn's moon Enceladus. Some grains were salty, others rich in carbonates or phosphates. Their explanation: ocean droplets freeze slowly and sort their ingredients into zones, then shatter, so each grain carries a different slice. Future missions may find more by studying grains one by one instead of mixing them.",
+   "q": "What does the new study suggest future missions to Enceladus should do?",
+   "a": "Analyse many individual ice grains, rather than combining them.",
+   "source": {
+    "name": "ScienceDaily",
+    "url": "https://www.sciencedaily.com/releases/2026/12/261207182459.htm"
+   },
+   "edition": "2026-12-09-pm",
+   "order": 10,
+   "id": "2026-12-09-pm-010"
+  },
+  {
+   "topic": "mind",
+   "kind": "idea",
+   "title": "The peak-end rule",
+   "body": "In a 1993 study, Daniel Kahneman and colleagues had people hold a hand in chilly water twice: once for 60 seconds, and once for 60 seconds plus 30 more while the water warmed very slightly. Asked which to repeat, most chose the longer one. Memory seems to sum up an experience by its most intense moment and its ending, and mostly ignores how long it lasted.",
+   "q": "According to the peak-end rule, which two moments shape how we remember an experience?",
+   "a": "The most intense moment and the end.",
+   "hook": "Wonder: how could you end tonight's work session so your memory of it is kind?",
+   "edition": "2026-12-09-pm",
+   "order": 9,
+   "id": "2026-12-09-pm-009"
+  },
+  {
+   "topic": "ai",
+   "kind": "news",
+   "title": "Cohere's Transcribe 2 listens in 14 languages",
+   "body": "Cohere released Transcribe 2 on 7 December, an open-weight speech-to-text model of about 2 billion parameters that covers 14 languages. It gives word-level timestamps, detects the language on its own, and can produce either a verbatim transcript (every 'um') or a clean one. A smaller sibling, Transcribe 2 Nano, at about 450 million parameters, is meant for devices and high-volume work.",
+   "hook": "Wonder: when you take notes, do you want the verbatim version or the clean one?",
+   "source": {
+    "name": "NoCode.MBA AI release tracker",
+    "url": "https://www.nocode.mba/ai-release-tracker/2026/12"
+   },
+   "edition": "2026-12-09-pm",
+   "order": 8,
+   "id": "2026-12-09-pm-008"
+  },
+  {
+   "topic": "facts",
+   "kind": "fact",
+   "title": "Earliest sunset isn't on the shortest day",
+   "body": "The shortest day of 2026 in the northern hemisphere is the solstice on 21 December. But the earliest sunset comes weeks before it: around 7–8 December at 40° north, and even earlier, late November to early December, nearer 30° north. The reason is that solar noon is drifting later by about half a minute a day in December, which pushes sunset later even as the day shrinks. The latest sunrises come in early January.",
+   "q": "In what order do these come: latest sunrise, earliest sunset, solstice?",
+   "a": "Earliest sunset, then the solstice, then the latest sunrise.",
+   "source": {
+    "name": "EarthSky",
+    "url": "https://earthsky.org/tonight/earliest-sunset-today-but-not-shortest-day/"
+   },
+   "edition": "2026-12-09-pm",
+   "order": 7,
+   "id": "2026-12-09-pm-007"
+  },
+  {
+   "topic": "history",
+   "kind": "fact",
+   "title": "Silappatikaram, the tale of an anklet",
+   "body": "Silappatikaram, attributed to the poet-prince Ilango Adigal, is counted among the five great epics of Tamil literature. Its name means 'the story of the anklet'. It is arranged in three books named after three cities: Puhar, the Chola port; Madurai, the Pandya capital; and Vanji, the Chera capital. So the epic is also a journey across the old Tamil country, full of music, dance, markets and festivals.",
+   "q": "Which three cities name the three books of Silappatikaram?",
+   "a": "Puhar, Madurai and Vanji.",
+   "edition": "2026-12-09-pm",
+   "order": 6,
+   "id": "2026-12-09-pm-006"
+  },
+  {
+   "topic": "adhd",
+   "kind": "tip",
+   "title": "Add a little friction to the distraction",
+   "body": "You don't have to beat a distraction with willpower; you can make it slightly harder to reach. Log out of the app so you'd have to type a password. Put the phone in a drawer in another room. Move the game icon off the home screen. Even 20 seconds of extra effort is often enough to let the impulse pass. Do the reverse for the task you want: leave it open and one click away.",
+   "hook": "Wonder: what's the one distraction that's currently zero clicks away from you?",
+   "edition": "2026-12-09-pm",
+   "order": 5,
+   "id": "2026-12-09-pm-005"
+  },
+  {
+   "topic": "craft",
+   "kind": "idea",
+   "title": "The Two Generals problem",
+   "body": "Two armies on two hills must attack at the same time, and can only talk by messengers who may be lost on the way. General A sends 'dawn'. Did it arrive? B replies 'agreed'. Did that arrive? Every acknowledgment needs its own acknowledgment, forever. It's been proved that no protocol over an unreliable link can make both sides certain. Real systems live with this: TCP, retries and idempotent requests give 'very likely' instead of 'certain'. Jim Gray named the puzzle in 1978.",
+   "q": "Why can't one more acknowledgment solve the Two Generals problem?",
+   "a": "The last message sent can always be the one that's lost, so its sender is never sure.",
+   "edition": "2026-12-09-pm",
+   "order": 4,
+   "id": "2026-12-09-pm-004"
+  },
+  {
+   "topic": "writing",
+   "kind": "poem",
+   "title": "Wednesday night, the new Moon",
+   "body": "No Moon tonight, they say,\nthough it is there, just turned away,\nits bright side facing only the Sun,\nits dark side facing us, and none\nof that is loss. The stars come through\nthe gap it leaves. Some nights do\ntheir kindest work by stepping back.",
+   "edition": "2026-12-09-pm",
+   "order": 3,
+   "id": "2026-12-09-pm-003"
+  },
+  {
+   "topic": "chess",
+   "kind": "news",
+   "title": "London: Svane takes the Challengers, Yip close to GM",
+   "body": "Alongside the London Chess Classic Masters, the Challengers section ended with Rasmus Svane of Germany and Carissa Yip of the USA level on 6.5 points. Svane took the title on tiebreak. Yip's live rating reached 2480, just 20 points from the 2500 mark that the grandmaster title asks for.",
+   "q": "What rating does the grandmaster title require?",
+   "a": "2500 (alongside GM norms).",
+   "source": {
+    "name": "Kursiv",
+    "url": "https://uz.kursiv.media/en/2026-12-05/nodirbek-abdusattorov-defends-london-chess-classic-title-without-defeat/"
+   },
+   "edition": "2026-12-09-pm",
+   "order": 2,
+   "id": "2026-12-09-pm-002"
+  },
+  {
+   "topic": "space",
+   "kind": "news",
+   "title": "The Sun has more silver than we thought",
+   "body": "Astronomers at Uppsala University in Sweden, led by PhD researcher Sema Caliskan, re-measured the Sun's silver with a more realistic 3D model of the solar atmosphere. The answer came out about 55% higher than older estimates. The new figure now largely agrees with primitive meteorites, which formed from the same cloud of gas and dust about 4.6 billion years ago. Two cousins, separated at birth, finally telling the same family story.",
+   "q": "Why do astronomers compare the Sun's chemistry with old meteorites?",
+   "a": "Both formed from the same cloud about 4.6 billion years ago, so their ingredients should match.",
+   "source": {
+    "name": "ScienceDaily",
+    "url": "https://www.sciencedaily.com/releases/2026/12/261202080905.htm"
+   },
+   "edition": "2026-12-09-pm",
+   "order": 1,
+   "id": "2026-12-09-pm-001"
+  },
+  {
+   "topic": "ai",
+   "kind": "news",
+   "title": "Atlantic: open models built to say 'I can't verify that'",
+   "body": "Krummholz AI released Atlantic 1.0 on 7 December in two open-weight sizes under Apache 2.0: Atlantic 27B, and Atlantic Lite 4B for phones and laptops. Both read text and images. The unusual design goal is humility: the models are built to search for evidence and to abstain when they can't verify an answer, and the small one ships with a search kit for adding citations.",
+   "hook": "Wonder: would you trust a helper more if it sometimes said 'I don't know'?",
+   "source": {
+    "name": "NoCode.MBA AI release tracker",
+    "url": "https://www.nocode.mba/ai-release-tracker/2026/12"
+   },
+   "edition": "2026-12-09-pm",
+   "order": 0,
+   "id": "2026-12-09-pm-000"
+  },
   {
    "topic": "facts",
    "kind": "fact",
@@ -9725,369 +10083,6 @@
    "edition": "2026-11-25-am",
    "order": 20,
    "id": "2026-11-25-am-020"
-  },
-  {
-   "topic": "adhd",
-   "kind": "tip",
-   "title": "Say the next step out loud",
-   "body": "When you drift between steps, narrate quietly: 'Now I'm opening the form. Now I'm filling in the address.' Speaking the next action keeps it in mind longer than a silent intention, and it's a simple way to pull attention back without a fight.",
-   "hook": "Wonder: what would you say out loud for your next task?",
-   "edition": "2026-11-25-am",
-   "order": 19,
-   "id": "2026-11-25-am-019"
-  },
-  {
-   "topic": "facts",
-   "kind": "fact",
-   "title": "Polar bears have black skin",
-   "body": "Under its coat, a polar bear's skin is black. Its fur isn't truly white either: the guard hairs are clear and hollow-cored, and they look white because they scatter light, much as snow and clouds do.",
-   "q": "What colour is a polar bear's skin?",
-   "a": "Black.",
-   "edition": "2026-11-25-am",
-   "order": 18,
-   "id": "2026-11-25-am-018"
-  },
-  {
-   "topic": "ai",
-   "kind": "news",
-   "title": "GPT-6.2 Sol arrives in ChatGPT",
-   "body": "OpenAI began rolling out GPT-6.2 Sol to ChatGPT Plus, Pro, Business and Enterprise users. OpenAI says it follows complex, multi-part instructions more reliably and notices small details in images better.",
-   "hook": "Wonder: which instruction do your assistants most often miss?",
-   "source": {
-    "name": "The Neuron, 24 Nov 2026",
-    "url": "https://www.theneuron.ai/digest/everything-that-happened-in-ai-today-november-24-2026/"
-   },
-   "edition": "2026-11-25-am",
-   "order": 17,
-   "id": "2026-11-25-am-017"
-  },
-  {
-   "topic": "mind",
-   "kind": "idea",
-   "title": "The hypercorrection effect",
-   "body": "You might expect confident mistakes to be the hardest to fix. Research by Butterfield and Metcalfe (2001) found the opposite: errors made with high confidence were more likely to be corrected later, once people saw the right answer. The surprise seems to grab attention. Being boldly wrong in practice can be one of the better ways to learn.",
-   "q": "Which errors are most often corrected after feedback?",
-   "a": "High-confidence ones.",
-   "edition": "2026-11-25-am",
-   "order": 16,
-   "id": "2026-11-25-am-016"
-  },
-  {
-   "topic": "craft",
-   "kind": "tip",
-   "title": "Java 9: Map.ofEntries for bigger maps",
-   "body": "Map.of(...) takes at most ten key–value pairs. For more, use Map.ofEntries(Map.entry(\"a\", 1), Map.entry(\"b\", 2), ...). Like Map.of, the result is unmodifiable and rejects null keys, null values and duplicate keys, which makes it a neat fit for constant lookup tables.",
-   "q": "How many pairs can Map.of take directly?",
-   "a": "Up to ten; use Map.ofEntries beyond that.",
-   "edition": "2026-11-25-am",
-   "order": 15,
-   "id": "2026-11-25-am-015"
-  },
-  {
-   "topic": "chess",
-   "kind": "idea",
-   "title": "Deflection: pull the guard away",
-   "body": "A deflection forces a defending piece away from the square or line it guards. Often it's a sacrifice: you offer something the defender must take, and once it moves, the thing it was protecting falls, perhaps a back-rank square or a queen. When you see a piece doing an important job, ask: can I make it leave?",
-   "q": "What does a deflection do?",
-   "a": "Forces a defender away from what it was guarding.",
-   "edition": "2026-11-25-am",
-   "order": 14,
-   "id": "2026-11-25-am-014"
-  },
-  {
-   "topic": "writing",
-   "kind": "story",
-   "title": "The kite maker's spare tail",
-   "body": "Every kite left the shop with a paper tail, and every evening the kite maker cut one more and hung it on a nail. 'For the kite that comes back torn,' he said. Most days no one came. On the day after the festival, a girl arrived holding a kite with no tail at all. He lifted the spare from its nail as if it had been waiting for her name.",
-   "who": "Original",
-   "edition": "2026-11-25-am",
-   "order": 13,
-   "id": "2026-11-25-am-013"
-  },
-  {
-   "topic": "space",
-   "kind": "news",
-   "title": "A new portrait of the Betta Fish Nebula",
-   "body": "The Dark Energy Camera on the 4-metre Blanco telescope in Chile has imaged SNR G295.5+09.7, a supernova remnant about 6,800 light-years away in Centaurus, nicknamed the Betta Fish Nebula for its flowing, fin-like shape. The star's core collapsed into a neutron star rather than a black hole. The picture may be the first of this nebula taken by a professional observatory.",
-   "hook": "Wonder: what shapes would you name if you were first to see a nebula?",
-   "source": {
-    "name": "Sci.News, 23 Nov 2026",
-    "url": "https://www.sci.news/astronomy/betta-fish-nebula-15216.html"
-   },
-   "edition": "2026-11-25-am",
-   "order": 12,
-   "id": "2026-11-25-am-012"
-  },
-  {
-   "topic": "ai",
-   "kind": "news",
-   "title": "Anthropic tries Claude Ship for pull requests",
-   "body": "Anthropic launched Claude Ship in beta for Team and Enterprise plans. It brings together automated code review (now generally available), a helper that keeps pull requests moving, and approvals, started with a /ship command in Claude Code. Most reviews are reported to finish in 6 to 10 minutes.",
-   "q": "Which command starts Claude Ship in Claude Code?",
-   "a": "/ship",
-   "source": {
-    "name": "Rio Rundown, 24 Nov 2026",
-    "url": "https://riorundown.substack.com/p/ai-news-nov-24-2026-anthropic-agent"
-   },
-   "edition": "2026-11-25-am",
-   "order": 11,
-   "id": "2026-11-25-am-011"
-  },
-  {
-   "topic": "wisdom",
-   "kind": "quote",
-   "title": "Master of himself",
-   "body": "No man is free who is not master of himself.",
-   "who": "Epictetus, Fragments",
-   "edition": "2026-11-25-am",
-   "order": 10,
-   "id": "2026-11-25-am-010"
-  },
-  {
-   "topic": "computing",
-   "kind": "fact",
-   "title": "ASCII, 1963, all in capitals",
-   "body": "ASCII, the code that gave each letter, digit and symbol a number, was first published in 1963. It used 7 bits, so 128 codes in all. The first version had no lowercase letters; those were added in the 1967 revision. Its first 128 characters still live on today, unchanged, inside Unicode.",
-   "q": "What was missing from the 1963 version of ASCII?",
-   "a": "Lowercase letters (added in 1967).",
-   "edition": "2026-11-25-am",
-   "order": 9,
-   "id": "2026-11-25-am-009"
-  },
-  {
-   "topic": "history",
-   "kind": "fact",
-   "title": "The Kollam era began in 825 CE",
-   "body": "Kerala's traditional Malayalam calendar counts years in the Kollam era, or Kolla Varsham, which began in 825 CE. Its months are named after the signs of the zodiac, and in most of Kerala the year begins in the month of Chingam, around August–September, the season of Onam.",
-   "q": "In which year CE did the Kollam era begin?",
-   "a": "825 CE.",
-   "edition": "2026-11-25-am",
-   "order": 8,
-   "id": "2026-11-25-am-008"
-  },
-  {
-   "topic": "mind",
-   "kind": "idea",
-   "title": "The self-reference effect",
-   "body": "In a classic 1977 study by Rogers, Kuiper and Kirker, people remembered words better when they had asked 'Does this describe me?' than when they had judged the words' meaning or sound. Linking new material to yourself gives it more hooks. When you learn something, ask: where have I seen this in my own life?",
-   "hook": "Wonder: where in your own week does today's idea already show up?",
-   "edition": "2026-11-25-am",
-   "order": 7,
-   "id": "2026-11-25-am-007"
-  },
-  {
-   "topic": "facts",
-   "kind": "fact",
-   "title": "Hippo milk isn't pink",
-   "body": "A popular myth says hippos make pink milk. They don't; it's an ordinary pale colour. The myth likely comes from hippo skin, which oozes a reddish-orange fluid sometimes called 'blood sweat'. It isn't blood or sweat at all, but a natural sunscreen that also helps keep the skin clean.",
-   "q": "What is a hippo's 'blood sweat' really?",
-   "a": "A reddish skin secretion that works like sunscreen.",
-   "edition": "2026-11-25-am",
-   "order": 6,
-   "id": "2026-11-25-am-006"
-  },
-  {
-   "topic": "craft",
-   "kind": "idea",
-   "title": "Two-phase commit, and why it's avoided",
-   "body": "Two-phase commit lets several databases agree on one transaction. First a coordinator asks everyone, 'Can you commit?' and each votes yes or no. If all say yes, it tells them to commit; otherwise, to roll back. The catch: if the coordinator fails after the votes, participants can be stuck holding locks, unsure what to do. That's why many systems prefer sagas or the outbox pattern across services.",
-   "q": "What's the main weakness of two-phase commit?",
-   "a": "If the coordinator fails after voting, participants can block, holding locks.",
-   "edition": "2026-11-25-am",
-   "order": 5,
-   "id": "2026-11-25-am-005"
-  },
-  {
-   "topic": "adhd",
-   "kind": "tip",
-   "title": "Clear one surface, not the room",
-   "body": "When the whole room feels like too much, pick a single surface, just the desk or just the bedside table, and clear only that. A finished small space gives the eye one calm place to land and a quick win to build on. The rest of the room can wait for another day.",
-   "hook": "Wonder: which one surface would make tomorrow morning easier?",
-   "edition": "2026-11-25-am",
-   "order": 4,
-   "id": "2026-11-25-am-004"
-  },
-  {
-   "topic": "chess",
-   "kind": "news",
-   "title": "Geneva: Game 2 today, and the move-40 rule",
-   "body": "Game 1 of Sindarov vs Gukesh ended in a draw by threefold repetition on move 38. That mattered, because in this match players may not simply agree a draw before Black's 40th move; repetition is one of the few ways out. Game 2 is on Wednesday 25 November, Game 3 follows on Thursday, and Friday is the first rest day. The match runs over 14 classical games at the Fondation Martin Bodmer near Geneva.",
-   "q": "Before which move can players not agree a draw in this match?",
-   "a": "Black's 40th move (repetition is an exception).",
-   "source": {
-    "name": "ChessBase, 24 Nov 2026",
-    "url": "https://en.chessbase.com/post/world-championship-2026-1"
-   },
-   "edition": "2026-11-25-am",
-   "order": 3,
-   "id": "2026-11-25-am-003"
-  },
-  {
-   "topic": "writing",
-   "kind": "poem",
-   "title": "Wednesday, the window grille",
-   "body": "Morning lays the grille's shadow\nacross the bed in neat squares,\nand the cat chooses one,\nthe warmest, and calls it home.",
-   "who": "Original",
-   "edition": "2026-11-25-am",
-   "order": 2,
-   "id": "2026-11-25-am-002"
-  },
-  {
-   "topic": "space",
-   "kind": "news",
-   "title": "Mira's giant flare",
-   "body": "Mira, the famous pulsing red giant about 330 light-years away in Cetus, was caught by the ALMA telescope in Chile during a magnetic storm. The flare threw out a loop of gas that reached as far from the star as Saturn is from our Sun. Two papers in Astronomy & Astrophysics, from a team at Chalmers University of Technology, suggest flares like this help lift the star's outer layers off into space.",
-   "q": "Which telescope caught Mira's flare?",
-   "a": "ALMA, in Chile.",
-   "source": {
-    "name": "Sci.News, 24 Nov 2026",
-    "url": "https://www.sci.news/astronomy/mira-record-breaking-eruption-15218.html"
-   },
-   "edition": "2026-11-25-am",
-   "order": 1,
-   "id": "2026-11-25-am-001"
-  },
-  {
-   "topic": "ai",
-   "kind": "news",
-   "title": "DeepMind's agents find faster quantum algorithms",
-   "body": "Google DeepMind had teams of AI agents search for better quantum algorithms for problems that come up in fusion research. The best results cut the estimated computing cost by about 11.8 times, and every solution was checked by a formal proof system, so the speed-up isn't just a hopeful guess.",
-   "hook": "Wonder: what changes when an agent's answer comes with a proof attached?",
-   "source": {
-    "name": "The Neuron, 24 Nov 2026",
-    "url": "https://www.theneuron.ai/digest/everything-that-happened-in-ai-today-november-24-2026/"
-   },
-   "edition": "2026-11-25-am",
-   "order": 0,
-   "id": "2026-11-25-am-000"
-  },
-  {
-   "topic": "writing",
-   "kind": "poem",
-   "title": "Night, the last chai glass",
-   "body": "Washed, upturned on the steel tray,\nit holds a small round of street light\nthe way a palm holds a coin\nit means to give away tomorrow.",
-   "who": "Original",
-   "edition": "2026-11-24-pm",
-   "order": 30,
-   "id": "2026-11-24-pm-030"
-  },
-  {
-   "topic": "ai",
-   "kind": "tip",
-   "title": "Ask the agent to list its assumptions",
-   "body": "Before an agent starts a bigger task, ask it to write down the assumptions it's making: which file is the source of truth, which version to target, what it will leave alone. A wrong assumption is cheap to fix as one line of text, and expensive to fix after it has shaped a hundred lines of code.",
-   "q": "Why ask an agent for its assumptions up front?",
-   "a": "A wrong assumption is cheap to fix before it shapes the work.",
-   "edition": "2026-11-24-pm",
-   "order": 29,
-   "id": "2026-11-24-pm-029"
-  },
-  {
-   "topic": "facts",
-   "kind": "fact",
-   "title": "'Jungle' once meant dry land",
-   "body": "The English word 'jungle' came from Hindi jangal, which goes back to Sanskrit jāṅgala. In Sanskrit it meant dry, open, sparsely wooded country, almost the opposite of the dense rainforest the word suggests today. Meanings travel, and sometimes they turn around on the way.",
-   "q": "What did Sanskrit jāṅgala originally mean?",
-   "a": "Dry, open, sparsely wooded land.",
-   "edition": "2026-11-24-pm",
-   "order": 28,
-   "id": "2026-11-24-pm-028"
-  },
-  {
-   "topic": "craft",
-   "kind": "idea",
-   "title": "Hedged requests: ask twice, take the first",
-   "body": "In a big system, a few requests are slow just by bad luck. A hedged request waits a short time (say, the usual 95th-percentile latency), and if no reply has come, sends the same request to another replica. Whichever answers first wins and the other is cancelled. Google's 'The Tail at Scale' paper (2013) showed this can cut slow-tail latency sharply for only a few percent more load.",
-   "q": "When is a hedged request sent?",
-   "a": "After a short delay, if the first request hasn't answered yet.",
-   "edition": "2026-11-24-pm",
-   "order": 27,
-   "id": "2026-11-24-pm-027"
-  },
-  {
-   "topic": "chess",
-   "kind": "news",
-   "title": "Gukesh and Sindarov meet the press",
-   "body": "At the pre-match press conference in Geneva, Gukesh said he had come to win the title again and called Sindarov's recent form very consistent. Sindarov, in his first World Championship match, rated his chances at about 50/50 and said he'd prepared for three or four months. Gukesh's team includes trainer Grzegorz Gajewski and mental coach Paddy Upton.",
-   "q": "How did Sindarov rate his chances before the match?",
-   "a": "About 50/50.",
-   "source": {
-    "name": "ChessBase India, 23 Nov 2026",
-    "url": "https://chessbase.in/news/salesforce-fide-world-chess-championship-2026-press-conference"
-   },
-   "edition": "2026-11-24-pm",
-   "order": 26,
-   "id": "2026-11-24-pm-026"
-  },
-  {
-   "topic": "mind",
-   "kind": "idea",
-   "title": "Green views to rest attention",
-   "body": "Attention restoration theory, proposed by Rachel and Stephen Kaplan, suggests that natural scenes hold our attention gently, letting the effortful kind recover. Studies are mixed on how big the effect is, but a short walk among trees, or even a few minutes looking at greenery, is a low-cost break worth trying between deep-work blocks.",
-   "hook": "Wonder: is there a tree you could look at during your next break?",
-   "edition": "2026-11-24-pm",
-   "order": 25,
-   "id": "2026-11-24-pm-025"
-  },
-  {
-   "topic": "space",
-   "kind": "news",
-   "title": "Webb maps the dust inside Cassiopeia A",
-   "body": "Cassiopeia A is the glowing remains of a star that exploded about 11,000 light-years away. Using the Webb telescope's mid-infrared spectrometer, a team led by Tea Temim mapped which kinds of dust sit in each clump of the debris. The patterns suggest the star's inner layers had begun to merge shortly before it exploded, so its debris now holds clues to the star's last days.",
-   "hook": "Wonder: what can dust tell us about a star that is no longer there?",
-   "source": {
-    "name": "Universe Today, 23 Nov 2026",
-    "url": "https://www.universetoday.com/articles/making-sense-of-chaotic-supernova-ejecta-with-the-jwst"
-   },
-   "edition": "2026-11-24-pm",
-   "order": 24,
-   "id": "2026-11-24-pm-024"
-  },
-  {
-   "topic": "adhd",
-   "kind": "tip",
-   "title": "Check the basics before blaming focus",
-   "body": "When focus suddenly won't come, run a quick body check before deciding the task is impossible: Have I eaten? Had water? Moved in the last hour? Is the room too warm? Fixing a simple need often brings back more attention than another round of willpower.",
-   "q": "What should you check before blaming your focus?",
-   "a": "Food, water, movement and comfort.",
-   "edition": "2026-11-24-pm",
-   "order": 23,
-   "id": "2026-11-24-pm-023"
-  },
-  {
-   "topic": "history",
-   "kind": "fact",
-   "title": "Poompuhar, the port at the river's mouth",
-   "body": "Poompuhar, also called Kaveripoompattinam, sat where the Kaveri meets the Bay of Bengal and was a great port of the early Cholas. The Sangam poem Pattinappalai describes its busy harbour, warehouses and ships, and the epic Silappatikaram opens there, with the city's festivals and merchant streets. Today it's a quiet coastal town, but excavations nearby keep turning up traces of the old port.",
-   "q": "Which Tamil epic opens in Poompuhar?",
-   "a": "Silappatikaram.",
-   "edition": "2026-11-24-pm",
-   "order": 22,
-   "id": "2026-11-24-pm-022"
-  },
-  {
-   "topic": "ai",
-   "kind": "news",
-   "title": "YouTube tries feeds you describe in words",
-   "body": "YouTube is testing Custom Feeds, which let you describe in plain language the kind of videos you want to see, rather than relying only on what the recommendation system guesses. It's a small step toward feeds you steer, not just feeds that steer you.",
-   "hook": "Wonder: how would you describe your ideal calm feed in one sentence?",
-   "source": {
-    "name": "The Neuron, 23 Nov 2026",
-    "url": "https://www.theneuron.ai/digest/everything-that-happened-in-ai-today-monday-november-23-2026/"
-   },
-   "edition": "2026-11-24-pm",
-   "order": 21,
-   "id": "2026-11-24-pm-021"
-  },
-  {
-   "topic": "computing",
-   "kind": "fact",
-   "title": "The Xerox Alto, 1973",
-   "body": "At Xerox PARC in 1973, researchers built the Alto, a computer with a screen that showed pictures as well as text, a three-button mouse, overlapping windows and a connection to Ethernet. It was never sold as a mass product, but a couple of thousand were built for research use, and the ideas it carried went on to shape the Lisa and the Macintosh.",
-   "hook": "Wonder: which idea from the Alto do you use every single day?",
-   "edition": "2026-11-24-pm",
-   "order": 20,
-   "id": "2026-11-24-pm-020"
   }
  ]
 }
