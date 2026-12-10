@@ -1,6 +1,344 @@
 {
- "updated": "2026-12-09T17:20:23+00:00",
+ "updated": "2026-12-10T02:19:41+00:00",
  "items": [
+  {
+   "topic": "mind",
+   "kind": "recall",
+   "title": "Quick retrieval: this edition",
+   "body": "Try answering before you peek: 1. How do Merkle trees find mismatched data fast? 2. When is Earth closest to the Sun? 3. How big is the possible new dwarf planet? 4. What did the first floppy disk do? 5. Why is re-reading a weak study method?",
+   "q": "Answers",
+   "a": "1. Compare hashes top-down and follow only differing branches. 2. Early January. 3. Roughly 700–900 km, about a third of Pluto's width. 4. Loaded microcode into IBM System/370 machines. 5. Familiarity feels like knowing, but recall is the real test.",
+   "edition": "2026-12-10-am",
+   "order": 29,
+   "id": "2026-12-10-am-029"
+  },
+  {
+   "topic": "writing",
+   "kind": "poem",
+   "title": "Thursday night, the steel bucket",
+   "body": "Tomorrow's bath water waits\nin the steel bucket by the tap,\nholding a small moon\nthat came in through the window.\nI leave it there.\nSome things should be allowed\nto shine for no one.",
+   "edition": "2026-12-10-am",
+   "order": 28,
+   "id": "2026-12-10-am-028"
+  },
+  {
+   "topic": "ai",
+   "kind": "idea",
+   "title": "Ask for two options and one pick",
+   "body": "Instead of asking an agent 'do it', ask: 'Give me two ways to do this, the main trade-off between them, and which you'd choose.' You see the shape of the problem in a minute, your own knowledge gets a chance to weigh in, and the agent's pick comes with its reason attached.",
+   "q": "What three things should you ask for before letting an agent pick an approach?",
+   "a": "Two options, the main trade-off between them, and its recommendation.",
+   "edition": "2026-12-10-am",
+   "order": 27,
+   "id": "2026-12-10-am-027"
+  },
+  {
+   "topic": "chess",
+   "kind": "idea",
+   "title": "The Trebuchet: whoever moves, loses",
+   "body": "In the endgame called the Trebuchet, each side has a king and one pawn, the pawns blocked against each other, and each king attacks the enemy pawn while guarding its own. It is mutual zugzwang: whoever has to move must step away, lose their pawn and usually the game. Winning it is all about counting tempi so the other side is the one to move.",
+   "hook": "Wonder: in which part of life is the strongest move simply waiting?",
+   "edition": "2026-12-10-am",
+   "order": 26,
+   "id": "2026-12-10-am-026"
+  },
+  {
+   "topic": "facts",
+   "kind": "fact",
+   "title": "The Moon is drifting away, slowly",
+   "body": "The Moon moves about 3.8 cm farther from Earth each year, roughly as fast as your fingernails grow. We know because Apollo astronauts left mirrors on the surface, and observatories still bounce laser pulses off them and time the round trip. Tides are the cause: Earth's tidal bulge tugs the Moon forward, and Earth's spin slows a little in exchange.",
+   "hook": "Wonder: if the Moon keeps drifting, will total solar eclipses one day stop happening?",
+   "edition": "2026-12-10-am",
+   "order": 25,
+   "id": "2026-12-10-am-025"
+  },
+  {
+   "topic": "craft",
+   "kind": "idea",
+   "title": "Two-phase commit can get stuck waiting",
+   "body": "In two-phase commit, a coordinator asks every participant to prepare, then tells them all to commit. Once a participant has voted yes, it may not decide alone; it must wait for the coordinator's word. If the coordinator goes down at that moment, participants sit holding their locks until it returns. That blocking is why many systems prefer consensus-backed coordinators or sagas.",
+   "q": "Why can a participant in two-phase commit get stuck?",
+   "a": "After voting yes it must wait for the coordinator's commit or abort, so if the coordinator is down it holds its locks.",
+   "edition": "2026-12-10-am",
+   "order": 24,
+   "id": "2026-12-10-am-024"
+  },
+  {
+   "topic": "wisdom",
+   "kind": "quote",
+   "title": "The work, not the fruit",
+   "who": "Bhagavad Gita 2.47 (own rendering)",
+   "body": "Your right is to the work alone, never to its fruits. Let the fruit not be your reason for acting, and do not lean towards doing nothing.",
+   "edition": "2026-12-10-am",
+   "order": 23,
+   "id": "2026-12-10-am-023"
+  },
+  {
+   "topic": "computing",
+   "kind": "fact",
+   "title": "The first floppy disk, 1971",
+   "body": "IBM's first floppy disk, released in 1971, was 8 inches wide and read-only. Its job was humble: to load small control programs (microcode) into large System/370 machines, easier to post and swap than other media. Writable floppies came soon after, then smaller ones: 5¼-inch in 1976 and 3½-inch in the early 1980s.",
+   "q": "What was the very first floppy disk used for?",
+   "a": "Loading microcode into IBM System/370 computers; it was read-only.",
+   "edition": "2026-12-10-am",
+   "order": 22,
+   "id": "2026-12-10-am-022"
+  },
+  {
+   "topic": "writing",
+   "kind": "story",
+   "title": "The ticket checker's pencil",
+   "body": "Every night on the last train, the checker used the same stub of pencil to mark the seats. When it grew too short to hold, a regular passenger, a schoolteacher, handed him a new one without a word. He tucked the old stub behind his ear anyway. 'For the seats nobody sat in,' he said, and the train went on into the quiet.",
+   "edition": "2026-12-10-am",
+   "order": 21,
+   "id": "2026-12-10-am-021"
+  },
+  {
+   "topic": "ai",
+   "kind": "news",
+   "title": "Niantic Spatial's Vega maps real places you can search",
+   "body": "Niantic Spatial, spun out of the company behind Pokémon Go, introduced Vega, a model that builds updatable 3D versions of real places from images and sensor data. It says it rebuilds scenes from 360-degree video about 25 times faster than its previous system, and lets people search a mapped site in plain words, like 'where are the fire extinguishers?'. Early access is open now, with a wider rollout planned for January.",
+   "hook": "Wonder: if every building had a searchable twin, what would you ask your own home?",
+   "source": {
+    "name": "The Neuron, 9 Dec",
+    "url": "https://www.theneuron.ai/digest/everything-that-happened-in-ai-today-december-9-2026/"
+   },
+   "edition": "2026-12-10-am",
+   "order": 20,
+   "id": "2026-12-10-am-020"
+  },
+  {
+   "topic": "history",
+   "kind": "fact",
+   "title": "Thirumalai Nayak's palace in Madurai",
+   "body": "In 1636 the Madurai Nayak king Thirumalai Nayak built a palace near the Meenakshi temple. Its great courtyard is ringed by tall, thick pillars, and its domes and arches mix Dravidian craft with styles from other Indian courts. What stands today is only part of the original complex; later rulers took pieces away. Restored in the 19th century, it is now a protected monument.",
+   "hook": "Wonder: what does a building tell you about who its builders had been talking to?",
+   "edition": "2026-12-10-am",
+   "order": 19,
+   "id": "2026-12-10-am-019"
+  },
+  {
+   "topic": "mind",
+   "kind": "tip",
+   "title": "The method of loci",
+   "body": "Picture a place you know well, like the walk from your gate to your kitchen, and leave one vivid image of each thing to remember at a spot along the way. To recall, walk the route in your mind. Memory champions rely on it, and in a 2017 study ordinary people who practised it for six weeks more than doubled how many words they could recall.",
+   "q": "What does the method of loci attach each item to?",
+   "a": "A specific place along a familiar route you imagine walking.",
+   "edition": "2026-12-10-am",
+   "order": 18,
+   "id": "2026-12-10-am-018"
+  },
+  {
+   "topic": "space",
+   "kind": "news",
+   "title": "A comet that hid as an asteroid for 27 years",
+   "body": "The near-Earth object 1998 SH2, about 380 metres across, had looked like a plain rock since its discovery. In August 2025 a radar search didn't find it where expected; days later a telescope in Brazil spotted it slightly off its predicted path. Follow-up with larger telescopes, including ESO's Very Large Telescope, showed a faint coma and a thin tail. It's a quiet comet, nudged by its own gentle outgassing, and it poses no known risk.",
+   "hook": "Wonder: how could a small push from escaping gas move something as big as a stadium?",
+   "source": {
+    "name": "Astronomy",
+    "url": "https://www.astronomy.com/science/astronomers-catch-a-comet-masquerading-as-an-asteroid/"
+   },
+   "edition": "2026-12-10-am",
+   "order": 17,
+   "id": "2026-12-10-am-017"
+  },
+  {
+   "topic": "adhd",
+   "kind": "tip",
+   "title": "Decide 'good enough' before you start",
+   "body": "Perfectionism often hides inside starting trouble: if it must be excellent, it feels safer not to begin. Before you open the task, write one line saying what a good-enough version is, such as 'three clear paragraphs, no polish'. Then you're aiming at a target you can actually hit today, and polishing becomes an optional second round.",
+   "hook": "Wonder: how much of 'I can't start' is really 'I can't finish it perfectly'?",
+   "edition": "2026-12-10-am",
+   "order": 16,
+   "id": "2026-12-10-am-016"
+  },
+  {
+   "topic": "craft",
+   "kind": "tip",
+   "title": "Java 9: Optional.ifPresentOrElse",
+   "body": "Handling both cases of an Optional used to need an if/else on isPresent(). Since Java 9 you can write it in one call:\nuser.ifPresentOrElse(u -> greet(u), () -> showLogin());\nThe first lambda gets the value; the second runs when it's empty.",
+   "q": "Which Java version added Optional.ifPresentOrElse?",
+   "a": "Java 9.",
+   "edition": "2026-12-10-am",
+   "order": 15,
+   "id": "2026-12-10-am-015"
+  },
+  {
+   "topic": "ai",
+   "kind": "news",
+   "title": "Google's Nano Banana 3 makes layered, editable images",
+   "body": "Google's Nano Banana 3 image model can export designs in layers, separating background, graphics and text, so you can change a headline without redrawing the picture. It can match exact hex colours and named fonts, keep products and characters consistent across edits, and make transparent-background product shots. It is available through Google's business API, at the same price per image as the previous version.",
+   "q": "What does layered output let a designer change without regenerating the whole image?",
+   "a": "Individual parts such as the text or a graphic, for example a headline.",
+   "source": {
+    "name": "The Neuron",
+    "url": "https://www.theneuron.ai/news/googles-nano-banana-3-is-built-for-real-design-work/"
+   },
+   "edition": "2026-12-10-am",
+   "order": 14,
+   "id": "2026-12-10-am-014"
+  },
+  {
+   "topic": "writing",
+   "kind": "idea",
+   "title": "Let the reader do the last step",
+   "body": "If a story says 'She was heartbroken', the reader is told. If it says 'She set two cups out, then put one back', the reader works it out, and what you work out yourself you feel more. Give the clue, trust the reader, and stop a beat before you explain.",
+   "hook": "Wonder: why does a feeling we infer land harder than one we're told?",
+   "edition": "2026-12-10-am",
+   "order": 13,
+   "id": "2026-12-10-am-013"
+  },
+  {
+   "topic": "chess",
+   "kind": "idea",
+   "title": "The wrong-coloured bishop",
+   "body": "King, bishop and a rook's pawn (an a- or h-pawn) against a lone king looks like an easy win. But if the bishop can't control the corner square where the pawn would promote, and the defending king reaches that corner, it is a draw. The king just shuffles in the corner, and the attacker can never drive it out without giving stalemate.",
+   "q": "When is king, bishop and rook's pawn versus king a draw?",
+   "a": "When the bishop doesn't control the promotion square's colour and the defending king reaches that corner.",
+   "edition": "2026-12-10-am",
+   "order": 12,
+   "id": "2026-12-10-am-012"
+  },
+  {
+   "topic": "facts",
+   "kind": "fact",
+   "title": "Earth is closest to the Sun in January",
+   "body": "Earth reaches perihelion, its closest point to the Sun, in early January, at about 147 million km. In early July it is farthest, about 152 million km. So the northern winter happens while we are nearest the Sun. Seasons come from Earth's tilt, which changes how high the Sun climbs and how long it stays up, not from our distance.",
+   "q": "If distance doesn't cause the seasons, what does?",
+   "a": "Earth's axial tilt, which changes the Sun's height in the sky and the length of the day.",
+   "edition": "2026-12-10-am",
+   "order": 11,
+   "id": "2026-12-10-am-011"
+  },
+  {
+   "topic": "wisdom",
+   "kind": "quote",
+   "title": "Transformation and opinion",
+   "who": "Marcus Aurelius, Meditations (tr. George Long)",
+   "body": "The universe is transformation: life is opinion.",
+   "edition": "2026-12-10-am",
+   "order": 10,
+   "id": "2026-12-10-am-010"
+  },
+  {
+   "topic": "computing",
+   "kind": "fact",
+   "title": "Pong began as a practice job, 1972",
+   "body": "In 1972 Nolan Bushnell gave a new Atari engineer, Allan Alcorn, a warm-up project: build a simple table-tennis video game. Alcorn made it play so well that Atari decided to sell it. A test machine went into a tavern in Sunnyvale, California, and Pong became one of the first big arcade hits, released that November.",
+   "hook": "Wonder: how many lasting things started as an exercise nobody expected to ship?",
+   "edition": "2026-12-10-am",
+   "order": 9,
+   "id": "2026-12-10-am-009"
+  },
+  {
+   "topic": "space",
+   "kind": "news",
+   "title": "Roman's wide look at the Orion Nebula",
+   "body": "One of the new images from NASA's Nancy Grace Roman Space Telescope, released on 7 December, shows the Orion Nebula as a mosaic of eight fields covering about 1,800 square light-years. Orion is about 1,500 light-years away and is the nearest big star nursery to us. Roman gathered it in roughly ten hours, work that earlier telescopes would have needed weeks for. Full science operations are due to start in January.",
+   "q": "About how far away is the Orion Nebula?",
+   "a": "About 1,500 light-years.",
+   "source": {
+    "name": "NASA Science",
+    "url": "https://science.nasa.gov/missions/roman-space-telescope/nasas-roman-image-of-orion-nebula-showcases-widespread-star-birth/"
+   },
+   "edition": "2026-12-10-am",
+   "order": 8,
+   "id": "2026-12-10-am-008"
+  },
+  {
+   "topic": "mind",
+   "kind": "idea",
+   "title": "The fluency illusion",
+   "body": "Re-reading your notes feels like learning because the words get familiar, and familiar feels like 'I know this'. But recognising something on the page is easier than recalling it from a blank one. Studies of retrieval practice keep finding that closing the book and trying to recall beats another re-read, even though it feels slower and less pleasant.",
+   "hook": "Wonder: if ease is a poor sign of learning, what feeling might be a better one?",
+   "edition": "2026-12-10-am",
+   "order": 7,
+   "id": "2026-12-10-am-007"
+  },
+  {
+   "topic": "history",
+   "kind": "fact",
+   "title": "Poompuhar, the port at the Kaveri's mouth",
+   "body": "Where the Kaveri meets the Bay of Bengal stood Puhar, also called Kaveripoompattinam, an early Chola port. Silappatikaram opens here: it is the home city of Kannagi and Kovalan. The Sangam poem Pattinappalai paints its busy harbour, warehouses and the goods that came by sea and by land. Archaeologists have since surveyed remains both on shore and in the shallow sea nearby.",
+   "q": "Which Tamil epic begins in the port city of Puhar?",
+   "a": "Silappatikaram, the tale of Kannagi and Kovalan.",
+   "edition": "2026-12-10-am",
+   "order": 6,
+   "id": "2026-12-10-am-006"
+  },
+  {
+   "topic": "ai",
+   "kind": "news",
+   "title": "Canva's Cora builds whole projects from a brief",
+   "body": "Canva has introduced Cora, an AI agent that works inside its editor. Give it something like a marketing brief and it can put together a presentation, social posts and campaign pieces, all left fully editable. It can follow a team's brand guidelines and draw on connected apps, and it is rolling out to Free and Pro users worldwide.",
+   "hook": "Wonder: when a tool hands you a finished draft, does your judgement work harder or less?",
+   "source": {
+    "name": "The Neuron, 9 Dec",
+    "url": "https://www.theneuron.ai/digest/everything-that-happened-in-ai-today-december-9-2026/"
+   },
+   "edition": "2026-12-10-am",
+   "order": 5,
+   "id": "2026-12-10-am-005"
+  },
+  {
+   "topic": "writing",
+   "kind": "poem",
+   "title": "Thursday morning, the milk packet",
+   "body": "The packet waits on the step,\ncold as a promise kept.\nSomeone rode through the dark\nso this small white weight\ncould be here when I wake.\nI carry it in like news\nthat everything is fine.",
+   "edition": "2026-12-10-am",
+   "order": 4,
+   "id": "2026-12-10-am-004"
+  },
+  {
+   "topic": "craft",
+   "kind": "idea",
+   "title": "Merkle trees: compare a million rows with one hash",
+   "body": "Two replicas want to know if their data matches. Sending every row is slow. Instead, each builds a Merkle tree: hash small ranges of keys, then hash pairs of hashes, up to one root. If the roots match, everything matches. If not, compare the two children and walk down only the branches that differ. Dynamo-style stores like Cassandra use this for anti-entropy repair, and Git's object hashes follow the same idea.",
+   "q": "If two Merkle roots differ, how do you find the mismatched data without scanning everything?",
+   "a": "Compare child hashes level by level and only descend into branches whose hashes differ.",
+   "edition": "2026-12-10-am",
+   "order": 3,
+   "id": "2026-12-10-am-003"
+  },
+  {
+   "topic": "adhd",
+   "kind": "tip",
+   "title": "Say the next step out loud",
+   "body": "When a task stalls, say the very next physical action out loud: 'Open the laptop. Find the email from Priya.' Hearing it gives your brain a second copy of the plan, outside your head, so working memory doesn't have to hold it alone. It also turns a fuzzy intention into a verb you can do in the next ten seconds.",
+   "hook": "Wonder: why does a spoken instruction feel easier to follow than the same thought held silently?",
+   "edition": "2026-12-10-am",
+   "order": 2,
+   "id": "2026-12-10-am-002"
+  },
+  {
+   "topic": "space",
+   "kind": "news",
+   "title": "Claude helps spot a possible new dwarf planet",
+   "body": "Anthropic reports that Claude, working with University of Toronto PhD student Nolan Koblischke, wrote software to stack telescope images along thousands of possible orbits, testing up to 25,000 paths per patch of sky. In under five hours it flagged a faint, distant object roughly 700–900 km across, about a third of Pluto's width, which then turned up in older archives too. An MIT team found the same object on its own, and combining both data sets sharpened its orbit about fourfold. For now it is a candidate, not an officially named dwarf planet.",
+   "q": "Why does stacking images along a guessed orbit reveal faint moving objects?",
+   "a": "If the guess matches the object's motion, its faint light adds up in the same spot across many frames while background noise averages out.",
+   "source": {
+    "name": "The Neuron, 9 Dec",
+    "url": "https://www.theneuron.ai/digest/everything-that-happened-in-ai-today-december-9-2026/"
+   },
+   "edition": "2026-12-10-am",
+   "order": 1,
+   "id": "2026-12-10-am-001"
+  },
+  {
+   "topic": "chess",
+   "kind": "news",
+   "title": "Geneva: Game 13 tonight, Sindarov with White",
+   "body": "Game 13 of the World Championship starts today at 15:00 in Geneva, which is 7:30 pm in India. Javokhir Sindarov has White and leads Gukesh 7–5 after twelve games. The match is first to 7½, so a draw in either of the last two games would be enough for Sindarov. Gukesh's path is a clean one to state: win today, win tomorrow, and the match goes to rapid tiebreaks on Saturday.",
+   "hook": "Wonder: why might a player who only needs a draw still find White the harder colour to play calmly?",
+   "source": {
+    "name": "Chessiro",
+    "url": "https://chessiro.com/gukesh-vs-sindarov/game-13"
+   },
+   "edition": "2026-12-10-am",
+   "order": 0,
+   "id": "2026-12-10-am-000"
+  },
   {
    "topic": "mind",
    "kind": "recall",
@@ -9737,352 +10075,6 @@
    "edition": "2026-11-25-pm",
    "order": 19,
    "id": "2026-11-25-pm-019"
-  },
-  {
-   "topic": "writing",
-   "kind": "idea",
-   "title": "Read your dialogue out loud",
-   "body": "Dialogue that looks fine on the page often sounds stiff in the mouth. Read it aloud, or whisper it, and you'll hear where nobody would really talk like that: too many full names, too-tidy sentences, speeches that answer every question. Real people interrupt, trail off and say less than they mean.",
-   "hook": "Wonder: which line in your draft would no one actually say?",
-   "edition": "2026-11-25-pm",
-   "order": 18,
-   "id": "2026-11-25-pm-018"
-  },
-  {
-   "topic": "ai",
-   "kind": "news",
-   "title": "Tracing which agent acted for whom on AWS",
-   "body": "AWS published a guide to tracking an AI agent's delegated access with Amazon Cognito's token exchange, a feature launched on 12 November. An exchanged token keeps the user's identity and records the acting service in an 'act' claim. It only carries permissions that both user and client share, can't outlive the user's token, and comes without a refresh token.",
-   "q": "Which claim records the acting service in an exchanged token?",
-   "a": "The 'act' claim.",
-   "source": {
-    "name": "RIO Rundown (via Superpower Daily), 25 Nov 2026",
-    "url": "https://riorundown.substack.com/p/ai-news-nov-25-2026-agentic-ai-security"
-   },
-   "edition": "2026-11-25-pm",
-   "order": 17,
-   "id": "2026-11-25-pm-017"
-  },
-  {
-   "topic": "facts",
-   "kind": "fact",
-   "title": "Old windows don't sag because glass flows",
-   "body": "A popular myth says glass is a slow liquid, and that's why some old church windows are thicker at the bottom. In fact, old glassmaking made uneven panes, and glaziers often set the thicker edge at the bottom. Researchers have estimated that glass at room temperature would take far longer than the age of the universe to flow visibly.",
-   "q": "Why are some old window panes thicker at the bottom?",
-   "a": "Uneven old glassmaking, with the thick edge set downward, not flowing glass.",
-   "edition": "2026-11-25-pm",
-   "order": 16,
-   "id": "2026-11-25-pm-016"
-  },
-  {
-   "topic": "craft",
-   "kind": "idea",
-   "title": "Monotonic reads: never step back in time",
-   "body": "With several replicas, a user might read a fresh copy, refresh, hit a lagging copy and see older data, as if time went backwards. Monotonic reads promises that once you've seen a value, later reads won't show anything older. A simple way to get it is to route each user to the same replica, for example by hashing their user ID.",
-   "q": "What does monotonic reads guarantee?",
-   "a": "Later reads never show older data than you've already seen.",
-   "edition": "2026-11-25-pm",
-   "order": 15,
-   "id": "2026-11-25-pm-015"
-  },
-  {
-   "topic": "chess",
-   "kind": "idea",
-   "title": "En passant: the pawn that gets caught passing",
-   "body": "If a pawn moves two squares and lands right beside an enemy pawn on its fifth rank, that enemy pawn may capture it as if it had moved only one square. The catch: this is allowed only on the very next move. The rule arrived when pawns gained the two-square first step, so they couldn't slip past an enemy pawn's guard for free.",
-   "q": "When must an en passant capture be made?",
-   "a": "Immediately, on the very next move.",
-   "edition": "2026-11-25-pm",
-   "order": 14,
-   "id": "2026-11-25-pm-014"
-  },
-  {
-   "topic": "writing",
-   "kind": "story",
-   "title": "The postman's extra minute",
-   "body": "The postman on Third Cross Street took one minute longer than his route allowed. It went to the old man at number 14, who never had letters but always stood at the gate. They talked about the sky for exactly that minute. When the postman retired, he left a note for his replacement in the sorting room: 'Number 14. Budget one minute. Talk about the sky.'",
-   "who": "Original",
-   "edition": "2026-11-25-pm",
-   "order": 13,
-   "id": "2026-11-25-pm-013"
-  },
-  {
-   "topic": "space",
-   "kind": "news",
-   "title": "Hubble's new look at NGC 4394",
-   "body": "A new Hubble image shows NGC 4394, a barred spiral galaxy about 55 million light-years away in Coma Berenices, on the outskirts of the Virgo Cluster. The picture combines older ACS data from 2016 with recent WFC3 observations from a programme studying 40 galaxies, to compare how star formation winds down in crowded clusters and in quieter space.",
-   "hook": "Wonder: does a galaxy's neighbourhood change how it grows old?",
-   "source": {
-    "name": "The Good News Brief (NASA report), 24 Nov 2026",
-    "url": "https://thegoodnewsbrief.com/stories/hubble-captures-detailed-view-of-barred-spiral-galaxy-ngc-4394-1ppfllx"
-   },
-   "edition": "2026-11-25-pm",
-   "order": 12,
-   "id": "2026-11-25-pm-012"
-  },
-  {
-   "topic": "wisdom",
-   "kind": "quote",
-   "title": "Everywhere is nowhere",
-   "body": "The one who is everywhere is nowhere.",
-   "who": "Seneca, Letters to Lucilius 2 (own rendering)",
-   "edition": "2026-11-25-pm",
-   "order": 11,
-   "id": "2026-11-25-pm-011"
-  },
-  {
-   "topic": "computing",
-   "kind": "fact",
-   "title": "The Pascaline, 1642",
-   "body": "In 1642, at about 19, Blaise Pascal designed a mechanical calculator to help his father, a tax official in Rouen, with endless sums. Numbers were dialled in on wheels, and a clever carry mechanism moved a 1 into the next column when a wheel passed 9. It added and subtracted directly. Several Pascalines still survive in museums.",
-   "q": "Who was the Pascaline built to help?",
-   "a": "Pascal's father, a tax official.",
-   "edition": "2026-11-25-pm",
-   "order": 10,
-   "id": "2026-11-25-pm-010"
-  },
-  {
-   "topic": "ai",
-   "kind": "news",
-   "title": "Claude artifacts can become desktop apps",
-   "body": "Anthropic announced a beta that installs Claude artifacts as standalone apps on Mac and Windows. They open in their own windows, can send notifications or sit in the menu bar or tray, and come with three permission levels. Full computer access is only available for apps made by you or members of your organisation, and installed apps update when their creator edits the artifact.",
-   "q": "How do installed artifact apps get updated?",
-   "a": "Automatically, when the creator edits the artifact.",
-   "source": {
-    "name": "RIO Rundown (via Claude), 25 Nov 2026",
-    "url": "https://riorundown.substack.com/p/ai-news-nov-25-2026-agentic-ai-security"
-   },
-   "edition": "2026-11-25-pm",
-   "order": 9,
-   "id": "2026-11-25-pm-009"
-  },
-  {
-   "topic": "adhd",
-   "kind": "tip",
-   "title": "Leave the tool out where you'll see it",
-   "body": "Starting is easier when the first object is already in view: the guitar on its stand, not in the case; the notebook open on the desk at the right page; the running shoes by the bed. Every step you remove between noticing and doing makes it more likely you'll begin.",
-   "hook": "Wonder: which tool could you leave out tonight for tomorrow's first task?",
-   "edition": "2026-11-25-pm",
-   "order": 8,
-   "id": "2026-11-25-pm-008"
-  },
-  {
-   "topic": "facts",
-   "kind": "fact",
-   "title": "'Shampoo' began as a massage",
-   "body": "'Shampoo' comes from Hindi chāmpo, from chāmpnā, 'to press or knead'. In English it first meant a head-and-body massage. Sake Dean Mahomed, a traveller from Patna, made 'shampooing' baths fashionable in Brighton in the early 1800s. Only later did the word settle on washing hair.",
-   "q": "What did 'shampoo' first mean in English?",
-   "a": "A massage (from Hindi chāmpo, 'press, knead').",
-   "edition": "2026-11-25-pm",
-   "order": 7,
-   "id": "2026-11-25-pm-007"
-  },
-  {
-   "topic": "history",
-   "kind": "fact",
-   "title": "Keezhadi, a Sangam-era town on the Vaigai",
-   "body": "At Keezhadi (Keeladi), in Sivaganga district near Madurai, excavations along the Vaigai river since 2015 have uncovered brick buildings, ring wells, drains, beads and pottery scratched with Tamil-Brahmi letters. Together they show an organised town life in the Sangam age. A site museum at Keeladi opened in 2023, so the finds can be seen close to where they were dug up.",
-   "hook": "Wonder: what would a potsherd from your kitchen tell someone in two thousand years?",
-   "edition": "2026-11-25-pm",
-   "order": 6,
-   "id": "2026-11-25-pm-006"
-  },
-  {
-   "topic": "craft",
-   "kind": "tip",
-   "title": "Java 15: text blocks",
-   "body": "Since Java 15, a text block lets you write multi-line strings between triple quotes (\"\"\"). JSON, SQL or HTML can sit in your code looking like itself, without \\n and + on every line. Java strips the common indentation for you, based on the leftmost line, so the block can stay neatly indented with the rest of the code.",
-   "q": "Which delimiter opens and closes a Java text block?",
-   "a": "Three double quotes: \"\"\".",
-   "edition": "2026-11-25-pm",
-   "order": 5,
-   "id": "2026-11-25-pm-005"
-  },
-  {
-   "topic": "mind",
-   "kind": "idea",
-   "title": "Ebbinghaus and the forgetting curve",
-   "body": "In 1885 Hermann Ebbinghaus published experiments he ran on himself, memorising lists of nonsense syllables and testing how fast they faded. Forgetting was steepest in the first hours and then levelled off. He also found that relearning was quicker than the first learning, even when he could no longer recall a list. Each review flattens the curve a little more, which is why short, spaced reviews work so well.",
-   "q": "When is forgetting fastest, according to Ebbinghaus?",
-   "a": "Soon after learning, in the first hours.",
-   "edition": "2026-11-25-pm",
-   "order": 4,
-   "id": "2026-11-25-pm-004"
-  },
-  {
-   "topic": "writing",
-   "kind": "poem",
-   "title": "Evening, the pressure cooker's last whistle",
-   "body": "Three whistles and then a fourth\nno one asked for, a small brag\nfrom the kitchen, before the steam\nsighs down and the house sits to eat.",
-   "who": "Original",
-   "edition": "2026-11-25-pm",
-   "order": 3,
-   "id": "2026-11-25-pm-003"
-  },
-  {
-   "topic": "chess",
-   "kind": "news",
-   "title": "Game 2 in Geneva: a London System and a quick draw",
-   "body": "With White for the first time in the match, Gukesh chose the London System. Sindarov answered with an interesting ...Qb6 on move 7, and after about 20 moves the game ended in a draw by threefold repetition. The match is level at 1–1 with twelve games left. Game 3 is on Thursday, with Sindarov back on the white side.",
-   "q": "Which opening did Gukesh play in Game 2?",
-   "a": "The London System.",
-   "source": {
-    "name": "The Tribune (ANI), 25 Nov 2026",
-    "url": "https://www.tribuneindia.com/news/chess/world-chess-championship-game-2-ends-in-quick-draw-between-gukesh-and-sindarov"
-   },
-   "edition": "2026-11-25-pm",
-   "order": 2,
-   "id": "2026-11-25-pm-002"
-  },
-  {
-   "topic": "ai",
-   "kind": "news",
-   "title": "TangiMap: turning knobs into software controls",
-   "body": "MIT researcher Yunyi Zhu and Boston University's Chang Xiao built TangiMap, an LLM-driven agent that maps an app's functions onto physical controls. It works out what a program can do through its APIs, MCP servers or even screenshots, then wires those actions to sliders and knobs. Their demos used audio-mixer style hardware to drive Adobe Lightroom, Blender and Character Animator.",
-   "hook": "Wonder: which app you use daily would feel better with a real dial?",
-   "source": {
-    "name": "RIO Rundown (via MIT News), 25 Nov 2026",
-    "url": "https://riorundown.substack.com/p/ai-news-nov-25-2026-agentic-ai-security"
-   },
-   "edition": "2026-11-25-pm",
-   "order": 1,
-   "id": "2026-11-25-pm-001"
-  },
-  {
-   "topic": "space",
-   "kind": "news",
-   "title": "An eclipse between two asteroids",
-   "body": "ESA's Hera spacecraft has photographed a tiny solar eclipse: the small moonlet Dimorphos casting its shadow onto the surface of its larger partner, Didymos. Hera took the picture from about 195 million km from Earth. Dimorphos is the moonlet NASA's DART spacecraft nudged in 2022, and Hera is there to study what that nudge left behind.",
-   "q": "Whose shadow falls on Didymos in Hera's photo?",
-   "a": "Its moonlet, Dimorphos.",
-   "source": {
-    "name": "Space.com, 24 Nov 2026",
-    "url": "https://www.space.com/astronomy/asteroids/double-asteroid-solar-eclipse-caught-on-camera-space-photo-of-the-day-for-nov-24-2026"
-   },
-   "edition": "2026-11-25-pm",
-   "order": 0,
-   "id": "2026-11-25-pm-000"
-  },
-  {
-   "topic": "writing",
-   "kind": "poem",
-   "title": "Evening, the kite on the wire",
-   "body": "Caught since Sankranti, faded now,\nit still leans toward the wind\neach evening, as if remembering\nthe hand that let it go.",
-   "who": "Original",
-   "edition": "2026-11-25-am",
-   "order": 30,
-   "id": "2026-11-25-am-030"
-  },
-  {
-   "topic": "facts",
-   "kind": "fact",
-   "title": "'Avatar' means descent",
-   "body": "'Avatar' comes from Sanskrit avatāra, 'descent', from ava (down) and tṛ (to cross). It first named a god's descent to earth in a new form. The 1980s online game Habitat borrowed it for a player's on-screen figure, and the word has lived a second life in computing ever since.",
-   "q": "What does Sanskrit avatāra literally mean?",
-   "a": "Descent.",
-   "edition": "2026-11-25-am",
-   "order": 29,
-   "id": "2026-11-25-am-029"
-  },
-  {
-   "topic": "mind",
-   "kind": "idea",
-   "title": "The production effect",
-   "body": "Studies led by Colin MacLeod found that words read aloud are remembered better than words read silently. Saying something makes it stand out from everything you only read. When a few lines really matter, read just those aloud, so they become the distinct ones.",
-   "q": "Which is remembered better, words read aloud or silently?",
-   "a": "Aloud.",
-   "edition": "2026-11-25-am",
-   "order": 28,
-   "id": "2026-11-25-am-028"
-  },
-  {
-   "topic": "wisdom",
-   "kind": "quote",
-   "title": "The robbed that smiles",
-   "body": "The robb'd that smiles steals something from the thief.",
-   "who": "William Shakespeare, Othello",
-   "edition": "2026-11-25-am",
-   "order": 27,
-   "id": "2026-11-25-am-027"
-  },
-  {
-   "topic": "ai",
-   "kind": "tip",
-   "title": "Show the shape of the answer",
-   "body": "If you want an agent's output in a certain form, show a tiny example instead of describing it: two rows of the table, one filled-in entry of the JSON, a sample commit message. A short example removes guesswork that a paragraph of description often leaves behind.",
-   "q": "What works better than describing the output format?",
-   "a": "Showing a small example of it.",
-   "edition": "2026-11-25-am",
-   "order": 26,
-   "id": "2026-11-25-am-026"
-  },
-  {
-   "topic": "computing",
-   "kind": "fact",
-   "title": "Turochamp, a chess program run by hand",
-   "body": "In 1948 Alan Turing and David Champernowne wrote Turochamp, a chess-playing program, before any computer could run it. In 1952 Turing played it against his colleague Alick Glennie by working through the rules himself on paper, taking around half an hour per move. The program lost, but it was among the very first chess programs ever written.",
-   "hook": "Wonder: what would you be willing to compute by hand to see an idea work?",
-   "edition": "2026-11-25-am",
-   "order": 25,
-   "id": "2026-11-25-am-025"
-  },
-  {
-   "topic": "craft",
-   "kind": "tip",
-   "title": "Java 21: StringBuilder.repeat",
-   "body": "Java 21 added repeat to StringBuilder: sb.repeat(\"-\", 20) appends twenty dashes, and sb.repeat('*', 5) works with a single character. It saves a loop or a temporary String.repeat call when you're already building text, for example underlining a heading in a report.",
-   "q": "Which Java version added StringBuilder.repeat?",
-   "a": "Java 21.",
-   "edition": "2026-11-25-am",
-   "order": 24,
-   "id": "2026-11-25-am-024"
-  },
-  {
-   "topic": "chess",
-   "kind": "idea",
-   "title": "The bad bishop",
-   "body": "A bishop is called 'bad' when your own pawns are fixed on squares of its colour, so it bumps into them and has little to do. A simple habit: if you have one bishop left, try to put your pawns on the opposite colour, so the bishop guards the squares the pawns can't. A bad bishop can still defend well, but it rarely attacks.",
-   "q": "What makes a bishop 'bad'?",
-   "a": "Its own pawns are fixed on its colour, blocking it.",
-   "edition": "2026-11-25-am",
-   "order": 23,
-   "id": "2026-11-25-am-023"
-  },
-  {
-   "topic": "history",
-   "kind": "fact",
-   "title": "Printing in Tamil at Tranquebar",
-   "body": "At Tranquebar (Tharangambadi), the Danish missionary Bartholomäus Ziegenbalg set up a printing press that arrived in 1712. Using Tamil type, the press printed the Gospels in 1714 and the complete New Testament in Tamil by 1715, one of the earliest printed books in an Indian language.",
-   "q": "Which town hosted Ziegenbalg's Tamil printing press?",
-   "a": "Tranquebar (Tharangambadi).",
-   "edition": "2026-11-25-am",
-   "order": 22,
-   "id": "2026-11-25-am-022"
-  },
-  {
-   "topic": "writing",
-   "kind": "idea",
-   "title": "Let the reader do the sum",
-   "body": "Instead of telling the reader what to conclude, place two facts side by side and let them add them up. 'She set out two cups. Then she put one back.' The reader works out the loneliness, and because they worked it out, they feel it more.",
-   "hook": "Wonder: which sentence in your draft explains what the reader could have worked out?",
-   "edition": "2026-11-25-am",
-   "order": 21,
-   "id": "2026-11-25-am-021"
-  },
-  {
-   "topic": "space",
-   "kind": "news",
-   "title": "A strange drag on very fast light sails",
-   "body": "Light sails could one day be pushed by powerful lasers toward other stars. A new preprint by Chao Shen and Jiaze Li of the Harbin Institute of Technology finds that near 75% of light speed, relativity bends the scattered light in a way that pushes back on the sail as a gentle drag. The laser still wins overall, but the effect is something future sail designers will have to plan around.",
-   "q": "At about what speed does the drag effect appear?",
-   "a": "Around 75% of the speed of light.",
-   "source": {
-    "name": "ScienceDaily, 22 Nov 2026",
-    "url": "https://www.sciencedaily.com/releases/2026/11/261120071305.htm"
-   },
-   "edition": "2026-11-25-am",
-   "order": 20,
-   "id": "2026-11-25-am-020"
   }
  ]
 }
