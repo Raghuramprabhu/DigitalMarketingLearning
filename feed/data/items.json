@@ -1,6 +1,313 @@
 {
- "updated": "2026-12-10T02:19:41+00:00",
+ "updated": "2026-12-10T17:23:14+00:00",
  "items": [
+  {
+   "topic": "mind",
+   "kind": "recall",
+   "title": "Quick retrieval: this edition",
+   "body": "Before you scroll on, try to recall without looking: what Google calls its small coworker agents, which meteorites interstellar comet 3I/ATLAS most resembles, what 'chaturanga' means, and what share of people actually noticed the T-shirt in the spotlight study. Retrieving beats rereading.",
+   "q": "Which meteorite type does 3I/ATLAS most resemble, and what does 'chaturanga' mean?",
+   "a": "CR chondrites; 'four limbs'.",
+   "edition": "2026-12-10-pm",
+   "order": 28,
+   "id": "2026-12-10-pm-028"
+  },
+  {
+   "topic": "ai",
+   "kind": "idea",
+   "title": "Ask which step it is least sure about",
+   "body": "After an agent finishes a multi-step task, ask one question: 'Which step are you least confident about, and why?' It points your review to the one place worth five minutes, instead of re-reading everything with tired eyes.",
+   "edition": "2026-12-10-pm",
+   "order": 27,
+   "id": "2026-12-10-pm-027"
+  },
+  {
+   "topic": "writing",
+   "kind": "poem",
+   "title": "December tea",
+   "body": "Steam writes a slow word\nabove the cup —\nnot yet, not yet,\nthen it's gone up.\n\nI hold the warmth\nwith both my hands;\nthe morning waits,\nand understands.",
+   "edition": "2026-12-10-pm",
+   "order": 26,
+   "id": "2026-12-10-pm-026"
+  },
+  {
+   "topic": "craft",
+   "kind": "idea",
+   "title": "Java 21: guards in switch patterns",
+   "body": "Pattern matching for switch lets you add a condition with `when`: `case Circle c when c.radius() > 10 -> \"big circle\";`. The guard runs only if the pattern matches, and cases are checked top to bottom, so put the specific guarded case before the general one. It replaces a nest of instanceof and if-else with a flat, readable table.",
+   "hook": "Wonder: where in your code is an if-else ladder secretly a lookup table?",
+   "edition": "2026-12-10-pm",
+   "order": 25,
+   "id": "2026-12-10-pm-025"
+  },
+  {
+   "topic": "wisdom",
+   "kind": "quote",
+   "title": "Tongues in trees",
+   "body": "And this our life, exempt from public haunt,\nFinds tongues in trees, books in the running brooks,\nSermons in stones, and good in every thing.",
+   "who": "Shakespeare, As You Like It (Act 2, Scene 1)",
+   "edition": "2026-12-10-pm",
+   "order": 24,
+   "id": "2026-12-10-pm-024"
+  },
+  {
+   "topic": "chess",
+   "kind": "idea",
+   "title": "Why a queen sacrifice can work",
+   "body": "A queen is worth about nine pawns, but material only matters if the game continues. When giving up the queen forces checkmate or wins it back with interest, the 'cost' never gets paid. Strong players look for these moments by checking every forcing move first (checks, captures, threats), even the ones that look absurd.",
+   "hook": "Wonder: which move in your current position looks silliest, and have you checked it?",
+   "edition": "2026-12-10-pm",
+   "order": 23,
+   "id": "2026-12-10-pm-023"
+  },
+  {
+   "topic": "facts",
+   "kind": "fact",
+   "title": "The Arctic tern's year-long summer",
+   "body": "Arctic terns breed near the North Pole and spend the northern winter near Antarctica, so they see more daylight than almost any other animal. Tiny trackers in a 2010 study showed they fly about 70,000 km a year on their winding route, far more than a straight line would need, because they follow the winds.",
+   "q": "Roughly how far does an Arctic tern fly in a year?",
+   "a": "About 70,000 km.",
+   "edition": "2026-12-10-pm",
+   "order": 22,
+   "id": "2026-12-10-pm-022"
+  },
+  {
+   "topic": "craft",
+   "kind": "idea",
+   "title": "Sticky sessions vs a shared session store",
+   "body": "A sticky load balancer sends each user back to the same server, so session data can live in that server's memory. It's simple, but when that server restarts, its users lose their sessions, and load can pile up unevenly. Moving sessions to a shared store (like Redis or a database) makes every server interchangeable, at the cost of one extra network hop per request.",
+   "q": "What is the main cost of moving sessions to a shared store?",
+   "a": "An extra network hop (and one more system to run) on each request.",
+   "edition": "2026-12-10-pm",
+   "order": 21,
+   "id": "2026-12-10-pm-021"
+  },
+  {
+   "topic": "writing",
+   "kind": "idea",
+   "title": "Give the reader one concrete object",
+   "body": "Abstract feelings slide past; objects stay. Instead of 'she missed her father', write 'she still kept his reading glasses by the phone'. One specific thing, chosen carefully, lets the reader do the feeling themselves, and that is why it lands.",
+   "edition": "2026-12-10-pm",
+   "order": 20,
+   "id": "2026-12-10-pm-020"
+  },
+  {
+   "topic": "computing",
+   "kind": "fact",
+   "title": "Shannon's 1948 paper and the word 'bit'",
+   "body": "In 1948 Claude Shannon published 'A Mathematical Theory of Communication' in the Bell System Technical Journal. It showed how to measure information and how much can be sent reliably over a noisy channel. The paper also popularised the word 'bit', short for binary digit, which Shannon credited to his colleague John Tukey.",
+   "q": "Whom did Shannon credit with coining the word 'bit'?",
+   "a": "John Tukey.",
+   "edition": "2026-12-10-pm",
+   "order": 19,
+   "id": "2026-12-10-pm-019"
+  },
+  {
+   "topic": "adhd",
+   "kind": "tip",
+   "title": "Close the loops you can see",
+   "body": "Open tabs, half-read messages and unfinished notes all whisper 'me next'. Before a focus block, spend two minutes closing what you can: bookmark the tabs into one folder, star the messages, drop the notes into your parking-lot page. Fewer visible loops means fewer tugs on your attention.",
+   "edition": "2026-12-10-pm",
+   "order": 18,
+   "id": "2026-12-10-pm-018"
+  },
+  {
+   "topic": "ai",
+   "kind": "news",
+   "title": "Proton releases Lumo Code, a free coding agent",
+   "body": "Proton, known for its privacy-focused email, has released Lumo Code, a free and open-source coding agent for macOS, Windows and Linux. It can work with Proton's own Lumo models or with models from other providers, including ones you run locally. Proton has not published coding benchmarks yet, so it's one to try rather than rank.",
+   "hook": "Wonder: what changes when a coding agent can run entirely on your own machine?",
+   "source": {
+    "name": "AI Daily Digest, dev.to (10 Dec 2026)",
+    "url": "https://dev.to/hiroki-ii-ai/ai-daily-digest-december-10-2026-google-ships-agent-coworkers-nvidias-damaging-10-q-codex-gec"
+   },
+   "edition": "2026-12-10-pm",
+   "order": 17,
+   "id": "2026-12-10-pm-017"
+  },
+  {
+   "topic": "space",
+   "kind": "idea",
+   "title": "Find the Winter Hexagon",
+   "body": "On December evenings, look east after about 10 p.m. Six bright stars make a huge ring around Orion: Sirius, Procyon, Pollux, Capella, Aldebaran and Rigel. Trace them in order and you have the Winter Hexagon, one of the largest star patterns in the sky. Betelgeuse sits inside it, a little off-centre.",
+   "q": "Which bright red star sits inside the Winter Hexagon?",
+   "a": "Betelgeuse.",
+   "edition": "2026-12-10-pm",
+   "order": 16,
+   "id": "2026-12-10-pm-016"
+  },
+  {
+   "topic": "craft",
+   "kind": "idea",
+   "title": "Java: try-with-resources closes in reverse order",
+   "body": "In `try (var in = open(a); var out = open(b)) { ... }`, Java closes `out` first, then `in`, the reverse of how they were opened, just like unwinding a stack. If closing throws while another exception is already in flight, the close error is attached as a 'suppressed' exception, so you can still find it with getSuppressed().",
+   "hook": "Wonder: why is reverse order the safe order for closing things that depend on each other?",
+   "edition": "2026-12-10-pm",
+   "order": 15,
+   "id": "2026-12-10-pm-015"
+  },
+  {
+   "topic": "writing",
+   "kind": "story",
+   "title": "The sweater with one blue sleeve",
+   "body": "Her grandmother ran out of grey wool with one sleeve to go, so the last sleeve was blue. For years the girl hid it under her coat. The winter she left for college, she wore it on the train without a coat at all, and a stranger asked where she'd found such a lovely thing. 'It was made by someone who refused to stop,' she said, and only then understood it was true.",
+   "edition": "2026-12-10-pm",
+   "order": 14,
+   "id": "2026-12-10-pm-014"
+  },
+  {
+   "topic": "chess",
+   "kind": "idea",
+   "title": "Zwischenzug: the in-between move",
+   "body": "When your opponent captures, the 'obvious' reply is to recapture. A zwischenzug (German for 'in-between move') is a forcing move played first, usually a check or a bigger threat, that improves your position before you take back. The habit that finds it is simple: before any automatic recapture, pause and ask whether there's a check first.",
+   "q": "What does 'zwischenzug' mean?",
+   "a": "'In-between move'.",
+   "edition": "2026-12-10-pm",
+   "order": 13,
+   "id": "2026-12-10-pm-013"
+  },
+  {
+   "topic": "facts",
+   "kind": "fact",
+   "title": "'Mango' came from Tamil and Malayalam",
+   "body": "The English word 'mango' travelled through Portuguese 'manga', which came from the Malayalam 'manga' and Tamil 'mangai'. Portuguese traders on the Malabar coast picked it up in the 1500s, and it sailed on into many European languages.",
+   "hook": "Wonder: how many fruit names on your table started their journey in South India?",
+   "edition": "2026-12-10-pm",
+   "order": 12,
+   "id": "2026-12-10-pm-012"
+  },
+  {
+   "topic": "history",
+   "kind": "fact",
+   "title": "The Madras Music Academy and the December season",
+   "body": "The Madras Music Academy was founded in 1928, growing out of a music conference held alongside a national meeting in the city the year before. Its winter concerts in the Tamil month of Margazhi grew into the Chennai December Music Season, when hundreds of Carnatic music and dance performances fill halls across the city, many of them in the early mornings and evenings of these cool weeks.",
+   "hook": "Wonder: why might a whole city choose its coolest month to listen together?",
+   "edition": "2026-12-10-pm",
+   "order": 11,
+   "id": "2026-12-10-pm-011"
+  },
+  {
+   "topic": "ai",
+   "kind": "idea",
+   "title": "Give the agent a few rows of real data",
+   "body": "An agent writing a parser or a report guesses at your data's shape from the description. Paste five real rows, including one awkward one with a blank field or an odd date. The guesses become checks, and the edge case you would have found next week is handled today.",
+   "edition": "2026-12-10-pm",
+   "order": 10,
+   "id": "2026-12-10-pm-010"
+  },
+  {
+   "topic": "space",
+   "kind": "news",
+   "title": "Interstellar comet 3I/ATLAS looks like a metal-flecked meteorite",
+   "body": "A study published on 10 December compares the colour of interstellar comet 3I/ATLAS with meteorites from NASA's Antarctic collection. Its dark, reddish spectrum best matches CR chondrites, primitive meteorites rich in carbon and specks of iron-nickel metal. The team suggests water warming inside the comet may have reacted with that fine metal, helping explain why it brightened so steadily as it neared the Sun. The likely picture: a dark, ancient, carbon-rich body flung out of another star's planetary system long ago.",
+   "hook": "Wonder: what can a rock from another star system tell us about how planets form everywhere?",
+   "source": {
+    "name": "Sci.News",
+    "url": "https://www.sci.news/astronomy/3i-atlas-metal-rich-cousin-primitive-meteorites-15254.html"
+   },
+   "edition": "2026-12-10-pm",
+   "order": 9,
+   "id": "2026-12-10-pm-009"
+  },
+  {
+   "topic": "wisdom",
+   "kind": "quote",
+   "title": "Practice and letting go",
+   "body": "Yes, the mind is restless and hard to hold, like the wind. Yet it can be steadied: by practice, and by letting go.",
+   "who": "Bhagavad Gita 6.35 (own rendering)",
+   "edition": "2026-12-10-pm",
+   "order": 8,
+   "id": "2026-12-10-pm-008"
+  },
+  {
+   "topic": "computing",
+   "kind": "fact",
+   "title": "Ada Lovelace was born on 10 December 1815",
+   "body": "Today is Ada Lovelace's birthday. Born in London in 1815, she later translated an Italian paper about Charles Babbage's Analytical Engine and added notes three times longer than the original. In them she imagined that such a machine might work with symbols, not just numbers, and could, for example, compose music if the rules of harmony were expressed for it.",
+   "hook": "Wonder: what did Lovelace see in a calculating machine that its own inventor didn't stress?",
+   "edition": "2026-12-10-pm",
+   "order": 7,
+   "id": "2026-12-10-pm-007"
+  },
+  {
+   "topic": "mind",
+   "kind": "idea",
+   "title": "The spotlight effect",
+   "body": "We feel far more noticed than we are. In a 2000 study, students who wore an embarrassing T-shirt into a room guessed that about half the people there noticed it; only about a quarter actually did. Everyone else is busy being the centre of their own story. A small stumble that feels huge to you is usually a footnote to others.",
+   "q": "In the T-shirt study, roughly what share of people actually noticed the shirt?",
+   "a": "About a quarter (the wearers guessed about half).",
+   "edition": "2026-12-10-pm",
+   "order": 6,
+   "id": "2026-12-10-pm-006"
+  },
+  {
+   "topic": "adhd",
+   "kind": "tip",
+   "title": "Write the 'why' at the top of the task",
+   "body": "A task like 'update spreadsheet' has no pull. Add one line above it: 'so Priya can send the invoices on Monday'. A reason that names a person or an outcome gives an interest-driven brain something to grab, and it also helps you notice when a task no longer matters and can be dropped.",
+   "edition": "2026-12-10-pm",
+   "order": 5,
+   "id": "2026-12-10-pm-005"
+  },
+  {
+   "topic": "history",
+   "kind": "fact",
+   "title": "Bharathi was born on 11 December 1882",
+   "body": "Subramania Bharati, the poet many simply call Mahakavi, was born in Ettayapuram on 11 December 1882. He wrote in a fresh, spoken-sounding Tamil that brought poetry closer to everyday readers, and he was also a journalist and translator. Tamil Nadu still marks his birthday each year with recitals of his songs.",
+   "hook": "Wonder: what makes a poem feel spoken rather than written?",
+   "edition": "2026-12-10-pm",
+   "order": 4,
+   "id": "2026-12-10-pm-004"
+  },
+  {
+   "topic": "writing",
+   "kind": "poem",
+   "title": "Thursday night, the porch light",
+   "body": "Someone left the porch light on —\na small sun for the moths,\na lantern for the late walker,\na promise that the door still knows my name.\n\nI turn the key without a sound.\nThe house breathes out.\nThe light stays on a moment longer,\nthen lets the dark come gently in.",
+   "edition": "2026-12-10-pm",
+   "order": 3,
+   "id": "2026-12-10-pm-003"
+  },
+  {
+   "topic": "chess",
+   "kind": "fact",
+   "title": "Chaturanga, chess's Indian ancestor",
+   "body": "The earliest clear ancestor of chess is chaturanga, played in India by around the 6th century CE. Its name means 'four limbs', after the four divisions of an ancient army: infantry, cavalry, elephants and chariots, which became pawns, knights, bishops and rooks. From India the game travelled to Persia as shatranj and onward to the rest of the world.",
+   "q": "What does 'chaturanga' mean?",
+   "a": "'Four limbs' — the four divisions of an ancient army.",
+   "edition": "2026-12-10-pm",
+   "order": 2,
+   "id": "2026-12-10-pm-002"
+  },
+  {
+   "topic": "space",
+   "kind": "news",
+   "title": "Webb catches a newborn planet flaring like a star",
+   "body": "In the Orion Nebula Cluster, about 1,000 light-years away, the James Webb Space Telescope watched a young planet-mass object, only one to three million years old, brighten in sudden flares, the way stars do. From the flares, the team infers a magnetic field of more than 100 gauss, roughly ten times Jupiter's. The work, co-led by Mary Anne Limbach of the University of Michigan, appeared in The Astrophysical Journal Letters on 9 December.",
+   "hook": "Wonder: what would a magnetic field ten times Jupiter's do to the light around a young world?",
+   "source": {
+    "name": "Space.com",
+    "url": "https://www.space.com/astronomy/exoplanets/james-webb-space-telescope-discovers-some-planets-might-flare-like-stars-were-seeing-a-lot-of-things-that-weve-never-seen-before"
+   },
+   "edition": "2026-12-10-pm",
+   "order": 1,
+   "id": "2026-12-10-pm-001"
+  },
+  {
+   "topic": "ai",
+   "kind": "news",
+   "title": "Google's Gemini agent opens to every Workspace organisation",
+   "body": "Google has made its always-on Gemini agent available to organisations of every size, two months after early access. It runs in the cloud and connects to tools such as Jira, Salesforce, ServiceNow and Microsoft 365. Alongside it come 'minis': small coworker agents, and a team mini can have its own Workspace account, email address, Drive and calendar. Both are in preview and are rolling out over the coming days.",
+   "q": "What does Google call the small coworker agents that can have their own Workspace account?",
+   "a": "Minis.",
+   "source": {
+    "name": "AI Daily Digest, dev.to (10 Dec 2026)",
+    "url": "https://dev.to/hiroki-ii-ai/ai-daily-digest-december-10-2026-google-ships-agent-coworkers-nvidias-damaging-10-q-codex-gec"
+   },
+   "edition": "2026-12-10-pm",
+   "order": 0,
+   "id": "2026-12-10-pm-000"
+  },
   {
    "topic": "mind",
    "kind": "recall",
@@ -9747,334 +10054,6 @@
    "edition": "2026-11-26-am",
    "order": 18,
    "id": "2026-11-26-am-018"
-  },
-  {
-   "topic": "facts",
-   "kind": "fact",
-   "title": "A lifetime of honey fits in a spoon",
-   "body": "A single worker honeybee, in her few weeks of foraging, makes only about a twelfth of a teaspoon of honey. A full jar is the work of many hundreds of bees and many thousands of flower visits.",
-   "hook": "Wonder: how many flowers went into your morning spoonful?",
-   "edition": "2026-11-26-am",
-   "order": 17,
-   "id": "2026-11-26-am-017"
-  },
-  {
-   "topic": "ai",
-   "kind": "news",
-   "title": "Biomni Swarm: a team of agents for biomedical questions",
-   "body": "Phylo introduced Biomni Swarm, a group of AI agents designed to work together on complex biomedical research questions rather than a single agent tackling everything alone.",
-   "hook": "Wonder: what roles would you give a small team of research agents?",
-   "source": {
-    "name": "The Neuron, AI digest for 25 Nov 2026",
-    "url": "https://www.theneuron.ai/digest/everything-that-happened-in-ai-today-november-25-2026/"
-   },
-   "edition": "2026-11-26-am",
-   "order": 16,
-   "id": "2026-11-26-am-016"
-  },
-  {
-   "topic": "craft",
-   "kind": "idea",
-   "title": "Read repair: fix it on the way past",
-   "body": "In leaderless, Dynamo-style stores, a read often asks several replicas. If their answers disagree, the coordinator returns the newest value and, in the background, writes that value back to the replicas that were behind. Popular data heals itself just by being read. Data nobody reads still needs a separate background sync (anti-entropy) to catch up.",
-   "q": "In read repair, what happens to a stale replica?",
-   "a": "The coordinator writes the newer value back to it after spotting the mismatch during a read.",
-   "edition": "2026-11-26-am",
-   "order": 15,
-   "id": "2026-11-26-am-015"
-  },
-  {
-   "topic": "chess",
-   "kind": "idea",
-   "title": "Prophylaxis: ask what they want",
-   "body": "Before choosing your move, ask one question: if it were my opponent's turn, what would they play? Then see whether you can quietly stop it. Aron Nimzowitsch made this 'prophylactic' thinking famous, and later Tigran Petrosian built a whole style on it. Often the best move doesn't do much on its own; it just takes away the other side's best idea.",
-   "q": "What question does prophylactic thinking ask?",
-   "a": "What would my opponent play if it were their move, and can I prevent it?",
-   "edition": "2026-11-26-am",
-   "order": 14,
-   "id": "2026-11-26-am-014"
-  },
-  {
-   "topic": "space",
-   "kind": "fact",
-   "title": "Moon, Jupiter, Mars and Regulus share the dawn",
-   "body": "Before sunrise on 30 November, the waning Moon gathers with Jupiter, Mars and Regulus, the bright star in Leo, high in the south. Jupiter is the brightest point, Mars is the orange one sitting just beside Regulus, and all four fit in a single binocular field. Early risers in India can look south-ish, high up, in the last hour of darkness.",
-   "hook": "Wonder: which of the three points of light is actually a star?",
-   "source": {
-    "name": "When the Curves Line Up (Jeffrey Hunt), 28 Nov almanac",
-    "url": "https://whenthecurveslineup.com/2026/11/19/2026-november-28-almanac-for-sun-moon-and-planets/"
-   },
-   "edition": "2026-11-26-am",
-   "order": 13,
-   "id": "2026-11-26-am-013"
-  },
-  {
-   "topic": "writing",
-   "kind": "story",
-   "title": "The spare chair",
-   "body": "Every evening, the tea stall owner set out six plastic chairs and one wooden one. The wooden one was never for sale. Regulars learned not to sit in it.\n\nOne rainy night a schoolboy waited there for his father's bus, dripping, and sat in it without knowing. The owner looked, said nothing, and brought him a glass of tea with extra sugar.\n\nWhen the boy left, the owner wiped the seat and smiled at it, the way you smile at someone who's finally been useful again.",
-   "edition": "2026-11-26-am",
-   "order": 12,
-   "id": "2026-11-26-am-012"
-  },
-  {
-   "topic": "computing",
-   "kind": "fact",
-   "title": "Arthur Samuel's checkers player",
-   "body": "In the 1950s, at IBM, Arthur Samuel wrote a program that played checkers and improved by playing against itself and by remembering positions it had seen. In his 1959 paper on it, he helped popularise a new phrase: machine learning.",
-   "q": "Which game did Arthur Samuel's early learning program play?",
-   "a": "Checkers (draughts).",
-   "edition": "2026-11-26-am",
-   "order": 11,
-   "id": "2026-11-26-am-011"
-  },
-  {
-   "topic": "wisdom",
-   "kind": "quote",
-   "title": "Rising to the work",
-   "body": "In the morning when thou risest unwillingly, let this thought be present: I am rising to the work of a human being.",
-   "who": "Marcus Aurelius, Meditations 5.1 (George Long translation)",
-   "edition": "2026-11-26-am",
-   "order": 10,
-   "id": "2026-11-26-am-010"
-  },
-  {
-   "topic": "facts",
-   "kind": "fact",
-   "title": "'Pyjama' means 'leg garment'",
-   "body": "The word comes from Persian and Hindustani pāy-jāma: pāy for leg, jāma for garment. British people in India borrowed both the loose trousers and the name, and carried them home in the 1800s, where the word slowly grew to mean the whole sleeping outfit.",
-   "q": "What do the two parts of 'pyjama' mean?",
-   "a": "pāy = leg, jāma = garment.",
-   "edition": "2026-11-26-am",
-   "order": 9,
-   "id": "2026-11-26-am-009"
-  },
-  {
-   "topic": "ai",
-   "kind": "news",
-   "title": "MCP turns two, and learns new tricks",
-   "body": "On the Model Context Protocol's second anniversary, Anthropic announced two additions: Skills over MCP, so packaged know-how can be served through the protocol, and Tasks. The direction is towards agents coordinating with each other, not just calling tools.",
-   "hook": "Wonder: what changes when an agent can borrow a skill instead of carrying it?",
-   "source": {
-    "name": "The Neuron, AI digest for 25 Nov 2026",
-    "url": "https://www.theneuron.ai/digest/everything-that-happened-in-ai-today-november-25-2026/"
-   },
-   "edition": "2026-11-26-am",
-   "order": 8,
-   "id": "2026-11-26-am-008"
-  },
-  {
-   "topic": "history",
-   "kind": "fact",
-   "title": "Gommateshwara at Shravanabelagola",
-   "body": "On the hill of Vindhyagiri in Karnataka stands a statue of Bahubali, carved from a single block of granite around 983 CE under Chavundaraya, a minister of the Western Ganga kings. At about 17 metres (57 feet), it's one of the largest free-standing monolithic statues in the world. Every twelve years or so, pilgrims gather for the Mahamastakabhisheka, when the statue is bathed in milk, saffron and flowers from scaffolds above its head.",
-   "q": "Roughly how tall is the Gommateshwara statue?",
-   "a": "About 17 metres (57 feet), carved from a single granite block.",
-   "edition": "2026-11-26-am",
-   "order": 7,
-   "id": "2026-11-26-am-007"
-  },
-  {
-   "topic": "craft",
-   "kind": "idea",
-   "title": "Java 16: Stream.mapMulti",
-   "body": "mapMulti lets each element emit zero, one or many results without building a little stream for each one, as flatMap would.\n\nlist.stream()\n    .<String>mapMulti((order, out) -> {\n        for (var line : order.lines()) out.accept(line.sku());\n    })\n    .toList();\n\nIt shines when most elements produce only a few outputs, or when the logic is easier to write as a loop.",
-   "hook": "Wonder: when would a plain loop inside a stream read more clearly than flatMap?",
-   "edition": "2026-11-26-am",
-   "order": 6,
-   "id": "2026-11-26-am-006"
-  },
-  {
-   "topic": "mind",
-   "kind": "idea",
-   "title": "The odd one out gets remembered",
-   "body": "In 1933 Hedwig von Restorff showed that in a list of similar items, the one that's different (a number among syllables, say) is remembered better. It's called the isolation effect. You can use it gently: when one idea in your notes really matters, make it look different. A box, a colour, a sketch. Use it sparingly, though; if everything stands out, nothing does.",
-   "q": "What is the von Restorff (isolation) effect?",
-   "a": "An item that differs from the others around it is remembered better.",
-   "edition": "2026-11-26-am",
-   "order": 5,
-   "id": "2026-11-26-am-005"
-  },
-  {
-   "topic": "chess",
-   "kind": "news",
-   "title": "Geneva: 1–1 after two draws, Game 3 today",
-   "body": "The World Championship between Javokhir Sindarov and D Gukesh is level at 1–1. Game 1 was a 38-move Berlin that ended in a repetition, and Game 2 a 20-move London System, also drawn by repetition. Game 3 is on Thursday 26 November at 15:00 CET (19:30 IST), with Friday a rest day and Game 4 on Saturday. First to 7½ points wins.",
-   "q": "How many points does a player need to win this 14-game match outright?",
-   "a": "7½.",
-   "source": {
-    "name": "ChessBase, World Championship live page",
-    "url": "https://en.chessbase.com/post/world-championship-2026-live"
-   },
-   "edition": "2026-11-26-am",
-   "order": 4,
-   "id": "2026-11-26-am-004"
-  },
-  {
-   "topic": "adhd",
-   "kind": "tip",
-   "title": "Turn a weekly chore into a checklist",
-   "body": "Chores you do every week (laundry, the grocery order, paying the bills) are full of tiny steps that your brain has to rebuild each time. Write the steps down once, in order, and keep the list where the chore happens. Next week you just follow it. Nothing to remember, nothing to decide.",
-   "hook": "Wonder: which weekly job do you re-plan every single time?",
-   "edition": "2026-11-26-am",
-   "order": 3,
-   "id": "2026-11-26-am-003"
-  },
-  {
-   "topic": "space",
-   "kind": "news",
-   "title": "Far-side Moon rocks tell a gentler story",
-   "body": "Rocks brought back by China's Chang'e-6, the first mission to return samples from the Moon's far side, have been dated by a team led from the Guangzhou Institute of Geochemistry. The impact melts span roughly 4.33 to 1.13 billion years ago, and the record suggests asteroid hits tapered off gradually over billions of years rather than arriving in one single great bombardment. The work appears in Science Advances.",
-   "q": "Which mission returned the first samples from the Moon's far side?",
-   "a": "Chang'e-6.",
-   "source": {
-    "name": "ScienceDaily (Curtin University), 24 Nov 2026",
-    "url": "https://www.sciencedaily.com/releases/2026/11/261121221136.htm"
-   },
-   "edition": "2026-11-26-am",
-   "order": 2,
-   "id": "2026-11-26-am-002"
-  },
-  {
-   "topic": "writing",
-   "kind": "poem",
-   "title": "Thursday, the first kettle",
-   "body": "The kettle starts its quiet hum\nbefore the house has spoken.\nSteam writes a word on the window\nthat nobody needs to read.\nOutside, a crow decides on the wall.\nInside, two cups wait, turned up,\nlike small hands open for the day.",
-   "edition": "2026-11-26-am",
-   "order": 1,
-   "id": "2026-11-26-am-001"
-  },
-  {
-   "topic": "ai",
-   "kind": "news",
-   "title": "Two amateur astronomers go planet-hunting with Astra",
-   "body": "OpenAI shared a story about two amateur astronomers who used its Astra tool together with Codex to sift through public observations from NASA's Kepler and TESS space telescopes. The search turned up candidate exoplanets: possible worlds that still need follow-up before anyone calls them confirmed.",
-   "hook": "Wonder: how many planets are still hiding in data that's already public?",
-   "source": {
-    "name": "The Neuron, AI digest for 25 Nov 2026",
-    "url": "https://www.theneuron.ai/digest/everything-that-happened-in-ai-today-november-25-2026/"
-   },
-   "edition": "2026-11-26-am",
-   "order": 0,
-   "id": "2026-11-26-am-000"
-  },
-  {
-   "topic": "writing",
-   "kind": "poem",
-   "title": "Night, the neighbour's veena",
-   "body": "Through the wall, a slow alapana,\nhalting where the hand forgets,\nbeginning again, the same phrase,\nuntil even the wall is learning it.",
-   "who": "Original",
-   "edition": "2026-11-25-pm",
-   "order": 29,
-   "id": "2026-11-25-pm-029"
-  },
-  {
-   "topic": "ai",
-   "kind": "tip",
-   "title": "Ask for the change explained to a new teammate",
-   "body": "When an agent finishes, ask it to explain the change as it would to a new teammate: what was wrong, what it changed, and what to watch for. If the explanation is muddled or skips a step, that's often where the code is muddled too, and you find out before you merge.",
-   "hook": "Wonder: could you explain your last change in three sentences?",
-   "edition": "2026-11-25-pm",
-   "order": 28,
-   "id": "2026-11-25-pm-028"
-  },
-  {
-   "topic": "chess",
-   "kind": "fact",
-   "title": "Steinitz, the first official world champion",
-   "body": "In 1886 Wilhelm Steinitz beat Johannes Zukertort in a match played in New York, St Louis and New Orleans, widely counted as the first official World Chess Championship. Steinitz also taught a new, patient way of playing: build up small advantages and attack only when the position justifies it.",
-   "q": "Whom did Steinitz beat in 1886?",
-   "a": "Johannes Zukertort.",
-   "edition": "2026-11-25-pm",
-   "order": 27,
-   "id": "2026-11-25-pm-027"
-  },
-  {
-   "topic": "facts",
-   "kind": "fact",
-   "title": "'Bungalow' means 'from Bengal'",
-   "body": "'Bungalow' comes from Hindi bangla, 'of Bengal', the name for a style of low, one-storey house with a wide veranda common in Bengal. British officials adopted the design and the word in the 17th and 18th centuries, and it travelled the world from there.",
-   "q": "What does the root of 'bungalow' mean?",
-   "a": "'Of Bengal' (Hindi bangla).",
-   "edition": "2026-11-25-pm",
-   "order": 26,
-   "id": "2026-11-25-pm-026"
-  },
-  {
-   "topic": "wisdom",
-   "kind": "quote",
-   "title": "The wealth that does not perish",
-   "body": "Learning is the flawless, lasting wealth; other riches are not truly riches.",
-   "who": "Thirukkural 400 (own rendering)",
-   "edition": "2026-11-25-pm",
-   "order": 25,
-   "id": "2026-11-25-pm-025"
-  },
-  {
-   "topic": "mind",
-   "kind": "idea",
-   "title": "Deliberate practice, not just hours",
-   "body": "In a 1993 study of violinists, Anders Ericsson and colleagues found that the best players had spent more time in deliberate practice: focused work on specific weaknesses, with quick feedback, just beyond current ability. The '10,000-hour rule' later drawn from this was a popular simplification; Ericsson stressed that the kind of practice matters more than any magic number.",
-   "q": "What matters more than total hours, per Ericsson?",
-   "a": "The kind of practice: focused, with feedback, just beyond current ability.",
-   "edition": "2026-11-25-pm",
-   "order": 24,
-   "id": "2026-11-25-pm-024"
-  },
-  {
-   "topic": "craft",
-   "kind": "tip",
-   "title": "Java 14: helpful NullPointerExceptions",
-   "body": "Older Java just said 'NullPointerException' and a line number, leaving you to guess which part of a.b().c was null. JEP 358, added in Java 14 and switched on by default in Java 15, makes the message name the culprit, for example: Cannot invoke \"String.length()\" because \"name\" is null.",
-   "q": "In which Java version did helpful NPE messages become on by default?",
-   "a": "Java 15 (introduced in 14).",
-   "edition": "2026-11-25-pm",
-   "order": 23,
-   "id": "2026-11-25-pm-023"
-  },
-  {
-   "topic": "computing",
-   "kind": "fact",
-   "title": "Deep Blue, 1997",
-   "body": "In May 1997, in New York, IBM's Deep Blue beat world champion Garry Kasparov 3½–2½ in a six-game match, the first time a computer won a match against a reigning champion under standard time controls. It ran on specialised chess chips that searched hundreds of millions of positions per second. Kasparov had won their first match the year before.",
-   "q": "What was the score of the 1997 Deep Blue–Kasparov match?",
-   "a": "3½–2½ to Deep Blue.",
-   "edition": "2026-11-25-pm",
-   "order": 22,
-   "id": "2026-11-25-pm-022"
-  },
-  {
-   "topic": "space",
-   "kind": "fact",
-   "title": "Why we only see one face of the Moon",
-   "body": "The Moon turns once on its axis in the same time it takes to orbit Earth, about 27.3 days, so the same side always faces us. This is tidal locking: long ago, Earth's pull slowed the Moon's spin until it matched its orbit. A slight wobble, called libration, lets us glimpse about 59% of the surface over time.",
-   "q": "How much of the Moon's surface can we see from Earth over time?",
-   "a": "About 59%, thanks to libration.",
-   "edition": "2026-11-25-pm",
-   "order": 21,
-   "id": "2026-11-25-pm-021"
-  },
-  {
-   "topic": "adhd",
-   "kind": "tip",
-   "title": "Borrow a deadline",
-   "body": "Tasks with no deadline tend to drift forever. Make a small, friendly one: tell a friend, 'I'll send you the draft by Friday', or book a call where the thing will be needed. A gentle outside date gives the brain the urgency it often waits for, without the panic of a real crunch.",
-   "q": "Why borrow a deadline?",
-   "a": "An outside date gives the urgency that open-ended tasks lack.",
-   "edition": "2026-11-25-pm",
-   "order": 20,
-   "id": "2026-11-25-pm-020"
-  },
-  {
-   "topic": "history",
-   "kind": "fact",
-   "title": "Ellora's Kailasa temple, cut from one rock",
-   "body": "Cave 16 at Ellora, the Kailasa temple, was carved in the 8th century under the Rashtrakuta king Krishna I. Workers cut down into a single basalt hillside from the top, removing rock to leave behind a full temple with halls, shrines, pillars and life-sized elephants. Nothing was added; everything there was released from the stone.",
-   "q": "Which dynasty's king is credited with Ellora's Kailasa temple?",
-   "a": "The Rashtrakutas (Krishna I).",
-   "edition": "2026-11-25-pm",
-   "order": 19,
-   "id": "2026-11-25-pm-019"
   }
  ]
 }
