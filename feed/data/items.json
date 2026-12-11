@@ -1,6 +1,354 @@
 {
- "updated": "2026-12-11T02:12:48+00:00",
+ "updated": "2026-12-11T17:19:30+00:00",
  "items": [
+  {
+   "topic": "writing",
+   "kind": "poem",
+   "title": "Night, the kolam washed away",
+   "body": "By night the rice-flour flower\nat the gate\nhas been walked into the street,\nhalf by the postman,\nhalf by the ants.\nTomorrow at dawn\nher hand will draw it again,\nnot worried at all,\nas if the point\nwas never the keeping.",
+   "edition": "2026-12-11-pm",
+   "order": 30,
+   "id": "2026-12-11-pm-030"
+  },
+  {
+   "topic": "facts",
+   "kind": "fact",
+   "title": "Polar bears have black skin",
+   "body": "Under that white coat, a polar bear's skin is black. The fur itself isn't white either: each hair is translucent and hollow, and it scatters light so the coat looks white, like snow does.",
+   "q": "What colour is a polar bear's skin?",
+   "a": "Black.",
+   "edition": "2026-12-11-pm",
+   "order": 29,
+   "id": "2026-12-11-pm-029"
+  },
+  {
+   "topic": "wisdom",
+   "kind": "quote",
+   "title": "The wing wherewith we fly",
+   "body": "Ignorance is the curse of God,\nKnowledge the wing wherewith we fly to heaven.",
+   "who": "Shakespeare, Henry VI, Part 2",
+   "edition": "2026-12-11-pm",
+   "order": 28,
+   "id": "2026-12-11-pm-028"
+  },
+  {
+   "topic": "ai",
+   "kind": "idea",
+   "title": "Give the agent an off-limits list",
+   "body": "Alongside what you want done, list what must stay untouched: the config file, the public API, the tests that already pass. Agents tend to tidy things nearby, and a short off-limits list keeps the change small and easy to review. It is kinder than undoing a helpful-but-unwanted edit afterwards.",
+   "hook": "Wonder: what in your project would you most hate an eager helper to 'improve'?",
+   "edition": "2026-12-11-pm",
+   "order": 27,
+   "id": "2026-12-11-pm-027"
+  },
+  {
+   "topic": "chess",
+   "kind": "fact",
+   "title": "The Turk, 1770",
+   "body": "In 1770 Wolfgang von Kempelen showed the Empress Maria Theresa a 'machine' that played chess: a robed figure seated at a cabinet. It toured Europe and America for decades and beat many visitors. The secret was a strong human player hidden inside the cabinet. It was a trick, but it made people ask a real question: could a machine ever think about chess?",
+   "hook": "Wonder: how long did it take for the Turk's question to get a real answer?",
+   "edition": "2026-12-11-pm",
+   "order": 26,
+   "id": "2026-12-11-pm-026"
+  },
+  {
+   "topic": "craft",
+   "kind": "idea",
+   "title": "Load shedding: drop work early, on purpose",
+   "body": "When a service is overloaded, trying to serve everyone means serving everyone slowly, and timeouts pile up. Load shedding refuses some requests right at the door (often with HTTP 503 and a Retry-After header) so the rest finish quickly. Shed the cheapest-to-retry work first, like background jobs, before anything a person is waiting on.",
+   "q": "Why reject some requests instead of queueing them all?",
+   "a": "So the accepted ones finish fast instead of all of them timing out.",
+   "edition": "2026-12-11-pm",
+   "order": 25,
+   "id": "2026-12-11-pm-025"
+  },
+  {
+   "topic": "mind",
+   "kind": "recall",
+   "title": "Quick retrieval: this edition",
+   "body": "Try answering from memory before you scroll back.",
+   "q": "Name the effect where words linked to 'me' are remembered best, and the one where part of your mind stays on an unfinished task.",
+   "a": "The self-reference effect, and attention residue.",
+   "edition": "2026-12-11-pm",
+   "order": 24,
+   "id": "2026-12-11-pm-024"
+  },
+  {
+   "topic": "space",
+   "kind": "idea",
+   "title": "Watch the Moon during the Geminids",
+   "body": "The Geminids peak around 14:00 UT on 14 December, which is about 7:30 pm in India. On the evenings of 13 and 14 December, Sky & Telescope suggests also watching the dark part of the thin crescent Moon (about 20% lit). Meteoroids striking the Moon can make brief flashes, faint and rare, but real: Artemis II astronauts reported five in under an hour.",
+   "hook": "Wonder: who on the Moon would see a Geminid, if no one is there?",
+   "source": {
+    "name": "Sky & Telescope",
+    "url": "https://skyandtelescope.org/astronomy-news/watch-for-lunar-impact-flashes-during-the-geminid-meteor-shower/"
+   },
+   "edition": "2026-12-11-pm",
+   "order": 23,
+   "id": "2026-12-11-pm-023"
+  },
+  {
+   "topic": "computing",
+   "kind": "fact",
+   "title": "Core memory: tiny rings that remembered",
+   "body": "In the early 1950s, Jay Forrester's team at MIT gave the Whirlwind computer magnetic-core memory: a grid of tiny ferrite rings threaded with wires. Each ring held one bit as the direction of its magnetism, and kept it even with the power off. Core memory became the standard for about twenty years, which is why some programmers still say 'core dump'.",
+   "q": "Why do programmers say 'core dump'?",
+   "a": "Because early main memory was magnetic-core memory.",
+   "edition": "2026-12-11-pm",
+   "order": 22,
+   "id": "2026-12-11-pm-022"
+  },
+  {
+   "topic": "adhd",
+   "kind": "tip",
+   "title": "Leave the good habit in plain sight",
+   "body": "Things in cupboards are things you forget. Leave the guitar on its stand, the book on your pillow, the water bottle on the desk. A visible object is a quiet invitation; you don't have to remember the habit if it keeps catching your eye.",
+   "hook": "Wonder: which habit would come back if you just took it out of the drawer?",
+   "edition": "2026-12-11-pm",
+   "order": 21,
+   "id": "2026-12-11-pm-021"
+  },
+  {
+   "topic": "writing",
+   "kind": "story",
+   "title": "The astronomer's spare stool",
+   "body": "Every December the old man set up his telescope at the end of the lane, and every December he brought two stools. Children came, then their parents, then the vegetable seller with her basket. Nobody ever saw anyone sit on the second stool. 'It's for whoever looks up next,' he said, and moved it a little closer to the eyepiece.",
+   "edition": "2026-12-11-pm",
+   "order": 20,
+   "id": "2026-12-11-pm-020"
+  },
+  {
+   "topic": "history",
+   "kind": "fact",
+   "title": "Manimekalai, the anklet's sequel",
+   "body": "Manimekalai, one of the five great Tamil epics, continues the story of Silappatikaram. Its heroine is Manimekalai, daughter of Kovalan and the dancer Madhavi, who chooses the life of a Buddhist nun and feeds the hungry from a bowl that never empties. The poem is credited to Seethalai Sathanar and paints a lively picture of Puhar and Kanchi.",
+   "hook": "Wonder: what would you serve from a bowl that never runs out?",
+   "edition": "2026-12-11-pm",
+   "order": 19,
+   "id": "2026-12-11-pm-019"
+  },
+  {
+   "topic": "facts",
+   "kind": "fact",
+   "title": "A giraffe's neck has seven bones",
+   "body": "A giraffe's long neck has seven vertebrae, the same number as yours and a mouse's. Almost all mammals share that count. In a giraffe, each bone is simply stretched, some to over 25 cm long.",
+   "q": "How many neck vertebrae does a giraffe have?",
+   "a": "Seven, the same as a human.",
+   "edition": "2026-12-11-pm",
+   "order": 18,
+   "id": "2026-12-11-pm-018"
+  },
+  {
+   "topic": "ai",
+   "kind": "news",
+   "title": "Apple's HomeView learns to talk to other assistants",
+   "body": "Apple's first major update for its HomeView smart display, software version 27.3, lets people talk to third-party chatbots including ChatGPT, Gemini and Claude. It needs an iPhone running iOS 27.3 to pair with.",
+   "hook": "Wonder: would you choose one assistant for the kitchen and another for your desk?",
+   "source": {
+    "name": "AIToolly, on The Verge's report, 10 Dec 2026",
+    "url": "https://aitoolly.com/ai-news/article/2026-12-11-the-homeviews-first-major-update-lets-you-chat-with-ai-assistants-like-chatgpt-and-claude"
+   },
+   "edition": "2026-12-11-pm",
+   "order": 17,
+   "id": "2026-12-11-pm-017"
+  },
+  {
+   "topic": "mind",
+   "kind": "idea",
+   "title": "Attention residue",
+   "body": "Sophie Leroy (2009) found that when people switched away from an unfinished task, part of their attention stayed behind, and they did worse on the next one. She called it attention residue. A small fix: before switching, write one line on where you stopped and what comes next. It lets the mind put the old task down.",
+   "hook": "Wonder: how much of you is still in the last thing you were doing?",
+   "edition": "2026-12-11-pm",
+   "order": 16,
+   "id": "2026-12-11-pm-016"
+  },
+  {
+   "topic": "chess",
+   "kind": "idea",
+   "title": "The bad bishop",
+   "body": "A 'bad' bishop is one hemmed in by its own pawns standing on its colour. If your pawns are fixed on light squares, your light-squared bishop has few open diagonals and mostly guards them. The cure is usually to move pawns to the other colour, or to trade the bad bishop for an enemy piece. A bad bishop can still defend well; it's just rarely the star.",
+   "q": "What makes a bishop 'bad'?",
+   "a": "Its own pawns are fixed on its colour, blocking its diagonals.",
+   "edition": "2026-12-11-pm",
+   "order": 15,
+   "id": "2026-12-11-pm-015"
+  },
+  {
+   "topic": "craft",
+   "kind": "idea",
+   "title": "Java 21: StringBuilder.repeat",
+   "body": "Java 21 added repeat to StringBuilder, so you can append a run without a loop: new StringBuilder(\"[\").repeat(\"=\", 10).append(\"]\") builds a ten-character bar. There is also repeat(int codePoint, int count) for a single character. It's the builder's cousin of String.repeat from Java 11.",
+   "q": "Which Java version added StringBuilder.repeat?",
+   "a": "Java 21.",
+   "edition": "2026-12-11-pm",
+   "order": 14,
+   "id": "2026-12-11-pm-014"
+  },
+  {
+   "topic": "writing",
+   "kind": "idea",
+   "title": "Let them answer a different question",
+   "body": "Real people rarely answer the question asked. In dialogue, let a character reply to what they heard underneath: 'Did you lock the door?' 'I wasn't the one who left.' The gap between question and answer tells the reader more than any explanation, and it makes the scene feel alive.",
+   "edition": "2026-12-11-pm",
+   "order": 13,
+   "id": "2026-12-11-pm-013"
+  },
+  {
+   "topic": "wisdom",
+   "kind": "quote",
+   "title": "Content to be thought foolish",
+   "body": "If you wish to improve, be content to appear clueless about some things.",
+   "who": "Epictetus, Enchiridion 13 (own rendering)",
+   "edition": "2026-12-11-pm",
+   "order": 12,
+   "id": "2026-12-11-pm-012"
+  },
+  {
+   "topic": "space",
+   "kind": "news",
+   "title": "Proxima's planets may have magnetic shields",
+   "body": "A team led by María Rosa Zapatero Osorio of Madrid's Centro de Astrobiología used 117 observations from the ESPRESSO instrument on the Very Large Telescope to study Proxima Centauri, our nearest star after the Sun. Its flares repeat about every 5.1 days, matching the orbit of the small planet Proxima d, which hints that planet and star are magnetically linked. The team estimates a field of roughly 16 gauss, much stronger than Earth's 0.6.",
+   "hook": "Wonder: how can a star's flares tell you about a planet you can't see?",
+   "source": {
+    "name": "EarthSky",
+    "url": "https://earthsky.org/space/closest-rocky-exoplanets-magnetic-fields-proxima-centauri/"
+   },
+   "edition": "2026-12-11-pm",
+   "order": 11,
+   "id": "2026-12-11-pm-011"
+  },
+  {
+   "topic": "computing",
+   "kind": "fact",
+   "title": "ASCII, 1963",
+   "body": "The American Standard Code for Information Interchange was first published in 1963. It gave each letter, digit and punctuation mark a 7-bit number, 128 codes in all, so machines from different makers could finally share text. 'A' is 65 and 'a' is 97: exactly 32 apart, so flipping a single bit changes the case.",
+   "q": "Why are 'A' (65) and 'a' (97) a neat pair in ASCII?",
+   "a": "They differ by exactly 32, a single bit.",
+   "edition": "2026-12-11-pm",
+   "order": 10,
+   "id": "2026-12-11-pm-010"
+  },
+  {
+   "topic": "facts",
+   "kind": "fact",
+   "title": "'Shampoo' means 'press!'",
+   "body": "'Shampoo' came into English in the 1700s from Hindi chāmpo, the command form of chāmpnā, 'to press or knead'. It first meant a head and body massage; only in the 1800s did it come to mean washing hair, and later the soap itself.",
+   "q": "What did 'shampoo' first mean in English?",
+   "a": "A massage (from Hindi chāmpo, 'press!').",
+   "edition": "2026-12-11-pm",
+   "order": 9,
+   "id": "2026-12-11-pm-009"
+  },
+  {
+   "topic": "ai",
+   "kind": "news",
+   "title": "Gemini in Chrome remembers your skills",
+   "body": "Gemini in Chrome can now apply saved 'skills' automatically. You build a skill just by chatting with Gemini about how you like a task done, and you can attach reference files alongside the instructions, so the same steps can be reused on later pages without retyping them.",
+   "hook": "Wonder: which of your browser chores is really one skill you repeat by hand?",
+   "source": {
+    "name": "AIToolly, on TechCrunch's report, 10 Dec 2026",
+    "url": "https://aitoolly.com/ai-news/article/2026-12-11-gemini-in-chrome-updates-automatic-application-of-saved-ai-skills-and-reference-files"
+   },
+   "edition": "2026-12-11-pm",
+   "order": 8,
+   "id": "2026-12-11-pm-008"
+  },
+  {
+   "topic": "history",
+   "kind": "fact",
+   "title": "Mandagapattu: a temple without brick or timber",
+   "body": "In the early 7th century, the Pallava king Mahendravarman I had a shrine cut straight into rock at Mandagapattu, near Villupuram. Its inscription proudly says it was made without brick, timber, metal or mortar. It is among the earliest rock-cut temples in Tamil country, and a first step toward the carvings later made at Mamallapuram.",
+   "q": "What four materials does the Mandagapattu inscription say were not used?",
+   "a": "Brick, timber, metal and mortar.",
+   "edition": "2026-12-11-pm",
+   "order": 7,
+   "id": "2026-12-11-pm-007"
+  },
+  {
+   "topic": "mind",
+   "kind": "idea",
+   "title": "The self-reference effect",
+   "body": "In a 1977 study, Rogers, Kuiper and Kirker asked people different questions about words: is it in capitals? does it rhyme? does it mean something like…? does it describe you? Words judged against 'me' were remembered best. Linking a new idea to your own life gives it many hooks. Ask: where have I seen this in my own week?",
+   "q": "Which question made words most memorable in the 1977 study?",
+   "a": "'Does this word describe you?'",
+   "edition": "2026-12-11-pm",
+   "order": 6,
+   "id": "2026-12-11-pm-006"
+  },
+  {
+   "topic": "adhd",
+   "kind": "tip",
+   "title": "Pre-decide your defaults",
+   "body": "Every small choice (what to eat for breakfast, what to wear on a workday, which bag to take) costs a little starting energy. Pick a default for the boring ones and write it down. Defaults aren't rules; you can break them any day. They just mean that on a foggy morning, the answer is already waiting.",
+   "hook": "Wonder: which tiny daily decision would you happily never make again?",
+   "edition": "2026-12-11-pm",
+   "order": 5,
+   "id": "2026-12-11-pm-005"
+  },
+  {
+   "topic": "chess",
+   "kind": "news",
+   "title": "Sindarov's road to the crown",
+   "body": "Javokhir Sindarov, born in Tashkent in December 2005, became the 19th undisputed world champion at 21. His path: winning the FIDE World Cup in Goa in November 2025 (beating Wei Yi in the final), then the Candidates in Cyprus in April 2026, unbeaten with 10 out of 14. In Geneva he finished 7½–5½ against Gukesh, so the 14th game was never needed.",
+   "hook": "Wonder: what does it take to stay calm for three tournaments in a row at the very top?",
+   "source": {
+    "name": "Euronews",
+    "url": "https://www.euronews.com/2026/12/11/uzbekistans-javokhir-sindarov-dethrones-gukesh-as-world-chess-champion"
+   },
+   "edition": "2026-12-11-pm",
+   "order": 4,
+   "id": "2026-12-11-pm-004"
+  },
+  {
+   "topic": "craft",
+   "kind": "idea",
+   "title": "Gossip protocols: news spreads like a rumour",
+   "body": "In a gossip protocol, every few moments each node picks a few random peers and swaps what it knows. No one is in charge, yet news reaches all N nodes in roughly log N rounds, the same way a rumour crosses a school. Cassandra and many cluster-membership systems use gossip to share who is alive and who holds what. It is slow-ish and approximate, but almost impossible to break.",
+   "q": "Roughly how many gossip rounds does it take for news to reach N nodes?",
+   "a": "About log N rounds.",
+   "edition": "2026-12-11-pm",
+   "order": 3,
+   "id": "2026-12-11-pm-003"
+  },
+  {
+   "topic": "writing",
+   "kind": "poem",
+   "title": "Friday night, waiting for the Geminids",
+   "body": "Two chairs on the terrace,\none blanket, one flask.\nWe agree not to count.\nThe sky takes its time,\nthe way a shy friend does,\nand then, low in the east,\na single white stitch\npulled quickly through the dark.\nWe both say 'there'\nat the same moment,\nand that is the whole evening.",
+   "hook": "Wonder: why does a shared glimpse feel bigger than a private one?",
+   "edition": "2026-12-11-pm",
+   "order": 2,
+   "id": "2026-12-11-pm-002"
+  },
+  {
+   "topic": "ai",
+   "kind": "news",
+   "title": "Gemini Transcribe: long files and live calls",
+   "body": "Google DeepMind released two speech-to-text models. Gemini Transcribe 1 handles recordings up to eight hours in 93 languages, with word-level timestamps and labels for who is speaking. Gemini Transcribe Live 1 streams text for voice agents in 88 languages and is built to cope with noisy, low-quality phone audio. Both accept a custom vocabulary of up to 1,000 terms.",
+   "hook": "Wonder: why would a list of 1,000 special words matter more to a doctor's office than raw accuracy?",
+   "source": {
+    "name": "AIToolly, 11 Dec 2026",
+    "url": "https://aitoolly.com/ai-news/article/2026-12-11-google-deepmind-launches-gemini-transcribe-1-and-live-1-for-real-world-audio"
+   },
+   "edition": "2026-12-11-pm",
+   "order": 1,
+   "id": "2026-12-11-pm-001"
+  },
+  {
+   "topic": "space",
+   "kind": "news",
+   "title": "BepiColombo's two orbiters go their own ways",
+   "body": "Around Mercury, the BepiColombo spacecraft split into its two science orbiters on 9 December: ESA's MPO and JAXA's Mio. They reached Mercury orbit together on 21 November after a journey that began in 2018 and used one Earth flyby, two Venus flybys and six Mercury flybys. Each will now settle into its own orbit, with science planned to begin in April 2027.",
+   "q": "Which two agencies built BepiColombo's two orbiters?",
+   "a": "ESA (MPO) and JAXA (Mio).",
+   "source": {
+    "name": "EarthSky",
+    "url": "https://earthsky.org/space/bepicolombo-mission-mercury/"
+   },
+   "edition": "2026-12-11-pm",
+   "order": 0,
+   "id": "2026-12-11-pm-000"
+  },
   {
    "topic": "facts",
    "kind": "fact",
@@ -9711,362 +10059,6 @@
    "edition": "2026-11-27-am",
    "order": 18,
    "id": "2026-11-27-am-018"
-  },
-  {
-   "topic": "ai",
-   "kind": "news",
-   "title": "An AI identifies the artist of an 1808 sketchbook",
-   "body": "Historian Mark Humphries writes that GPT-6.2 Astra, tested before its release, worked out who made an anonymous 1808 sketchbook held at Yale's Beinecke Library. Working from public sources, it reached its answer in 22 minutes and found an archive document that backed it up. It's one historian's first-hand account, but a lovely kind of detective story.",
-   "hook": "Wonder: which unsigned object in your family would you love to trace?",
-   "source": {
-    "name": "Today's (real) AI news, 27 Nov 2026 (linking Generative History)",
-    "url": "https://dailyaicaffeinenobs.substack.com/p/todays-real-ai-news-27-nov-26"
-   },
-   "edition": "2026-11-27-am",
-   "order": 17,
-   "id": "2026-11-27-am-017"
-  },
-  {
-   "topic": "craft",
-   "kind": "idea",
-   "title": "Java 24: stream gatherers",
-   "body": "Java 24 finalised stream gatherers (JEP 485), a way to write your own intermediate steps. A few come ready-made in the Gatherers class:\n\nStream.of(1, 2, 3, 4, 5)\n      .gather(Gatherers.windowFixed(2))\n      .toList();   // [[1, 2], [3, 4], [5]]\n\nThere are also windowSliding, fold and scan. Before, grouping into fixed-size chunks meant an awkward collector or a loop.",
-   "q": "Which method adds a gatherer to a stream, and in which Java version were gatherers finalised?",
-   "a": "Stream.gather(...); Java 24.",
-   "edition": "2026-11-27-am",
-   "order": 16,
-   "id": "2026-11-27-am-016"
-  },
-  {
-   "topic": "adhd",
-   "kind": "tip",
-   "title": "Give each kind of work its own spot",
-   "body": "Places carry habits. If bills, reading and scrolling all happen on the same sofa, the sofa invites scrolling. Try a small rule: admin at the kitchen table, reading in the window chair, phone on the sofa. After a while, simply sitting in the 'admin chair' makes starting feel a little easier.",
-   "hook": "Wonder: which spot in your home already makes you want to focus?",
-   "edition": "2026-11-27-am",
-   "order": 15,
-   "id": "2026-11-27-am-015"
-  },
-  {
-   "topic": "chess",
-   "kind": "idea",
-   "title": "The outside passed pawn",
-   "body": "A passed pawn far from the other pawns, say on the a-file when the rest are on the kingside, is called an outside passed pawn. In a king-and-pawn ending it works like a decoy: the enemy king must walk over to stop it, and while it's away your king goes and eats the pawns it left behind.",
-   "q": "In a pawn ending, what is the outside passed pawn's main job?",
-   "a": "To lure the enemy king away so your king can win pawns on the other side.",
-   "edition": "2026-11-27-am",
-   "order": 14,
-   "id": "2026-11-27-am-014"
-  },
-  {
-   "topic": "wisdom",
-   "kind": "quote",
-   "title": "Few things",
-   "body": "Occupy thyself with few things, says the philosopher, if thou wouldst be tranquil.",
-   "who": "Marcus Aurelius, Meditations 4.24 (tr. George Long)",
-   "edition": "2026-11-27-am",
-   "order": 13,
-   "id": "2026-11-27-am-013"
-  },
-  {
-   "topic": "computing",
-   "kind": "fact",
-   "title": "The Manchester Baby, 1948",
-   "body": "On 21 June 1948, a machine at the University of Manchester nicknamed the 'Baby' ran the first program ever stored in a computer's own electronic memory. Written by Tom Kilburn, it searched for the highest factor of a number and ran for about 52 minutes. Until then, machines were set up by rewiring; from then on, a program could live in memory like data.",
-   "q": "What did the first stored program on the Manchester Baby calculate?",
-   "a": "The highest proper factor of a number.",
-   "edition": "2026-11-27-am",
-   "order": 12,
-   "id": "2026-11-27-am-012"
-  },
-  {
-   "topic": "space",
-   "kind": "news",
-   "title": "Europa Clipper's slingshot past home",
-   "body": "NASA's Europa Clipper is heading for an Earth flyby that will add speed for its long journey to Jupiter's icy moon Europa. The pass also gives the team a chance to point the instruments at a familiar target, our own planet, to check and calibrate them before the quiet years of cruising.",
-   "hook": "Wonder: what would Earth look like through instruments built to study an ocean moon?",
-   "source": {
-    "name": "Universe Today, 26 Nov 2026",
-    "url": "https://www.universetoday.com/articles/slingshot-earth-nasas-europa-clipper-will-gain-speed-and-tests-its-instruments-during-its-earth-flyb"
-   },
-   "edition": "2026-11-27-am",
-   "order": 11,
-   "id": "2026-11-27-am-011"
-  },
-  {
-   "topic": "writing",
-   "kind": "story",
-   "title": "The clock mender's spare minute",
-   "body": "Every clock in the mender's shop showed a slightly different time. Customers found it funny.\n\n'Which one is right?' a boy asked one evening.\n\n'None of them yet,' said the mender. 'That's why they're here.'\n\nThe boy came back every day after school to watch. By the end of the month, all the clocks ticked together, one sound filling the little room like rain on a roof.\n\nOn the last day the mender gave him the smallest clock, set one minute fast. 'So you're always a little early,' he said, 'for good things.'",
-   "who": "Original",
-   "edition": "2026-11-27-am",
-   "order": 10,
-   "id": "2026-11-27-am-010"
-  },
-  {
-   "topic": "facts",
-   "kind": "fact",
-   "title": "'Curry' came from Tamil",
-   "body": "The English word curry is generally traced to the Tamil kari, meaning a spiced sauce or relish eaten with rice. Portuguese traders picked it up on the coast of South India in the 1500s, and from there it spread into English, eventually becoming a word for a whole world of dishes.",
-   "q": "Which Tamil word is curry usually traced to?",
-   "a": "Kari, a spiced sauce or relish.",
-   "edition": "2026-11-27-am",
-   "order": 9,
-   "id": "2026-11-27-am-009"
-  },
-  {
-   "topic": "ai",
-   "kind": "news",
-   "title": "Perplexity lets agents look at the web of the past",
-   "body": "Perplexity added a feature called Time Machine to its Search and Context APIs. It lets an agent see web content as it stood at a chosen date, up to 365 days back. That helps with questions like 'what did this page say in March?' and with testing a forecast against what was known at the time.",
-   "hook": "Wonder: which page would you like to see as it was a year ago?",
-   "source": {
-    "name": "RC Labs daily, AI agent news (linking The Next Web)",
-    "url": "https://daily.rclabs.in/t/agents"
-   },
-   "edition": "2026-11-27-am",
-   "order": 8,
-   "id": "2026-11-27-am-008"
-  },
-  {
-   "topic": "mind",
-   "kind": "idea",
-   "title": "The next-in-line effect",
-   "body": "In a meeting where everyone takes turns to speak, people tend to remember least about what the person just before them said. Malcolm Brenner described this in 1973: while we wait our turn, attention goes to rehearsing our own lines. If you want to remember the others, jot your point down early, then listen.",
-   "q": "Whose words do we tend to forget in the next-in-line effect?",
-   "a": "The person who spoke just before us.",
-   "edition": "2026-11-27-am",
-   "order": 7,
-   "id": "2026-11-27-am-007"
-  },
-  {
-   "topic": "history",
-   "kind": "fact",
-   "title": "Kudumiyanmalai's music written in stone",
-   "body": "On a rock face at Kudumiyanmalai in Pudukkottai district, Tamil Nadu, a 7th-century Pallava-era inscription sets out musical notes in organised groups, a kind of exercise for a stringed instrument. It is often counted among the oldest surviving musical notations in India, and is usually linked to King Mahendravarman I, who was himself a musician.",
-   "hook": "Wonder: how would you write down a tune if paper didn't last?",
-   "edition": "2026-11-27-am",
-   "order": 6,
-   "id": "2026-11-27-am-006"
-  },
-  {
-   "topic": "craft",
-   "kind": "idea",
-   "title": "Bulkheads: keep one leak from sinking the ship",
-   "body": "Ships are split into sealed compartments so one breach doesn't flood the hull. In a service, give each downstream dependency its own small thread pool or connection pool. If the payments API turns slow, only its pool fills up; search and login keep their own threads and stay quick. Pair bulkheads with timeouts so a full pool fails fast instead of waiting.",
-   "q": "In the bulkhead pattern, what do you give each dependency?",
-   "a": "Its own isolated pool (threads or connections), so one slow dependency can't use up everything.",
-   "edition": "2026-11-27-am",
-   "order": 5,
-   "id": "2026-11-27-am-005"
-  },
-  {
-   "topic": "chess",
-   "kind": "news",
-   "title": "Geneva: 1.5–1.5 after a 60-move draw",
-   "body": "Game 3 of the World Championship ended in a draw after 60 moves. D Gukesh, with Black, surprised Javokhir Sindarov with the Rio de Janeiro Variation of the Berlin and gained about a 50-minute lead on the clock. Sindarov reached move 40 with just six seconds to spare. The match is level at 1.5–1.5, today (27 November) is a rest day, and Gukesh has White in Game 4 on Saturday at 19:30 IST.",
-   "q": "What is the match score after Game 3, and who has White in Game 4?",
-   "a": "1.5–1.5; Gukesh has White.",
-   "source": {
-    "name": "Chess.com, Game 3 report, 26 Nov 2026",
-    "url": "https://www.chess.com/news/view/2026-fide-world-chess-championship-game-3"
-   },
-   "edition": "2026-11-27-am",
-   "order": 4,
-   "id": "2026-11-27-am-004"
-  },
-  {
-   "topic": "adhd",
-   "kind": "tip",
-   "title": "Lay out tomorrow tonight",
-   "body": "Mornings ask for many tiny decisions at once: what to wear, what to carry, what to do first. Before bed, put tomorrow's clothes on the chair, the bag by the door, and a sticky note with the first task on your desk. Tomorrow-you only has to follow the trail.",
-   "hook": "Wonder: which morning decision could you make tonight in thirty seconds?",
-   "edition": "2026-11-27-am",
-   "order": 3,
-   "id": "2026-11-27-am-003"
-  },
-  {
-   "topic": "space",
-   "kind": "news",
-   "title": "A Milky Way built from 5.4 trillion particles",
-   "body": "Researchers linked three supercomputers and added an AI model that stands in for exploding stars, so each supernova doesn't have to be calculated from scratch. The result is a simulation of our galaxy with 5.4 trillion particles, about 10,000 times more than other leading simulations, detailed enough to follow individual stars.",
-   "hook": "Wonder: if you could zoom into a simulated Milky Way, which corner would you visit first?",
-   "source": {
-    "name": "Universe Today, 26 Nov 2026",
-    "url": "https://www.universetoday.com/articles/ai-helps-three-powerful-supercomputers-simulate-the-milky-way-in-extraordinary-detail"
-   },
-   "edition": "2026-11-27-am",
-   "order": 2,
-   "id": "2026-11-27-am-002"
-  },
-  {
-   "topic": "ai",
-   "kind": "news",
-   "title": "Claude agents help move an API from Python to Rust",
-   "body": "Anthropic wrote up how Claude agents helped migrate its Messages API from Python to Rust. The rewritten service uses roughly 70% less CPU for each request. It's a large, careful piece of engineering done step by step, with agents doing much of the translation work.",
-   "q": "Roughly how much less CPU per request did the Rust version of the Messages API use?",
-   "a": "About 70% less.",
-   "source": {
-    "name": "Today's (real) AI news, 27 Nov 2026 (linking Anthropic)",
-    "url": "https://dailyaicaffeinenobs.substack.com/p/todays-real-ai-news-27-nov-26"
-   },
-   "edition": "2026-11-27-am",
-   "order": 1,
-   "id": "2026-11-27-am-001"
-  },
-  {
-   "topic": "writing",
-   "kind": "poem",
-   "title": "Friday, the milkman's bell",
-   "body": "Before the crows begin,\nthe milkman's bell comes down the lane,\ntwo rings at every gate.\nA packet set on each step\nlike a small white promise.\nSomewhere a kettle answers.\nThe whole street wakes up one doorstep at a time.",
-   "who": "Original",
-   "edition": "2026-11-27-am",
-   "order": 0,
-   "id": "2026-11-27-am-000"
-  },
-  {
-   "topic": "writing",
-   "kind": "poem",
-   "title": "Night, the ceiling fan",
-   "body": "The fan turns its three slow arms\nas if stirring the dark like tea.\nIt has nowhere to go\nand goes there faithfully.\nI count four turns, then lose count.\nThat is how sleep comes:\nnot arriving, just no longer being counted.",
-   "who": "Original",
-   "edition": "2026-11-26-pm",
-   "order": 30,
-   "id": "2026-11-26-pm-030"
-  },
-  {
-   "topic": "mind",
-   "kind": "recall",
-   "title": "Quick retrieval: this edition",
-   "body": "Try to answer before you scroll back up.",
-   "q": "1) What did Cloudflare's new feature give websites? 2) Which Indian town gave its name to calico? 3) In which Java version did instanceof pattern matching become standard?",
-   "a": "1) A /.well-known/search endpoint so agents can search a site. 2) Calicut (Kozhikode). 3) Java 16.",
-   "edition": "2026-11-26-pm",
-   "order": 29,
-   "id": "2026-11-26-pm-029"
-  },
-  {
-   "topic": "ai",
-   "kind": "tip",
-   "title": "Give the agent one example to copy",
-   "body": "Describing your code style in words takes a paragraph and still leaves gaps. Pointing to one good file takes a line: 'Write the new handler the way OrderHandler.java is written.' The agent picks up naming, error handling and layout from the example, and you spend less time on review.",
-   "hook": "Wonder: which file in your project best shows how you like things done?",
-   "edition": "2026-11-26-pm",
-   "order": 28,
-   "id": "2026-11-26-pm-028"
-  },
-  {
-   "topic": "mind",
-   "kind": "idea",
-   "title": "The protégé effect",
-   "body": "People who study expecting to teach the material tend to remember it better than those who study only expecting a test, even if they never actually teach. In a 2014 study by Nestojko and colleagues, the 'you'll teach this' group recalled more and organised it better. Try reading tonight's article as if you'll explain it to a friend tomorrow.",
-   "hook": "Wonder: who would you explain today's most interesting idea to?",
-   "edition": "2026-11-26-pm",
-   "order": 27,
-   "id": "2026-11-26-pm-027"
-  },
-  {
-   "topic": "wisdom",
-   "kind": "quote",
-   "title": "Even to their bones",
-   "body": "Those without love keep everything for themselves.\nThose with love belong to others, even to their bones.",
-   "who": "Thirukkural 72 (own rendering)",
-   "edition": "2026-11-26-pm",
-   "order": 26,
-   "id": "2026-11-26-pm-026"
-  },
-  {
-   "topic": "chess",
-   "kind": "fact",
-   "title": "Anand, India's first grandmaster",
-   "body": "In 1988 Viswanathan Anand, from Chennai, became India's first grandmaster. He went on to become world champion in 2000. Within forty years India has grown from one grandmaster to a hundred, many of them inspired by watching him play.",
-   "q": "When did Viswanathan Anand become India's first grandmaster?",
-   "a": "1988.",
-   "edition": "2026-11-26-pm",
-   "order": 25,
-   "id": "2026-11-26-pm-025"
-  },
-  {
-   "topic": "facts",
-   "kind": "fact",
-   "title": "'Cot' came from Hindi",
-   "body": "The English word cot comes from the Hindi khāṭ, a light bed of woven rope on a wooden frame (from Sanskrit khaṭvā). It entered English in the 1600s through people living in India, and today it travels everywhere, from hospital wards to camping trips.",
-   "q": "Which Hindi word gave English 'cot'?",
-   "a": "Khāṭ, a woven-rope bed.",
-   "edition": "2026-11-26-pm",
-   "order": 24,
-   "id": "2026-11-26-pm-024"
-  },
-  {
-   "topic": "space",
-   "kind": "news",
-   "title": "ESCAPADE looks back at home",
-   "body": "NASA's twin ESCAPADE probes, on their way to study how Mars loses its upper atmosphere, swung past Earth on 9 November 2026 and took a picture of their home planet before heading out. The flyby gave them the boost they needed for the long road to Mars.",
-   "q": "What will the ESCAPADE probes study at Mars?",
-   "a": "How Mars's upper atmosphere is lost to space.",
-   "source": {
-    "name": "EarthSky, 24 Nov 2026",
-    "url": "https://earthsky.org/space/escapade-mission-mars-gold-and-blue-probes/"
-   },
-   "edition": "2026-11-26-pm",
-   "order": 23,
-   "id": "2026-11-26-pm-023"
-  },
-  {
-   "topic": "craft",
-   "kind": "idea",
-   "title": "Java 16: pattern matching for instanceof",
-   "body": "No more casting right after a type check:\n\nif (obj instanceof String s && !s.isBlank()) {\n    System.out.println(s.length());\n}\n\nThe variable s exists only where the check is known to be true, so it can even be used later in the same condition. It's the small first step towards the bigger pattern matching in switch.",
-   "q": "In which Java version did pattern matching for instanceof become standard?",
-   "a": "Java 16.",
-   "edition": "2026-11-26-pm",
-   "order": 22,
-   "id": "2026-11-26-pm-022"
-  },
-  {
-   "topic": "history",
-   "kind": "fact",
-   "title": "Chidambaram's golden roof",
-   "body": "At the Nataraja temple in Chidambaram, the Chit Sabha, the hall of the dancing Shiva, has a gold-covered roof. Tradition says it holds 21,600 gold tiles, one for each breath a person takes in a day, fixed with 72,000 nails, one for each of the body's subtle channels (nadis) described in yoga texts.",
-   "hook": "Wonder: why might builders hide a whole philosophy in the count of tiles?",
-   "edition": "2026-11-26-pm",
-   "order": 21,
-   "id": "2026-11-26-pm-021"
-  },
-  {
-   "topic": "ai",
-   "kind": "news",
-   "title": "A 3D-printed robot hand you can talk to",
-   "body": "A team at NJIT built the PHD Hand: a robotic hand made from 3D-printed joints, metal rods and hobby servos, controlled from a web browser or by speech with AI help. If power is lost, the fingers gently return to a neutral position. The paper is due at the IEEE Humanoids conference in December.",
-   "hook": "Wonder: what would you ask a robot hand to do first?",
-   "source": {
-    "name": "RIO Rundown, AI news for 26 Nov 2026",
-    "url": "https://riorundown.substack.com/p/ai-news-nov-26-2026-agentic-ai-infrastructure"
-   },
-   "edition": "2026-11-26-pm",
-   "order": 20,
-   "id": "2026-11-26-pm-020"
-  },
-  {
-   "topic": "adhd",
-   "kind": "tip",
-   "title": "The two-minute rule",
-   "body": "If a task takes less than two minutes (rinse the cup, reply 'yes, Tuesday works', hang up the towel), do it now, instead of writing it down. Writing and remembering it costs more than doing it. Keep the rule for small jobs only; anything bigger goes on the list.",
-   "q": "Under the two-minute rule, what do you do with a task that takes less than two minutes?",
-   "a": "Do it right away instead of adding it to a list.",
-   "edition": "2026-11-26-pm",
-   "order": 19,
-   "id": "2026-11-26-pm-019"
-  },
-  {
-   "topic": "computing",
-   "kind": "fact",
-   "title": "The first webcam watched a coffee pot",
-   "body": "In 1991, researchers at the University of Cambridge's Computer Laboratory pointed a camera at the coffee pot in the Trojan Room, so people in other parts of the building could check whether it was empty before walking over. In 1993 the picture was put on the web, and the coffee pot became world famous. It ran until 2001.",
-   "hook": "Wonder: which tiny everyday annoyance could lead to the next big invention?",
-   "edition": "2026-11-26-pm",
-   "order": 18,
-   "id": "2026-11-26-pm-018"
   }
  ]
 }
