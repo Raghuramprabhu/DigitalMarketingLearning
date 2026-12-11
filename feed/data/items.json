@@ -1,6 +1,336 @@
 {
- "updated": "2026-12-10T17:23:14+00:00",
+ "updated": "2026-12-11T02:12:48+00:00",
  "items": [
+  {
+   "topic": "facts",
+   "kind": "fact",
+   "title": "'Pyjama' means leg garment",
+   "body": "'Pyjama' came into English from Hindi and Urdu, which took it from Persian: pāy, 'leg', plus jāma, 'garment'. The original pyjamas were loose trousers tied at the waist, worn in daylight, not just at bedtime.",
+   "q": "What do the two Persian parts of 'pyjama' mean?",
+   "a": "'Leg' (pāy) and 'garment' (jāma).",
+   "edition": "2026-12-11-am",
+   "order": 28,
+   "id": "2026-12-11-am-028"
+  },
+  {
+   "topic": "craft",
+   "kind": "idea",
+   "title": "Java 16: Stream.mapMulti",
+   "body": "mapMulti lets each element push zero, one or many results into a consumer, without building a small stream for each one like flatMap does. For example, numbers.stream().<Integer>mapMulti((n, out) -> { if (n % 2 == 0) { out.accept(n); out.accept(n * 10); } }) keeps the evens and adds ten times each. Handy when most elements produce only a few results.",
+   "hook": "Wonder: when is building a tiny stream per element more cost than help?",
+   "edition": "2026-12-11-am",
+   "order": 27,
+   "id": "2026-12-11-am-027"
+  },
+  {
+   "topic": "mind",
+   "kind": "idea",
+   "title": "The hypercorrection effect",
+   "body": "Surprisingly, mistakes you were confident about are easier to fix than ones you were unsure of. Butterfield and Metcalfe (2001) found that high-confidence errors, once corrected, are remembered correctly more often. The surprise of being wrong seems to grab attention. So being confidently wrong in practice is a gift, not a failure.",
+   "q": "Which errors does the hypercorrection effect say are easiest to correct?",
+   "a": "The ones you were most confident about.",
+   "edition": "2026-12-11-am",
+   "order": 26,
+   "id": "2026-12-11-am-026"
+  },
+  {
+   "topic": "adhd",
+   "kind": "tip",
+   "title": "One browser window per task",
+   "body": "Give each task its own browser window (or profile) and close the window when the task is done. Tabs stop piling into one long, guilt-making row, and switching tasks becomes a deliberate act instead of a drift.",
+   "hook": "Wonder: how many tasks are hiding in your open tabs right now?",
+   "edition": "2026-12-11-am",
+   "order": 25,
+   "id": "2026-12-11-am-025"
+  },
+  {
+   "topic": "writing",
+   "kind": "idea",
+   "title": "Tell it from the quieter one",
+   "body": "In a scene with a talker and a listener, try writing it from the listener's side. The quiet character notices things, holds back what they think, and gives the reader room to feel what isn't said. Often the scene gets better just by moving the camera.",
+   "edition": "2026-12-11-am",
+   "order": 24,
+   "id": "2026-12-11-am-024"
+  },
+  {
+   "topic": "chess",
+   "kind": "fact",
+   "title": "Anand was born on 11 December 1969",
+   "body": "Viswanathan Anand, India's first grandmaster, was born on this day in 1969 in Mayiladuthurai, Tamil Nadu. He became famous for playing very fast, earning the nickname 'Lightning Kid' in his early years.",
+   "q": "Where was Viswanathan Anand born?",
+   "a": "Mayiladuthurai, Tamil Nadu.",
+   "edition": "2026-12-11-am",
+   "order": 23,
+   "id": "2026-12-11-am-023"
+  },
+  {
+   "topic": "space",
+   "kind": "news",
+   "title": "Big galaxy groups siphon the gas",
+   "body": "Ke Xu and Tao Wang of Nanjing University studied 1,453 nearby galaxies and found that lonely galaxies near massive galaxy groups get less of the cool gas they need to make stars. The idea, called cosmic siphoning: the big group's gravity catches gas flowing along the cosmic web before it reaches its quiet neighbour.",
+   "hook": "Wonder: is a galaxy ever really alone?",
+   "source": {
+    "name": "Universe Today",
+    "url": "https://www.universetoday.com/articles/massive-galaxy-groups-stifle-the-flow-of-star-forming-gas-to-their-nearby-isolated-neighbours"
+   },
+   "edition": "2026-12-11-am",
+   "order": 22,
+   "id": "2026-12-11-am-022"
+  },
+  {
+   "topic": "ai",
+   "kind": "news",
+   "title": "Glasses that translate as you walk",
+   "body": "Google's Gemini-equipped eyewear, made with Samsung, went on sale in stores including Gentle Monster and Warby Parker. It offers live translation in more than 70 languages, turn-by-turn directions and spoken notifications.",
+   "hook": "Wonder: which conversation would you most like to understand without a phone in your hand?",
+   "source": {
+    "name": "Arrow AI news roundup, 10 Dec 2026",
+    "url": "https://arrow-ai.us/blog/ai-news-december-2026/"
+   },
+   "edition": "2026-12-11-am",
+   "order": 21,
+   "id": "2026-12-11-am-021"
+  },
+  {
+   "topic": "facts",
+   "kind": "fact",
+   "title": "Raindrops aren't tear-shaped",
+   "body": "Small raindrops are nearly round, held together by surface tension. Larger ones get pushed flat underneath by the air as they fall, so they look more like a hamburger bun than a teardrop. The very biggest wobble and break apart.",
+   "q": "What shape is a medium-to-large falling raindrop?",
+   "a": "Like a hamburger bun: flattened on the bottom, not tear-shaped.",
+   "edition": "2026-12-11-am",
+   "order": 20,
+   "id": "2026-12-11-am-020"
+  },
+  {
+   "topic": "wisdom",
+   "kind": "quote",
+   "title": "The hand that catches the cloth",
+   "body": "As a hand moves on its own to catch a garment slipping loose, so true friendship moves to ease a friend's trouble.",
+   "who": "Thirukkural 788 (own rendering)",
+   "edition": "2026-12-11-am",
+   "order": 19,
+   "id": "2026-12-11-am-019"
+  },
+  {
+   "topic": "computing",
+   "kind": "fact",
+   "title": "SQL was first spelled SEQUEL",
+   "body": "In 1974 Donald Chamberlin and Raymond Boyce at IBM described SEQUEL, a Structured English Query Language for Codd's relational databases. The name had to change because of a trademark, so it became SQL, which is why many people still say 'sequel'.",
+   "q": "Why was SEQUEL renamed SQL?",
+   "a": "Because of a trademark on the name SEQUEL.",
+   "edition": "2026-12-11-am",
+   "order": 18,
+   "id": "2026-12-11-am-018"
+  },
+  {
+   "topic": "history",
+   "kind": "fact",
+   "title": "Thanjavur paintings and their gold",
+   "body": "Thanjavur paintings flourished under the Maratha rulers of Thanjavur in the 17th to 19th centuries. Artists built up raised details with a chalky paste, then pressed on real gold foil and glass beads, so the jewellery in a painting catches the light like the real thing.",
+   "hook": "Wonder: why might a painter choose real gold over gold-coloured paint?",
+   "edition": "2026-12-11-am",
+   "order": 17,
+   "id": "2026-12-11-am-017"
+  },
+  {
+   "topic": "craft",
+   "kind": "idea",
+   "title": "Java 11: String.repeat",
+   "body": "Since Java 11 you can write \"-\".repeat(20) to get a line of twenty dashes, or \"ab\".repeat(3) for \"ababab\". No loop, no StringBuilder. A count of 0 gives the empty string; a negative count throws IllegalArgumentException.",
+   "q": "What does \"ab\".repeat(3) return?",
+   "a": "\"ababab\"",
+   "edition": "2026-12-11-am",
+   "order": 16,
+   "id": "2026-12-11-am-016"
+  },
+  {
+   "topic": "mind",
+   "kind": "idea",
+   "title": "The production effect: say it aloud",
+   "body": "Words you read aloud are remembered better than words you read silently. Colin MacLeod and colleagues called it the production effect (2010): saying, mouthing or writing a word makes it more distinct in memory. A quiet mutter over your key notes is enough.",
+   "hook": "Wonder: if every word were spoken aloud, would any of them still stand out?",
+   "edition": "2026-12-11-am",
+   "order": 15,
+   "id": "2026-12-11-am-015"
+  },
+  {
+   "topic": "writing",
+   "kind": "story",
+   "title": "The barber's radio",
+   "body": "The barber kept the radio on a shelf, tuned to nothing in particular. Customers changed the station while they waited, and he never changed it back. By evening it played whatever the last person had chosen, and he swept the floor to it, a little different every day. 'It's the only way I hear new songs,' he said, and turned it up.",
+   "edition": "2026-12-11-am",
+   "order": 14,
+   "id": "2026-12-11-am-014"
+  },
+  {
+   "topic": "chess",
+   "kind": "news",
+   "title": "India's new national champions",
+   "body": "The Indian National Championship 2026 has finished, with Abhijeet Gupta and Rakshitta Ravi taking the titles.",
+   "source": {
+    "name": "FIDE",
+    "url": "https://www.fide.com/indian-national-championship-2026-abhijeet-gupta-and-rakshitta-ravi-win-titles/"
+   },
+   "edition": "2026-12-11-am",
+   "order": 13,
+   "id": "2026-12-11-am-013"
+  },
+  {
+   "topic": "space",
+   "kind": "news",
+   "title": "6,200 new rocks found in Rubin's first data",
+   "body": "The B612 Foundation's Asteroid Institute searched images from 24 nights of Rubin Observatory data from July 2025 and found about 6,200 possibly new asteroids and comets. So far 4,825 have been confirmed as new by the Minor Planet Center. One, 2025 NQ585, may be a 10-km comet from the distant Oort Cloud on an orbit about 8,000 years long.",
+   "q": "About how long is the orbit of the possible comet 2025 NQ585?",
+   "a": "About 8,000 years.",
+   "source": {
+    "name": "Universe Today",
+    "url": "https://www.universetoday.com/articles/asteroid-sleuths-identify-6200-new-prospects-in-rubin-observatory-data"
+   },
+   "edition": "2026-12-11-am",
+   "order": 12,
+   "id": "2026-12-11-am-012"
+  },
+  {
+   "topic": "ai",
+   "kind": "news",
+   "title": "Teams of agents help shape a car",
+   "body": "OpenAI described how its engineers worked with Mazda on aerodynamic design, using teams of AI agents to explore and refine car body shapes for lower drag.",
+   "hook": "Wonder: what is an agent team good at that a single, cleverer agent isn't?",
+   "source": {
+    "name": "Arrow AI news roundup, 9 Dec 2026",
+    "url": "https://arrow-ai.us/blog/ai-news-december-2026/"
+   },
+   "edition": "2026-12-11-am",
+   "order": 11,
+   "id": "2026-12-11-am-011"
+  },
+  {
+   "topic": "facts",
+   "kind": "fact",
+   "title": "A pineapple is a crowd of fruits",
+   "body": "A pineapple isn't one fruit but many: each of the little diamond-shaped segments grew from its own flower, and they fused together around a central stalk. Botanists call this a multiple fruit.",
+   "hook": "Wonder: how many flowers went into the last pineapple you ate?",
+   "edition": "2026-12-11-am",
+   "order": 10,
+   "id": "2026-12-11-am-010"
+  },
+  {
+   "topic": "wisdom",
+   "kind": "quote",
+   "title": "The little candle",
+   "body": "How far that little candle throws his beams!\nSo shines a good deed in a naughty world.",
+   "who": "Shakespeare, The Merchant of Venice",
+   "edition": "2026-12-11-am",
+   "order": 9,
+   "id": "2026-12-11-am-009"
+  },
+  {
+   "topic": "computing",
+   "kind": "fact",
+   "title": "The first hard disk, 1956",
+   "body": "IBM's 350 disk unit, part of the RAMAC system, held about 5 million characters on fifty spinning platters, each 24 inches across. It was the size of two refrigerators. What was new was random access: a machine could jump straight to any record instead of winding through a tape.",
+   "q": "What did the 1956 RAMAC disk offer that tape couldn't?",
+   "a": "Random access: jumping straight to any record.",
+   "edition": "2026-12-11-am",
+   "order": 8,
+   "id": "2026-12-11-am-008"
+  },
+  {
+   "topic": "history",
+   "kind": "fact",
+   "title": "Keeladi, a Sangam-era town by the Vaigai",
+   "body": "Near Madurai, excavations at Keeladi (Keezhadi) since 2015 have uncovered brick buildings, drains, dice, spindle whorls and pottery scratched with Tamil-Brahmi letters. Tamil Nadu's archaeology department has dated some layers to around the 6th century BCE, suggesting a literate, urban life along the Vaigai far earlier than once thought.",
+   "hook": "Wonder: what would you scratch on a pot if you knew someone would read it 2,500 years later?",
+   "edition": "2026-12-11-am",
+   "order": 7,
+   "id": "2026-12-11-am-007"
+  },
+  {
+   "topic": "craft",
+   "kind": "idea",
+   "title": "Hedged requests: ask twice, take the first",
+   "body": "In 'The Tail at Scale' (2013), Jeff Dean and Luiz Barroso described a simple trick for slow outliers: send a request to one replica, and if it hasn't answered within, say, the usual 95th-percentile time, send the same request to a second replica and use whichever replies first. A small amount of extra load buys a much shorter slow tail. It only works safely for requests that are fine to run twice.",
+   "q": "When is it safe to hedge a request?",
+   "a": "When the request is idempotent (safe to run twice), like a read.",
+   "edition": "2026-12-11-am",
+   "order": 6,
+   "id": "2026-12-11-am-006"
+  },
+  {
+   "topic": "mind",
+   "kind": "idea",
+   "title": "The von Restorff effect",
+   "body": "In 1933 Hedwig von Restorff showed that in a list of similar items, the one that stands out (a number among words, a red word among black) is remembered far better. Distinctiveness is a memory handle. Use it gently: highlight one thing per page, not ten.",
+   "q": "What does the von Restorff effect say?",
+   "a": "An item that stands out from similar items is remembered better.",
+   "edition": "2026-12-11-am",
+   "order": 5,
+   "id": "2026-12-11-am-005"
+  },
+  {
+   "topic": "adhd",
+   "kind": "tip",
+   "title": "Let a coin break the tie",
+   "body": "When two options are honestly close, the deciding can cost more energy than either choice. Flip a coin. If you feel a small 'oh no' when it lands, you've learned what you actually wanted; if you feel nothing, just go with it. Either way, you're moving.",
+   "hook": "Wonder: why does a coin reveal a preference you couldn't find by thinking?",
+   "edition": "2026-12-11-am",
+   "order": 4,
+   "id": "2026-12-11-am-004"
+  },
+  {
+   "topic": "writing",
+   "kind": "poem",
+   "title": "Friday morning, the mist on the field",
+   "body": "The paddy has pulled a white sheet\nup to its chin.\nA heron stands in it\nlike a question no one asked.\nBy nine the sun will answer.\nFor now, the field and I\nare both still deciding\nwhether to get up.",
+   "edition": "2026-12-11-am",
+   "order": 3,
+   "id": "2026-12-11-am-003"
+  },
+  {
+   "topic": "chess",
+   "kind": "news",
+   "title": "Sindarov is the new World Champion",
+   "body": "Game 13 in Geneva ended in a calm 68-move draw. Sindarov had White and Gukesh answered 1.e4 with the Sicilian; Sindarov chose the Alapin, 2.c3, named after the 19th-century master Semyon Alapin. The half point took Sindarov to 7½–5½, enough to win the match with a game to spare. The closing ceremony is at CERN on Saturday evening.",
+   "q": "What score did Sindarov need to win the 14-game match outright?",
+   "a": "7½ points; he reached 7½–5½ after Game 13.",
+   "source": {
+    "name": "FIDE",
+    "url": "https://www.fide.com/javokhir-sindarov-is-the-new-world-champion/"
+   },
+   "edition": "2026-12-11-am",
+   "order": 2,
+   "id": "2026-12-11-am-002"
+  },
+  {
+   "topic": "space",
+   "kind": "news",
+   "title": "Gaia's holiday lights: 9,600 possible planets",
+   "body": "NASA's Astronomy Picture of the Day for 9 December showed the Milky Way twinkling with lights, each one a possible planet found by ESA's Gaia mission. Across 5.5 years of data, Gaia flagged about 9,600 candidate planets in our galaxy and the Magellanic Clouds, most of them by spotting the tiny wobble a planet tugs into its star. For scale: about 6,500 exoplanets had been confirmed by every method combined since 1992.",
+   "q": "How did Gaia find most of its candidate planets?",
+   "a": "Astrometry: measuring the tiny wobble a planet causes in its star's position.",
+   "source": {
+    "name": "NASA APOD, 9 Dec 2026",
+    "url": "https://science.nasa.gov/image-article/apod-2026-december-9-gaia-discovers-thousands-of-potential-exoplanets/"
+   },
+   "edition": "2026-12-11-am",
+   "order": 1,
+   "id": "2026-12-11-am-001"
+  },
+  {
+   "topic": "ai",
+   "kind": "news",
+   "title": "Claude learns to keep the books in QuickBooks",
+   "body": "Anthropic and Intuit announced plugins (in beta) that let Claude read and write a QuickBooks ledger. It can sort transactions, reconcile accounts, handle bills and draft gentle reminders for overdue invoices. Every change is shown for review before it is saved.",
+   "hook": "Wonder: why does 'show me before you save' make an agent easier to trust than a smarter agent would?",
+   "source": {
+    "name": "Arrow AI news roundup, 8 Dec 2026",
+    "url": "https://arrow-ai.us/blog/ai-news-december-2026/"
+   },
+   "edition": "2026-12-11-am",
+   "order": 0,
+   "id": "2026-12-11-am-000"
+  },
   {
    "topic": "mind",
    "kind": "recall",
@@ -9737,323 +10067,6 @@
    "edition": "2026-11-26-pm",
    "order": 18,
    "id": "2026-11-26-pm-018"
-  },
-  {
-   "topic": "writing",
-   "kind": "story",
-   "title": "The sign painter's last letter",
-   "body": "The old sign painter on the bazaar road had painted every shop name for forty years, by hand, in three scripts.\n\nWhen the sweet shop ordered a new board, his grandson offered to print it instead. Faster, he said. Straighter.\n\nThe painter nodded, then asked for one thing: let him paint just the last letter. The grandson laughed and handed him the brush.\n\nNow the printed board hangs bright and even, and at the very end the final letter leans a little, warm and alive, like a man waving from a doorway.",
-   "who": "Original",
-   "edition": "2026-11-26-pm",
-   "order": 17,
-   "id": "2026-11-26-pm-017"
-  },
-  {
-   "topic": "mind",
-   "kind": "tip",
-   "title": "Take an awe walk",
-   "body": "In a 2020 study, older adults took a 15-minute walk once a week for eight weeks. One group was simply asked to notice things that felt vast or wonderful: a big sky, the detail of a leaf. That 'awe walk' group reported more daily joy and gratitude than the group that just walked. Try it on your next stroll: look up, look close.",
-   "hook": "Wonder: what is the largest thing you can see from your street?",
-   "edition": "2026-11-26-pm",
-   "order": 16,
-   "id": "2026-11-26-pm-016"
-  },
-  {
-   "topic": "chess",
-   "kind": "idea",
-   "title": "A rook on the seventh rank",
-   "body": "A rook that reaches the opponent's second rank (your seventh) attacks pawns that haven't moved and can trap the enemy king on the back row. Two rooks there together are nicknamed 'pigs on the seventh', because they gobble everything in their path. In endgames, getting there first is often worth a pawn.",
-   "q": "What are two rooks on the seventh rank nicknamed?",
-   "a": "'Pigs on the seventh'.",
-   "edition": "2026-11-26-pm",
-   "order": 15,
-   "id": "2026-11-26-pm-015"
-  },
-  {
-   "topic": "wisdom",
-   "kind": "quote",
-   "title": "Retire into thyself",
-   "body": "For nowhere either with more quiet or more freedom from trouble does a man retire than into his own soul.",
-   "who": "Marcus Aurelius, Meditations 4.3 (George Long translation)",
-   "edition": "2026-11-26-pm",
-   "order": 14,
-   "id": "2026-11-26-pm-014"
-  },
-  {
-   "topic": "space",
-   "kind": "news",
-   "title": "The Event Horizon Telescope looks down a jet",
-   "body": "The Event Horizon Telescope collaboration, the team behind the first black-hole images, has resolved the innermost part of the jet from the blazar 3C 279 in unprecedented detail. 3C 279 is a galaxy billions of light-years away whose central black hole fires a jet almost straight at us, so we can trace how the jet is shaped and how it moves close to where it starts.",
-   "hook": "Wonder: how can a telescope the size of Earth be built from dishes on different continents?",
-   "source": {
-    "name": "Universe Today, 25 Nov 2026",
-    "url": "https://www.universetoday.com/articles/the-event-horizon-telescope-views-the-dynamics-and-geometry-of-a-black-hole-jet-in-extreme-detailele"
-   },
-   "edition": "2026-11-26-pm",
-   "order": 13,
-   "id": "2026-11-26-pm-013"
-  },
-  {
-   "topic": "craft",
-   "kind": "idea",
-   "title": "Gossip: let servers spread news like rumours",
-   "body": "In a gossip protocol, every second or so each node picks a few random peers and swaps what it knows: who is alive, who joined, which versions they hold. News spreads like a rumour in a village and reaches the whole cluster in roughly log(N) rounds, with no central coordinator to fail. Cassandra uses gossip to keep track of cluster membership.",
-   "q": "Roughly how many rounds does gossip need to reach all N nodes?",
-   "a": "About log(N) rounds.",
-   "edition": "2026-11-26-pm",
-   "order": 12,
-   "id": "2026-11-26-pm-012"
-  },
-  {
-   "topic": "facts",
-   "kind": "fact",
-   "title": "Calico came from Calicut",
-   "body": "Calico, the plain cotton cloth, takes its name from Calicut, today's Kozhikode on the Kerala coast. Cotton textiles shipped from there were so prized in Europe in the 1600s that the town's name became the name of the cloth itself.",
-   "q": "Which Indian port town gave its name to calico?",
-   "a": "Calicut (Kozhikode), in Kerala.",
-   "edition": "2026-11-26-pm",
-   "order": 11,
-   "id": "2026-11-26-pm-011"
-  },
-  {
-   "topic": "ai",
-   "kind": "news",
-   "title": "A physics benchmark that filled up fast",
-   "body": "Physicist Suvrat Raju and colleagues built TheoPhysEval, a set of unpublished theoretical-physics problems. As reported by Ars Technica, OpenAI's GPT-6 Astra solved 49 of the 50 questions, for under $3 an answer, and even spotted subtle errors in some of the human solutions. Since the test is now nearly maxed out, Raju doesn't plan a second version.",
-   "hook": "Wonder: what makes a good test once machines can pass the old ones?",
-   "source": {
-    "name": "RIO Rundown, AI news for 26 Nov 2026 (citing Ars Technica)",
-    "url": "https://riorundown.substack.com/p/ai-news-nov-26-2026-agentic-ai-infrastructure"
-   },
-   "edition": "2026-11-26-pm",
-   "order": 10,
-   "id": "2026-11-26-pm-010"
-  },
-  {
-   "topic": "history",
-   "kind": "fact",
-   "title": "Tholkappiyam, the oldest Tamil grammar",
-   "body": "Tholkappiyam, attributed to Tolkappiyar, is the oldest surviving grammar of Tamil. It has three books: on letters and sounds (Ezhuthathikaram), on words (Sollathikaram), and on subject matter (Porulathikaram), which also covers poetics, including the akam and puram themes of love and public life. Scholars still debate its date, but its layers go back many centuries.",
-   "q": "Name the three books of Tholkappiyam.",
-   "a": "Ezhuthathikaram (letters), Sollathikaram (words), Porulathikaram (subject matter and poetics).",
-   "edition": "2026-11-26-pm",
-   "order": 9,
-   "id": "2026-11-26-pm-009"
-  },
-  {
-   "topic": "writing",
-   "kind": "tip",
-   "title": "Let the obstacle have a point",
-   "body": "A story feels thin when whatever stands in the way is simply wrong. Give the stubborn aunt, the strict headmaster or the rival a reason the reader could almost agree with. Then the choice your character makes costs something, and the reader feels both sides pulling.",
-   "hook": "Wonder: who in your story would tell it very differently, and fairly?",
-   "edition": "2026-11-26-pm",
-   "order": 8,
-   "id": "2026-11-26-pm-008"
-  },
-  {
-   "topic": "mind",
-   "kind": "idea",
-   "title": "The goal-gradient effect",
-   "body": "Effort tends to speed up as a goal gets closer. Clark Hull saw it in 1932 with rats running faster near the food. In a 2006 study, coffee-shop customers given a 12-stamp card with two stamps already filled finished faster than those with a plain 10-stamp card, though both needed ten coffees. Feeling 'already started' helps. Show yourself the progress you've already made.",
-   "q": "Why did the pre-stamped 12-stamp cards get finished faster?",
-   "a": "Starting with visible progress made the goal feel closer, which sped people up.",
-   "edition": "2026-11-26-pm",
-   "order": 7,
-   "id": "2026-11-26-pm-007"
-  },
-  {
-   "topic": "computing",
-   "kind": "fact",
-   "title": "The first .com was symbolics.com",
-   "body": "On 15 March 1985, Symbolics, a company that made Lisp machines, registered symbolics.com. It was the very first .com domain name. Registrations were slow at first: only a handful more were added that year.",
-   "q": "What was the first .com domain ever registered?",
-   "a": "symbolics.com, on 15 March 1985.",
-   "edition": "2026-11-26-pm",
-   "order": 6,
-   "id": "2026-11-26-pm-006"
-  },
-  {
-   "topic": "adhd",
-   "kind": "tip",
-   "title": "Open the mail next to the bin",
-   "body": "Paper piles up because each envelope asks for a small decision later. Open post standing beside the recycling bin: junk goes straight in, anything needing action goes into one 'to do' tray, and the rest gets filed or tossed right there. One spot, one minute, no pile.",
-   "hook": "Wonder: where in your home do small decisions quietly collect?",
-   "edition": "2026-11-26-pm",
-   "order": 5,
-   "id": "2026-11-26-pm-005"
-  },
-  {
-   "topic": "chess",
-   "kind": "news",
-   "title": "Game 3 in Geneva: Sindarov with White again",
-   "body": "With the World Championship level at 1–1, Javokhir Sindarov took White for Game 3 on Thursday against D Gukesh, and the game opened with a Ruy Lopez, the same opening family as Game 1's Berlin. Friday is a rest day. Colours swap on even-numbered games, so Gukesh has White for Game 4 on Saturday 28 November, again at 19:30 IST.",
-   "hook": "Wonder: how does a player prepare differently for a rest day than for a game day?",
-   "source": {
-    "name": "BozokMedia, Game 3 updates, 26 Nov 2026",
-    "url": "https://www.bozokmedia.com/en/sports/2026/11/26/gukesh-vs-sindarov-world-chess-championship-game-3-433170/"
-   },
-   "edition": "2026-11-26-pm",
-   "order": 4,
-   "id": "2026-11-26-pm-004"
-  },
-  {
-   "topic": "craft",
-   "kind": "idea",
-   "title": "Optimistic locking: check the version, then write",
-   "body": "Give each row a version number. Read it with the data, then update with a guard:\n\nUPDATE account SET balance = ?, version = version + 1\nWHERE id = ? AND version = ?\n\nIf zero rows changed, someone else got there first, so reload and try again. No locks are held while the user thinks. In JPA, a field marked @Version does this for you. It suits data where clashes are rare.",
-   "q": "In optimistic locking, what does 'zero rows updated' tell you?",
-   "a": "Someone else changed the row since you read it; reload and retry.",
-   "edition": "2026-11-26-pm",
-   "order": 3,
-   "id": "2026-11-26-pm-003"
-  },
-  {
-   "topic": "space",
-   "kind": "news",
-   "title": "Potatoes that grew in pretend Moon soil",
-   "body": "Researchers grew potatoes in simulated lunar soil mixed with organic matter and found they were safe to eat, with growth and yields comparable to Earth-grown ones. It's a small, homely step towards future Moon bases feeding themselves rather than shipping every meal from home.",
-   "q": "What was added to the simulated lunar soil to help the potatoes grow?",
-   "a": "Organic matter.",
-   "source": {
-    "name": "Universe Today, 25 Nov 2026",
-    "url": "https://www.universetoday.com/articles/study-finds-artemis-astronauts-will-enjoy-moon-grown-potatoes"
-   },
-   "edition": "2026-11-26-pm",
-   "order": 2,
-   "id": "2026-11-26-pm-002"
-  },
-  {
-   "topic": "writing",
-   "kind": "poem",
-   "title": "Thursday, the evening queue",
-   "body": "At the ration shop counter\nthe line moves one bag at a time.\nA girl reads her school book standing,\nlips shaping the hard words.\nThe clerk weighs rice like a careful thought.\nNobody hurries.\nThe street lamp comes on for all of us at once.",
-   "who": "Original",
-   "edition": "2026-11-26-pm",
-   "order": 1,
-   "id": "2026-11-26-pm-001"
-  },
-  {
-   "topic": "ai",
-   "kind": "news",
-   "title": "Cloudflare gives websites a search box for agents",
-   "body": "Cloudflare launched Search for Agents in beta, available on all plans. One dashboard toggle indexes a site's content and opens a standard /.well-known/search endpoint that returns results as Markdown. Instead of crawling page after page, an agent can simply ask the site what it has.",
-   "hook": "Wonder: what would your own notes look like if an agent could search them politely?",
-   "source": {
-    "name": "AI Agent Store, daily agent news for 26 Nov 2026",
-    "url": "https://aiagentstore.ai/ai-agent-news/daily/2026-11-26"
-   },
-   "edition": "2026-11-26-pm",
-   "order": 0,
-   "id": "2026-11-26-pm-000"
-  },
-  {
-   "topic": "writing",
-   "kind": "poem",
-   "title": "Night, the folded map",
-   "body": "The old road map in the drawer\nstill knows the way to everywhere\nwe meant to go.\nIts creases are soft as cloth now.\nI don't open it.\nI just like that it remembers\nthe roads for us.",
-   "edition": "2026-11-26-am",
-   "order": 28,
-   "id": "2026-11-26-am-028"
-  },
-  {
-   "topic": "wisdom",
-   "kind": "quote",
-   "title": "To thine own self",
-   "body": "This above all: to thine own self be true,\nAnd it must follow, as the night the day,\nThou canst not then be false to any man.",
-   "who": "William Shakespeare, Hamlet, Act 1, Scene 3",
-   "edition": "2026-11-26-am",
-   "order": 27,
-   "id": "2026-11-26-am-027"
-  },
-  {
-   "topic": "chess",
-   "kind": "fact",
-   "title": "A chess book among the first printed in English",
-   "body": "The Game and Playe of the Chesse, translated by William Caxton and printed around 1474, was one of the very first books printed in English. It's less about how to play and more a gentle sermon: each piece stands for a role in society, from the king to the labourers represented by the pawns.",
-   "edition": "2026-11-26-am",
-   "order": 26,
-   "id": "2026-11-26-am-026"
-  },
-  {
-   "topic": "space",
-   "kind": "fact",
-   "title": "The Great Red Spot is shrinking, but still huge",
-   "body": "Jupiter's Great Red Spot is a storm that has been watched since at least the 1800s. It has been slowly getting smaller and rounder over the past century, yet it's still wider than the whole Earth.",
-   "q": "Is Jupiter's Great Red Spot bigger or smaller than Earth?",
-   "a": "Still wider than Earth, though it has been slowly shrinking.",
-   "edition": "2026-11-26-am",
-   "order": 25,
-   "id": "2026-11-26-am-025"
-  },
-  {
-   "topic": "ai",
-   "kind": "tip",
-   "title": "Tell the agent your versions",
-   "body": "Coding agents often write code for whichever version of a library they've seen most. Put the versions you actually use (Java 21, Spring Boot 3.x, and so on) in your notes file or first message. You'll get fewer methods that don't exist yet, or no longer exist.",
-   "edition": "2026-11-26-am",
-   "order": 24,
-   "id": "2026-11-26-am-024"
-  },
-  {
-   "topic": "computing",
-   "kind": "fact",
-   "title": "QWERTY began with typewriters",
-   "body": "The QWERTY layout comes from Christopher Latham Sholes's typewriter, developed in the 1870s and sold by Remington. Its arrangement was refined over several years of trial and error with the machine. Computer keyboards simply kept the layout people already knew.",
-   "hook": "Wonder: which other habits in computing are really leftovers from older machines?",
-   "edition": "2026-11-26-am",
-   "order": 23,
-   "id": "2026-11-26-am-023"
-  },
-  {
-   "topic": "craft",
-   "kind": "idea",
-   "title": "Load shedding: say no early",
-   "body": "When a service is overloaded, trying to serve everyone means serving everyone slowly, and timeouts pile up. Load shedding turns some requests away quickly (a fast 503 or 'try later') so the rest still finish in time. Shed the cheapest-to-retry or lowest-priority work first, and reject at the front door, before the work has used any resources.",
-   "q": "Why reject some requests on purpose under overload?",
-   "a": "So the remaining requests still finish in time, instead of every request slowing down and timing out.",
-   "edition": "2026-11-26-am",
-   "order": 22,
-   "id": "2026-11-26-am-022"
-  },
-  {
-   "topic": "adhd",
-   "kind": "tip",
-   "title": "Give your alarms names",
-   "body": "An alarm that just rings at 4:40 makes you stop and wonder why. Most phones let you label alarms and reminders, so write the action instead: 'Leave for pickup, keys are on the hook.' The label does the remembering, and you get straight to the doing.",
-   "edition": "2026-11-26-am",
-   "order": 21,
-   "id": "2026-11-26-am-021"
-  },
-  {
-   "topic": "history",
-   "kind": "fact",
-   "title": "Mangulam, letters cut above stone beds",
-   "body": "In the hills at Mangulam, near Madurai, there are rock shelters with smooth stone beds for Jain monks, and above them inscriptions in Tamil-Brahmi script. They're usually dated to around the 2nd century BCE and are among the earliest written records of the Tamil language. One mentions a gift made in the time of a Pandya king.",
-   "q": "What script are the Mangulam inscriptions written in?",
-   "a": "Tamil-Brahmi.",
-   "edition": "2026-11-26-am",
-   "order": 20,
-   "id": "2026-11-26-am-020"
-  },
-  {
-   "topic": "writing",
-   "kind": "tip",
-   "title": "Give your character a habit with their hands",
-   "body": "Hands tell readers what dialogue hides. A grandmother who keeps folding the same napkin, a clerk who taps his pen twice before saying no. Pick one small, specific gesture and let it return at a key moment, maybe changed slightly. The reader will feel the shift without being told.",
-   "hook": "Wonder: what do your own hands do when you're nervous?",
-   "edition": "2026-11-26-am",
-   "order": 19,
-   "id": "2026-11-26-am-019"
-  },
-  {
-   "topic": "mind",
-   "kind": "tip",
-   "title": "Worked examples first, then fade them",
-   "body": "When something is brand new, studying a fully worked example teaches more than struggling alone, because your working memory isn't swamped. Then take the steps away one at a time: next example, you fill in the last step; after that, the last two. Researchers call this fading. By the end you're solving the whole thing, with support removed as you grew.",
-   "hook": "Wonder: what are you learning now that could use one fully solved example?",
-   "edition": "2026-11-26-am",
-   "order": 18,
-   "id": "2026-11-26-am-018"
   }
  ]
 }
