@@ -1,6 +1,351 @@
 {
- "updated": "2026-12-12T02:19:30+00:00",
+ "updated": "2026-12-12T17:15:03+00:00",
  "items": [
+  {
+   "topic": "writing",
+   "kind": "poem",
+   "title": "Night, the window left ajar",
+   "body": "A thin line of cold air\nslips in under the curtain,\ncarrying a dog's distant opinion\nand the smell of someone's jasmine.\nI leave it open a little.\nThe night has come to visit,\nand it is polite.",
+   "edition": "2026-12-12-pm",
+   "order": 30,
+   "id": "2026-12-12-pm-030"
+  },
+  {
+   "topic": "facts",
+   "kind": "fact",
+   "title": "A nine-year-old named the googol",
+   "body": "Around 1920, mathematician Edward Kasner asked his nine-year-old nephew, Milton Sirotta, to suggest a name for the number 1 followed by 100 zeros. Milton offered 'googol'. Kasner popularised it in the 1940 book Mathematics and the Imagination, and decades later a misspelling of it inspired the name of a certain search engine.",
+   "q": "How many zeros follow the 1 in a googol?",
+   "a": "One hundred.",
+   "edition": "2026-12-12-pm",
+   "order": 29,
+   "id": "2026-12-12-pm-029"
+  },
+  {
+   "topic": "ai",
+   "kind": "news",
+   "title": "Koyal: a many-language voice for agents",
+   "body": "Plivo launched Koyal, a text-to-speech engine for voice agents, on Product Hunt on 12 December. The company says it speaks 14+ languages natively and starts talking in under 200 milliseconds — fast enough that a phone conversation with an agent doesn't have that awkward pause. Koyal is a Hindi name for the koel, the cuckoo whose call fills Indian summer mornings.",
+   "hook": "Wonder: how short does a pause have to be before it stops feeling like a pause?",
+   "source": {
+    "name": "AI Radar Product Hunt digest, 12 Dec 2026",
+    "url": "https://github.com/HuggerHustle/ai-radar/issues/461"
+   },
+   "edition": "2026-12-12-pm",
+   "order": 28,
+   "id": "2026-12-12-pm-028"
+  },
+  {
+   "topic": "mind",
+   "kind": "idea",
+   "title": "Make the knowledge feel useful",
+   "body": "Before studying a topic, write one line: 'I'll use this when…'. Tying new material to a situation you care about gives it meaning, and meaningful material is generally easier to remember than isolated facts. It also turns reading from 'covering pages' into answering a question you actually have.",
+   "hook": "Wonder: what will you actually do with the last thing you read?",
+   "edition": "2026-12-12-pm",
+   "order": 27,
+   "id": "2026-12-12-pm-027"
+  },
+  {
+   "topic": "writing",
+   "kind": "poem",
+   "title": "Haiku: December dawn",
+   "body": "Mist on the paddy —\nthe heron lifts one leg, then\nforgets the other.",
+   "edition": "2026-12-12-pm",
+   "order": 26,
+   "id": "2026-12-12-pm-026"
+  },
+  {
+   "topic": "wisdom",
+   "kind": "quote",
+   "title": "Long enough",
+   "body": "Life is long enough, if you know how to use it.",
+   "who": "Seneca, On the Shortness of Life 2 (own rendering of 'vita, si uti scias, longa est')",
+   "hook": "Wonder: which hour of today felt the longest, in the good way?",
+   "edition": "2026-12-12-pm",
+   "order": 25,
+   "id": "2026-12-12-pm-025"
+  },
+  {
+   "topic": "craft",
+   "kind": "idea",
+   "title": "Vector clocks: who knew what, and when",
+   "body": "Each node keeps a small array with one counter per node. It bumps its own counter on every event and sends the array along with messages; receivers take the element-wise maximum. Compare two clocks: if every entry of A is ≤ B's and at least one is smaller, A happened before B. If each has some entry bigger than the other's, the events were concurrent — a genuine conflict to resolve. Colin Fidge and Friedemann Mattern described the idea independently in 1988.",
+   "q": "Given two vector clocks where each has at least one larger entry than the other, what does that tell you?",
+   "a": "The events were concurrent — neither causally happened before the other.",
+   "edition": "2026-12-12-pm",
+   "order": 24,
+   "id": "2026-12-12-pm-024"
+  },
+  {
+   "topic": "computing",
+   "kind": "fact",
+   "title": "The first text message said 'Merry Christmas', 1992",
+   "body": "On 3 December 1992, engineer Neil Papworth typed 'Merry Christmas' on a computer and sent it over the Vodafone network to the Orbitel 901 handset of Richard Jarvis, at a Christmas party. Phones at the time couldn't type messages back. Within a decade, billions of texts a day were flying around the world.",
+   "q": "What were the words of the first SMS, sent in December 1992?",
+   "a": "'Merry Christmas'.",
+   "edition": "2026-12-12-pm",
+   "order": 23,
+   "id": "2026-12-12-pm-023"
+  },
+  {
+   "topic": "adhd",
+   "kind": "tip",
+   "title": "Build tomorrow's launchpad tonight",
+   "body": "Pick one spot by the door and put tomorrow's things there before bed: bag, charger, keys, the letter to post. Morning-you has the least working memory to spare, so let evening-you do the remembering. Five quiet minutes now buys a calmer start.",
+   "edition": "2026-12-12-pm",
+   "order": 22,
+   "id": "2026-12-12-pm-022"
+  },
+  {
+   "topic": "space",
+   "kind": "fact",
+   "title": "Jupiter's shadow season",
+   "body": "Through December, Jupiter is in 'shadow season': its four big moons — Io, Europa, Ganymede and Callisto — cast small black dots that glide across its cloud tops. Sky & Telescope lists ten December dates with two shadows on the planet at once, including 15, 24 and 31 December. The 24 December pair (Ganymede and Io) fall in daytime for India, but Ganymede's shadow is visibly larger than Io's for viewers further west with a 6-inch or bigger telescope.",
+   "hook": "Wonder: what would a solar eclipse look like from Jupiter's cloud tops?",
+   "source": {
+    "name": "Sky & Telescope",
+    "url": "https://skyandtelescope.org/astronomy-news/explore-the-shadows-of-jupiters-moons/"
+   },
+   "edition": "2026-12-12-pm",
+   "order": 21,
+   "id": "2026-12-12-pm-021"
+  },
+  {
+   "topic": "history",
+   "kind": "fact",
+   "title": "The Pancha Rathas: temples carved, never used",
+   "body": "Also at Mamallapuram stand the Pancha Rathas, five shrines shaped like temple chariots, each cut down from the living rock in the 7th century under the Pallavas, around the reign of Narasimhavarman I (Mamalla). They show different roof styles side by side, almost like an architect's sample book. Later people named them after the five Pandavas and Draupadi, but they were never finished or consecrated for worship.",
+   "q": "What makes the Pancha Rathas unusual as buildings?",
+   "a": "They were carved from solid rock rather than built, and were never finished or consecrated — like full-size models of temple styles.",
+   "edition": "2026-12-12-pm",
+   "order": 20,
+   "id": "2026-12-12-pm-020"
+  },
+  {
+   "topic": "ai",
+   "kind": "idea",
+   "title": "Ask what it would check next",
+   "body": "When an agent says it's finished, ask: 'If you had ten more minutes, what would you check next?' The answer is often the exact weak spot — the edge case it didn't test or the file it didn't open. It's a gentle way to get a self-review without asking 'are you sure?', which tends to get a yes.",
+   "edition": "2026-12-12-pm",
+   "order": 19,
+   "id": "2026-12-12-pm-019"
+  },
+  {
+   "topic": "facts",
+   "kind": "fact",
+   "title": "A strawberry wears its fruits on the outside",
+   "body": "The little 'seeds' dotted over a strawberry are each a tiny separate fruit called an achene, with one seed inside. The red flesh is actually the swollen base of the flower. A typical strawberry carries about two hundred of them.",
+   "hook": "Wonder: what else that we call 'a fruit' is really a crowd?",
+   "edition": "2026-12-12-pm",
+   "order": 18,
+   "id": "2026-12-12-pm-018"
+  },
+  {
+   "topic": "chess",
+   "kind": "idea",
+   "title": "Prophylaxis: ask what they want",
+   "body": "Aron Nimzowitsch, in My System (1925), championed prophylaxis: before pursuing your own plan, ask what your opponent wants to do next, and quietly prevent it. A pawn move that takes away a knight's best square, or a rook that guards a file before it opens, can be worth more than an attack. Tigran Petrosian and Anatoly Karpov were famous for winning games this way, almost without the opponent noticing.",
+   "q": "In chess, what is prophylaxis?",
+   "a": "A move that prevents the opponent's plan before it starts, rather than pushing your own.",
+   "edition": "2026-12-12-pm",
+   "order": 17,
+   "id": "2026-12-12-pm-017"
+  },
+  {
+   "topic": "writing",
+   "kind": "idea",
+   "title": "Enter late, leave early",
+   "body": "A common piece of screenwriting advice: start a scene as late as you can and leave as soon as its point lands. Skip the 'hello, come in, sit down' and open on the line that matters; cut away before the goodbyes. Readers fill in the obvious parts happily — and the scene feels alive because it's all middle.",
+   "hook": "Wonder: which first line of your last scene could simply be deleted?",
+   "edition": "2026-12-12-pm",
+   "order": 16,
+   "id": "2026-12-12-pm-016"
+  },
+  {
+   "topic": "mind",
+   "kind": "recall",
+   "title": "Quick retrieval: this edition",
+   "body": "Try answering from memory before you scroll back.",
+   "q": "Which ancient Tamil poem compares learning to digging a well in sand, and what does the comparison say?",
+   "a": "Thirukkural 396: the deeper you dig, the more water rises — the more you learn, the more wisdom flows.",
+   "edition": "2026-12-12-pm",
+   "order": 15,
+   "id": "2026-12-12-pm-015"
+  },
+  {
+   "topic": "craft",
+   "kind": "idea",
+   "title": "Java 14: NullPointerExceptions that say which thing was null",
+   "body": "Old NPE messages told you only the line number. Since JEP 358 (Java 14, switched on by default from Java 15), the JVM names the culprit, for example: Cannot invoke \"String.toLowerCase()\" because the return value of \"User.getName()\" is null. On a line like a.b().c().d(), that saves a lot of guessing.",
+   "q": "Which Java version turned on helpful NullPointerException messages by default?",
+   "a": "Java 15 (introduced in Java 14 via JEP 358 behind a flag).",
+   "edition": "2026-12-12-pm",
+   "order": 14,
+   "id": "2026-12-12-pm-014"
+  },
+  {
+   "topic": "ai",
+   "kind": "news",
+   "title": "frugl: fine-tune a small model on your own laptop",
+   "body": "frugl, an open-source project that launched on Product Hunt on 12 December, lets you fine-tune a one-billion-parameter language model locally, with no rented cloud GPU. Small models trained on your own notes or data can run privately on your own machine — a quieter, cheaper corner of AI next to the giant models.",
+   "hook": "Wonder: what would a tiny model trained only on your own writing sound like?",
+   "source": {
+    "name": "AI Radar Product Hunt digest, 12 Dec 2026",
+    "url": "https://github.com/HuggerHustle/ai-radar/issues/461"
+   },
+   "edition": "2026-12-12-pm",
+   "order": 13,
+   "id": "2026-12-12-pm-013"
+  },
+  {
+   "topic": "wisdom",
+   "kind": "quote",
+   "title": "The sand-well",
+   "body": "Dig a well in sand and water rises as deep as you dig; learn, and wisdom rises as far as you learn.",
+   "who": "Thirukkural 396 (own rendering)",
+   "hook": "Wonder: what are you digging into lately?",
+   "edition": "2026-12-12-pm",
+   "order": 12,
+   "id": "2026-12-12-pm-012"
+  },
+  {
+   "topic": "space",
+   "kind": "news",
+   "title": "The planet that slipped out of view",
+   "body": "TOI-2535 b is a hot Jupiter about 1,000 light-years away that circles its star every 8.25 days. NASA's TESS watched it pass in front of the star from 2019 onward — but over the years the transits drifted by up to six hours, grew shorter and shallower, and by 2026 stopped altogether. A UCLA-led team (Samuel Yee, Erik Petigura and colleagues) explains it with an unseen neighbouring planet whose gravity is slowly tilting the orbit, so it no longer lines up with our view. The planet is fine; it just won't cross its star for us again for 30 to 50 years.",
+   "q": "Why did TOI-2535 b's transits disappear?",
+   "a": "A hidden neighbouring planet's gravity tilted its orbit, so it no longer passes between its star and Earth.",
+   "source": {
+    "name": "ScienceDaily (UCLA)",
+    "url": "https://www.sciencedaily.com/releases/2026/12/261209060225.htm"
+   },
+   "edition": "2026-12-12-pm",
+   "order": 11,
+   "id": "2026-12-12-pm-011"
+  },
+  {
+   "topic": "computing",
+   "kind": "fact",
+   "title": "The transistor's first winter, 1947",
+   "body": "In December 1947 at Bell Labs, John Bardeen and Walter Brattain got a sliver of germanium touched by two gold contacts to amplify a signal — the first transistor. They showed it to colleagues on 23 December. With William Shockley, whose group they worked in, they shared the 1956 Nobel Prize in Physics. That fingernail-sized gadget became the switch inside every chip; a modern processor holds billions of them.",
+   "q": "What semiconductor material was the first transistor made from?",
+   "a": "Germanium.",
+   "edition": "2026-12-12-pm",
+   "order": 10,
+   "id": "2026-12-12-pm-010"
+  },
+  {
+   "topic": "writing",
+   "kind": "story",
+   "title": "The clockmaker's quiet hour",
+   "body": "Every clock in the shop ticked on its own schedule, so the room never went silent — a soft rain of tiny sounds.\n\nOnce a year, on the shortest week, old Ramesh stopped them all. One by one he opened the little glass doors and held the pendulums still, until only the street hummed outside.\n\n'Why?' asked his apprentice.\n\n'So they remember,' he said, 'that they keep time. They don't make it.'\n\nThen he set them going again, all at once, and for a moment they ticked together, like a choir finding the note.",
+   "edition": "2026-12-12-pm",
+   "order": 9,
+   "id": "2026-12-12-pm-009"
+  },
+  {
+   "topic": "history",
+   "kind": "fact",
+   "title": "Arjuna's Penance, a river carved in stone",
+   "body": "At Mamallapuram, Pallava sculptors of the 7th century carved a huge open-air relief across two boulders, roughly 30 metres wide. Gods, people, elephants and serpent beings all turn toward a natural cleft down the middle, which represents a river — scholars still debate whether the scene shows Arjuna's penance or Bhagiratha bringing the Ganga to earth. Look closely and you'll find a cat standing on its hind legs, imitating an ascetic, while mice play around its feet.",
+   "hook": "Wonder: why would sculptors hide a little joke inside a sacred scene?",
+   "edition": "2026-12-12-pm",
+   "order": 8,
+   "id": "2026-12-12-pm-008"
+  },
+  {
+   "topic": "adhd",
+   "kind": "tip",
+   "title": "Set the alarm for leaving, not for arriving",
+   "body": "An alarm at the appointment time is useless — by then you're late. Set it for the moment you need to stand up and put shoes on, and give it a label that says what to do: 'Shoes, keys, go'. Time-blindness is easier to work with when the reminder points at the action, not the clock.",
+   "edition": "2026-12-12-pm",
+   "order": 7,
+   "id": "2026-12-12-pm-007"
+  },
+  {
+   "topic": "mind",
+   "kind": "idea",
+   "title": "Ebbinghaus and the forgetting curve",
+   "body": "In 1885 Hermann Ebbinghaus published the results of memorising lists of nonsense syllables (like 'DAX' and 'BOK') and testing himself later. Forgetting was steep at first, then levelled off. But he also found 'savings': relearning a half-forgotten list took far less effort than learning it the first time. So forgetting isn't wasted work — the trace is still there, waiting for a quick refresh.",
+   "q": "What did Ebbinghaus mean by 'savings'?",
+   "a": "Relearning something partly forgotten takes less time than learning it fresh — evidence the memory trace persists.",
+   "edition": "2026-12-12-pm",
+   "order": 6,
+   "id": "2026-12-12-pm-006"
+  },
+  {
+   "topic": "chess",
+   "kind": "news",
+   "title": "Geneva ends with good manners on both sides",
+   "body": "FIDE's report on the end of the World Championship lingers on the sportsmanship. Gukesh congratulated Sindarov before answering his first question at the press conference, praised his play and wished him success, then went out to the Fan Zone to meet spectators. Sindarov, in turn, had thanked his opponent after each game and said he learned a great deal from him. The match finished 7½–5½, and the closing ceremony is at CERN this evening, 12 December.",
+   "hook": "Wonder: what does it take to be gracious in the hour you most wanted to win?",
+   "source": {
+    "name": "FIDE",
+    "url": "https://www.fide.com/javokhir-sindarov-is-the-new-world-champion/"
+   },
+   "edition": "2026-12-12-pm",
+   "order": 5,
+   "id": "2026-12-12-pm-005"
+  },
+  {
+   "topic": "facts",
+   "kind": "fact",
+   "title": "Sea otters hold hands while they nap",
+   "body": "Sea otters often rest floating on their backs, and pairs or groups sometimes hold paws or wrap themselves in kelp so they don't drift apart while they doze. They have no blubber; instead they have the densest fur of any animal — up to about a million hairs per square inch — which traps a layer of air to keep them warm.",
+   "q": "What keeps a sea otter warm, since it has no blubber?",
+   "a": "Extremely dense fur (up to ~1 million hairs per square inch) that traps insulating air.",
+   "edition": "2026-12-12-pm",
+   "order": 4,
+   "id": "2026-12-12-pm-004"
+  },
+  {
+   "topic": "ai",
+   "kind": "news",
+   "title": "Naver's personal agent 'Bud' nears launch",
+   "body": "South Korea's Naver is in final testing of Bud, a personal AI agent that could launch as early as 16 December. Instead of only chatting, it is wired straight into Naver's own services — Place, Maps, Naver Pay and Naver Store — so it can look things up and act inside them, drawing on the reviews, blogs and community posts Naver already hosts. Partnerships with outside shops and services are planned for later.",
+   "hook": "Wonder: does an agent get more useful by knowing more, or by being able to do more?",
+   "source": {
+    "name": "Seoul Economic Daily",
+    "url": "https://en.sedaily.com/business/2026/12/11/navers-ai-agent-bud-set-to-launch-as-early-as-dec-16"
+   },
+   "edition": "2026-12-12-pm",
+   "order": 3,
+   "id": "2026-12-12-pm-003"
+  },
+  {
+   "topic": "craft",
+   "kind": "idea",
+   "title": "CQRS: one model for writing, another for reading",
+   "body": "Command Query Responsibility Segregation splits a system into a write side that accepts commands ('place order') and a read side shaped for queries ('orders this month by city'). The write model stays small and strict; the read models can be denormalised copies, rebuilt from events, each tuned for one screen. The cost: reads may lag writes by a moment, and there are now two models to keep in step. Greg Young named the pattern around 2010, building on Bertrand Meyer's older idea of command–query separation.",
+   "q": "What is the main trade-off CQRS accepts in exchange for fast, tailored reads?",
+   "a": "Read models can be slightly stale (eventual consistency), and there's more moving parts to keep in sync.",
+   "edition": "2026-12-12-pm",
+   "order": 2,
+   "id": "2026-12-12-pm-002"
+  },
+  {
+   "topic": "space",
+   "kind": "news",
+   "title": "Three candidate moons around a lonely world in Orion",
+   "body": "Using 36 hours of James Webb imaging of the Orion Nebula Cluster, a team led by Mary Anne Limbach (University of Michigan) and Andrew Vanderburg reports three possible moons circling STORM 58, a young world of about 8.5 Jupiter masses that floats free, with no star of its own. The candidates may be puffy, 3 to 7 times Earth's width, and would loop around in 20 hours to 3 days. The work appeared on 10 December as eight papers in The Astrophysical Journal Letters. Other astronomers say they are still very much candidates — most were seen dimming only once — so this is a 'maybe', a lovely one.",
+   "hook": "Wonder: if a world has no sun, is a moon around it a moon, or a tiny planet?",
+   "source": {
+    "name": "Sky & Telescope",
+    "url": "https://skyandtelescope.org/astronomy-news/did-astronomers-just-find-three-exomoons/"
+   },
+   "edition": "2026-12-12-pm",
+   "order": 1,
+   "id": "2026-12-12-pm-001"
+  },
+  {
+   "topic": "writing",
+   "kind": "poem",
+   "title": "Saturday night, the last dish dried",
+   "body": "The last plate is dried\nand stacked with the others,\nwhite on white,\nlike a small tower of finished things.\nThe tap gives one final drip,\na full stop.\nWhatever the week was,\nthe kitchen has forgiven it.",
+   "edition": "2026-12-12-pm",
+   "order": 0,
+   "id": "2026-12-12-pm-000"
+  },
   {
    "topic": "writing",
    "kind": "poem",
@@ -9696,356 +10041,6 @@
    "edition": "2026-11-28-am",
    "order": 18,
    "id": "2026-11-28-am-018"
-  },
-  {
-   "topic": "ai",
-   "kind": "news",
-   "title": "A public scoreboard for llama.cpp on AMD GPUs",
-   "body": "A new dashboard on Hugging Face, launched on 26 November, tracks how fast llama.cpp runs local models on AMD's Radeon 8060S and Radeon AI Pro R9700S. Weekly automated runs measure prompt processing and text generation speed, with Flash Attention on and off and ten repetitions each, so you can see whether a new release made things quicker.",
-   "source": {
-    "name": "RIO Rundown",
-    "url": "https://riorundown.substack.com/p/ai-news-nov-27-2026-ai-infrastructure"
-   },
-   "edition": "2026-11-28-am",
-   "order": 17,
-   "id": "2026-11-28-am-017"
-  },
-  {
-   "topic": "craft",
-   "kind": "idea",
-   "title": "Change data capture: read the database's diary",
-   "body": "Instead of having every service remember to publish an event after writing to the database, change data capture reads the database's own write log and turns each committed change into a stream of events. Nothing gets forgotten, because the log is the record of what actually happened. Debezium reading the MySQL binlog or Postgres WAL is the common example.",
-   "hook": "Wonder: what does CDC give you that a 'remember to publish' rule can't?",
-   "edition": "2026-11-28-am",
-   "order": 16,
-   "id": "2026-11-28-am-016"
-  },
-  {
-   "topic": "facts",
-   "kind": "fact",
-   "title": "A honeybee has five eyes",
-   "body": "Two large compound eyes on the sides of the head do most of the seeing, each made of thousands of tiny lenses. Three small simple eyes, called ocelli, sit in a triangle on top of the head and help the bee sense light and keep level in flight.",
-   "q": "How many eyes does a honeybee have?",
-   "a": "Five: two compound eyes and three ocelli.",
-   "edition": "2026-11-28-am",
-   "order": 15,
-   "id": "2026-11-28-am-015"
-  },
-  {
-   "topic": "chess",
-   "kind": "news",
-   "title": "Firouzja beats Artemiev to reach the Speed Chess quarterfinals",
-   "body": "Alireza Firouzja won his Speed Chess Championship round-of-16 match against Vladislav Artemiev 11–7 across blitz and bullet. In the quarterfinals he will meet the winner of Sindarov versus Caruana, a match that waits until the World Championship is over.",
-   "source": {
-    "name": "Chess.com",
-    "url": "https://www.chess.com/news"
-   },
-   "edition": "2026-11-28-am",
-   "order": 14,
-   "id": "2026-11-28-am-014"
-  },
-  {
-   "topic": "writing",
-   "kind": "tip",
-   "title": "Let the ending echo the opening",
-   "body": "A short story often feels finished when its last page touches something from its first: the same object, place or line of dialogue, now seen differently. The echo tells the reader the circle is closed without you having to say so. Plant it lightly at the start; don't underline it at the end.",
-   "edition": "2026-11-28-am",
-   "order": 13,
-   "id": "2026-11-28-am-013"
-  },
-  {
-   "topic": "computing",
-   "kind": "fact",
-   "title": "The Antikythera mechanism",
-   "body": "In 1901 sponge divers off the Greek island of Antikythera brought up corroded lumps of bronze from an ancient shipwreck. Inside were dozens of interlocking gear wheels. Built over two thousand years ago, the device modelled the movements of the Sun and Moon, the Moon's phases and the timing of eclipses, an analogue calculator turned by hand.",
-   "q": "What did the gears of the Antikythera mechanism model?",
-   "a": "The movements of the Sun and Moon, lunar phases and eclipse timing.",
-   "edition": "2026-11-28-am",
-   "order": 12,
-   "id": "2026-11-28-am-012"
-  },
-  {
-   "topic": "space",
-   "kind": "news",
-   "title": "The close supernova came from a young star",
-   "body": "SN 2026ahvu, the Type Ia supernova in NGC 1433 about 50 million light-years away, is giving up clues. A team led by Sumit Sarbadhicary suggests the white dwarf that exploded was less than 100 million years old, which is young for such a star. Whether its partner was a second white dwarf or an ordinary star is still open, and radio telescopes are now listening for the answer.",
-   "hook": "Wonder: how can the age of a star that no longer exists be measured?",
-   "source": {
-    "name": "Science News",
-    "url": "https://www.sciencenews.org/article/close-supernova-secrets-white-dwarf"
-   },
-   "edition": "2026-11-28-am",
-   "order": 11,
-   "id": "2026-11-28-am-011"
-  },
-  {
-   "topic": "wisdom",
-   "kind": "quote",
-   "title": "Room for a kindness",
-   "who": "Seneca, On the Happy Life (own rendering)",
-   "body": "Wherever there is a human being, there is room for a kindness.",
-   "edition": "2026-11-28-am",
-   "order": 10,
-   "id": "2026-11-28-am-010"
-  },
-  {
-   "topic": "mind",
-   "kind": "idea",
-   "title": "The illusion of explanatory depth",
-   "body": "Most of us feel we understand how a zip, a flush toilet or a cylinder lock works, until asked to explain it step by step. In studies by Rozenblit and Keil, people's confidence dropped sharply after trying. The gentle lesson: writing out the mechanism is a cheap way to find exactly where your understanding thins out.",
-   "q": "What reliably lowers people's confidence that they understand a device?",
-   "a": "Trying to explain how it works, step by step.",
-   "edition": "2026-11-28-am",
-   "order": 9,
-   "id": "2026-11-28-am-009"
-  },
-  {
-   "topic": "ai",
-   "kind": "news",
-   "title": "QA.tech sends agents to test apps like real users",
-   "body": "QA.tech has launched testing agents that click through software the way a person would, looking for broken buttons, dead ends and flows that don't finish. The pitch is fewer hand-written test scripts to maintain: when the interface changes, the agent re-reads the screen instead of failing on a stale selector.",
-   "hook": "Wonder: what would an agent tester notice that a scripted test never could?",
-   "source": {
-    "name": "The Neuron",
-    "url": "https://www.theneuron.ai/digest/everything-that-happened-in-ai-today-november-27-2026/"
-   },
-   "edition": "2026-11-28-am",
-   "order": 8,
-   "id": "2026-11-28-am-008"
-  },
-  {
-   "topic": "history",
-   "kind": "fact",
-   "title": "Kodumanal, a Sangam-era workshop village",
-   "body": "On the banks of the Noyyal river near Erode lies Kodumanal, which was once a busy craft centre. Excavations have found furnaces for iron and steel, workshops for beads of carnelian, beryl and quartz, and pottery scratched with Tamil-Brahmi names. It sat on a route linking the western coast with the Kaveri delta, so its beads travelled far.",
-   "q": "Which river runs beside the ancient craft village of Kodumanal?",
-   "a": "The Noyyal, near Erode.",
-   "edition": "2026-11-28-am",
-   "order": 7,
-   "id": "2026-11-28-am-007"
-  },
-  {
-   "topic": "adhd",
-   "kind": "tip",
-   "title": "Start in the middle",
-   "body": "If the opening of a task is the hard part, skip it. Write the easy section of the report first, answer the email's simple question before the tricky one, wash the cups before the pan. Momentum from the middle often carries you back to the beginning, and the blank-page feeling never gets a chance to settle in.",
-   "edition": "2026-11-28-am",
-   "order": 6,
-   "id": "2026-11-28-am-006"
-  },
-  {
-   "topic": "facts",
-   "kind": "fact",
-   "title": "'Tea' and 'chai' are the same word",
-   "body": "Both words come from Chinese. 'Cha' travelled overland along the old trade routes, giving chai in Hindi, Persian and Russian. 'Te', from the Min dialect spoken around the port of Xiamen, travelled by sea with Dutch traders, giving tea, thé and Tee. So the way a language says 'tea' hints at how the leaf first arrived.",
-   "hook": "Wonder: which way did tea reach your own language?",
-   "edition": "2026-11-28-am",
-   "order": 5,
-   "id": "2026-11-28-am-005"
-  },
-  {
-   "topic": "craft",
-   "kind": "tip",
-   "title": "Java 21: getFirst, getLast and reversed",
-   "body": "Java 21 added the SequencedCollection interface, so lists, deques and LinkedHashSet share one vocabulary for 'ends'. Instead of list.get(list.size() - 1) you can write list.getLast(), and list.reversed() gives a reversed view without copying. LinkedHashMap gets the matching firstEntry() and lastEntry().",
-   "q": "What does list.reversed() return in Java 21 — a copy or a view?",
-   "a": "A view: changes to the original show through it.",
-   "edition": "2026-11-28-am",
-   "order": 4,
-   "id": "2026-11-28-am-004"
-  },
-  {
-   "topic": "chess",
-   "kind": "news",
-   "title": "Geneva: Game 4 today, level at 1.5–1.5",
-   "body": "After three draws, Gukesh and Sindarov return from their first rest day for Game 4 of the World Championship at the Fondation Martin Bodmer near Geneva. Gukesh has the white pieces. Play starts at 15:00 local time, which is 19:30 in India. Games 5 and 6 follow on the next two days before the next rest day on 1 December.",
-   "source": {
-    "name": "ChessBase",
-    "url": "https://en.chessbase.com/post/world-championship-2026-live"
-   },
-   "edition": "2026-11-28-am",
-   "order": 3,
-   "id": "2026-11-28-am-003"
-  },
-  {
-   "topic": "writing",
-   "kind": "poem",
-   "title": "Filter coffee",
-   "body": "The decoction drips\nlike a slow clock in steel,\none dark bead at a time.\n\nNo one hurries it.\nThe kitchen learns to wait,\nand the waiting smells of morning.",
-   "edition": "2026-11-28-am",
-   "order": 2,
-   "id": "2026-11-28-am-002"
-  },
-  {
-   "topic": "space",
-   "kind": "news",
-   "title": "Venus wears a crescent beside Spica",
-   "body": "Before dawn this week, look low in the south-east for Venus, the brightest point there, sitting about four degrees from Spica, the blue-white star of Virgo. A small telescope shows Venus as a crescent only about a quarter lit. Higher up, Jupiter and orange Mars still keep company with Regulus in Leo, and the Moon reaches last quarter on 1 December.",
-   "hook": "Wonder: why does Venus look thinner but brighter as it swings closer to us?",
-   "source": {
-    "name": "When the Curves Line Up",
-    "url": "https://whenthecurveslineup.com/2026/11/19/2026-november-28-almanac-for-sun-moon-and-planets/"
-   },
-   "edition": "2026-11-28-am",
-   "order": 1,
-   "id": "2026-11-28-am-001"
-  },
-  {
-   "topic": "ai",
-   "kind": "news",
-   "title": "Tencent open-sources DFly2 to speed up replies",
-   "body": "Tencent has released DFly2, a tool that lets a small helper guess several pieces of text ahead while the main model simply checks the guesses. Accepted guesses come almost for free. Tencent reports up to 81% more throughput for DeepSeek-V4.1-Flash at a 64K-token context, and agent tasks on its Hy4 Flash model running up to 4.2 times faster.",
-   "q": "In speculative decoding, what does the big model do with the small model's guesses?",
-   "a": "It verifies them, keeping the ones it agrees with, so several tokens can be accepted in one step.",
-   "source": {
-    "name": "The Neuron",
-    "url": "https://www.theneuron.ai/digest/everything-that-happened-in-ai-today-november-27-2026/"
-   },
-   "edition": "2026-11-28-am",
-   "order": 0,
-   "id": "2026-11-28-am-000"
-  },
-  {
-   "topic": "chess",
-   "kind": "fact",
-   "title": "Morphy's game at the opera",
-   "body": "In 1858, at the Paris opera house, Paul Morphy played the Duke of Brunswick and Count Isouard together during a performance. He won in 17 moves with a string of sacrifices, finishing with a queen sacrifice and a rook mate. It's still one of the first games teachers show for development and open lines.",
-   "q": "How many moves did Morphy's Opera Game last?",
-   "a": "17.",
-   "edition": "2026-11-27-pm",
-   "order": 30,
-   "id": "2026-11-27-pm-030"
-  },
-  {
-   "topic": "writing",
-   "kind": "poem",
-   "title": "Night, the last auto",
-   "who": "Original",
-   "body": "One auto at the corner,\nmeter folded down,\nthe driver's radio humming\nan old film tune to no one.\n\nHe isn't waiting for a fare.\nHe's waiting for the song to end.",
-   "edition": "2026-11-27-pm",
-   "order": 29,
-   "id": "2026-11-27-pm-029"
-  },
-  {
-   "topic": "ai",
-   "kind": "idea",
-   "title": "Separate the gathering from the writing",
-   "body": "Ask an agent to research and write in one go and the draft bends toward whatever it found first. Split it: one pass only collects sources and notes, with links. Read those yourself, trim, then start a fresh pass that writes only from the notes. You get a draft you can check line by line.",
-   "edition": "2026-11-27-pm",
-   "order": 28,
-   "id": "2026-11-27-pm-028"
-  },
-  {
-   "topic": "facts",
-   "kind": "fact",
-   "title": "'Robot' came from a Czech play",
-   "body": "The word 'robot' first appeared in Karel Čapek's 1920 play R.U.R. It comes from the Czech 'robota', meaning forced labour, and Čapek credited his brother Josef with suggesting it.",
-   "q": "Who suggested the word 'robot' to Karel Čapek?",
-   "a": "His brother, Josef Čapek.",
-   "edition": "2026-11-27-pm",
-   "order": 27,
-   "id": "2026-11-27-pm-027"
-  },
-  {
-   "topic": "history",
-   "kind": "fact",
-   "title": "Thiruvaiyaru's chorus on the Kaveri",
-   "body": "Each January, musicians gather on the banks of the Kaveri at Thiruvaiyaru, near Thanjavur, to honour the composer Tyagaraja (1767–1847). The highlight is the group singing of his five Pancharatna Kritis, hundreds of voices in one raga after another.",
-   "hook": "Wonder: what does a song sound like sung by hundreds at once?",
-   "edition": "2026-11-27-pm",
-   "order": 26,
-   "id": "2026-11-27-pm-026"
-  },
-  {
-   "topic": "craft",
-   "kind": "idea",
-   "title": "Java: EnumMap for enum keys",
-   "body": "If your map's keys are an enum, use EnumMap. Inside, it's a plain array indexed by each constant's ordinal, so lookups are fast, memory is small, and iteration follows the order you declared the constants.\n\nvar counts = new EnumMap<Day, Integer>(Day.class);",
-   "q": "What backs an EnumMap internally?",
-   "a": "An array indexed by the enum's ordinal.",
-   "edition": "2026-11-27-pm",
-   "order": 25,
-   "id": "2026-11-27-pm-025"
-  },
-  {
-   "topic": "wisdom",
-   "kind": "quote",
-   "title": "The wealth of listening",
-   "who": "Thirukkural 411 (own rendering)",
-   "body": "Of all riches, the richest is listening;\nit stands first among every wealth.",
-   "edition": "2026-11-27-pm",
-   "order": 24,
-   "id": "2026-11-27-pm-024"
-  },
-  {
-   "topic": "mind",
-   "kind": "idea",
-   "title": "The pratfall effect",
-   "body": "In a 1966 study, Elliot Aronson and colleagues had people listen to a recording of a very capable quiz contestant who, at the end, clumsily spilled coffee. Listeners liked him more after the slip. Later work suggests the effect is smaller and depends on context, but the gentle lesson holds: small mistakes rarely cost as much as we fear.",
-   "q": "Who did the 1966 'spilled coffee' study?",
-   "a": "Elliot Aronson and colleagues.",
-   "edition": "2026-11-27-pm",
-   "order": 23,
-   "id": "2026-11-27-pm-023"
-  },
-  {
-   "topic": "ai",
-   "kind": "news",
-   "title": "Hub: one dispatcher for many coding agents",
-   "body": "Hub, launched on Product Hunt, is an open-source dispatcher that coordinates several Claude Code or OpenAI Codex sessions at once. You hand it goals from a browser or Telegram and it shares the work out among the sessions.",
-   "hook": "Wonder: what would you delegate if you had five helpers at once?",
-   "source": {
-    "name": "Product Hunt",
-    "url": "https://www.producthunt.com/products/hub-20"
-   },
-   "edition": "2026-11-27-pm",
-   "order": 22,
-   "id": "2026-11-27-pm-022"
-  },
-  {
-   "topic": "computing",
-   "kind": "fact",
-   "title": "Moore's law began as a 1965 magazine piece",
-   "body": "In 1965 Gordon Moore wrote in Electronics magazine that the number of components on a chip was doubling about every year. In 1975 he revised it to roughly every two years. It was an observation about industry pace, not a law of nature, yet it guided chip roadmaps for decades.",
-   "q": "How did Moore revise his doubling period in 1975?",
-   "a": "From about one year to about two years.",
-   "edition": "2026-11-27-pm",
-   "order": 21,
-   "id": "2026-11-27-pm-021"
-  },
-  {
-   "topic": "adhd",
-   "kind": "tip",
-   "title": "Time the break, too",
-   "body": "Timers for work are common; timers for breaks are rarer, and that's where a 'five-minute' pause turns into an hour. When you stand up, set a second timer. When it rings, the only job is to sit back down and read the first line of what you left.",
-   "hook": "Wonder: what's your break's natural length, if you measured it?",
-   "edition": "2026-11-27-pm",
-   "order": 20,
-   "id": "2026-11-27-pm-020"
-  },
-  {
-   "topic": "space",
-   "kind": "news",
-   "title": "The oldest close pair of quasars yet",
-   "body": "Astronomers have found the oldest known compact pair of quasars, two bright cores powered by black holes that shone about 900 million years after the Big Bang. Two such giants side by side, that early, gives researchers a new puzzle about how black holes grew so fast.",
-   "q": "Roughly when did this quasar pair shine?",
-   "a": "About 900 million years after the Big Bang.",
-   "source": {
-    "name": "ScienceDaily",
-    "url": "https://www.sciencedaily.com/releases/2026/11/261122060342.htm"
-   },
-   "edition": "2026-11-27-pm",
-   "order": 19,
-   "id": "2026-11-27-pm-019"
-  },
-  {
-   "topic": "writing",
-   "kind": "idea",
-   "title": "Let the setting do one job",
-   "body": "Description that only decorates gets skimmed. Give it a job: slow the reader down before a reveal, mirror a character's mood, or plant an object that matters later. One sentence of setting with a purpose beats a paragraph without one.",
-   "edition": "2026-11-27-pm",
-   "order": 18,
-   "id": "2026-11-27-pm-018"
   }
  ]
 }
