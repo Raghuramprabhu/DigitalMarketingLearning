@@ -1,6 +1,350 @@
 {
- "updated": "2026-12-11T17:19:30+00:00",
+ "updated": "2026-12-12T02:19:30+00:00",
  "items": [
+  {
+   "topic": "writing",
+   "kind": "poem",
+   "title": "Night, the folded map",
+   "body": "The map we never needed\nlies folded in the drawer,\nits roads still waiting patiently\nfor someone to explore.\nTomorrow, maybe. Not tonight —\ntonight the house is the whole world.",
+   "edition": "2026-12-12-am",
+   "order": 30,
+   "id": "2026-12-12-am-030"
+  },
+  {
+   "topic": "facts",
+   "kind": "fact",
+   "title": "Sharks are older than trees",
+   "body": "The earliest sharks appear in the fossil record around 450 million years ago. The first true trees, such as Archaeopteris, came later, around 385 million years ago. Sharks have been swimming the seas through every age of forests on land.",
+   "hook": "Wonder: what else has outlasted almost everything around it?",
+   "edition": "2026-12-12-am",
+   "order": 29,
+   "id": "2026-12-12-am-029"
+  },
+  {
+   "topic": "chess",
+   "kind": "tip",
+   "title": "Before you move, ask 'what changed?'",
+   "body": "Your opponent's last move changed something: a new attack, an opened line, a square left undefended. Before choosing your own move, spend five seconds asking 'what did that move make possible?' Many club games are decided by one move that nobody looked at closely.",
+   "edition": "2026-12-12-am",
+   "order": 28,
+   "id": "2026-12-12-am-028"
+  },
+  {
+   "topic": "craft",
+   "kind": "idea",
+   "title": "Timeouts belong on every network call",
+   "body": "A call with no timeout can wait forever, holding a thread the whole time. Set a timeout on every remote call, and make it shorter than the caller's own timeout so failures surface where they can be handled. In Java's HttpClient, that's HttpRequest.newBuilder(uri).timeout(Duration.ofSeconds(2)).",
+   "q": "Why should an inner call's timeout be shorter than its caller's?",
+   "a": "So the inner failure is detected and handled before the caller gives up, instead of both timing out together.",
+   "edition": "2026-12-12-am",
+   "order": 27,
+   "id": "2026-12-12-am-027"
+  },
+  {
+   "topic": "wisdom",
+   "kind": "quote",
+   "title": "Learn it fully, then live it",
+   "body": "Learn what is worth learning, learn it without gaps — and then stand by it in how you live.",
+   "who": "Thirukkural 391 (own rendering)",
+   "hook": "Wonder: what's one thing you've learned but not yet lived?",
+   "edition": "2026-12-12-am",
+   "order": 26,
+   "id": "2026-12-12-am-026"
+  },
+  {
+   "topic": "mind",
+   "kind": "idea",
+   "title": "The generation effect",
+   "body": "Information you produce yourself is remembered better than information you just read. Filling in 'hot – c_ld' sticks better than reading 'hot – cold' (Slamecka & Graf, 1978). Practical use: before reading an answer, try to generate it, even a wrong guess. The effort is the point.",
+   "q": "What is the generation effect?",
+   "a": "We remember information better when we generate it ourselves than when we simply read it.",
+   "edition": "2026-12-12-am",
+   "order": 25,
+   "id": "2026-12-12-am-025"
+  },
+  {
+   "topic": "writing",
+   "kind": "poem",
+   "title": "Haiku: the library at noon",
+   "body": "Pages turn softly —\na sparrow on the sill reads\nnothing, and is pleased.",
+   "edition": "2026-12-12-am",
+   "order": 24,
+   "id": "2026-12-12-am-024"
+  },
+  {
+   "topic": "computing",
+   "kind": "fact",
+   "title": "UNIVAC I goes to work, 1951",
+   "body": "In 1951 the US Census Bureau accepted UNIVAC I, one of the first computers built for sale rather than for a single lab. It stored data on magnetic tape instead of punched cards and used about 5,000 vacuum tubes. Its designers, J. Presper Eckert and John Mauchly, had earlier built ENIAC.",
+   "q": "What storage medium did UNIVAC I use for data instead of punched cards?",
+   "a": "Magnetic tape.",
+   "edition": "2026-12-12-am",
+   "order": 23,
+   "id": "2026-12-12-am-023"
+  },
+  {
+   "topic": "ai",
+   "kind": "news",
+   "title": "Flora's Ivy swaps the chat box for a whiteboard",
+   "body": "The creative-tools startup Flora introduced Ivy, an AI agent that drops the usual prompt box in favour of a digital whiteboard where you lay out ideas visually. It can connect to design apps such as Photoshop and Figma, part of a wider move to build 'harnesses' that let agents work inside creative software.",
+   "hook": "Wonder: would you think differently if you drew your request instead of typing it?",
+   "source": {
+    "name": "AI News Brief (indexing WIRED)",
+    "url": "https://www.ai-news-brief.info/ai-startups-are-racing-to-build-a-harness-for-your-creative-apps-2/"
+   },
+   "edition": "2026-12-12-am",
+   "order": 22,
+   "id": "2026-12-12-am-022"
+  },
+  {
+   "topic": "history",
+   "kind": "fact",
+   "title": "Konark: a temple shaped like a chariot",
+   "body": "Around 1250 CE, King Narasimhadeva I of the Eastern Ganga dynasty built the Sun Temple at Konark in Odisha as the Sun god's stone chariot: 24 great carved wheels along its base, pulled by seven horses. Each wheel is covered in fine carving of everyday life, dancers and animals. It is a UNESCO World Heritage Site.",
+   "hook": "Wonder: why might a builder choose wheels and horses for a temple to the Sun?",
+   "edition": "2026-12-12-am",
+   "order": 21,
+   "id": "2026-12-12-am-021"
+  },
+  {
+   "topic": "facts",
+   "kind": "fact",
+   "title": "Bees build hexagons for a reason",
+   "body": "Of the three regular shapes that tile a flat surface without gaps — triangles, squares, hexagons — the hexagon encloses the most area for the least wall. Mathematician Thomas Hales proved in 1999 that hexagons are the most efficient way to divide a plane into equal areas. Bees arrived at the answer long before the proof.",
+   "q": "Which three regular shapes can tile a plane with no gaps?",
+   "a": "Equilateral triangles, squares and regular hexagons.",
+   "edition": "2026-12-12-am",
+   "order": 20,
+   "id": "2026-12-12-am-020"
+  },
+  {
+   "topic": "adhd",
+   "kind": "tip",
+   "title": "Keep a 'done' list next to the to-do list",
+   "body": "A to-do list only ever shows what's missing. Next to it, jot what you actually finished — even 'replied to one email'. At day's end, the done list tells a truer story than the leftover tasks, and it gives tomorrow's you some proof that things do get done.",
+   "edition": "2026-12-12-am",
+   "order": 19,
+   "id": "2026-12-12-am-019"
+  },
+  {
+   "topic": "space",
+   "kind": "news",
+   "title": "IMAP spots a wisp at the edge of the Sun's bubble",
+   "body": "Six months into its mission, NASA's IMAP spacecraft has mapped new structures at the heliosphere's edge — the boundary of the bubble the solar wind blows around our solar system. Among them is a thin 'filament' that scientists think may be the first sign of a swirl in the solar wind scalloping the boundary. The results were shared at the AGU meeting in San Francisco on 7–8 December.",
+   "q": "What is the heliosphere?",
+   "a": "The vast bubble carved out by the solar wind around the Sun and planets.",
+   "source": {
+    "name": "CASRAI (on NASA's IMAP results)",
+    "url": "https://casrai.org/news/nasa-imap-filament-heliosphere-structures-agu-2026"
+   },
+   "edition": "2026-12-12-am",
+   "order": 18,
+   "id": "2026-12-12-am-018"
+  },
+  {
+   "topic": "writing",
+   "kind": "idea",
+   "title": "Give your character a small, private ritual",
+   "body": "A character who taps the doorframe twice before leaving, or always folds the receipt into a tiny square, becomes real in one line. Rituals show inner life without explanation. Later, when the ritual is skipped, the reader feels that something has shifted — and you didn't have to say a word.",
+   "hook": "Wonder: what small ritual of yours would tell a stranger the most about you?",
+   "edition": "2026-12-12-am",
+   "order": 17,
+   "id": "2026-12-12-am-017"
+  },
+  {
+   "topic": "craft",
+   "kind": "idea",
+   "title": "Java 22: the unnamed variable _",
+   "body": "Since Java 22 you can write _ for a variable you must declare but never use: catch (NumberFormatException _) { … } or for (var _ : items) count++. It tells the reader 'deliberately ignored' instead of leaving an unused name that looks like a bug.",
+   "q": "What does _ signal in modern Java code like catch (Exception _)?",
+   "a": "An unnamed variable — declared because the syntax needs it, deliberately unused.",
+   "edition": "2026-12-12-am",
+   "order": 16,
+   "id": "2026-12-12-am-016"
+  },
+  {
+   "topic": "mind",
+   "kind": "recall",
+   "title": "Quick retrieval: this edition",
+   "body": "Try answering from memory before you scroll back.",
+   "q": "What did Chase and Simon find when chess pieces were placed randomly?",
+   "a": "Masters' memory advantage mostly disappeared — their skill is seeing meaningful chunks, not a bigger memory.",
+   "edition": "2026-12-12-am",
+   "order": 15,
+   "id": "2026-12-12-am-015"
+  },
+  {
+   "topic": "chess",
+   "kind": "idea",
+   "title": "Underpromotion: when a knight beats a queen",
+   "body": "A pawn reaching the last rank can become any piece, and nearly always the queen is best. But sometimes a knight is the only right choice — because a knight can give check from an angle a queen can't, or because a new queen would leave the opponent with no legal moves and the game would end in stalemate. Asking 'what does this piece do right now?' beats 'which piece is strongest?'",
+   "q": "Give one reason to promote to a knight instead of a queen.",
+   "a": "To give a check a queen can't (the knight's L-shaped jump), or to avoid stalemating the opponent.",
+   "edition": "2026-12-12-am",
+   "order": 14,
+   "id": "2026-12-12-am-014"
+  },
+  {
+   "topic": "wisdom",
+   "kind": "quote",
+   "title": "Retire into thyself",
+   "body": "Men seek retreats for themselves, houses in the country, sea-shores, and mountains… But it is in thy power whenever thou shalt choose to retire into thyself.",
+   "who": "Marcus Aurelius, Meditations IV.3 (tr. George Long)",
+   "hook": "Wonder: where is your inner sea-shore?",
+   "edition": "2026-12-12-am",
+   "order": 13,
+   "id": "2026-12-12-am-013"
+  },
+  {
+   "topic": "ai",
+   "kind": "news",
+   "title": "Claude Duet opens without a waitlist",
+   "body": "Anthropic made Claude Duet, its proactive work agent, available without a waitlist in more than 150 countries. It runs on Claude Opus 5.5, can use a cloud browser, and connects to many work apps. Users in the EEA, UK and Switzerland are not included yet.",
+   "source": {
+    "name": "Mike's AI Lab news digest, 11 Dec 2026",
+    "url": "https://library.mikesailab.com/news/ai-news/ai-news/december-2026/2026-12-11/"
+   },
+   "edition": "2026-12-12-am",
+   "order": 12,
+   "id": "2026-12-12-am-012"
+  },
+  {
+   "topic": "computing",
+   "kind": "fact",
+   "title": "The Altair 8800 on a magazine cover, 1975",
+   "body": "The January 1975 issue of Popular Electronics put the Altair 8800 kit on its cover. It had no keyboard and no screen — you flipped switches on the front panel and read blinking lights. Hobbyists loved it anyway, and a young Bill Gates and Paul Allen wrote a BASIC interpreter for it, the first product of the company that became Microsoft.",
+   "q": "How did you enter a program into the original Altair 8800?",
+   "a": "By flipping toggle switches on its front panel; output came as blinking lights.",
+   "edition": "2026-12-12-am",
+   "order": 11,
+   "id": "2026-12-12-am-011"
+  },
+  {
+   "topic": "space",
+   "kind": "news",
+   "title": "Europa Clipper's parting look at Earth",
+   "body": "On 3 December, NASA's Europa Clipper swung past Earth for its final gravity boost toward Jupiter, where it is due in 2030. On the way in, its E-THEMIS heat-sensing instrument built an infrared portrait showing South America, part of West Africa and Antarctica, and its star-tracker cameras caught a thin crescent Earth. Its main cameras stay covered until Europa, to protect them from sunlight.",
+   "hook": "Wonder: why use a planet to speed up a spacecraft instead of more fuel?",
+   "source": {
+    "name": "Universe Today",
+    "url": "https://www.universetoday.com/articles/hello-earth-goodbye-earth-the-europa-clippers-parting-shots-of-our-planet"
+   },
+   "edition": "2026-12-12-am",
+   "order": 10,
+   "id": "2026-12-12-am-010"
+  },
+  {
+   "topic": "writing",
+   "kind": "story",
+   "title": "The postcard that arrived late",
+   "body": "The postcard came eleven years after it was sent — a picture of a lighthouse, a stamp nobody used anymore. 'Weather lovely. Wish you were here,' it said, in her grandmother's looping hand.\n\nMeera propped it against the sugar jar. That afternoon she booked a weekend at the coast, found the same lighthouse, and stood exactly where the photographer must have stood.\n\nThe weather was lovely. She wrote a card back, addressed it to her own front door, and let it take as long as it liked.",
+   "edition": "2026-12-12-am",
+   "order": 9,
+   "id": "2026-12-12-am-009"
+  },
+  {
+   "topic": "facts",
+   "kind": "fact",
+   "title": "Oxford is older than the Aztec capital",
+   "body": "Teaching at Oxford was underway by 1096. Tenochtitlan, the Aztec capital, was founded around 1325 — more than two centuries later. Our mental timelines tend to put 'ancient' and 'medieval' in neat boxes; the real world overlaps in surprising ways.",
+   "q": "Roughly when was Tenochtitlan founded?",
+   "a": "Around 1325 — after teaching had already begun at Oxford (by 1096).",
+   "edition": "2026-12-12-am",
+   "order": 8,
+   "id": "2026-12-12-am-008"
+  },
+  {
+   "topic": "mind",
+   "kind": "idea",
+   "title": "Chunking: how experts see more",
+   "body": "In the 1970s, Chase and Simon showed chess masters positions for a few seconds. Masters recalled real game positions far better than novices — but when the pieces were placed randomly, their advantage mostly vanished. Experts don't have bigger memories; they see meaningful chunks ('castled king', 'pawn chain') where beginners see 25 separate pieces.",
+   "hook": "Wonder: what do you see in chunks that a beginner would see as pieces?",
+   "edition": "2026-12-12-am",
+   "order": 7,
+   "id": "2026-12-12-am-007"
+  },
+  {
+   "topic": "history",
+   "kind": "fact",
+   "title": "Prinsep reads Ashoka's letters, 1837",
+   "body": "For centuries, the pillars and rocks inscribed by Emperor Ashoka stood across India, but no one could read their script. In 1837 James Prinsep, working in Calcutta, cracked Brahmi — partly by noticing short repeated words on donor inscriptions at Sanchi. Suddenly a king from the 3rd century BCE could speak again, in his own words.",
+   "q": "Which ancient script did James Prinsep decipher in 1837?",
+   "a": "Brahmi — the script of Ashoka's edicts.",
+   "edition": "2026-12-12-am",
+   "order": 6,
+   "id": "2026-12-12-am-006"
+  },
+  {
+   "topic": "craft",
+   "kind": "idea",
+   "title": "Bulkheads: one leak shouldn't sink the ship",
+   "body": "Ships are split into watertight compartments so one hole floods one section, not the whole hull. In software, the bulkhead pattern gives each downstream dependency its own small pool of threads or connections. If the payments service hangs, only the payment pool fills up — search and login keep their own lanes free.",
+   "q": "In the bulkhead pattern, what gets separated?",
+   "a": "Resources (thread pools, connection pools) per dependency, so one slow dependency can't exhaust everything.",
+   "edition": "2026-12-12-am",
+   "order": 5,
+   "id": "2026-12-12-am-005"
+  },
+  {
+   "topic": "adhd",
+   "kind": "tip",
+   "title": "Shrink the task until it's almost silly",
+   "body": "If a task won't start, it's usually too big in your head. Keep shrinking it: 'clean the kitchen' → 'clear the counter' → 'put away three cups'. Stop when the step feels almost too small to bother with. That's the one your brain will actually agree to.",
+   "hook": "Wonder: what's the silliest-small version of the thing you're avoiding?",
+   "edition": "2026-12-12-am",
+   "order": 4,
+   "id": "2026-12-12-am-004"
+  },
+  {
+   "topic": "chess",
+   "kind": "fact",
+   "title": "Deep Blue, May 1997",
+   "body": "In May 1997, in New York, IBM's Deep Blue beat world champion Garry Kasparov 3.5–2.5 in a six-game rematch — the first time a computer won a classical match against a reigning champion. A year earlier, Kasparov had won their first match 4–2. Today a free phone app plays far stronger than Deep Blue did, and humans still love the game just as much.",
+   "q": "What was the score when Deep Blue beat Kasparov in 1997?",
+   "a": "3.5–2.5, over six games.",
+   "edition": "2026-12-12-am",
+   "order": 3,
+   "id": "2026-12-12-am-003"
+  },
+  {
+   "topic": "ai",
+   "kind": "news",
+   "title": "DeepMind tools to ease busy power lines",
+   "body": "Google DeepMind published two tools, CANOS-PST and CANOS-Switch, meant to help grid operators relieve congestion on power lines within milliseconds. The idea: when electricity piles up on one route, software suggests quick adjustments that spread the flow more evenly — a traffic controller for current.",
+   "hook": "Wonder: why might rerouting electricity be harder than rerouting cars?",
+   "source": {
+    "name": "Mike's AI Lab news digest, 11 Dec 2026",
+    "url": "https://library.mikesailab.com/news/ai-news/ai-news/december-2026/2026-12-11/"
+   },
+   "edition": "2026-12-12-am",
+   "order": 2,
+   "id": "2026-12-12-am-002"
+  },
+  {
+   "topic": "space",
+   "kind": "news",
+   "title": "Voyager 1 is talking to Earth again",
+   "body": "After going quiet on 14 November (it kept sending only a bare carrier tone), Voyager 1 began returning engineering data again on 8 December. Engineers reset its flight data subsystem, the computer that packages data for the trip home, and corrected a list of settings that had drifted. They found the fix partly by reading records from a similar episode in 1981. The craft is now about one light-day away, so every command and its reply take roughly a day each way.",
+   "q": "How long does a radio message take to reach Voyager 1 now?",
+   "a": "About a day — the spacecraft is roughly one light-day (about 26 billion km) away.",
+   "source": {
+    "name": "NASA Science",
+    "url": "https://science.nasa.gov/blogs/voyager/2026/12/10/nasas-voyager-1-sending-data-to-earth-again/"
+   },
+   "edition": "2026-12-12-am",
+   "order": 1,
+   "id": "2026-12-12-am-001"
+  },
+  {
+   "topic": "writing",
+   "kind": "poem",
+   "title": "Saturday morning, the slow kettle",
+   "body": "No alarm today.\nThe kettle takes its time\nand so do I —\ntwo of us, warming up\nwithout anyone watching the clock.",
+   "hook": "Wonder: what changes in a morning when nothing is waiting for you?",
+   "edition": "2026-12-12-am",
+   "order": 0,
+   "id": "2026-12-12-am-000"
+  },
   {
    "topic": "writing",
    "kind": "poem",
@@ -9702,363 +10046,6 @@
    "edition": "2026-11-27-pm",
    "order": 18,
    "id": "2026-11-27-pm-018"
-  },
-  {
-   "topic": "chess",
-   "kind": "idea",
-   "title": "Knights hate rook's pawns",
-   "body": "A knight trying to stop a pawn on the a- or h-file has a hard job. At the edge of the board it has far fewer squares to jump between, and it often can't reach the queening square in time. In knight-versus-pawn endgames, a rook's pawn on the seventh rank is the classic case where the knight may fail.",
-   "hook": "Wonder: why do edges shrink a knight's world?",
-   "edition": "2026-11-27-pm",
-   "order": 17,
-   "id": "2026-11-27-pm-017"
-  },
-  {
-   "topic": "facts",
-   "kind": "fact",
-   "title": "Ketchup started as a fish sauce",
-   "body": "The word 'ketchup' most likely comes from a Hokkien Chinese word for a fermented fish sauce. British cooks in the 1700s made 'catchups' from mushrooms, walnuts and oysters. Tomatoes came later, and took over.",
-   "q": "What was the original 'ketchup'?",
-   "a": "A fermented fish sauce, from a Hokkien word.",
-   "edition": "2026-11-27-pm",
-   "order": 16,
-   "id": "2026-11-27-pm-016"
-  },
-  {
-   "topic": "craft",
-   "kind": "idea",
-   "title": "Vector clocks: who saw what first",
-   "body": "Each server keeps a small counter for every server it knows about. On a local change it bumps its own counter; when it hears from another server it takes the maximum of each counter. Compare two versions: if every counter in A is ≤ B, then A happened before B. If each has something the other lacks, the edits were concurrent, and the system knows it must merge rather than overwrite.",
-   "q": "What does it mean if neither vector clock is ≤ the other?",
-   "a": "The changes were concurrent and need merging.",
-   "edition": "2026-11-27-pm",
-   "order": 15,
-   "id": "2026-11-27-pm-015"
-  },
-  {
-   "topic": "ai",
-   "kind": "news",
-   "title": "Ant Group releases Ling-3.2-air under an MIT licence",
-   "body": "Ant Group released Ling-3.2-air, a model that works with text, images and video. The weights can be downloaded and adapted, including commercially, under the MIT licence. On Ant's own test of office-work tasks it completed 61%, up from 15.7% for its earlier Ling-3.0-flash-VL.",
-   "q": "What licence does Ling-3.2-air use?",
-   "a": "MIT, which allows commercial adaptation.",
-   "source": {
-    "name": "The Neuron",
-    "url": "https://www.theneuron.ai/digest/everything-that-happened-in-ai-today-november-26-2026/"
-   },
-   "edition": "2026-11-27-pm",
-   "order": 14,
-   "id": "2026-11-27-pm-014"
-  },
-  {
-   "topic": "history",
-   "kind": "fact",
-   "title": "Lothal's great basin",
-   "body": "Lothal, in Gujarat, was a Harappan town about 4,000 years old. Its most famous feature is a large brick-lined basin, around 200 metres long, which its excavator S. R. Rao read as a dockyard linked to a river channel. Some scholars think it was a water reservoir instead; either way, it shows remarkable engineering for its time.",
-   "hook": "Wonder: how do archaeologists tell a dock from a tank?",
-   "edition": "2026-11-27-pm",
-   "order": 13,
-   "id": "2026-11-27-pm-013"
-  },
-  {
-   "topic": "writing",
-   "kind": "story",
-   "title": "The night watchman's thermos",
-   "who": "Original",
-   "body": "Every night at two, Murugan poured half his tea into the thermos lid and set it on the wall for whoever walked past. Mostly no one did. Some nights a delivery boy, once a tired nurse, once a man who just wanted to talk about cricket. On the night the lid stayed full, Murugan drank it himself, slowly, and said aloud to the empty road, 'Your loss. It was a good batch.'",
-   "edition": "2026-11-27-pm",
-   "order": 12,
-   "id": "2026-11-27-pm-012"
-  },
-  {
-   "topic": "mind",
-   "kind": "idea",
-   "title": "Look away to think",
-   "body": "When a question gets hard, people tend to look away from the person asking. A 1998 study by Arthur Glenberg and colleagues found that averting your gaze, or closing your eyes, actually helped people answer harder recall questions. Looking at a busy scene takes attention; looking at a blank wall frees some up.",
-   "q": "Why might staring at a plain wall help you remember?",
-   "a": "Less to look at leaves more attention for the thinking.",
-   "edition": "2026-11-27-pm",
-   "order": 11,
-   "id": "2026-11-27-pm-011"
-  },
-  {
-   "topic": "space",
-   "kind": "news",
-   "title": "Phoebe: a black hole that may be older than stars",
-   "body": "Astronomers have spotted an object nicknamed Phoebe when it briefly magnified the light of a more distant star. Its small mass makes it a candidate primordial black hole, one that might have formed in the first instant after the Big Bang rather than from a collapsing star. It's a candidate, not a certainty, and that's what makes it fun to follow.",
-   "hook": "Wonder: how do you weigh something you can't see?",
-   "source": {
-    "name": "ScienceDaily",
-    "url": "https://www.sciencedaily.com/releases/2026/11/261122060346.htm"
-   },
-   "edition": "2026-11-27-pm",
-   "order": 10,
-   "id": "2026-11-27-pm-010"
-  },
-  {
-   "topic": "wisdom",
-   "kind": "quote",
-   "title": "Remedies within",
-   "who": "William Shakespeare, All's Well That Ends Well (I.i)",
-   "body": "Our remedies oft in ourselves do lie,\nWhich we ascribe to heaven.",
-   "edition": "2026-11-27-pm",
-   "order": 9,
-   "id": "2026-11-27-pm-009"
-  },
-  {
-   "topic": "computing",
-   "kind": "fact",
-   "title": "The first transistor, December 1947",
-   "body": "At Bell Labs in December 1947, John Bardeen and Walter Brattain showed a working point-contact transistor, a small block of germanium with gold contacts pressed against it. William Shockley soon designed the junction transistor. The three shared the 1956 Nobel Prize in Physics.",
-   "q": "What semiconductor was the first transistor made from?",
-   "a": "Germanium.",
-   "edition": "2026-11-27-pm",
-   "order": 8,
-   "id": "2026-11-27-pm-008"
-  },
-  {
-   "topic": "adhd",
-   "kind": "tip",
-   "title": "Put the reminder on the thing itself",
-   "body": "A note in an app is far from the moment you need it. A sticky note on the lunch box, the charger looped over the door handle, the letter on top of your shoes: cues placed right where the action happens do more of the remembering for you. Researchers call this the 'point of performance'.",
-   "hook": "Wonder: which object could carry tomorrow's first reminder?",
-   "edition": "2026-11-27-pm",
-   "order": 7,
-   "id": "2026-11-27-pm-007"
-  },
-  {
-   "topic": "facts",
-   "kind": "fact",
-   "title": "Grown-up sunflowers face east",
-   "body": "Young sunflowers follow the Sun across the sky and swing back overnight. Once they bloom, most stop and settle facing east. A 2016 study found east-facing heads warm up faster in the morning and get more visits from bees.",
-   "q": "Which direction do mature sunflower heads usually face?",
-   "a": "East, toward the morning Sun.",
-   "edition": "2026-11-27-pm",
-   "order": 6,
-   "id": "2026-11-27-pm-006"
-  },
-  {
-   "topic": "chess",
-   "kind": "news",
-   "title": "Geneva: Game 4 tomorrow, Gukesh with White",
-   "body": "After three draws, including Thursday's 60-move game, the title match in Geneva stands level at 1.5–1.5. Friday was a rest day. Game 4 starts Saturday at 15:00 Geneva time (19:30 IST), with Gukesh taking the white pieces. The first to 7.5 points wins.",
-   "hook": "Wonder: how do players prepare differently for White days?",
-   "source": {
-    "name": "Wikipedia: World Chess Championship 2026",
-    "url": "https://en.wikipedia.org/wiki/World_Chess_Championship_2026"
-   },
-   "edition": "2026-11-27-pm",
-   "order": 5,
-   "id": "2026-11-27-pm-005"
-  },
-  {
-   "topic": "craft",
-   "kind": "idea",
-   "title": "Java 25: a main method without the ceremony",
-   "body": "Java 25 finalised compact source files and instance main methods (JEP 512). A first program can now be just:\n\nvoid main() {\n    IO.println(\"Hello\");\n}\n\nNo class declaration, no 'public static', no String[] args. It's the same language underneath; the scaffolding just arrives when you need it.",
-   "q": "Which JEP lets a Java file start with a bare void main()?",
-   "a": "JEP 512, final in Java 25.",
-   "edition": "2026-11-27-pm",
-   "order": 4,
-   "id": "2026-11-27-pm-004"
-  },
-  {
-   "topic": "ai",
-   "kind": "news",
-   "title": "NVIDIA's Nemotron 3.5 Parse reads documents into data",
-   "body": "NVIDIA released Nemotron 3.5 Parse, a compact model that turns images of documents into structured data. Alongside it came synthetic datasets of charts and tables and a recipe for fine-tuning it on your own kinds of pages.",
-   "q": "What does a 'parse' model like this take in, and what does it give back?",
-   "a": "Pictures of documents in; structured data (text, tables, chart values) out.",
-   "source": {
-    "name": "Hugging Face blog",
-    "url": "https://huggingface.co/blog/nvidia/building-on-nemotron-35-parse-open-data-fine-tunin"
-   },
-   "edition": "2026-11-27-pm",
-   "order": 3,
-   "id": "2026-11-27-pm-003"
-  },
-  {
-   "topic": "writing",
-   "kind": "poem",
-   "title": "Friday, the rest-day board",
-   "who": "Original",
-   "body": "The pieces wait in rows tonight,\nno clock, no crowd, no move to find.\nThe kings stand close, the pawns stand straight,\nand nothing asks to be resolved.\n\nTomorrow there is thinking.\nTonight there is the board.",
-   "edition": "2026-11-27-pm",
-   "order": 2,
-   "id": "2026-11-27-pm-002"
-  },
-  {
-   "topic": "space",
-   "kind": "news",
-   "title": "Webb looks inside the Red Spider Nebula",
-   "body": "Webb's NIRCam has taken a fresh look at NGC 6537, the Red Spider Nebula. Its spidery 'legs' turn out to be closed, bubble-like lobes, each roughly 3 light-years long. An S-shaped trail of glowing ionised iron shows where a fast jet from the centre has run into older gas. The central star looks red because warm dust, probably a disc, surrounds it.",
-   "hook": "Wonder: what shapes a dying star's breath into bubbles?",
-   "source": {
-    "name": "Orbital Radar",
-    "url": "https://orbitalradar.com/blog/cosmic-gallery-2026-11-27"
-   },
-   "edition": "2026-11-27-pm",
-   "order": 1,
-   "id": "2026-11-27-pm-001"
-  },
-  {
-   "topic": "mind",
-   "kind": "recall",
-   "title": "Quick retrieval: this edition",
-   "body": "Try to answer before you scroll back up.\n1. What does Java 25 let a beginner's program skip?\n2. Which way do grown sunflowers face?\n3. Where does the word 'ketchup' come from?",
-   "q": "Which chess piece struggles most against a rook's pawn?",
-   "a": "The knight, because a pawn on the edge leaves it few squares to work with.",
-   "edition": "2026-11-27-pm",
-   "order": 0,
-   "id": "2026-11-27-pm-000"
-  },
-  {
-   "topic": "mind",
-   "kind": "recall",
-   "title": "Quick retrieval: this edition",
-   "body": "Try to answer before you scroll back up.",
-   "q": "1) How many particles were in the new Milky Way simulation? 2) Which Tamil word is 'curry' traced to? 3) What does the bulkhead pattern give each dependency?",
-   "a": "1) 5.4 trillion. 2) Kari. 3) Its own isolated thread or connection pool.",
-   "edition": "2026-11-27-am",
-   "order": 30,
-   "id": "2026-11-27-am-030"
-  },
-  {
-   "topic": "writing",
-   "kind": "poem",
-   "title": "Friday, the rest day",
-   "body": "No game in Geneva today.\nThe pieces sleep in their wooden box,\nkings lying down beside pawns.\nSomewhere a player walks by the lake,\nletting the water think for him.\nTomorrow the clock starts again.\nToday, only the waves move first.",
-   "who": "Original",
-   "edition": "2026-11-27-am",
-   "order": 29,
-   "id": "2026-11-27-am-029"
-  },
-  {
-   "topic": "chess",
-   "kind": "idea",
-   "title": "Rest days are for walking, too",
-   "body": "In a long match, the rest day is part of the work. Players and their teams review the last game, prepare openings for the next, and often deliberately get outside, walking, swimming or playing football, to reset. In a 14-game match, how a player recovers can matter as much as one sharp novelty.",
-   "hook": "Wonder: what does your own 'rest day' between hard tasks look like?",
-   "edition": "2026-11-27-am",
-   "order": 28,
-   "id": "2026-11-27-am-028"
-  },
-  {
-   "topic": "space",
-   "kind": "news",
-   "title": "Vaporised rock around a newborn star",
-   "body": "For the first time, astronomers have detected titanium oxide as a gas around a young, massive star. At such temperatures rock itself turns to vapour, so the finding gives a glimpse of the very earliest stage of a planetary system, before any dust or pebbles have condensed.",
-   "hook": "Wonder: what was our own Solar System like before it had a single grain of dust?",
-   "source": {
-    "name": "Universe Today, 26 Nov 2026",
-    "url": "https://www.universetoday.com/articles/detection-of-vaporized-rock-reveals-the-birth-of-a-solar-system"
-   },
-   "edition": "2026-11-27-am",
-   "order": 27,
-   "id": "2026-11-27-am-027"
-  },
-  {
-   "topic": "craft",
-   "kind": "idea",
-   "title": "Write-through vs write-behind caching",
-   "body": "Write-through: every write goes to the cache and the database together, so the cache is always fresh but each write waits for the database. Write-behind (write-back): the write lands in the cache and is flushed to the database later in batches, which is fast but can lose recent writes if the cache dies before flushing. Choose by how much a lost write would hurt.",
-   "q": "What's the main risk of write-behind caching?",
-   "a": "Recent writes can be lost if the cache fails before it flushes them to the database.",
-   "edition": "2026-11-27-am",
-   "order": 26,
-   "id": "2026-11-27-am-026"
-  },
-  {
-   "topic": "wisdom",
-   "kind": "quote",
-   "title": "Firm in intent",
-   "body": "What people set their minds on, they reach just as they intended, if only they stay firm in that intent.",
-   "who": "Thirukkural 666 (own rendering)",
-   "edition": "2026-11-27-am",
-   "order": 25,
-   "id": "2026-11-27-am-025"
-  },
-  {
-   "topic": "ai",
-   "kind": "news",
-   "title": "Google's Workspace MCP servers are now generally available",
-   "body": "Google made its Workspace MCP servers generally available on 24 November, giving agents a standard way to work with Gmail, Drive, Calendar and more. There's a free Standard tier and a paid Scaled tier for heavy use. The Gmail tools focus on searching, reading threads, drafting and labelling, so an agent can prepare a reply while you stay the one who sends it.",
-   "q": "What can the Gmail MCP tools do, according to the announcement?",
-   "a": "Search mail, read threads, create drafts and add labels.",
-   "source": {
-    "name": "RC Labs daily, AI agent news (linking Google Workspace Updates)",
-    "url": "https://daily.rclabs.in/t/agents"
-   },
-   "edition": "2026-11-27-am",
-   "order": 24,
-   "id": "2026-11-27-am-024"
-  },
-  {
-   "topic": "computing",
-   "kind": "fact",
-   "title": "The 80-column punch card",
-   "body": "In 1928 IBM introduced a punch card with 80 columns and rectangular holes, packing in more data than earlier cards. It was so widespread that, decades later, many computer terminals showed 80 characters per line, and some coding style guides still suggest keeping lines under about 80 characters.",
-   "hook": "Wonder: what other habits in your tools are echoes of old paper?",
-   "edition": "2026-11-27-am",
-   "order": 23,
-   "id": "2026-11-27-am-023"
-  },
-  {
-   "topic": "facts",
-   "kind": "fact",
-   "title": "Sea otters hold hands while they sleep",
-   "body": "Sea otters often rest floating on their backs in groups called rafts. Some hold paws, and many wrap themselves in strands of kelp, so they don't drift apart from each other while they sleep.",
-   "q": "What do sea otters wrap themselves in to stay put while sleeping?",
-   "a": "Kelp.",
-   "edition": "2026-11-27-am",
-   "order": 22,
-   "id": "2026-11-27-am-022"
-  },
-  {
-   "topic": "writing",
-   "kind": "tip",
-   "title": "Give the scene one sound",
-   "body": "Most drafts are all sight. Pick one sound for the scene and let it return: a pressure cooker, a ceiling fan, rain on a tin roof. Mention it at the start, then again at the turning point, slightly changed. The reader feels time passing without being told.",
-   "hook": "Wonder: what is the one sound in the room around you right now?",
-   "edition": "2026-11-27-am",
-   "order": 21,
-   "id": "2026-11-27-am-021"
-  },
-  {
-   "topic": "space",
-   "kind": "fact",
-   "title": "Saturn, with its rings nearly edge-on",
-   "body": "Saturn is high in the south in the early evening these weeks, a steady golden point noticeably brighter than the star Fomalhaut to its lower right. Its rings are tipped only about 6 degrees towards us, so in a small telescope (above about 30x) they look like a thin bright line through the planet.",
-   "hook": "Wonder: what would it be like to stand on a moon and see the rings edge-on?",
-   "source": {
-    "name": "Space.com, 26 Nov 2026",
-    "url": "https://www.space.com/stargazing/thanksgiving-night-sky-2026-what-to-look-for-after-dinner-tonight"
-   },
-   "edition": "2026-11-27-am",
-   "order": 20,
-   "id": "2026-11-27-am-020"
-  },
-  {
-   "topic": "mind",
-   "kind": "idea",
-   "title": "The serial position effect",
-   "body": "Give someone a list to remember and they'll usually recall the first few items (the primacy effect) and the last few (the recency effect) best, with the middle sagging. When you study a long chapter, give the middle extra attention, or break it up so there are more 'beginnings' and 'ends'.",
-   "q": "What are the two halves of the serial position effect called?",
-   "a": "The primacy effect and the recency effect.",
-   "edition": "2026-11-27-am",
-   "order": 19,
-   "id": "2026-11-27-am-019"
-  },
-  {
-   "topic": "history",
-   "kind": "fact",
-   "title": "Darasuram's temple on stone wheels",
-   "body": "The Airavatesvara temple at Darasuram, near Kumbakonam, was built by the Chola king Rajaraja II in the 12th century. One of its halls is carved as a chariot, with stone wheels and horses, and the walls are covered in tiny, detailed sculptures. Together with the temples at Thanjavur and Gangaikonda Cholapuram, it is a UNESCO World Heritage Site, the Great Living Chola Temples.",
-   "q": "Which Chola king built the Airavatesvara temple at Darasuram?",
-   "a": "Rajaraja II, in the 12th century.",
-   "edition": "2026-11-27-am",
-   "order": 18,
-   "id": "2026-11-27-am-018"
   }
  ]
 }
