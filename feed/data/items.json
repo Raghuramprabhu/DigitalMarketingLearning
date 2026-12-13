@@ -1,6 +1,343 @@
 {
- "updated": "2026-12-12T17:15:03+00:00",
+ "updated": "2026-12-13T02:18:15+00:00",
  "items": [
+  {
+   "topic": "writing",
+   "kind": "poem",
+   "title": "Sunday night, the terrace mat",
+   "body": "We spread the old mat on the terrace\nand count the quick white scratches\nthe sky makes and mends.\nNo one wishes out loud.\nThe silence does it for us.",
+   "edition": "2026-12-13-am",
+   "order": 29,
+   "id": "2026-12-13-am-029"
+  },
+  {
+   "topic": "mind",
+   "kind": "recall",
+   "title": "Quick retrieval: this edition",
+   "body": "Three quick questions from this edition. Try answering before peeking.",
+   "q": "(1) Which red giant's storms may help spread planet-building material? (2) What does the Czech 'robota' mean? (3) In which year was Engelbart's big demo?",
+   "a": "(1) Mira. (2) Forced labour or drudgery. (3) 1968.",
+   "edition": "2026-12-13-am",
+   "order": 28,
+   "id": "2026-12-13-am-028"
+  },
+  {
+   "topic": "chess",
+   "kind": "news",
+   "title": "Nakamura sets a new blitz record on his birthday",
+   "body": "Hikaru Nakamura turned 39 on 9 December and marked it by pushing his all-time Chess.com blitz rating record higher, to 3506.",
+   "source": {
+    "name": "Chess.com",
+    "url": "https://www.chess.com/news/view/hikaru-nakamura-chesscom-blitz-rating-record"
+   },
+   "edition": "2026-12-13-am",
+   "order": 27,
+   "id": "2026-12-13-am-027"
+  },
+  {
+   "topic": "wisdom",
+   "kind": "quote",
+   "title": "Master of himself",
+   "body": "No man is free who is not master of himself.",
+   "who": "Epictetus, Fragments",
+   "edition": "2026-12-13-am",
+   "order": 26,
+   "id": "2026-12-13-am-026"
+  },
+  {
+   "topic": "ai",
+   "kind": "news",
+   "title": "LangSmith Managed Agents",
+   "body": "LangChain announced LangSmith Managed Agents, a hosted runtime that pairs its Deep Agents framework with LangSmith's agent server. It handles memory, schedules and durable execution, so a long-running agent can pause, resume and survive restarts without the builder wiring that up.",
+   "source": {
+    "name": "AI Agent Store, daily news 12 Dec",
+    "url": "https://aiagentstore.ai/ai-agent-news/daily/2026-12-12"
+   },
+   "q": "Name one of the three things LangSmith Managed Agents handles for builders.",
+   "a": "Memory, schedules, or durable execution.",
+   "edition": "2026-12-13-am",
+   "order": 25,
+   "id": "2026-12-13-am-025"
+  },
+  {
+   "topic": "computing",
+   "kind": "fact",
+   "title": "The Mother of All Demos, 9 December 1968",
+   "body": "In San Francisco, Douglas Engelbart and his team showed a room of engineers the mouse, linked hypertext, windows, shared on-screen editing and live video between two sites, all in one 90-minute session.\nMuch of how you work today was previewed on a single afternoon 58 years ago this week.",
+   "hook": "Wonder: what quiet demo today will feel obvious in 2080?",
+   "edition": "2026-12-13-am",
+   "order": 24,
+   "id": "2026-12-13-am-024"
+  },
+  {
+   "topic": "space",
+   "kind": "fact",
+   "title": "The farthest thing your eyes can see",
+   "body": "On a dark December evening, look high in the north-east sky for a faint smudge near the stars of Andromeda. That is the Andromeda Galaxy, about 2.5 million light-years away.\nThe light entering your eye left it long before humans existed.",
+   "q": "Roughly how far away is the Andromeda Galaxy?",
+   "a": "About 2.5 million light-years.",
+   "edition": "2026-12-13-am",
+   "order": 23,
+   "id": "2026-12-13-am-023"
+  },
+  {
+   "topic": "craft",
+   "kind": "tip",
+   "title": "Java: Optional is for return values",
+   "body": "Optional was designed to say 'this method might not have an answer'. It shines as a return type.\nAs a field, a constructor parameter or a collection element it adds an object, isn't Serializable, and invites Optional-of-null bugs. Keep fields nullable and private; return Optional from the getter if you like.",
+   "hook": "Wonder: what does a type communicate before anyone reads the docs?",
+   "edition": "2026-12-13-am",
+   "order": 22,
+   "id": "2026-12-13-am-022"
+  },
+  {
+   "topic": "adhd",
+   "kind": "tip",
+   "title": "Five minutes of tomorrow's list before bed",
+   "body": "In a 2018 sleep-lab study (Scullin and colleagues), people who spent five minutes writing a specific to-do list for the next days fell asleep faster than those who wrote about tasks already done.\nPutting the loops on paper tells the brain it can stop holding them.",
+   "q": "In Scullin's 2018 study, what bedtime writing helped people fall asleep faster?",
+   "a": "A specific to-do list for the coming days.",
+   "edition": "2026-12-13-am",
+   "order": 21,
+   "id": "2026-12-13-am-021"
+  },
+  {
+   "topic": "facts",
+   "kind": "fact",
+   "title": "Saturn is less dense than water",
+   "body": "Saturn's average density is about 0.69 grams per cubic centimetre, lower than water's 1. People like to say it would float in a big enough bathtub; really it would fall apart. But the number itself is true and lovely: a giant made mostly of the lightest gases.",
+   "edition": "2026-12-13-am",
+   "order": 20,
+   "id": "2026-12-13-am-020"
+  },
+  {
+   "topic": "writing",
+   "kind": "idea",
+   "title": "Every scene should turn",
+   "body": "Check each scene: does something change between its first line and its last? A hope becomes a doubt, a stranger becomes an ally, a plan becomes a problem.\nIf nothing turns, the scene is probably information wearing a costume. Cut it or give it a turn.",
+   "q": "What simple test tells you a scene is earning its place?",
+   "a": "Something changes (turns) between its start and end.",
+   "edition": "2026-12-13-am",
+   "order": 19,
+   "id": "2026-12-13-am-019"
+  },
+  {
+   "topic": "ai",
+   "kind": "news",
+   "title": "Apple's SimpleFold2 folds proteins with plain transformers",
+   "body": "Apple's machine-learning research team released SimpleFold2, a protein co-folding model built only from general-purpose transformer blocks rather than specialised geometry modules. It comes in several sizes up to 3 billion parameters and runs with MLX and PyTorch.",
+   "source": {
+    "name": "AI Daily Digest, 12 Dec",
+    "url": "https://github.com/diclogic/ai-daily-digest/issues/241"
+   },
+   "hook": "Wonder: how much 'special structure' does a problem really need, if a general model can learn it?",
+   "edition": "2026-12-13-am",
+   "order": 18,
+   "id": "2026-12-13-am-018"
+  },
+  {
+   "topic": "history",
+   "kind": "fact",
+   "title": "The Big Temple does cast a shadow",
+   "body": "A popular story says the vimana of Thanjavur's Brihadisvara temple, completed under Rajaraja Chola around 1010 CE, casts no shadow at noon. It does. Like any tall tower, its shadow simply falls close to its own base around midday and stretches out at other hours.\nThe real marvel needs no myth: a granite tower about 66 metres high, raised a thousand years ago.",
+   "q": "Does the Brihadisvara temple's tower cast a shadow?",
+   "a": "Yes; the 'no shadow' story is a myth.",
+   "edition": "2026-12-13-am",
+   "order": 17,
+   "id": "2026-12-13-am-017"
+  },
+  {
+   "topic": "craft",
+   "kind": "idea",
+   "title": "Write-through vs write-back caches",
+   "body": "Write-through: every write goes to the cache and the database together. Simple and safe, but each write pays the database's price.\nWrite-back (write-behind): write to the cache now, flush to the database later in batches. Fast, but if the cache node dies before flushing, those writes are gone.\nChoose by asking: what does losing the last few seconds of writes cost?",
+   "q": "What is the main risk of a write-back cache?",
+   "a": "Losing writes that hadn't been flushed to the database if the cache fails.",
+   "edition": "2026-12-13-am",
+   "order": 16,
+   "id": "2026-12-13-am-016"
+  },
+  {
+   "topic": "mind",
+   "kind": "fact",
+   "title": "The wandering mind",
+   "body": "In a 2010 study using phone check-ins, Killingsworth and Gilbert found people's minds were wandering in nearly half (about 47%) of the moments sampled.\nWandering is the default, not a failure. The skill isn't never drifting; it's noticing and gently coming back.",
+   "hook": "Wonder: where did your mind go just before you read this?",
+   "edition": "2026-12-13-am",
+   "order": 15,
+   "id": "2026-12-13-am-015"
+  },
+  {
+   "topic": "chess",
+   "kind": "idea",
+   "title": "Open board, happy bishop",
+   "body": "Bishops love open diagonals; knights love closed, locked pawn chains where they can hop over walls. Before trading a bishop for a knight, ask: will the pawns open up or stay jammed?\nThe trade isn't good or bad by itself; the pawn structure decides.",
+   "q": "Which minor piece usually prefers a closed, locked position?",
+   "a": "The knight.",
+   "edition": "2026-12-13-am",
+   "order": 14,
+   "id": "2026-12-13-am-014"
+  },
+  {
+   "topic": "space",
+   "kind": "news",
+   "title": "Geminids peak tonight",
+   "body": "The Geminid meteor shower peaks on the night of 13–14 December, with up to about 50 meteors an hour visible from dark sites and little interference from the Moon. Lie back, let your eyes adjust for twenty minutes, and look a little away from Gemini rather than straight at it.",
+   "source": {
+    "name": "ScienceDaily",
+    "url": "https://www.sciencedaily.com/releases/2026/12/261210215139.htm"
+   },
+   "edition": "2026-12-13-am",
+   "order": 13,
+   "id": "2026-12-13-am-013"
+  },
+  {
+   "topic": "writing",
+   "kind": "story",
+   "title": "The observatory's night watchman",
+   "body": "For thirty years Ilango locked the observatory gate at dusk and never once looked through the telescope. 'It's their job to look,' he said. 'Mine is to keep the door.'\nOn his last night the astronomers set the eyepiece on Saturn and stepped back. He bent, looked, and stayed bent a long time.\n'Well,' he said finally, straightening, 'I've been guarding something beautiful.'",
+   "edition": "2026-12-13-am",
+   "order": 12,
+   "id": "2026-12-13-am-012"
+  },
+  {
+   "topic": "ai",
+   "kind": "tip",
+   "title": "Ask the agent to restate the task in one line",
+   "body": "Before an agent starts, ask it to summarise the job in a single sentence and name the one thing it will not touch. Misunderstandings show up in that line, when they are cheap, instead of in the diff, when they are not.",
+   "q": "What two things should the agent's one-line restatement include?",
+   "a": "The task itself, and the one thing it will not touch.",
+   "edition": "2026-12-13-am",
+   "order": 11,
+   "id": "2026-12-13-am-011"
+  },
+  {
+   "topic": "wisdom",
+   "kind": "quote",
+   "title": "More in imagination",
+   "body": "We suffer more often in imagination than in reality.",
+   "who": "Seneca, Letters to Lucilius 13",
+   "edition": "2026-12-13-am",
+   "order": 10,
+   "id": "2026-12-13-am-010"
+  },
+  {
+   "topic": "computing",
+   "kind": "fact",
+   "title": "'Vague but exciting', 1989",
+   "body": "In March 1989 Tim Berners-Lee handed his boss at CERN a document titled 'Information Management: A Proposal'. Mike Sendall wrote three words on the cover: 'Vague but exciting…'. That gentle green light became the World Wide Web.",
+   "hook": "Wonder: which of your vague-but-exciting ideas deserves a small yes?",
+   "edition": "2026-12-13-am",
+   "order": 9,
+   "id": "2026-12-13-am-009"
+  },
+  {
+   "topic": "facts",
+   "kind": "fact",
+   "title": "'Robot' was a brother's suggestion",
+   "body": "The word 'robot' entered English through Karel Čapek's 1920 play R.U.R. Karel credited his brother Josef with the word, built from the Czech robota, meaning forced labour or drudgery.",
+   "q": "Which Czech word gave us 'robot', and what does it mean?",
+   "a": "Robota: forced labour or drudgery.",
+   "edition": "2026-12-13-am",
+   "order": 8,
+   "id": "2026-12-13-am-008"
+  },
+  {
+   "topic": "adhd",
+   "kind": "tip",
+   "title": "One song as a starting gun",
+   "body": "Pick a single song that only ever means 'begin'. Press play, start the task before the song ends, and let the song do the deciding for you.\nOver days, the cue gets wired to the action, and starting costs less willpower.",
+   "hook": "Wonder: what song would you choose as your start signal?",
+   "edition": "2026-12-13-am",
+   "order": 7,
+   "id": "2026-12-13-am-007"
+  },
+  {
+   "topic": "history",
+   "kind": "fact",
+   "title": "Krishna's Butter Ball at Mamallapuram",
+   "body": "On a smooth slope at Mamallapuram sits a granite boulder about six metres tall, estimated at roughly 250 tonnes, resting on what looks like far too small a base. Locals call it Krishna's Butter Ball, after the child Krishna who stole butter.\nIt has stayed put for centuries: friction and a low centre of gravity do the quiet work.",
+   "hook": "Wonder: how much of 'impossible' balance is just geometry we can't see?",
+   "edition": "2026-12-13-am",
+   "order": 6,
+   "id": "2026-12-13-am-006"
+  },
+  {
+   "topic": "craft",
+   "kind": "tip",
+   "title": "Java 8: Map.merge for counting",
+   "body": "Counting words used to take an if/else. Map.merge does it in one line:\n  counts.merge(word, 1, Integer::sum);\nIf the key is absent it stores 1; if present it combines old and new with the function. Return null from the function and the entry is removed.",
+   "q": "What happens in Map.merge if the remapping function returns null?",
+   "a": "The entry is removed from the map.",
+   "edition": "2026-12-13-am",
+   "order": 5,
+   "id": "2026-12-13-am-005"
+  },
+  {
+   "topic": "mind",
+   "kind": "idea",
+   "title": "Retrieval-induced forgetting",
+   "body": "Practising recall of some items can make related, unpractised items a little harder to recall later (Anderson, Bjork & Bjork, 1994). The brain sharpens what you rehearse by quieting its close neighbours.\nPractical upshot: when you review, sweep the whole topic lightly instead of drilling only your favourite three facts.",
+   "q": "Why review a whole topic rather than only a few favourite facts?",
+   "a": "Rehearsing some items can suppress recall of related unrehearsed ones (retrieval-induced forgetting).",
+   "edition": "2026-12-13-am",
+   "order": 4,
+   "id": "2026-12-13-am-004"
+  },
+  {
+   "topic": "chess",
+   "kind": "news",
+   "title": "Faustino Oro, Argentine champion at 13",
+   "body": "Thirteen-year-old GM Faustino Oro won the 101st Argentine Championship in La Plata, unbeaten with 9.5 out of 11. He is the youngest player ever to take Argentina's national title.",
+   "source": {
+    "name": "Chess.com",
+    "url": "https://www.chess.com/news/view/faustino-oro-youngest-argentinian-champion-2026"
+   },
+   "q": "What score did Faustino Oro make in the 101st Argentine Championship?",
+   "a": "9.5/11, unbeaten.",
+   "edition": "2026-12-13-am",
+   "order": 3,
+   "id": "2026-12-13-am-003"
+  },
+  {
+   "topic": "space",
+   "kind": "news",
+   "title": "Mira's storms may scatter the makings of planets",
+   "body": "Astronomers describe magnetic storms and a large eruption on Mira, a famous pulsing red giant. They suggest such outbursts are an overlooked way for dying stars to spread the dust and atoms that later build new stars and planets.\nThe calcium in your teeth was once part of a star; this is one more route it may have travelled.",
+   "source": {
+    "name": "ScienceDaily",
+    "url": "https://www.sciencedaily.com/releases/2026/12/261210215145.htm"
+   },
+   "hook": "Wonder: which star contributed the iron in your blood?",
+   "edition": "2026-12-13-am",
+   "order": 2,
+   "id": "2026-12-13-am-002"
+  },
+  {
+   "topic": "ai",
+   "kind": "news",
+   "title": "Letting a model say 'not enough evidence'",
+   "body": "A new preprint tested a simple change: give the model an explicit 'insufficient evidence' answer to choose. Across 3,069 questions, that one extra option cut the number of confidently wrong answers.\nThe first-principles lesson: if 'I don't know' isn't on the menu, a system will guess.",
+   "source": {
+    "name": "Sam on AI (Dec 12 brief)",
+    "url": "https://samonai.substack.com/p/ai-brief-december-12-2026"
+   },
+   "q": "What single option reduced confident wrong answers in the study?",
+   "a": "An explicit 'insufficient evidence' (abstain) choice.",
+   "edition": "2026-12-13-am",
+   "order": 1,
+   "id": "2026-12-13-am-001"
+  },
+  {
+   "topic": "writing",
+   "kind": "poem",
+   "title": "Sunday dawn, the meteor-tired sky",
+   "body": "The sky has been busy all night,\nthrowing small lights at the hills.\nNow it rests, pale and blameless,\nand the crows begin the accounts.",
+   "hook": "Wonder: what did the sky look like to the first person who stayed up just to watch it?",
+   "edition": "2026-12-13-am",
+   "order": 0,
+   "id": "2026-12-13-am-000"
+  },
   {
    "topic": "writing",
    "kind": "poem",
@@ -9703,344 +10040,6 @@
    "edition": "2026-11-28-pm",
    "order": 17,
    "id": "2026-11-28-pm-017"
-  },
-  {
-   "topic": "facts",
-   "kind": "fact",
-   "title": "The kiwi's enormous egg",
-   "body": "New Zealand's kiwi is about the size of a chicken, yet a female lays an egg that can be close to a fifth of her own body weight, one of the largest eggs for body size of any bird. The father usually does most of the sitting on it, for around two and a half months.",
-   "q": "Roughly what fraction of a female kiwi's weight can her egg be?",
-   "a": "Close to a fifth.",
-   "edition": "2026-11-28-pm",
-   "order": 16,
-   "id": "2026-11-28-pm-016"
-  },
-  {
-   "topic": "craft",
-   "kind": "idea",
-   "title": "Sliding-window rate limits",
-   "body": "A fixed window ('100 requests per minute, counting from :00') lets a client send 100 at 0:59 and 100 more at 1:00. A sliding window counts the last 60 seconds from right now instead. A cheap approximation keeps two counters, this minute and the last, and weights the old one by how much of it still overlaps the window.",
-   "hook": "Wonder: why might a fixed window let twice the allowed traffic through in two seconds?",
-   "edition": "2026-11-28-pm",
-   "order": 15,
-   "id": "2026-11-28-pm-015"
-  },
-  {
-   "topic": "chess",
-   "kind": "idea",
-   "title": "Why it's called the Petrov",
-   "body": "The defence 1.e4 e5 2.Nf3 Nf6 is named after Alexander Petrov, a nineteenth-century Russian master who analysed it, along with Carl Jaenisch. In many languages it is simply called the Russian Game. Black answers the attack on e5 by counter-attacking e4, and the symmetry it often produces has made it a favourite of players who want a solid, hard-to-crack position.",
-   "q": "What does Black do in the Petrov instead of defending the e5 pawn?",
-   "a": "Counter-attacks White's e4 pawn with 2...Nf6.",
-   "edition": "2026-11-28-pm",
-   "order": 14,
-   "id": "2026-11-28-pm-014"
-  },
-  {
-   "topic": "writing",
-   "kind": "story",
-   "title": "The tailor's last button",
-   "body": "Every Saturday Raman closed his shop at nine, but he always left one shirt unfinished on purpose, missing only its last button. 'So Monday has a beginning,' he told his granddaughter. Years later she ran the shop herself. On her first Saturday she sewed every button, looked at the finished rack, then quietly snipped one off and set it in the tin.",
-   "who": "Original",
-   "edition": "2026-11-28-pm",
-   "order": 13,
-   "id": "2026-11-28-pm-013"
-  },
-  {
-   "topic": "computing",
-   "kind": "fact",
-   "title": "Java was first called Oak",
-   "body": "In 1991 James Gosling and a small team at Sun Microsystems began the 'Green Project' to write software for consumer devices like set-top boxes. Gosling's new language was named Oak, reportedly after a tree outside his office. The name was already taken as a trademark, so in 1995 it launched to the world as Java.",
-   "q": "What was Java called before 1995?",
-   "a": "Oak.",
-   "edition": "2026-11-28-pm",
-   "order": 12,
-   "id": "2026-11-28-pm-012"
-  },
-  {
-   "topic": "wisdom",
-   "kind": "quote",
-   "title": "Knowing when",
-   "who": "Sun Tzu, The Art of War III (tr. Lionel Giles, 1910)",
-   "body": "He will win who knows when to fight and when not to fight.",
-   "edition": "2026-11-28-pm",
-   "order": 11,
-   "id": "2026-11-28-pm-011"
-  },
-  {
-   "topic": "space",
-   "kind": "news",
-   "title": "Progress 97 docks with the space station",
-   "body": "The uncrewed Progress 97 cargo ship docked with the International Space Station on 26 November, at the Earth-facing port of the Rassvet module, two days after launching from Baikonur. It brought about three tonnes of food, fuel and supplies, and will stay attached for about eight months. A Cygnus XL cargo ship is due to follow on Sunday.",
-   "q": "Roughly how long will Progress 97 stay docked at the ISS?",
-   "a": "About eight months.",
-   "source": {
-    "name": "Starlust",
-    "url": "https://starlust.org/space-weekly-recap-november-21-november-27-2026-key-stories-you-may-have-missed/"
-   },
-   "edition": "2026-11-28-pm",
-   "order": 10,
-   "id": "2026-11-28-pm-010"
-  },
-  {
-   "topic": "mind",
-   "kind": "idea",
-   "title": "The fresh start effect",
-   "body": "Hengchen Dai, Katherine Milkman and Jason Riis found that people are more likely to begin new goals at 'temporal landmarks': the start of a week, a month, a year, or just after a birthday. Google searches for 'diet' and gym visits both rise at these points. You can make your own landmark by naming one: 'From Monday, the first hour is for reading.'",
-   "q": "What do researchers call the boost in motivation at the start of a week or month?",
-   "a": "The fresh start effect.",
-   "edition": "2026-11-28-pm",
-   "order": 9,
-   "id": "2026-11-28-pm-009"
-  },
-  {
-   "topic": "ai",
-   "kind": "news",
-   "title": "AWS adds Nitro Sandboxes for isolated workloads",
-   "body": "Announced at KubeCon + CloudNativeCon, AWS Nitro Sandboxes create isolated compartments for containers inside a single EC2 instance, using the Nitro hypervisor. A confidential mode stops even the parent instance from looking inside. They run with EKS or ECS, which suits teams that want to give AI agents a safe place to run untrusted code.",
-   "hook": "Wonder: what is the smallest box an agent's code needs to run safely?",
-   "source": {
-    "name": "RIO Rundown",
-    "url": "https://riorundown.substack.com/p/ai-news-nov-28-2026-ai-infrastructure"
-   },
-   "edition": "2026-11-28-pm",
-   "order": 8,
-   "id": "2026-11-28-pm-008"
-  },
-  {
-   "topic": "facts",
-   "kind": "fact",
-   "title": "A cashew grows outside its fruit",
-   "body": "Each cashew nut hangs below a fleshy, pear-shaped 'cashew apple', in a kidney-shaped shell of its own. The apple is juicy and is eaten or made into drinks in places like Goa, while the nut has to be roasted out of its shell before it is safe to eat.",
-   "hook": "Wonder: why might a plant hang its seed outside the fruit?",
-   "edition": "2026-11-28-pm",
-   "order": 7,
-   "id": "2026-11-28-pm-007"
-  },
-  {
-   "topic": "history",
-   "kind": "fact",
-   "title": "U. V. Swaminatha Iyer, the manuscript hunter",
-   "body": "In the late 1800s many Sangam-era Tamil classics survived only on fragile palm leaves scattered across monasteries and family homes. U. V. Swaminatha Iyer spent decades travelling to find them, comparing copies line by line and printing careful editions, including Civaka Cintamani in 1887. Tamils still call him 'Tamil Thatha', grandfather of Tamil.",
-   "q": "What affectionate title is U. V. Swaminatha Iyer known by?",
-   "a": "Tamil Thatha, 'grandfather of Tamil'.",
-   "edition": "2026-11-28-pm",
-   "order": 6,
-   "id": "2026-11-28-pm-006"
-  },
-  {
-   "topic": "craft",
-   "kind": "tip",
-   "title": "Java: Collectors.groupingBy",
-   "body": "Collectors.groupingBy turns a stream into a Map of lists in one line: orders.stream().collect(groupingBy(Order::city)) gives Map<String, List<Order>>. Add a second collector to summarise each group instead, such as groupingBy(Order::city, counting()) for counts or summingInt(Order::qty) for totals.",
-   "q": "How do you get counts per key instead of lists with groupingBy?",
-   "a": "Pass a downstream collector: groupingBy(keyFn, Collectors.counting()).",
-   "edition": "2026-11-28-pm",
-   "order": 5,
-   "id": "2026-11-28-pm-005"
-  },
-  {
-   "topic": "adhd",
-   "kind": "tip",
-   "title": "Stop where you know what comes next",
-   "body": "When you pause a piece of work, stop just before an easy step, not at a neat finish. Leave a half-written sentence, a test you already know how to fix, or a note that says 'next: add the totals'. Tomorrow you start with something obvious to do, and starting is often the hardest part.",
-   "hook": "Wonder: what is the easy next step you could leave for tomorrow's you?",
-   "edition": "2026-11-28-pm",
-   "order": 4,
-   "id": "2026-11-28-pm-004"
-  },
-  {
-   "topic": "ai",
-   "kind": "news",
-   "title": "OS-Omni tests agents on six kinds of screens",
-   "body": "A new benchmark called OS-Omni measures computer-use agents across Windows, Ubuntu, macOS, iOS, Android and the web. The best agent reached an average success rate of 68.5%, against a human reference of 77.3%. Agents were noticeably weaker on Apple's iOS and macOS than elsewhere, a useful hint about where the training data is thin.",
-   "q": "On which platforms did computer-use agents do worst in OS-Omni?",
-   "a": "iOS and macOS.",
-   "source": {
-    "name": "AI Agent Store",
-    "url": "https://aiagentstore.ai/ai-agent-news/this-week"
-   },
-   "edition": "2026-11-28-pm",
-   "order": 3,
-   "id": "2026-11-28-pm-003"
-  },
-  {
-   "topic": "writing",
-   "kind": "poem",
-   "title": "Saturday, half past ten",
-   "body": "The week has put its shoes away.\nThe kettle ticks as it cools,\na moth considers the bulb\nand decides against it.\n\nNothing is due.\nEven the clock on the wall\nseems to be reading\nrather than counting.",
-   "who": "Original",
-   "edition": "2026-11-28-pm",
-   "order": 2,
-   "id": "2026-11-28-pm-002"
-  },
-  {
-   "topic": "space",
-   "kind": "news",
-   "title": "Webb finds a galaxy made of almost pristine gas",
-   "body": "A team led by Kimihiko Nakajima of Kanazawa University used Webb to study LAP1-B, a galaxy seen as it was about 800 million years after the Big Bang. A foreground galaxy cluster magnified it roughly 100 times, and more than 30 hours of spectroscopy showed oxygen at only about 1/240th of the Sun's level, the most chemically primitive star-forming galaxy found so far. Its unusual carbon-to-oxygen ratio matches what theory expects from the very first generation of stars.",
-   "q": "What natural 'lens' let Webb see the faint galaxy LAP1-B in detail?",
-   "a": "Gravitational lensing by a foreground galaxy cluster, magnifying it about 100 times.",
-   "source": {
-    "name": "ScienceDaily (Kanazawa University)",
-    "url": "https://www.sciencedaily.com/releases/2026/11/261126063322.htm"
-   },
-   "edition": "2026-11-28-pm",
-   "order": 1,
-   "id": "2026-11-28-pm-001"
-  },
-  {
-   "topic": "chess",
-   "kind": "news",
-   "title": "Geneva: Game 4 opens with a Petrov",
-   "body": "With the match level at 1.5–1.5 after three draws, Gukesh opened Game 4 with 1.e4 and Sindarov answered with the Petrov's Defence. After 3.d4 Nxe4 4.dxe5 d5 5.Be2, Sindarov spent about 18 minutes before 5...Nc6, and by 6...a6 the players had left every game in the Mega database behind. Game 5 follows on Sunday, with Sindarov back on the white side, again at 19:30 India time.",
-   "hook": "Wonder: why would a player spend 18 minutes on move five of a prepared opening?",
-   "source": {
-    "name": "ChessBase India",
-    "url": "https://chessbase.in/news-bites/game-4-starts-sindarov-goes-for-the-petrov"
-   },
-   "edition": "2026-11-28-pm",
-   "order": 0,
-   "id": "2026-11-28-pm-000"
-  },
-  {
-   "topic": "mind",
-   "kind": "recall",
-   "title": "Quick retrieval: this edition",
-   "body": "Try these from memory before scrolling back: Which two languages' routes gave us 'tea' and 'chai'? What does Java 21's list.reversed() return? Which river flows past Kodumanal? How many eyes does a honeybee have? What does change data capture read from?",
-   "edition": "2026-11-28-am",
-   "order": 30,
-   "id": "2026-11-28-am-030"
-  },
-  {
-   "topic": "writing",
-   "kind": "poem",
-   "title": "Late November",
-   "body": "The light comes later now\nand leaves before tea,\nso the lamps wake early\nand the windows turn to gold.\n\nNobody minds.\nThe evenings are longer\nfor reading.",
-   "edition": "2026-11-28-am",
-   "order": 29,
-   "id": "2026-11-28-am-029"
-  },
-  {
-   "topic": "facts",
-   "kind": "fact",
-   "title": "'Avocado' comes from Nahuatl",
-   "body": "The word traces back to ahuacatl, from Nahuatl, the language of the Aztecs. Spanish speakers turned it into aguacate, and English then reshaped that into avocado. Tomato took a similar path, from the Nahuatl tomatl.",
-   "q": "Which language gave English the word avocado?",
-   "a": "Nahuatl, via Spanish aguacate.",
-   "edition": "2026-11-28-am",
-   "order": 28,
-   "id": "2026-11-28-am-028"
-  },
-  {
-   "topic": "ai",
-   "kind": "news",
-   "title": "Shuffle the questions to catch a memorising model",
-   "body": "A write-up reproduces a neat test for benchmark contamination: give a model the test questions in their original order and in ten random orders. A model that has seen the test during training does noticeably better on the original order. In the demo, a deliberately contaminated small model scored a z-score of 5.7, while a clean one scored 0.1; above 3 is the warning sign.",
-   "hook": "Wonder: why would the order of questions matter to a model that truly understood them?",
-   "source": {
-    "name": "RIO Rundown",
-    "url": "https://riorundown.substack.com/p/ai-news-nov-27-2026-ai-infrastructure"
-   },
-   "edition": "2026-11-28-am",
-   "order": 27,
-   "id": "2026-11-28-am-027"
-  },
-  {
-   "topic": "craft",
-   "kind": "tip",
-   "title": "Java: Objects.requireNonNullElse",
-   "body": "Since Java 9, Objects.requireNonNullElse(value, fallback) returns value unless it is null, in which case you get the fallback. Its sibling requireNonNullElseGet takes a Supplier, so an expensive default is only built when needed. It reads more clearly than a ternary when all you want is a sensible default.",
-   "q": "Which variant should you use when the default is costly to build?",
-   "a": "Objects.requireNonNullElseGet, which takes a Supplier.",
-   "edition": "2026-11-28-am",
-   "order": 26,
-   "id": "2026-11-28-am-026"
-  },
-  {
-   "topic": "chess",
-   "kind": "news",
-   "title": "The London Chess Classic is under way",
-   "body": "The XTX Markets London Chess Classic began this week, and Nodirbek Abdusattorov and Woodward were among the round-one winners, Abdusattorov beating England's young grandmaster Shreyas Royal. With the World Championship in Geneva at the same time, chess fans have a full afternoon and evening of games to follow.",
-   "source": {
-    "name": "Chess.com",
-    "url": "https://www.chess.com/news"
-   },
-   "edition": "2026-11-28-am",
-   "order": 25,
-   "id": "2026-11-28-am-025"
-  },
-  {
-   "topic": "adhd",
-   "kind": "tip",
-   "title": "Think on paper",
-   "body": "Working memory is the mental desk where you hold numbers and steps while you use them, and with ADHD that desk can feel small. Give it an extension: jot the figures, the three options or the order of steps on a scrap of paper as you think. Your head then gets to do the comparing, not the remembering.",
-   "q": "Why does writing steps down help while you work through a problem?",
-   "a": "It offloads working memory, so attention can go to thinking rather than holding.",
-   "edition": "2026-11-28-am",
-   "order": 24,
-   "id": "2026-11-28-am-024"
-  },
-  {
-   "topic": "computing",
-   "kind": "fact",
-   "title": "The internet's switch-over day, 1983",
-   "body": "On 1 January 1983 the ARPANET switched from its original protocol, NCP, to TCP/IP in a single planned changeover. Machines that hadn't made the move simply couldn't talk to the network any more. Many people mark that day as the internet's quiet birthday, because the same protocols still carry this page to you.",
-   "hook": "Wonder: what makes a 'flag day' switch easier than a slow migration, and what makes it harder?",
-   "edition": "2026-11-28-am",
-   "order": 23,
-   "id": "2026-11-28-am-023"
-  },
-  {
-   "topic": "wisdom",
-   "kind": "quote",
-   "title": "Like the earth",
-   "who": "Thirukkural 151 (own rendering)",
-   "body": "The earth holds up even those who dig into it. In the same way, the best course is to bear with those who belittle us.",
-   "edition": "2026-11-28-am",
-   "order": 22,
-   "id": "2026-11-28-am-022"
-  },
-  {
-   "topic": "history",
-   "kind": "fact",
-   "title": "Nalanda, a university of the ancient world",
-   "body": "Nalanda in Bihar grew into a great centre of learning from the fifth century CE, with lecture halls, libraries and monasteries for thousands of students. The Chinese traveller Xuanzang studied there in the seventh century and wrote about its teachers and debates. Its excavated red-brick ruins are now a UNESCO World Heritage Site.",
-   "q": "Which Chinese traveller studied at Nalanda in the seventh century?",
-   "a": "Xuanzang.",
-   "edition": "2026-11-28-am",
-   "order": 21,
-   "id": "2026-11-28-am-021"
-  },
-  {
-   "topic": "mind",
-   "kind": "idea",
-   "title": "Storage strength and retrieval strength",
-   "body": "Robert and Elizabeth Bjork describe two strengths for every memory: how deeply it is stored and how easily it comes to mind right now. Rereading boosts the second, which feels good but fades. Recalling something after you have half-forgotten it grows the first. That is why a struggle to remember is often a sign that learning is happening.",
-   "hook": "Wonder: what did you half-forget this week that is worth recalling today?",
-   "edition": "2026-11-28-am",
-   "order": 20,
-   "id": "2026-11-28-am-020"
-  },
-  {
-   "topic": "space",
-   "kind": "fact",
-   "title": "Spica is two stars",
-   "body": "Spica looks like one bright point, but it is two hot blue stars orbiting each other in about four days. They are so close that each is pulled into a slight egg shape, and the pair's light varies a little as they turn. They sit roughly 250 light-years away.",
-   "q": "How long do Spica's two stars take to orbit each other?",
-   "a": "About four days.",
-   "edition": "2026-11-28-am",
-   "order": 19,
-   "id": "2026-11-28-am-019"
-  },
-  {
-   "topic": "writing",
-   "kind": "story",
-   "title": "The library card",
-   "body": "Meena found her grandfather's library card tucked inside a book on stars. It was stamped with dates from 1974, and every book was about the sky. She took the card to the counter. The librarian smiled, typed slowly, and said the account was still open. Meena borrowed the first book on the list and walked home looking up.",
-   "edition": "2026-11-28-am",
-   "order": 18,
-   "id": "2026-11-28-am-018"
   }
  ]
 }
