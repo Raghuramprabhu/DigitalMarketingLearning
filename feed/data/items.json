@@ -1,6 +1,347 @@
 {
- "updated": "2026-12-13T02:18:15+00:00",
+ "updated": "2026-12-13T17:15:05+00:00",
  "items": [
+  {
+   "topic": "mind",
+   "kind": "recall",
+   "title": "Quick retrieval: this edition",
+   "body": "Three quick questions from this edition. Try answering before peeking.",
+   "q": "(1) How far apart are the two black holes in MG B2016+112? (2) In what year did Turing describe his imaginary machine? (3) What does 'avatāra' mean?",
+   "a": "(1) About 570 light-years. (2) 1936. (3) Descent.",
+   "edition": "2026-12-13-pm",
+   "order": 29,
+   "id": "2026-12-13-pm-029"
+  },
+  {
+   "topic": "writing",
+   "kind": "poem",
+   "title": "Night, the tuning fork",
+   "body": "Strike it once on the knee\nand hold it to the ear.\nOne clean note, no hurry,\nthinning into the room\nlike a thought that knows\nexactly what it is.",
+   "edition": "2026-12-13-pm",
+   "order": 28,
+   "id": "2026-12-13-pm-028"
+  },
+  {
+   "topic": "wisdom",
+   "kind": "quote",
+   "title": "Think, then act",
+   "body": "Weigh it first, then begin. To begin and then weigh it is a fault.",
+   "who": "Thirukkural 467 (own rendering)",
+   "edition": "2026-12-13-pm",
+   "order": 27,
+   "id": "2026-12-13-pm-027"
+  },
+  {
+   "topic": "ai",
+   "kind": "tip",
+   "title": "Ask the agent for a three-line plan of its tests",
+   "body": "Before an agent writes code, ask: 'In three lines, how will you know this works?' The answer reveals whether it understood the goal, and gives you a checklist to hold its final report against.\nA plan for checking is often more telling than a plan for building.",
+   "hook": "Wonder: how would you prove to a stranger that your last task was really done?",
+   "edition": "2026-12-13-pm",
+   "order": 26,
+   "id": "2026-12-13-pm-026"
+  },
+  {
+   "topic": "computing",
+   "kind": "fact",
+   "title": "Moore's law began as a magazine article, 1965",
+   "body": "In 1965 Gordon Moore wrote an article for Electronics magazine predicting that the number of components on a chip would double every year for at least a decade. In 1975 he revised it to roughly every two years.\nIt was an observation and a forecast, not a law of nature, but the industry treated it as a target and kept it going for decades.",
+   "q": "In 1975, what doubling period did Gordon Moore revise his forecast to?",
+   "a": "About every two years.",
+   "edition": "2026-12-13-pm",
+   "order": 25,
+   "id": "2026-12-13-pm-025"
+  },
+  {
+   "topic": "chess",
+   "kind": "idea",
+   "title": "Absolute pins and relative pins",
+   "body": "A pin freezes a piece because something more valuable stands behind it on the same line.\nIf that something is the king, it is an absolute pin: the pinned piece may not legally move off the line. If it is the queen or a rook, it is a relative pin: the piece can move, but it will cost you.\nBefore you count on a pinned piece staying put, check which kind it is.",
+   "q": "What makes a pin 'absolute'?",
+   "a": "The piece behind is the king, so the pinned piece legally can't move off the line.",
+   "edition": "2026-12-13-pm",
+   "order": 24,
+   "id": "2026-12-13-pm-024"
+  },
+  {
+   "topic": "craft",
+   "kind": "idea",
+   "title": "Optimistic locking: a version number keeps the peace",
+   "body": "Instead of locking a row while a user edits it, store a version column. Update with:\n  UPDATE item SET ..., version = version + 1 WHERE id = ? AND version = ?\nIf zero rows change, someone else saved first: re-read and try again. In JPA, a field marked @Version does this for you.\nIt fits best when conflicts are rare and holding locks would waste time.",
+   "q": "In optimistic locking, what does an update that changes zero rows tell you?",
+   "a": "Someone else updated the row first (the version no longer matches).",
+   "edition": "2026-12-13-pm",
+   "order": 23,
+   "id": "2026-12-13-pm-023"
+  },
+  {
+   "topic": "facts",
+   "kind": "fact",
+   "title": "The cashew hangs below its 'apple'",
+   "body": "A cashew nut grows inside a kidney-shaped shell that dangles from the bottom of a fleshy, pear-like cashew apple. The 'apple' is really a swollen stalk, and in Goa its juice is used to make feni.\nOne fruit-looking thing, and the part we prize is the little hook underneath.",
+   "hook": "Wonder: what would a fruit bowl look like if we kept the cashew apples too?",
+   "edition": "2026-12-13-pm",
+   "order": 22,
+   "id": "2026-12-13-pm-022"
+  },
+  {
+   "topic": "history",
+   "kind": "fact",
+   "title": "Music written on a rock at Kudumiyanmalai",
+   "body": "On a rock face at Kudumiyanmalai in Pudukkottai district, Tamil Nadu, an inscription from around the 7th century CE records musical notes and patterns, often attributed to the Pallava king Mahendravarman I. It is one of the oldest known written records of music notation in India.",
+   "q": "What does the Kudumiyanmalai inscription record?",
+   "a": "Musical notation (notes and patterns), from around the 7th century CE.",
+   "edition": "2026-12-13-pm",
+   "order": 21,
+   "id": "2026-12-13-pm-021"
+  },
+  {
+   "topic": "mind",
+   "kind": "idea",
+   "title": "Soft fascination: why a window helps",
+   "body": "Rachel and Stephen Kaplan's Attention Restoration Theory proposes that focused work tires a limited kind of attention, while natural scenes such as leaves moving or clouds drifting hold us gently ('soft fascination') and let it recover.\nThe research is still debated, but the experiment costs nothing: between tasks, look at something green for a few minutes instead of a screen.",
+   "hook": "Wonder: what is the most restful thing you can see from where you sit right now?",
+   "edition": "2026-12-13-pm",
+   "order": 20,
+   "id": "2026-12-13-pm-020"
+  },
+  {
+   "topic": "writing",
+   "kind": "idea",
+   "title": "End on an image, not a moral",
+   "body": "When a story is nearly done, the urge is to explain what it meant. Resist it. End on one concrete picture (a door left open, a single note ringing out) and let the reader find the meaning themselves.\nA meaning the reader finds stays longer than one they are handed.",
+   "q": "Why end a story on an image rather than a stated lesson?",
+   "a": "The reader discovers the meaning themselves, and it lasts longer.",
+   "edition": "2026-12-13-pm",
+   "order": 19,
+   "id": "2026-12-13-pm-019"
+  },
+  {
+   "topic": "space",
+   "kind": "fact",
+   "title": "The universe's free magnifying glasses",
+   "body": "Einstein's general relativity says mass bends the path of light. During the 1919 solar eclipse, astronomers measured starlight bending around the Sun, just as predicted.\nToday a whole galaxy can act as a lens, stretching and brightening something far behind it. That is how astronomers could tell apart two black holes only 570 light-years apart, almost 12 billion light-years away.",
+   "q": "Which 1919 event confirmed that gravity bends light?",
+   "a": "A total solar eclipse, when starlight near the Sun was measured bending.",
+   "edition": "2026-12-13-pm",
+   "order": 18,
+   "id": "2026-12-13-pm-018"
+  },
+  {
+   "topic": "adhd",
+   "kind": "tip",
+   "title": "Start with the easiest bit, not the first bit",
+   "body": "Tasks don't have to be done in reading order. Write the conclusion before the introduction, fill in the easy rows of the spreadsheet first, wash the cups before the pan.\nAn easy win builds momentum, and momentum is what carries you into the hard part.",
+   "hook": "Wonder: which part of today's big task would take you under five minutes?",
+   "edition": "2026-12-13-pm",
+   "order": 17,
+   "id": "2026-12-13-pm-017"
+  },
+  {
+   "topic": "ai",
+   "kind": "news",
+   "title": "Datasette Agent learns to write GraphQL",
+   "body": "Simon Willison released datasette-graphql 3.2a0, which adds a GraphQL endpoint over SQLite data in Datasette and now lets Datasette Agent help build the queries. It is Day 11 of his Datasette advent series of small, steady releases.",
+   "source": {
+    "name": "Simon Willison's Weblog",
+    "url": "https://simonwillison.net/2026/Dec/11/adding-graphql-support-to-datasette/"
+   },
+   "hook": "Wonder: what would you build if every small database came with a helper who could write its queries?",
+   "edition": "2026-12-13-pm",
+   "order": 16,
+   "id": "2026-12-13-pm-016"
+  },
+  {
+   "topic": "craft",
+   "kind": "tip",
+   "title": "Java 8: Collectors.joining with brackets",
+   "body": "To print a list nicely you don't need a StringBuilder loop:\n  names.stream().collect(Collectors.joining(\", \", \"[\", \"]\"))\nThe three arguments are the delimiter, the prefix and the suffix. An empty stream gives just \"[]\". For a simple join without brackets, String.join(\", \", names) is even shorter.",
+   "q": "What are the three arguments of Collectors.joining?",
+   "a": "Delimiter, prefix, suffix.",
+   "edition": "2026-12-13-pm",
+   "order": 15,
+   "id": "2026-12-13-pm-015"
+  },
+  {
+   "topic": "wisdom",
+   "kind": "quote",
+   "title": "Few things",
+   "body": "Occupy thyself with few things, says the philosopher, if thou wouldst be tranquil.",
+   "who": "Marcus Aurelius, Meditations 4.24 (tr. George Long)",
+   "edition": "2026-12-13-pm",
+   "order": 14,
+   "id": "2026-12-13-pm-014"
+  },
+  {
+   "topic": "chess",
+   "kind": "news",
+   "title": "Hastings holds its 100th winter congress",
+   "body": "The 100th Hastings International Chess Congress runs from 28 December to 5 January in Hastings, England, with its Masters tournament alongside sections for all strengths. The winter tradition dates back to 1920/21, and the town's chess fame to the great tournament of 1895, won by the young American Harry Nelson Pillsbury ahead of Chigorin, Lasker, Tarrasch and Steinitz.",
+   "source": {
+    "name": "ChessBase",
+    "url": "https://en.chessbase.com/post/upcoming-tournaments-and-events-6"
+   },
+   "q": "Who won the famous Hastings tournament of 1895?",
+   "a": "Harry Nelson Pillsbury.",
+   "edition": "2026-12-13-pm",
+   "order": 13,
+   "id": "2026-12-13-pm-013"
+  },
+  {
+   "topic": "computing",
+   "kind": "fact",
+   "title": "Turing's imaginary machine, 1936",
+   "body": "In 1936, aged 24, Alan Turing wrote 'On Computable Numbers', a paper about what can be calculated at all. To answer it he imagined a machine with an endless paper tape, a head that reads and writes one symbol at a time, and a short table of rules.\nNo such machine was built. It didn't need to be: almost every computer since is, in principle, a fast version of that thought experiment.",
+   "hook": "Wonder: how much can a mind build with only paper, a pencil and a very clear question?",
+   "edition": "2026-12-13-pm",
+   "order": 12,
+   "id": "2026-12-13-pm-012"
+  },
+  {
+   "topic": "space",
+   "kind": "news",
+   "title": "Hot Jupiters grew fat on rocky snacks",
+   "body": "James Webb spectra of seven hot Jupiters suggest each planet gained most of its carbon, oxygen and other heavy elements by swallowing small rocky and icy bodies (planetesimals) rather than from gas alone. The BOWIE-ALIGN team, led from the Max Planck Institute for Astronomy and Imperial College London, has secured more Webb time to widen the sample.",
+   "source": {
+    "name": "ScienceDaily (Max Planck Institute for Astronomy)",
+    "url": "https://www.sciencedaily.com/releases/2026/12/261207182456.htm"
+   },
+   "q": "According to the Webb study, where did these hot Jupiters get most of their heavy elements?",
+   "a": "From swallowing planetesimals (small rocky and icy bodies).",
+   "edition": "2026-12-13-pm",
+   "order": 11,
+   "id": "2026-12-13-pm-011"
+  },
+  {
+   "topic": "writing",
+   "kind": "story",
+   "title": "The tuner's last note",
+   "body": "The piano tuner worked through the house in silence, one key at a time, while the family pretended not to listen.\nWhen he finished he played nothing grand, only a single middle C, and let it ring until it was gone.\n'That's the one I tune for,' he told the little girl. 'All the others just have to agree with it.'",
+   "edition": "2026-12-13-pm",
+   "order": 10,
+   "id": "2026-12-13-pm-010"
+  },
+  {
+   "topic": "mind",
+   "kind": "idea",
+   "title": "The Einstellung effect: when the old trick blinds you",
+   "body": "In Abraham Luchins's 1942 water-jar experiments, people who first solved several puzzles with a long formula kept using it on later puzzles that had a much simpler answer. Many missed the easy route entirely.\nA method that worked can quietly narrow what you see. When stuck, ask: 'If I had never solved one of these before, what would I try?'",
+   "q": "What is the Einstellung effect?",
+   "a": "A familiar solution method blocks you from seeing a simpler or better one.",
+   "edition": "2026-12-13-pm",
+   "order": 9,
+   "id": "2026-12-13-pm-009"
+  },
+  {
+   "topic": "facts",
+   "kind": "fact",
+   "title": "'Avatar' means 'descent'",
+   "body": "The word 'avatar' comes from the Sanskrit avatāra, 'descent' or 'crossing down', from ava (down) and tṛ (to cross). It first meant a god descending to Earth in a bodily form, as Vishnu does in his avatars.\nSo every profile picture is, in its own small way, you crossing down into the internet.",
+   "q": "What does the Sanskrit 'avatāra' literally mean?",
+   "a": "Descent, a crossing down.",
+   "edition": "2026-12-13-pm",
+   "order": 8,
+   "id": "2026-12-13-pm-008"
+  },
+  {
+   "topic": "ai",
+   "kind": "news",
+   "title": "Midjourney V9 sketches while you type",
+   "body": "Midjourney made V9 its default image model on 9 December. It starts showing live previews in the prompt bar as you type (rolling out gradually), accepts prompts up to four times longer than V8.2, adds a Thinking mode, and brings an upscaler that enlarges images to 4,096 pixels.",
+   "source": {
+    "name": "The Neuron",
+    "url": "https://www.theneuron.ai/news/midjourney-v9-live-image-previews/"
+   },
+   "hook": "Wonder: does seeing the picture form as you type change what you decide to ask for?",
+   "edition": "2026-12-13-pm",
+   "order": 7,
+   "id": "2026-12-13-pm-007"
+  },
+  {
+   "topic": "history",
+   "kind": "fact",
+   "title": "Nalanda, a university of the 5th century",
+   "body": "In what is now Bihar, Nalanda grew from around the 5th century CE, under Gupta-era patronage, into one of the world's earliest residential centres of learning, with libraries, lecture halls and dormitories for monks and students. The Chinese pilgrim Xuanzang studied there in the 7th century and wrote about it at length.\nIts excavated ruins became a UNESCO World Heritage Site in 2016.",
+   "hook": "Wonder: what would a timetable at Nalanda have looked like?",
+   "edition": "2026-12-13-pm",
+   "order": 6,
+   "id": "2026-12-13-pm-006"
+  },
+  {
+   "topic": "craft",
+   "kind": "idea",
+   "title": "Sliding windows: rate limits without the edge burst",
+   "body": "A fixed-window limiter (100 requests per minute, reset at :00) has a blind spot: a client can send 100 at 0:59 and 100 more at 1:00, which is 200 in two seconds.\nA sliding window looks back over the last 60 seconds from now, either by keeping timestamps (exact) or by blending the current and previous window counts (cheap and close enough). The limit then means what it says at every moment.",
+   "q": "Why can a fixed-window rate limiter let through about twice the limit?",
+   "a": "A client can burst at the end of one window and again at the start of the next.",
+   "edition": "2026-12-13-pm",
+   "order": 5,
+   "id": "2026-12-13-pm-005"
+  },
+  {
+   "topic": "chess",
+   "kind": "news",
+   "title": "Nakamura wins a Bullet Brawl by 103 points",
+   "body": "Hikaru Nakamura won Chess.com's 12 December Bullet Brawl arena with 260 points, including a streak of 31 straight wins, finishing a record 103 points ahead of Emin Ohanyan (157). It was his 11th Chess.com titled-event win in a row.",
+   "source": {
+    "name": "Chess.com",
+    "url": "https://www.chess.com/news/view/hikaru-nakamura-wins-bullet-brawl-dec-12-2026"
+   },
+   "q": "How many consecutive wins did Nakamura string together in the 12 December Bullet Brawl?",
+   "a": "31.",
+   "edition": "2026-12-13-pm",
+   "order": 4,
+   "id": "2026-12-13-pm-004"
+  },
+  {
+   "topic": "adhd",
+   "kind": "tip",
+   "title": "Rename the task as its first action",
+   "body": "'Taxes' is a fog. 'Find last year's Form 16 in the email' is a step.\nWhen a to-do sits untouched for days, rewrite it as the first physical action, starting with a verb. The brain resists vague clouds far more than it resists small, visible moves.",
+   "q": "How do you rewrite a stuck to-do so it's easier to start?",
+   "a": "As its first physical action, starting with a verb.",
+   "edition": "2026-12-13-pm",
+   "order": 3,
+   "id": "2026-12-13-pm-003"
+  },
+  {
+   "topic": "space",
+   "kind": "news",
+   "title": "Two giant black holes, only 570 light-years apart",
+   "body": "Using NASA's Chandra X-ray Observatory and the VLT, astronomers confirmed two supermassive black holes in the system MG B2016+112 sitting just 570 light-years apart, seen as they were when the universe was about two billion years old. That is the closest confirmed pair from such an early time. A foreground galaxy's gravity acted as a natural magnifying lens, and the pair may merge in roughly two billion years.",
+   "source": {
+    "name": "ScienceDaily (NASA Chandra)",
+    "url": "https://www.sciencedaily.com/releases/2026/12/261209235644.htm"
+   },
+   "hook": "Wonder: what will that merger's gravitational ripples feel like to whoever is listening, billions of years from now?",
+   "edition": "2026-12-13-pm",
+   "order": 2,
+   "id": "2026-12-13-pm-002"
+  },
+  {
+   "topic": "ai",
+   "kind": "news",
+   "title": "Thinking Machines opens the raw Inkling 2 Mini",
+   "body": "Thinking Machines Lab released Inkling 2 Mini Base under Apache 2.0: the pretrained checkpoint before any chat tuning, meant for researchers and fine-tuners. It has 26.4 billion parameters but only about 5.4 billion active per token, and its middle 12 layers are run three times with shared weights, a 'looped' design that gets more thinking out of the same parameters.",
+   "source": {
+    "name": "Thinking Machines model card",
+    "url": "https://thinkingmachines.ai/model-card/inkling-2-mini-base/"
+   },
+   "q": "What is unusual about the middle layers of Inkling 2 Mini Base?",
+   "a": "Its middle 12 layers run three times with shared weights (a looped design).",
+   "edition": "2026-12-13-pm",
+   "order": 1,
+   "id": "2026-12-13-pm-001"
+  },
+  {
+   "topic": "writing",
+   "kind": "poem",
+   "title": "Sunday night, the Geminids again",
+   "body": "Second night of falling lights.\nThe neighbour's dog has given up barking at them.\nI keep one eye on the sky\nand one on the tea going cold,\nand both are fine with it.",
+   "edition": "2026-12-13-pm",
+   "order": 0,
+   "id": "2026-12-13-pm-000"
+  },
   {
    "topic": "writing",
    "kind": "poem",
@@ -9708,338 +10049,6 @@
    "edition": "2026-11-29-am",
    "order": 16,
    "id": "2026-11-29-am-016"
-  },
-  {
-   "topic": "craft",
-   "kind": "idea",
-   "title": "Leader leases: a time limit on being in charge",
-   "body": "In a cluster that needs one leader, the leader can hold a lease: a promise from the others that it is in charge until a set time, which it keeps renewing. If it goes quiet, the lease simply runs out and a new leader can be chosen, with no need to prove the old one has stopped. Allow a safety margin for clock drift, and pair leases with fencing tokens so a slow old leader can't write after its time is up.",
-   "q": "What happens to a lease when the leader stops renewing it?",
-   "a": "It expires, and the cluster can safely choose a new leader.",
-   "edition": "2026-11-29-am",
-   "order": 15,
-   "id": "2026-11-29-am-015"
-  },
-  {
-   "topic": "mind",
-   "kind": "idea",
-   "title": "The Ben Franklin effect",
-   "body": "Benjamin Franklin wrote that he won over a cool rival by asking to borrow a rare book from him, then returning it with thanks. The rival became friendly afterwards. A 1969 study found something similar: people who had done someone a favour tended to like that person more. Letting someone help you can be a gift to them too.",
-   "hook": "Wonder: who might enjoy being asked for a small favour this week?",
-   "edition": "2026-11-29-am",
-   "order": 14,
-   "id": "2026-11-29-am-014"
-  },
-  {
-   "topic": "chess",
-   "kind": "idea",
-   "title": "The Saavedra position",
-   "body": "White: king b6, pawn c6. Black: king a1, rook d5. White plays 1.c7 and the rook chases the king with checks: 1…Rd6+ 2.Kb5 Rd5+ 3.Kb4 Rd4+ 4.Kb3 Rd3+ 5.Kc2. Now 5…Rd4! sets a trap: if 6.c8=Q, then 6…Rc4+ and 7.Qxc4 is stalemate. Fernando Saavedra, a priest in Glasgow, found the answer in 1895: 6.c8=R!, threatening Ra8 mate. After 6…Ra4 7.Kb3 the rook is attacked and mate on c1 is threatened at once, so White wins.",
-   "q": "In the Saavedra position, which piece does White promote to, and why?",
-   "a": "A rook, because a queen would allow a stalemate trick.",
-   "edition": "2026-11-29-am",
-   "order": 13,
-   "id": "2026-11-29-am-013"
-  },
-  {
-   "topic": "writing",
-   "kind": "idea",
-   "title": "End the scene one beat after the change",
-   "body": "A scene usually turns on a single change: a secret told, a door closed, a decision made. Let the scene end just after that change, on a small reaction, instead of carrying on to tidy everything up. The reader walks into the next scene still carrying the moment, which is exactly where you want them.",
-   "q": "Where should a scene usually end?",
-   "a": "Just after its key change, on a small reaction, before everything is tidied up.",
-   "edition": "2026-11-29-am",
-   "order": 12,
-   "id": "2026-11-29-am-012"
-  },
-  {
-   "topic": "ai",
-   "kind": "news",
-   "title": "OpenAI's GPT-Live-1.1 for voice agents",
-   "body": "OpenAI has released GPT-Live-1.1, a model tuned for voice agents: assistants you talk to out loud, which need to respond quickly and handle interruptions the way a person on the phone would. Voice is slowly becoming its own branch of model design rather than text with a speaker attached.",
-   "source": {
-    "name": "AI Agents Directory, news brief 28 Nov 2026",
-    "url": "https://aiagentsdirectory.com/news/ai-agents-news-brief-november-28-2026"
-   },
-   "edition": "2026-11-29-am",
-   "order": 11,
-   "id": "2026-11-29-am-011"
-  },
-  {
-   "topic": "wisdom",
-   "kind": "quote",
-   "title": "Be such",
-   "who": "Marcus Aurelius, Meditations 10.16 (tr. George Long)",
-   "body": "No longer talk at all about the kind of man that a good man ought to be, but be such.",
-   "edition": "2026-11-29-am",
-   "order": 10,
-   "id": "2026-11-29-am-010"
-  },
-  {
-   "topic": "computing",
-   "kind": "fact",
-   "title": "LEO, the tea-shop computer",
-   "body": "The first computer to run routine business work belonged to J. Lyons & Co., a British firm famous for its tea shops and cakes. Their own machine, LEO I, ran its first regular office job in November 1951: working out the value of the bakeries' output. A catering company had decided that what it really needed was faster arithmetic, and built a computer to get it.",
-   "q": "What was LEO I's first regular job?",
-   "a": "Valuing the output of J. Lyons' bakeries, from November 1951.",
-   "edition": "2026-11-29-am",
-   "order": 9,
-   "id": "2026-11-29-am-009"
-  },
-  {
-   "topic": "facts",
-   "kind": "fact",
-   "title": "The platypus glows under UV light",
-   "body": "Shine ultraviolet light on a platypus and its brown fur gives off a soft blue-green glow. Researchers reported this in 2020 after checking museum specimens. Nobody is yet sure whether it does anything useful for the animal, which is mostly active at dusk and night.",
-   "q": "What colour does platypus fur glow under UV light?",
-   "a": "A blue-green glow.",
-   "edition": "2026-11-29-am",
-   "order": 8,
-   "id": "2026-11-29-am-008"
-  },
-  {
-   "topic": "history",
-   "kind": "fact",
-   "title": "Ajanta, found again in 1819",
-   "body": "The Ajanta caves in Maharashtra are about thirty Buddhist halls and monasteries cut into a horseshoe-shaped cliff above the Waghora river, made in phases from roughly the 2nd century BCE to the late 5th century CE. Their paintings of the Buddha's lives are among the finest surviving from ancient India. After centuries hidden by forest, they were noticed in 1819 by a British cavalry officer, John Smith, who left his name scratched in Cave 10. They became a UNESCO World Heritage Site in 1983.",
-   "hook": "Wonder: how do paint colours survive 1,500 years in a cave?",
-   "edition": "2026-11-29-am",
-   "order": 7,
-   "id": "2026-11-29-am-007"
-  },
-  {
-   "topic": "craft",
-   "kind": "idea",
-   "title": "Java: Collectors.partitioningBy",
-   "body": "When you want to split a stream into two groups by a yes/no test, use partitioningBy instead of groupingBy:\n\nMap<Boolean, List<Order>> split = orders.stream()\n    .collect(Collectors.partitioningBy(o -> o.total() > 1000));\n\nThe result always has both keys, true and false, even if one list is empty, so split.get(false) never returns null. It also takes a second collector, e.g. partitioningBy(test, counting()).",
-   "q": "What does partitioningBy guarantee that groupingBy doesn't?",
-   "a": "Both keys, true and false, are always present in the map.",
-   "edition": "2026-11-29-am",
-   "order": 6,
-   "id": "2026-11-29-am-006"
-  },
-  {
-   "topic": "adhd",
-   "kind": "tip",
-   "title": "Have a minimum-day plan",
-   "body": "Decide in advance what a 'minimum day' looks like: perhaps eat, drink some water, reply to one message, and step outside for five minutes. On low-energy days you do the minimum and call it a win, instead of losing the whole day to guilt about the full list. Good days still have the full plan.",
-   "q": "What is a minimum-day plan for?",
-   "a": "A small, pre-decided list that counts as a successful day when energy is low.",
-   "edition": "2026-11-29-am",
-   "order": 5,
-   "id": "2026-11-29-am-005"
-  },
-  {
-   "topic": "space",
-   "kind": "news",
-   "title": "Not every gap in a planet-forming disk is a planet",
-   "body": "ALMA has photographed dozens of dusty disks around young stars, many striped with bright rings and dark gaps. The tempting reading is that each gap marks a young planet clearing its path. New research argues that some gaps can form without any planet at all, so astronomers will need more than a gap to claim a hidden world.",
-   "hook": "Wonder: what else, besides a planet, could sweep a lane through dust?",
-   "source": {
-    "name": "Universe Today",
-    "url": "https://www.universetoday.com/articles/all-the-gaps-we-see-in-protoplanetary-disks-arent-from-planets"
-   },
-   "edition": "2026-11-29-am",
-   "order": 4,
-   "id": "2026-11-29-am-004"
-  },
-  {
-   "topic": "writing",
-   "kind": "poem",
-   "title": "Sunday, the slow idli steam",
-   "who": "Original",
-   "body": "The lid rattles once,\nthen settles to a soft hum.\nNobody is late.\nOn the window, a fog of breakfast\nthat the morning slowly wipes away.",
-   "edition": "2026-11-29-am",
-   "order": 3,
-   "id": "2026-11-29-am-003"
-  },
-  {
-   "topic": "ai",
-   "kind": "news",
-   "title": "Firefox lets you pick Mistral as its AI model",
-   "body": "Mozilla has added Mistral's open-weight Small 4 model as a choice inside Firefox's Smart Window, so people using the browser's built-in AI features can select which model answers them. It's a small step toward assistants where the model is a setting you choose, not a fixed part of the product.",
-   "source": {
-    "name": "AI Agents Directory, news brief 28 Nov 2026",
-    "url": "https://aiagentsdirectory.com/news/ai-agents-news-brief-november-28-2026"
-   },
-   "edition": "2026-11-29-am",
-   "order": 2,
-   "id": "2026-11-29-am-002"
-  },
-  {
-   "topic": "mind",
-   "kind": "idea",
-   "title": "Skill grows in the short rests",
-   "body": "In NIH studies of people learning a short typing sequence, much of the early improvement showed up across the brief rests between practice rounds rather than during the typing itself. Brain recordings suggested the sequence was being quietly replayed, many times faster, while people sat still. A pause in practice isn't wasted time; it may be where some of the learning sets.",
-   "hook": "Wonder: what is your brain rehearsing while you look out of the window?",
-   "edition": "2026-11-29-am",
-   "order": 1,
-   "id": "2026-11-29-am-001"
-  },
-  {
-   "topic": "chess",
-   "kind": "news",
-   "title": "Geneva: 2–2 after four draws, Game 5 today",
-   "body": "Gukesh and Javokhir Sindarov drew Game 4 of their World Championship match on Saturday, so the score is level at 2–2 after four games. Game 5 is today, Sunday, at 3 pm Geneva time (7:30 pm IST), with Sindarov playing White. The match runs to 14 classical games, and the first player to 7.5 points takes the title.",
-   "q": "How many points does a player need to win the 14-game Geneva match?",
-   "a": "7.5 points.",
-   "source": {
-    "name": "Particle",
-    "url": "https://particle.news/story/gukesh-and-sindarov-still-locked-at-2-2-after-four-consecutive-draws"
-   },
-   "edition": "2026-11-29-am",
-   "order": 0,
-   "id": "2026-11-29-am-000"
-  },
-  {
-   "topic": "mind",
-   "kind": "recall",
-   "title": "Quick retrieval: this edition",
-   "body": "Try these from memory before scrolling back: What was Java called before 1995? What does zugzwang mean? Which Tamil scholar is called Tamil Thatha? What magnified the galaxy LAP1-B for Webb? What's the 'fresh start effect'?",
-   "edition": "2026-11-28-pm",
-   "order": 30,
-   "id": "2026-11-28-pm-030"
-  },
-  {
-   "topic": "writing",
-   "kind": "poem",
-   "title": "Night, the last train's hum",
-   "body": "Far off, the last train\nhums along its rail,\na long low note\nthe whole town hears without listening.\n\nThen only the crickets,\nkeeping the tempo\nthe train has handed them.",
-   "who": "Original",
-   "edition": "2026-11-28-pm",
-   "order": 29,
-   "id": "2026-11-28-pm-029"
-  },
-  {
-   "topic": "facts",
-   "kind": "fact",
-   "title": "The axolotl regrows itself",
-   "body": "The axolotl, a smiling salamander from the lakes around Mexico City, can regrow lost limbs, parts of its spinal cord and even parts of its heart and eyes. Unusually, it often stays in its gilled, water-dwelling young form all its life, with feathery gills fanning out from its head.",
-   "q": "Where do wild axolotls come from?",
-   "a": "The lakes and canals around Mexico City, such as Xochimilco.",
-   "edition": "2026-11-28-pm",
-   "order": 28,
-   "id": "2026-11-28-pm-028"
-  },
-  {
-   "topic": "ai",
-   "kind": "idea",
-   "title": "Give the agent a stop rule",
-   "body": "Agents are good at continuing; they are less good at knowing when to pause. Say up front when it should stop and check with you: 'Stop if a test fails twice', 'Ask before deleting anything', 'Pause after the plan, before writing code.' A clear stop rule saves you from returning to a long run that went confidently in the wrong direction.",
-   "hook": "Wonder: what single stop rule would have saved your last long agent run?",
-   "edition": "2026-11-28-pm",
-   "order": 27,
-   "id": "2026-11-28-pm-027"
-  },
-  {
-   "topic": "chess",
-   "kind": "idea",
-   "title": "Zugzwang: when moving is the problem",
-   "body": "Zugzwang is German for 'compulsion to move'. It describes a position where you would be perfectly safe if you could pass, but every legal move makes things worse. Chess has no passing, so it shows up most in endgames, especially king and pawn endings, where a single spare pawn move can decide the game.",
-   "q": "What does zugzwang mean?",
-   "a": "Compulsion to move: any move worsens your position.",
-   "edition": "2026-11-28-pm",
-   "order": 26,
-   "id": "2026-11-28-pm-026"
-  },
-  {
-   "topic": "wisdom",
-   "kind": "quote",
-   "title": "Smile at trouble",
-   "who": "Thirukkural 621 (own rendering)",
-   "body": "When trouble comes, meet it with a smile; nothing overcomes trouble quite like that.",
-   "edition": "2026-11-28-pm",
-   "order": 25,
-   "id": "2026-11-28-pm-025"
-  },
-  {
-   "topic": "craft",
-   "kind": "tip",
-   "title": "Java: Comparator.comparing and thenComparing",
-   "body": "Instead of writing compare() by hand, build sorters from keys: people.sort(Comparator.comparing(Person::city).thenComparing(Person::age).reversed()). Use comparingInt for primitive keys to avoid boxing, and Comparator.nullsLast(...) when a key may be null. Note that reversed() at the end reverses the whole chain, not just the last key.",
-   "q": "In comparing(a).thenComparing(b).reversed(), what gets reversed?",
-   "a": "The whole combined ordering, both a and b.",
-   "edition": "2026-11-28-pm",
-   "order": 24,
-   "id": "2026-11-28-pm-024"
-  },
-  {
-   "topic": "computing",
-   "kind": "fact",
-   "title": "The slide rule, a pocket computer for 350 years",
-   "body": "Around the 1620s, soon after John Napier's logarithms, William Oughtred put two logarithmic scales side by side so that sliding one along the other multiplied numbers. Engineers carried slide rules for the next three and a half centuries, and Apollo astronauts took small ones as backups, until pocket electronic calculators replaced them in the 1970s.",
-   "hook": "Wonder: why does sliding two log scales turn multiplication into addition?",
-   "edition": "2026-11-28-pm",
-   "order": 23,
-   "id": "2026-11-28-pm-023"
-  },
-  {
-   "topic": "adhd",
-   "kind": "tip",
-   "title": "Put a landing between tasks",
-   "body": "Switching straight from one task to the next can leave your attention stuck on the old one. Give yourself a two-minute landing: write one line about where you left off, close those tabs, stand up, have water. Then open only what the next task needs. The note means you don't have to keep the old task in your head.",
-   "edition": "2026-11-28-pm",
-   "order": 22,
-   "id": "2026-11-28-pm-022"
-  },
-  {
-   "topic": "history",
-   "kind": "fact",
-   "title": "Beschi, the Italian who wrote Tamil poetry",
-   "body": "Costanzo Giuseppe Beschi, an Italian Jesuit, arrived in India in 1710 and mastered the language so well that he wrote Thembavani, a long Tamil epic. He compiled Tamil dictionaries and grammars, and translated parts of the Thirukkural into Latin, one of the first ways European readers met it. He took the Tamil name Veeramamunivar.",
-   "q": "Which Tamil classic did Beschi translate in part into Latin?",
-   "a": "The Thirukkural.",
-   "edition": "2026-11-28-pm",
-   "order": 21,
-   "id": "2026-11-28-pm-021"
-  },
-  {
-   "topic": "space",
-   "kind": "news",
-   "title": "Big galaxies hold less dark matter in their hearts",
-   "body": "A study of 136 nearby galaxies, published in Nature Astronomy on 26 November with researchers from the Instituto de Astrofísica de Canarias, found that the inner regions of the most massive galaxies contain less dark matter than leading computer simulations predict, including IllustrisTNG, EAGLE and SIMBA. It is a gentle nudge for the models to be refined.",
-   "hook": "Wonder: how do you weigh something you cannot see?",
-   "source": {
-    "name": "Starlust",
-    "url": "https://starlust.org/space-weekly-recap-november-21-november-27-2026-key-stories-you-may-have-missed/"
-   },
-   "edition": "2026-11-28-pm",
-   "order": 20,
-   "id": "2026-11-28-pm-020"
-  },
-  {
-   "topic": "mind",
-   "kind": "idea",
-   "title": "The IKEA effect",
-   "body": "In experiments by Michael Norton, Daniel Mochon and Dan Ariely, people valued storage boxes they had assembled themselves more highly than identical ready-built ones, as long as they finished them. Effort makes things feel ours. It is worth remembering when reviewing your own work: some of your fondness for it is the effort talking.",
-   "q": "What condition did the IKEA effect depend on in the experiments?",
-   "a": "Finishing the assembly; incomplete builds lost the extra value.",
-   "edition": "2026-11-28-pm",
-   "order": 19,
-   "id": "2026-11-28-pm-019"
-  },
-  {
-   "topic": "writing",
-   "kind": "tip",
-   "title": "Arrive late, leave early",
-   "body": "Screenwriters have an old rule for scenes: enter as late as you can and leave as soon as the point has landed. Skip the knock on the door and the 'how are you'; begin mid-conversation, just before the thing that matters. End on the turn, not on the goodbyes. Readers fill in the edges happily.",
-   "edition": "2026-11-28-pm",
-   "order": 18,
-   "id": "2026-11-28-pm-018"
-  },
-  {
-   "topic": "ai",
-   "kind": "news",
-   "title": "An AI agent pays a shop directly from a bank",
-   "body": "TrueLayer says an AI agent working for Papa John's made the first agent-initiated Pay by Bank payment to a named UK retailer on 27 November. The pilot ran inside the Financial Conduct Authority's Supercharged Sandbox with Lloyds and NatWest, testing how a person can let an agent pay on their behalf while staying in control of the approval.",
-   "hook": "Wonder: what should an agent always ask you before spending your money?",
-   "source": {
-    "name": "RIO Rundown",
-    "url": "https://riorundown.substack.com/p/ai-news-nov-28-2026-ai-infrastructure"
-   },
-   "edition": "2026-11-28-pm",
-   "order": 17,
-   "id": "2026-11-28-pm-017"
   }
  ]
 }
