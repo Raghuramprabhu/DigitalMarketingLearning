@@ -1,6 +1,329 @@
 {
- "updated": "2026-12-14T02:14:06+00:00",
+ "updated": "2026-12-14T17:14:05+00:00",
  "items": [
+  {
+   "topic": "mind",
+   "kind": "recall",
+   "title": "Quick retrieval: this edition",
+   "body": "Try these without scrolling back:\n1. What colour gives the Seagull Nebula's wide wings their glow?\n2. Which two words made 'Tetris'?\n3. Who first looked for Neptune at the predicted spot?\n4. What does compare-and-swap do when it fails?\n5. In which city is the Gol Gumbaz?",
+   "q": "Who found Neptune in 1846 using Le Verrier's prediction?",
+   "a": "Johann Galle, in Berlin.",
+   "edition": "2026-12-14-pm",
+   "order": 27,
+   "id": "2026-12-14-pm-027"
+  },
+  {
+   "topic": "writing",
+   "kind": "poem",
+   "title": "Monday night, the slow clock",
+   "body": "The kitchen clock is always four minutes behind,\nand nobody fixes it.\nWe like the extra time it promises,\nthe little country\nwhere the rice is not yet late,\nthe bus has not yet gone,\nand the day, for four more minutes,\nis still deciding how to end.",
+   "who": "Original",
+   "edition": "2026-12-14-pm",
+   "order": 26,
+   "id": "2026-12-14-pm-026"
+  },
+  {
+   "topic": "chess",
+   "kind": "idea",
+   "title": "A rook on the seventh",
+   "body": "A rook that reaches the opponent's second rank (your seventh) attacks pawns that haven't moved yet and often traps the enemy king on its back rank. Two rooks there together, sometimes called 'pigs on the seventh', can sweep along the rank and threaten perpetual check or mate. In quiet endgames, getting a rook to the seventh is often worth more than a pawn.",
+   "hook": "Wonder: why are the pawns that haven't moved yet the easiest to attack from the side?",
+   "edition": "2026-12-14-pm",
+   "order": 25,
+   "id": "2026-12-14-pm-025"
+  },
+  {
+   "topic": "craft",
+   "kind": "idea",
+   "title": "Java 9: takeWhile and dropWhile",
+   "body": "filter checks every element; takeWhile stops at the first one that fails. On a sorted stream that's a big difference:\n\nsortedPrices.stream().takeWhile(p -> p < 100)   // the cheap prefix\nsortedPrices.stream().dropWhile(p -> p < 100)   // everything after it\n\nOn an unordered stream the result is unpredictable, so use these only when order means something.",
+   "q": "How does takeWhile differ from filter?",
+   "a": "takeWhile stops at the first element that fails the test; filter checks them all.",
+   "edition": "2026-12-14-pm",
+   "order": 24,
+   "id": "2026-12-14-pm-024"
+  },
+  {
+   "topic": "facts",
+   "kind": "fact",
+   "title": "Sloths grow gardens in their fur",
+   "body": "Sloths move so slowly, and their fur holds water so well, that green algae grow in it, giving them a faint green tint that helps them blend into the canopy. Their fur is a tiny ecosystem: moths, beetles and fungi live there too.",
+   "q": "What gives some sloths a greenish tint?",
+   "a": "Algae growing in their fur.",
+   "edition": "2026-12-14-pm",
+   "order": 23,
+   "id": "2026-12-14-pm-023"
+  },
+  {
+   "topic": "wisdom",
+   "kind": "quote",
+   "title": "Our doubts",
+   "body": "Our doubts are traitors,\nAnd make us lose the good we oft might win\nBy fearing to attempt.",
+   "who": "Shakespeare, Measure for Measure, Act 1 Scene 4",
+   "q": "According to Lucio, what do our doubts make us lose?",
+   "a": "The good we might often win, by fearing to try.",
+   "edition": "2026-12-14-pm",
+   "order": 22,
+   "id": "2026-12-14-pm-022"
+  },
+  {
+   "topic": "computing",
+   "kind": "fact",
+   "title": "The coffee pot that became the first webcam",
+   "body": "In 1991 researchers at the University of Cambridge Computer Laboratory pointed a camera at the coffee pot in the Trojan Room, so people elsewhere in the building could check from their desks whether it was worth the walk. In 1993 the image went onto the World Wide Web, and the pot became one of the first webcams anyone could watch.",
+   "hook": "Wonder: how many great tools started as someone saving themselves a short walk?",
+   "edition": "2026-12-14-pm",
+   "order": 21,
+   "id": "2026-12-14-pm-021"
+  },
+  {
+   "topic": "history",
+   "kind": "fact",
+   "title": "Gol Gumbaz and its whispering gallery",
+   "body": "In Vijayapura (Bijapur), Karnataka, stands the Gol Gumbaz, the mausoleum of Sultan Muhammad Adil Shah, finished around 1656. Its dome is one of the largest in the world built without inner pillars. Around the base of the dome runs a whispering gallery: a soft word spoken against the wall carries clearly to the far side, and a single clap echoes many times over.",
+   "q": "What is special about the gallery inside the Gol Gumbaz?",
+   "a": "A whisper against the wall carries across the dome, and sounds echo many times.",
+   "edition": "2026-12-14-pm",
+   "order": 20,
+   "id": "2026-12-14-pm-020"
+  },
+  {
+   "topic": "space",
+   "kind": "news",
+   "title": "Roman counts ten million stars next door",
+   "body": "NASA's Roman Space Telescope has produced a view of more than ten million individual stars in a neighbouring galaxy, a crowd so dense that earlier telescopes saw much of it as a smooth glow. Tracking that many stars at once lets astronomers watch the galaxy's stellar life unfold across a huge field.",
+   "hook": "Wonder: if you counted one star a second, how long would ten million take? (About four months, without sleep.)",
+   "source": {
+    "name": "ScienceDaily",
+    "url": "https://www.sciencedaily.com/releases/2026/12/261212012810.htm"
+   },
+   "edition": "2026-12-14-pm",
+   "order": 19,
+   "id": "2026-12-14-pm-019"
+  },
+  {
+   "topic": "adhd",
+   "kind": "tip",
+   "title": "Put a buffer between things",
+   "body": "Switching tasks often costs ADHD brains more than the clock shows. When you plan your day, leave ten minutes between blocks with nothing in them: time to close tabs, drink water, write one line about where you stopped, and walk to the next thing. A day with buffers looks shorter on paper and finishes more often.",
+   "hook": "Wonder: how many of your 'late' moments were really missing transitions?",
+   "edition": "2026-12-14-pm",
+   "order": 18,
+   "id": "2026-12-14-pm-018"
+  },
+  {
+   "topic": "writing",
+   "kind": "idea",
+   "title": "Chekhov's gun, gently",
+   "body": "Chekhov, in his letters, gave young writers a rule of thumb: if you show a rifle hanging on the wall early in a story, it should matter before the end; if it never will, take it down. It isn't really about guns. Any detail you dwell on — a key, a cough, a cracked cup — makes a quiet promise to the reader. Keep the promises, or cut the details that make them.",
+   "hook": "Wonder: what small object in your current draft is quietly promising something?",
+   "edition": "2026-12-14-pm",
+   "order": 17,
+   "id": "2026-12-14-pm-017"
+  },
+  {
+   "topic": "ai",
+   "kind": "news",
+   "title": "Grafana releases open models for watching systems and judging agents",
+   "body": "Grafana Labs has released O11y-1 Flash, an open-weight model fine-tuned from Qwen to build dashboards, write queries and investigate incidents, under the Apache 2.0 licence. It also introduced Gavel-1, a family of 'judge' models that check whether an AI agent actually did what the user asked; the two smaller versions are open weight. The benchmark scores in the announcement are Grafana's own.",
+   "q": "What job does Grafana's Gavel-1 do?",
+   "a": "It judges whether an AI agent did what the user asked.",
+   "source": {
+    "name": "Grafana Labs",
+    "url": "https://grafana.com/press/2026/12/10/grafana-labs-introduces-specialized-open-weight-and-decision-models/"
+   },
+   "edition": "2026-12-14-pm",
+   "order": 16,
+   "id": "2026-12-14-pm-016"
+  },
+  {
+   "topic": "chess",
+   "kind": "news",
+   "title": "Praggnanandhaa's five-point comeback",
+   "body": "In the Speed Chess Championship round of 16, Praggnanandhaa trailed Wesley So 8.5–3.5 after the 5+1 and 3+1 sections. He won the last two 3+1 games, then took the bullet section 6.5–2.5 to win the match 12–11. Chess.com notes that nobody had previously won a Speed Chess match from five points down. He meets Denis Lazavik in the quarterfinals.",
+   "hook": "Wonder: what changes in a player's mind when the score stops mattering and only the next game does?",
+   "source": {
+    "name": "Chess.com",
+    "url": "https://www.chess.com/news/view/2026-speed-chess-championship-r16-so-praggnanandhaa"
+   },
+   "edition": "2026-12-14-pm",
+   "order": 15,
+   "id": "2026-12-14-pm-015"
+  },
+  {
+   "topic": "craft",
+   "kind": "idea",
+   "title": "Compare-and-swap: change it only if nobody else did",
+   "body": "Compare-and-swap (CAS) is a single hardware instruction: 'if this memory still holds the value I expect, replace it with my new value; otherwise tell me it changed.' Java's AtomicInteger, AtomicReference and ConcurrentHashMap are built on it. Instead of locking, a thread reads, computes, and tries CAS; if another thread got there first, it simply rereads and tries again. Under light contention that is faster than a lock, and no thread ever sleeps holding one.",
+   "q": "What does a thread do when its compare-and-swap fails?",
+   "a": "Reads the current value again, recomputes and retries.",
+   "edition": "2026-12-14-pm",
+   "order": 14,
+   "id": "2026-12-14-pm-014"
+  },
+  {
+   "topic": "writing",
+   "kind": "story",
+   "title": "The piano tuner's daughter",
+   "body": "Her father tuned pianos for forty years and never learned to play. 'I only listen for when it stops arguing with itself,' he said.\n\nShe became a doctor, then a mother, then busy. One evening, at her son's school concert, a piano rang slightly sour in the second row of keys. Nobody else noticed.\n\nAfterwards she found the caretaker, borrowed nothing, touched nothing, and simply wrote her father's old phone number on a slip of paper. 'He's retired,' she said. 'But he'll want to come.'",
+   "edition": "2026-12-14-pm",
+   "order": 13,
+   "id": "2026-12-14-pm-013"
+  },
+  {
+   "topic": "space",
+   "kind": "fact",
+   "title": "Neptune was found with a pencil first",
+   "body": "Uranus kept drifting from where astronomers predicted, so Urbain Le Verrier in Paris worked out where an unseen planet would have to be to tug it off course. He sent his prediction to Johann Galle in Berlin, who looked on 23 September 1846 and found Neptune within about a degree of the spot. It was the first planet found by mathematics before telescope.",
+   "q": "Whose wobbles led astronomers to Neptune?",
+   "a": "Uranus's: its orbit didn't match predictions.",
+   "edition": "2026-12-14-pm",
+   "order": 12,
+   "id": "2026-12-14-pm-012"
+  },
+  {
+   "topic": "facts",
+   "kind": "fact",
+   "title": "An avocado is a berry",
+   "body": "Botanically, a berry is a fleshy fruit grown from a single ovary, and the avocado qualifies: it's a large single-seeded berry. By the same rule, tomatoes, grapes and even chillies are berries too.",
+   "hook": "Wonder: why does everyday language sort fruit by taste, while botany sorts it by flower?",
+   "edition": "2026-12-14-pm",
+   "order": 11,
+   "id": "2026-12-14-pm-011"
+  },
+  {
+   "topic": "computing",
+   "kind": "fact",
+   "title": "Tetris, Moscow, 1984",
+   "body": "In June 1984 Alexey Pajitnov, a researcher at the Soviet Academy of Sciences' computing centre in Moscow, wrote the first Tetris on an Elektronika 60, a machine that could only show text, so the blocks were made of bracket characters. The name blends 'tetra' (every piece has four squares) with tennis, his favourite sport.",
+   "q": "Which two words were blended to make 'Tetris'?",
+   "a": "Tetra (four) and tennis.",
+   "edition": "2026-12-14-pm",
+   "order": 10,
+   "id": "2026-12-14-pm-010"
+  },
+  {
+   "topic": "mind",
+   "kind": "idea",
+   "title": "The serial position effect",
+   "body": "Read someone a list of words and ask them to recall it: they'll remember the first few (primacy) and the last few (recency) best, and the middle sags. In Bennet Murdock's classic 1962 experiments this showed up as a U-shaped curve. The first items get more rehearsal; the last are still echoing in working memory. Practical use: put the most important point of a talk at the start, repeat it at the end, and give the middle a little extra attention when you study.",
+   "q": "What are the two ends of the serial position curve called?",
+   "a": "Primacy (first items) and recency (last items).",
+   "edition": "2026-12-14-pm",
+   "order": 9,
+   "id": "2026-12-14-pm-009"
+  },
+  {
+   "topic": "ai",
+   "kind": "news",
+   "title": "n8n agents can now answer in Teams and WhatsApp",
+   "body": "The automation tool n8n has added Microsoft Teams, WhatsApp Business and API channels for its AI agents, so one published agent can chat inside Teams, talk with customers on WhatsApp, or be called from a company's own software. The Agents feature itself is still in preview. The API speaks a subset of OpenAI's Responses format and handles one text message per request, without streaming.",
+   "q": "Which three channels did n8n add for its agents?",
+   "a": "Microsoft Teams, WhatsApp Business and an API.",
+   "source": {
+    "name": "Unite.AI",
+    "url": "https://www.unite.ai/n8n-adds-microsoft-teams-whatsapp-and-api-channels-to-agents-preview/"
+   },
+   "edition": "2026-12-14-pm",
+   "order": 8,
+   "id": "2026-12-14-pm-008"
+  },
+  {
+   "topic": "wisdom",
+   "kind": "quote",
+   "title": "Knowing and doing",
+   "body": "One may know how to conquer without being able to do it.",
+   "who": "Sun Tzu, The Art of War, ch. 4 (tr. Lionel Giles, 1910)",
+   "hook": "Wonder: what's one thing you understand perfectly but haven't practised yet?",
+   "edition": "2026-12-14-pm",
+   "order": 7,
+   "id": "2026-12-14-pm-007"
+  },
+  {
+   "topic": "history",
+   "kind": "fact",
+   "title": "Ajanta, found again in 1819",
+   "body": "The Ajanta caves in Maharashtra are about thirty Buddhist halls and monasteries cut into a horseshoe-shaped cliff above the Waghora river, made in two phases between roughly the 2nd century BCE and the 5th century CE. Their paintings of the Buddha's lives are among the finest surviving from ancient India. Forgotten for centuries under forest, they were rediscovered in 1819 by a British officer, John Smith, who scratched his name and the date onto a pillar in Cave 10.",
+   "q": "Which river curves beneath the Ajanta caves?",
+   "a": "The Waghora.",
+   "edition": "2026-12-14-pm",
+   "order": 6,
+   "id": "2026-12-14-pm-006"
+  },
+  {
+   "topic": "adhd",
+   "kind": "tip",
+   "title": "Let your hands move",
+   "body": "If you focus better while doodling, fiddling with a pen or pacing during a call, that may not be a distraction at all. Research with children who have ADHD (for example Sarver and colleagues, 2015) found that more movement during hard working-memory tasks went along with better performance, while it didn't help children without ADHD. Try a quiet fidget, a standing desk, or walking calls, and notice what helps you.",
+   "hook": "Wonder: is the urge to move sometimes your brain turning its own volume up?",
+   "edition": "2026-12-14-pm",
+   "order": 5,
+   "id": "2026-12-14-pm-005"
+  },
+  {
+   "topic": "craft",
+   "kind": "idea",
+   "title": "Java 8: Collectors.partitioningBy",
+   "body": "When you want to split a list into exactly two groups, reach for partitioningBy instead of groupingBy:\n\nMap<Boolean, List<Order>> split = orders.stream()\n    .collect(Collectors.partitioningBy(o -> o.total() > 1000));\n\nThe map always has both keys, true and false, even if one list is empty, so you never need a null check. You can pass a second collector too, like Collectors.counting(), to get two counts instead of two lists.",
+   "q": "How is partitioningBy's result different from groupingBy with a boolean key?",
+   "a": "partitioningBy always contains both true and false keys, even when a group is empty.",
+   "edition": "2026-12-14-pm",
+   "order": 4,
+   "id": "2026-12-14-pm-004"
+  },
+  {
+   "topic": "chess",
+   "kind": "news",
+   "title": "Twelve days of checkmate, one move longer each day",
+   "body": "Chess.com's Daily Puzzle has begun a holiday series running 14–25 December. It started today with a mate in one, and each day's puzzle is one move longer than the last, ending with a mate in twelve on Christmas Day. Hints are available, and the puzzles were made with help from community members.",
+   "hook": "Wonder: at what length does a forced mate stop being calculation and start being vision?",
+   "source": {
+    "name": "Chess.com",
+    "url": "https://www.chess.com/news/view/announcing-12-days-of-checkmate-2026"
+   },
+   "edition": "2026-12-14-pm",
+   "order": 3,
+   "id": "2026-12-14-pm-003"
+  },
+  {
+   "topic": "writing",
+   "kind": "poem",
+   "title": "Haiku: Monday, late",
+   "body": "the last tea gone cold —\na seagull of steam rising\nfrom the fresh-poured cup",
+   "who": "Original",
+   "edition": "2026-12-14-pm",
+   "order": 2,
+   "id": "2026-12-14-pm-002"
+  },
+  {
+   "topic": "space",
+   "kind": "news",
+   "title": "The Seagull Nebula spreads its wings",
+   "body": "Today's Astronomy Picture of the Day, by astrophotographer Yaguang Wan, is a deep look at the Seagull Nebula. The yellow 'wings' near the top, Sh2-296, are thought to mark a place where a wall of gas meets a shockwave pushed out by supernovae millions of years ago, and new stars are forming where they collide. A long exposure also reveals fainter red wings, more than ten times the Moon's width, glowing with hydrogen: probably an older shockwave slowly fading. The small blue nebula at lower right is Thor's Helmet.",
+   "q": "What gives the Seagull's wider wings their red colour?",
+   "a": "Glowing hydrogen gas.",
+   "source": {
+    "name": "NASA APOD, 14 Dec 2026",
+    "url": "https://science.nasa.gov/image-article/apod/apod-2026-december-14-wings-of-the-seagull-nebula"
+   },
+   "edition": "2026-12-14-pm",
+   "order": 1,
+   "id": "2026-12-14-pm-001"
+  },
+  {
+   "topic": "ai",
+   "kind": "news",
+   "title": "Gemini gets an 'Agent' tab of its own",
+   "body": "Google has started rolling out a consumer Gemini agent in a new 'Agent' tab. It keeps one running conversation so context carries forward, and it can work with Calendar, Gmail and Drive, keep an eye on products you're researching, place orders through Google's Universal Commerce Protocol, and even phone a business to check stock, prices or book an appointment. It's reaching users in the US, Canada, Australia and South Korea first, with more countries planned for next year.",
+   "hook": "Wonder: when an agent can make a phone call for you, what's the one thing you'd still want to say yourself?",
+   "source": {
+    "name": "TechCrunch",
+    "url": "https://techcrunch.com/2026/12/14/googles-new-gemini-agent-takes-on-muse-and-instinct/"
+   },
+   "edition": "2026-12-14-pm",
+   "order": 0,
+   "id": "2026-12-14-pm-000"
+  },
   {
    "topic": "mind",
    "kind": "recall",
@@ -9736,324 +10059,6 @@
    "edition": "2026-11-30-am",
    "order": 17,
    "id": "2026-11-30-am-017"
-  },
-  {
-   "topic": "adhd",
-   "kind": "tip",
-   "title": "Hang the new habit on an old one",
-   "body": "A fresh habit with no fixed time tends to float away. Attach it to something you already do without thinking: after I pour my morning tea, I take my tablets; after I lock the door at night, I put my keys in the bowl. The old habit becomes the reminder, so you don't have to remember the reminder.",
-   "q": "Why does anchoring a new habit to an existing one help?",
-   "a": "The existing routine acts as a dependable cue, so you don't rely on memory or a separate alarm.",
-   "edition": "2026-11-30-am",
-   "order": 16,
-   "id": "2026-11-30-am-016"
-  },
-  {
-   "topic": "space",
-   "kind": "news",
-   "title": "Tiny black holes may have warmed the young universe",
-   "body": "Physicists at the PRISMA++ cluster and the Mainz Institute for Theoretical Physics have modelled the first moments after the Big Bang, publishing in Physical Review Letters. They suggest that swarms of primordial black holes, some perhaps smaller than an atom, slowly evaporated and then burst at different times, reheating the cosmos. Because the black holes came in many sizes, the gravitational waves they made would have stayed gentle enough not to upset the later formation of atoms.",
-   "hook": "Wonder: how can a black hole evaporate at all?",
-   "source": {
-    "name": "Universe Today",
-    "url": "https://www.universetoday.com/articles/exploding-microscopic-black-holes-warmed-young-universe"
-   },
-   "edition": "2026-11-30-am",
-   "order": 15,
-   "id": "2026-11-30-am-015"
-  },
-  {
-   "topic": "craft",
-   "kind": "idea",
-   "title": "Rendezvous hashing: let every key hold a vote",
-   "body": "To pick which server owns a key, score every server with hash(key + serverId) and choose the highest. That's rendezvous (highest-random-weight) hashing. When a server leaves, only the keys it owned move, each to its next-highest scorer, and there is no ring to manage. The cost is computing one score per server for each lookup, which is fine for tens of nodes. With thousands, consistent hashing or a hierarchy is cheaper.",
-   "q": "In rendezvous hashing, which keys move when a server is removed?",
-   "a": "Only the keys that server owned; each goes to the server with the next-highest score.",
-   "edition": "2026-11-30-am",
-   "order": 14,
-   "id": "2026-11-30-am-014"
-  },
-  {
-   "topic": "writing",
-   "kind": "idea",
-   "title": "Give the scene a clock",
-   "body": "A scene feels alive when something is quietly running out: the bus arrives in six minutes, the milk is about to boil, the shop shutter is halfway down. You don't need high stakes. A small ticking limit makes every line of dialogue cost something, and the reader leans in without knowing why.",
-   "hook": "Wonder: what small clock is ticking in the scene you're writing now?",
-   "edition": "2026-11-30-am",
-   "order": 13,
-   "id": "2026-11-30-am-013"
-  },
-  {
-   "topic": "chess",
-   "kind": "news",
-   "title": "Elvira Berend scores 9 out of 9 in Monaco",
-   "body": "The European Small Nations Championships finished in Monte-Carlo on 29 November, bringing together players from places such as Andorra, Liechtenstein, Malta, the Faroe Islands and San Marino. In the women's round-robin, WGM Elvira Berend of Luxembourg won every one of her nine games. The open section also went to Luxembourg: FM Nicolas Bourg took clear first with 7 out of 9.",
-   "source": {
-    "name": "European Chess Union",
-    "url": "https://www.europechess.org/european-small-nations-individual-chess-champions-2026-crowned/"
-   },
-   "edition": "2026-11-30-am",
-   "order": 12,
-   "id": "2026-11-30-am-012"
-  },
-  {
-   "topic": "facts",
-   "kind": "fact",
-   "title": "'Pundit' comes from Sanskrit",
-   "body": "English borrowed 'pundit' from Hindi paṇḍit, from Sanskrit paṇḍita, 'learned' or 'a scholar'. In British India it named a learned Hindu teacher or adviser, especially in law and scripture. Only later did it drift to mean any expert who offers opinions in public.",
-   "q": "What did the Sanskrit word behind 'pundit' mean?",
-   "a": "Learned; a scholar (paṇḍita).",
-   "edition": "2026-11-30-am",
-   "order": 11,
-   "id": "2026-11-30-am-011"
-  },
-  {
-   "topic": "ai",
-   "kind": "news",
-   "title": "WebBrain: a browser agent for models on your own machine",
-   "body": "WebBrain is a new open-source agent that lets locally run language models, served through tools like Ollama or llama.cpp, operate a web browser on their own: opening pages, clicking and reading. The code is on GitHub. Pairing a browser agent with a local model keeps the pages you visit and the model's reasoning on your own computer.",
-   "source": {
-    "name": "AI Agents Directory",
-    "url": "https://aiagentsdirectory.com/news/ai-agents-news-brief-november-29-2026"
-   },
-   "edition": "2026-11-30-am",
-   "order": 10,
-   "id": "2026-11-30-am-010"
-  },
-  {
-   "topic": "wisdom",
-   "kind": "quote",
-   "title": "Life speeds by",
-   "who": "Seneca, Letters to Lucilius 1 (tr. Gummere)",
-   "body": "While we are postponing, life speeds by.",
-   "edition": "2026-11-30-am",
-   "order": 9,
-   "id": "2026-11-30-am-009"
-  },
-  {
-   "topic": "computing",
-   "kind": "fact",
-   "title": "The trackball came before the mouse",
-   "body": "In 1952 the Royal Canadian Navy's DATAR project built a trackball so operators could move a marker on a radar-style display. The ball was a Canadian five-pin bowling ball, which is small enough to rest a hand on. Douglas Engelbart's wooden mouse arrived about a decade later.",
-   "hook": "Wonder: what everyday object would you have borrowed to build a pointing device?",
-   "edition": "2026-11-30-am",
-   "order": 8,
-   "id": "2026-11-30-am-008"
-  },
-  {
-   "topic": "mind",
-   "kind": "idea",
-   "title": "The expertise reversal effect",
-   "body": "Step-by-step guidance that helps a beginner can slow down someone who already knows the ground: they have to read and reconcile instructions they don't need. Researchers call this the expertise reversal effect. The practical lesson is to fade support as skill grows. Full worked examples early on, then partial ones, then just the problem.",
-   "q": "Why can detailed instructions hurt an expert's performance?",
-   "a": "Processing guidance they don't need adds load and gets in the way of what they already know (the expertise reversal effect).",
-   "edition": "2026-11-30-am",
-   "order": 7,
-   "id": "2026-11-30-am-007"
-  },
-  {
-   "topic": "space",
-   "kind": "news",
-   "title": "Could a second Earth-sized world hide beyond Pluto?",
-   "body": "Patryk Lykawka of the University of Southern Queensland and colleagues ran simulations of how the outer Solar System formed and compared them with the orbits of today's Kuiper Belt objects. Their best match includes a hypothetical planet of about two Earth masses orbiting 300 to 550 times farther from the Sun than Earth. It is a model, not a sighting: the Vera C. Rubin Observatory's sky survey is the likeliest way to find out whether anything is really out there.",
-   "hook": "Wonder: how faint would a planet be if sunlight took three days to reach it?",
-   "source": {
-    "name": "Universe Today",
-    "url": "https://www.universetoday.com/articles/new-model-suggests-earth-class-planet-lurks-beyond-pluto"
-   },
-   "edition": "2026-11-30-am",
-   "order": 6,
-   "id": "2026-11-30-am-006"
-  },
-  {
-   "topic": "craft",
-   "kind": "idea",
-   "title": "Java 16: Stream.toList()",
-   "body": "Instead of stream.collect(Collectors.toList()), Java 16 lets you write:\n\nList<String> names = people.stream().map(Person::name).toList();\n\nTwo differences worth knowing: the result is unmodifiable (add() throws), and it allows null elements. Collectors.toList() makes no promise about mutability, so if your code later adds to the list, keep the old form or use Collectors.toCollection(ArrayList::new).",
-   "q": "What happens if you call add() on the list returned by Stream.toList()?",
-   "a": "It throws UnsupportedOperationException; the list is unmodifiable.",
-   "edition": "2026-11-30-am",
-   "order": 5,
-   "id": "2026-11-30-am-005"
-  },
-  {
-   "topic": "writing",
-   "kind": "poem",
-   "title": "Monday, the dew on the scooter seat",
-   "who": "Original",
-   "body": "Someone has drawn a smiley\nin the dew on my scooter seat.\nI don't know who.\nI wipe it with my sleeve, gently,\nthe way you'd fold a letter you mean to keep.",
-   "edition": "2026-11-30-am",
-   "order": 4,
-   "id": "2026-11-30-am-004"
-  },
-  {
-   "topic": "history",
-   "kind": "fact",
-   "title": "Kodaikanal's solar observatory, 1899",
-   "body": "High in the Palani hills, the Kodaikanal Solar Observatory began work in 1899, chosen for its clear, steady mountain air. In 1909 the British astronomer John Evershed, working there, noticed gas flowing outward across the dark edges of sunspots. It is still called the Evershed effect, and the observatory's century-plus archive of daily Sun photographs remains a treasure for solar scientists.",
-   "q": "What is the Evershed effect, and where was it discovered?",
-   "a": "The outward flow of gas across a sunspot's outer region (penumbra), found at Kodaikanal in 1909.",
-   "edition": "2026-11-30-am",
-   "order": 3,
-   "id": "2026-11-30-am-003"
-  },
-  {
-   "topic": "ai",
-   "kind": "news",
-   "title": "Sakana AI releases Namazu Small",
-   "body": "Sakana AI has released Namazu Small, a reasoning model built as a mixture of experts: about 30 billion parameters in total, but only around 3 billion active for each token, which keeps it quick and cheap to run. It was trained further on top of NVIDIA's Nemotron 3 Nano. Sakana reports an average of 60.1 across 25 benchmarks, ahead of the larger Nemotron 3 Super's 56.2 on its own tests, though these are company numbers rather than independent ones.",
-   "q": "In a mixture-of-experts model like Namazu Small, why does '3B active' matter more than '30B total' for speed?",
-   "a": "Only the active parameters do work for each token, so it runs at roughly the cost of a 3B model while drawing on 30B of stored knowledge.",
-   "source": {
-    "name": "Mind & Machine Weekly",
-    "url": "https://mindandmachineweekly.substack.com/p/mind-and-machine-weekly-29-november"
-   },
-   "edition": "2026-11-30-am",
-   "order": 2,
-   "id": "2026-11-30-am-002"
-  },
-  {
-   "topic": "adhd",
-   "kind": "tip",
-   "title": "Keep a 'when stuck' card",
-   "body": "Write three moves on a card for the moment a task jams: 1) say out loud what you're trying to do, 2) do the smallest physical step (open the file, pick up the pen), 3) switch to a different spot for ten minutes. When you're stuck, choosing what to do next is itself the hard part. A card you wrote on a good day hands you the choice already made.",
-   "hook": "Wonder: what would your three moves be?",
-   "edition": "2026-11-30-am",
-   "order": 1,
-   "id": "2026-11-30-am-001"
-  },
-  {
-   "topic": "chess",
-   "kind": "news",
-   "title": "Geneva: Sindarov wins Game 5, leads 3–2",
-   "body": "After four draws, the World Championship has its first decisive game. Javokhir Sindarov, with White, opened 1.Nf3 for the first time in the match and steered into a King's Indian Attack setup, with a fresh idea, 13.e5, along the way. The game stayed balanced for a long time; then a queen trade led to a rook endgame that Sindarov handled precisely, and Gukesh resigned on move 47. The challenger now leads 3–2. Game 6 is today, Monday, with a rest day on Tuesday.",
-   "q": "What was the score after Game 5 in Geneva, and how did Sindarov open?",
-   "a": "Sindarov leads 3–2; he opened 1.Nf3, his first time in the match.",
-   "source": {
-    "name": "ChessBase",
-    "url": "https://en.chessbase.com/post/world-championship-2026-5"
-   },
-   "edition": "2026-11-30-am",
-   "order": 0,
-   "id": "2026-11-30-am-000"
-  },
-  {
-   "topic": "mind",
-   "kind": "recall",
-   "title": "Quick retrieval: this edition",
-   "body": "Try these from memory before scrolling back.",
-   "q": "Three quick ones: Which asteroid feeds the Geminids? What does Warnsdorff's rule tell the knight? How many chunks fit in working memory, by Cowan's estimate?",
-   "a": "3200 Phaethon; go to the square with the fewest onward moves; about four.",
-   "edition": "2026-11-29-pm",
-   "order": 28,
-   "id": "2026-11-29-pm-028"
-  },
-  {
-   "topic": "writing",
-   "kind": "poem",
-   "title": "Monday, the first scooter",
-   "who": "Original",
-   "body": "Before the light is sure of itself\none scooter coughs awake below,\nthen two, then the street.\nThe week begins the way bread rises:\nquietly, and then all at once.",
-   "edition": "2026-11-29-pm",
-   "order": 27,
-   "id": "2026-11-29-pm-027"
-  },
-  {
-   "topic": "ai",
-   "kind": "news",
-   "title": "Azure AI Gateway becomes a standalone service",
-   "body": "Microsoft has made Azure AI Gateway generally available as a standalone service. It sits in front of the AI models a team uses and applies token limits and cost controls before passing requests on, and it works with models from several providers, including Azure OpenAI, OpenAI, Anthropic, Amazon Bedrock and Google Vertex AI. One front door makes it easier to see, and budget for, what agents are actually doing.",
-   "source": {
-    "name": "RIO Rundown, 29 Nov 2026 (via InfoQ)",
-    "url": "https://riorundown.substack.com/p/ai-news-nov-29-2026-ai-infrastructure"
-   },
-   "edition": "2026-11-29-pm",
-   "order": 26,
-   "id": "2026-11-29-pm-026"
-  },
-  {
-   "topic": "wisdom",
-   "kind": "quote",
-   "title": "The first letter",
-   "who": "Thirukkural 1 (own rendering)",
-   "body": "As every letter begins with A,\nso the whole world begins with the Divine.",
-   "edition": "2026-11-29-pm",
-   "order": 25,
-   "id": "2026-11-29-pm-025"
-  },
-  {
-   "topic": "craft",
-   "kind": "idea",
-   "title": "Java 11: Files.readString and writeString",
-   "body": "Reading a small text file used to take a reader, a loop and a try block. Since Java 11:\n\nString text = Files.readString(Path.of(\"notes.txt\"));\nFiles.writeString(Path.of(\"out.txt\"), text.toUpperCase());\n\nBoth use UTF-8 by default, and there are overloads that take a Charset. Keep them for files that comfortably fit in memory; stream larger ones with Files.lines.",
-   "q": "What charset do Files.readString and writeString use by default?",
-   "a": "UTF-8.",
-   "edition": "2026-11-29-pm",
-   "order": 24,
-   "id": "2026-11-29-pm-024"
-  },
-  {
-   "topic": "adhd",
-   "kind": "tip",
-   "title": "Keep a done list",
-   "body": "A to-do list only ever shows what's left. At the end of the day, jot down what you actually did, including the unplanned things: the call you returned, the form you finally sent. Seeing the day's real work written out makes it easier to believe in tomorrow, and it's useful evidence on days that feel like nothing happened.",
-   "q": "What goes on a done list?",
-   "a": "Everything you actually did that day, planned or not.",
-   "edition": "2026-11-29-pm",
-   "order": 23,
-   "id": "2026-11-29-pm-023"
-  },
-  {
-   "topic": "computing",
-   "kind": "fact",
-   "title": "COBOL, business in English words",
-   "body": "In 1959 a committee of computer makers, users and US government people met to design a common language for business programs. The result, COBOL, drew heavily on FLOW-MATIC, a language led by Grace Hopper, and used English-like statements such as ADD TAX TO TOTAL. The idea was that managers could read the code. Huge amounts of COBOL still quietly run payroll and banking systems today.",
-   "hook": "Wonder: which programs you use today might still be running in fifty years?",
-   "edition": "2026-11-29-pm",
-   "order": 22,
-   "id": "2026-11-29-pm-022"
-  },
-  {
-   "topic": "space",
-   "kind": "fact",
-   "title": "Geminids in two weeks, under dark skies",
-   "body": "The Geminid meteor shower peaks on the night of 13–14 December. Unlike most showers, it comes from an asteroid, 3200 Phaethon, rather than a comet. Under a truly dark sky it can show over a hundred meteors an hour. This year the Moon is a young crescent that sets early in the evening, so the best hours after midnight should be dark. A reclining chair and a blanket are all the equipment you need.",
-   "q": "What is the parent body of the Geminid meteors?",
-   "a": "The asteroid 3200 Phaethon.",
-   "edition": "2026-11-29-pm",
-   "order": 21,
-   "id": "2026-11-29-pm-021"
-  },
-  {
-   "topic": "ai",
-   "kind": "idea",
-   "title": "Ask for a dry run first",
-   "body": "Before letting an agent make a broad change, ask it to list exactly which files it would touch and what it would do to each, without changing anything yet. Reading a ten-line plan is easier than reviewing a hundred-line diff, and if the list includes a file you didn't expect, you've caught a misunderstanding before it cost anything.",
-   "q": "What does a dry run ask the agent for?",
-   "a": "The list of files and changes it intends to make, before making any.",
-   "edition": "2026-11-29-pm",
-   "order": 20,
-   "id": "2026-11-29-pm-020"
-  },
-  {
-   "topic": "facts",
-   "kind": "fact",
-   "title": "Venn didn't call them Venn diagrams",
-   "body": "The English logician John Venn introduced his overlapping-circle diagrams in an 1880 paper, building on circle diagrams that Leonhard Euler had used a century earlier. Venn himself called them Eulerian circles. His name was attached to them later by others, and it stuck.",
-   "edition": "2026-11-29-pm",
-   "order": 19,
-   "id": "2026-11-29-pm-019"
-  },
-  {
-   "topic": "history",
-   "kind": "fact",
-   "title": "Uttaramerur's rulebook on a temple wall",
-   "body": "At Uttaramerur, near Kanchipuram, inscriptions from the reign of the Chola king Parantaka I, around 920 CE, set out in detail how the village chose members of its committees. Names were written on palm-leaf tickets, placed in a pot (kudavolai), and drawn out by a young boy. The rules also listed who was eligible, such as owning some land and having learning. It is one of the most detailed records of local self-government from medieval India.",
-   "q": "What was the kudavolai system?",
-   "a": "Choosing committee members by drawing palm-leaf name tickets from a pot.",
-   "edition": "2026-11-29-pm",
-   "order": 18,
-   "id": "2026-11-29-pm-018"
   }
  ]
 }
