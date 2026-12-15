@@ -1,6 +1,369 @@
 {
- "updated": "2026-12-15T02:15:37+00:00",
+ "updated": "2026-12-15T17:18:31+00:00",
  "items": [
+  {
+   "topic": "mind",
+   "kind": "recall",
+   "title": "Quick retrieval: this edition",
+   "body": "Try these without scrolling back:\n1. Which planet does the Moon visit on Thursday evening?\n2. What does HyperLogLog remember about each hash?\n3. What was the QR code first designed to track?\n4. Name the three books of Tolkappiyam.\n5. What happens if you add() to a stream.toList() result?",
+   "q": "Which star fades every 2.87 days, and why?",
+   "a": "Algol, because its dimmer companion partly eclipses the brighter star.",
+   "edition": "2026-12-15-pm",
+   "order": 30,
+   "id": "2026-12-15-pm-030"
+  },
+  {
+   "topic": "writing",
+   "kind": "poem",
+   "title": "Haiku: half Moon",
+   "body": "Half a Moon tonight —\nthe other half is there too,\nresting in its shade",
+   "who": "Original",
+   "edition": "2026-12-15-pm",
+   "order": 29,
+   "id": "2026-12-15-pm-029"
+  },
+  {
+   "topic": "ai",
+   "kind": "idea",
+   "title": "Ask the agent for the exact command it ran",
+   "body": "'Tests pass' is a claim. 'I ran mvn -q test -Dtest=OrderServiceTest and got 14 passed' is something you can repeat. Ask your agent to end each task with the exact commands and the last few lines of output. You can then check its work in seconds, and tomorrow's you gets a recipe too.",
+   "hook": "Wonder: which of your own 'it works' claims could you replay right now?",
+   "edition": "2026-12-15-pm",
+   "order": 28,
+   "id": "2026-12-15-pm-028"
+  },
+  {
+   "topic": "space",
+   "kind": "news",
+   "title": "Listening for black holes with atomic clocks",
+   "body": "UC Berkeley researchers propose placing atomic clocks on satellites about 10 million km apart. Each clock would use ten million strontium atoms held in a lattice of light, with one-way laser beams linking the pair. The aim is to catch gravitational waves in a band that the planned LISA mission will find hard to hear, where mid-sized black holes merge. Launch is a long way off: today's prototypes are the size of several elephants.",
+   "q": "Why build a detector for this in-between band?",
+   "a": "It's where mergers of intermediate-mass black holes should show up, and LISA has difficulty there.",
+   "source": {
+    "name": "Universe Today",
+    "url": "https://www.universetoday.com/articles/hunting-hidden-black-holes-with-space-based-atomic-clocks"
+   },
+   "edition": "2026-12-15-pm",
+   "order": 27,
+   "id": "2026-12-15-pm-027"
+  },
+  {
+   "topic": "wisdom",
+   "kind": "quote",
+   "title": "By degrees",
+   "body": "How poor are they that have not patience!\nWhat wound did ever heal but by degrees?",
+   "who": "Shakespeare, Othello, Act 2, Scene 3",
+   "hook": "Wonder: what in your life is quietly improving by degrees?",
+   "edition": "2026-12-15-pm",
+   "order": 26,
+   "id": "2026-12-15-pm-026"
+  },
+  {
+   "topic": "craft",
+   "kind": "idea",
+   "title": "Canary releases: let a few go first",
+   "body": "Instead of sending a new version to everyone, route perhaps 1% of traffic to it and compare error rates and latency with the old version. If they look healthy, go to 5%, then 25%, then all. If not, send that small slice back. The trick is to decide beforehand which numbers mean 'stop', so nobody has to argue about it at the time.",
+   "hook": "Wonder: how much traffic does a 1% canary need before its error rate means anything?",
+   "edition": "2026-12-15-pm",
+   "order": 25,
+   "id": "2026-12-15-pm-025"
+  },
+  {
+   "topic": "chess",
+   "kind": "idea",
+   "title": "The windmill",
+   "body": "A rook and bishop can take turns: the rook gives check, steps away with a discovered check from the bishop, captures something, then returns to check again. The king can only shuffle while pieces disappear. The classic example is Carlos Torre against Emanuel Lasker, Moscow 1925. Torre gave up his queen to start the machine, then won back far more.",
+   "q": "Which two kinds of check alternate in a windmill?",
+   "a": "A direct check by the rook and a discovered check from the bishop.",
+   "edition": "2026-12-15-pm",
+   "order": 24,
+   "id": "2026-12-15-pm-024"
+  },
+  {
+   "topic": "ai",
+   "kind": "news",
+   "title": "Sketch first, render later",
+   "body": "Kling's new 4.5 Preview can generate videos from three to 45 seconds long in a single pass. The gentler idea is its Draft Mode: try things out as cheap 480p previews, then render only the shots you like in 1080p. Painters have done this for centuries with thumbnail sketches.",
+   "hook": "Wonder: where in your own work could a rough, cheap draft save the expensive version?",
+   "source": {
+    "name": "TechNode",
+    "url": "https://technode.com/2026/12/15/kling-launches-4-5-preview-with-45-second-videos-and-lower-cost-draft-mode/"
+   },
+   "edition": "2026-12-15-pm",
+   "order": 23,
+   "id": "2026-12-15-pm-023"
+  },
+  {
+   "topic": "history",
+   "kind": "fact",
+   "title": "Lothal's great brick basin",
+   "body": "At Lothal in Gujarat, a Harappan town over 4,000 years old, archaeologists led by S. R. Rao uncovered a brick-lined basin roughly 215 metres long. Rao read it as a dockyard for trading boats; others have suggested a reservoir. Bead workshops and a Persian Gulf-style seal found there show that the town was linked to distant places.",
+   "hook": "Wonder: what single clue would convince you it was a dock rather than a tank?",
+   "edition": "2026-12-15-pm",
+   "order": 22,
+   "id": "2026-12-15-pm-022"
+  },
+  {
+   "topic": "writing",
+   "kind": "idea",
+   "title": "Remove the window between reader and scene",
+   "body": "'She saw the lamp flicker.' 'He heard the gate creak.' Words like saw, heard, felt and noticed remind us that someone is watching. Often you can drop them: 'The lamp flickered.' 'The gate creaked.' The reader then does the seeing directly. Keep the filter only when the act of noticing is the point.",
+   "q": "When is it worth keeping 'she noticed'?",
+   "a": "When the noticing itself matters to the story.",
+   "edition": "2026-12-15-pm",
+   "order": 21,
+   "id": "2026-12-15-pm-021"
+  },
+  {
+   "topic": "computing",
+   "kind": "fact",
+   "title": "The QR code was made for car parts, 1994",
+   "body": "Masahiro Hara's team at Denso Wave in Japan designed the QR code to track car parts, because ordinary barcodes held too little. Hara has said that the black and white stones of the game Go helped inspire the grid. The three corner squares tell a scanner where the code is and which way it is turned. Built-in error correction lets it work even when slightly dirty.",
+   "q": "What are the three big corner squares for?",
+   "a": "They help the scanner find the code and work out its orientation.",
+   "edition": "2026-12-15-pm",
+   "order": 20,
+   "id": "2026-12-15-pm-020"
+  },
+  {
+   "topic": "adhd",
+   "kind": "tip",
+   "title": "Let a pen lead your eyes",
+   "body": "If your eyes slide over the same paragraph three times, give them something to follow. Run a pen or a fingertip under the line, or cover the text below with a card so there's only one line to look at. It's less about speed than about always knowing where 'here' is. On a screen, a narrow window does a similar job.",
+   "hook": "Wonder: how much of 'I can't focus' is really 'I keep losing my place'?",
+   "edition": "2026-12-15-pm",
+   "order": 19,
+   "id": "2026-12-15-pm-019"
+  },
+  {
+   "topic": "space",
+   "kind": "fact",
+   "title": "Algol, the star that winks on schedule",
+   "body": "Algol, in Perseus, is really a close pair of bright stars with a third companion farther out. Every 2.87 days the dimmer star of the pair passes in front of the brighter one, and Algol fades from magnitude 2.1 to 3.4 for a few hours before recovering. You can follow it with bare eyes by comparing it with nearby stars over a few nights.",
+   "q": "Why does Algol dim every 2.87 days?",
+   "a": "Its dimmer companion passes in front of the brighter star, partly eclipsing it.",
+   "source": {
+    "name": "Sky & Telescope",
+    "url": "https://skyandtelescope.org/astronomy-news/this-weeks-sky-at-a-glance-december-11-20/"
+   },
+   "edition": "2026-12-15-pm",
+   "order": 18,
+   "id": "2026-12-15-pm-018"
+  },
+  {
+   "topic": "facts",
+   "kind": "fact",
+   "title": "Vanilla comes from an orchid",
+   "body": "Vanilla pods grow on a climbing orchid native to Mexico and Central America. Each flower opens for roughly a day. Outside its native range it set almost no fruit until 1841, when Edmond Albius, a 12-year-old on the island of Réunion, worked out a quick way to pollinate it by hand with a thin stick. Growers still use essentially the same gesture.",
+   "q": "What did Edmond Albius work out in 1841?",
+   "a": "A quick way to pollinate vanilla flowers by hand.",
+   "edition": "2026-12-15-pm",
+   "order": 17,
+   "id": "2026-12-15-pm-017"
+  },
+  {
+   "topic": "mind",
+   "kind": "idea",
+   "title": "Levels of processing: meaning sticks",
+   "body": "In 1972 Fergus Craik and Robert Lockhart proposed that memory depends on how deeply you process something, more than on how long you hold it in mind. Noticing a word's font is shallow. Asking what it means, or whether it fits a sentence, is deep, and it usually leaves a stronger trace. So swap rereading for one question: 'what does this connect to?'",
+   "hook": "Wonder: what's the last thing you remembered without trying, and what did it mean to you?",
+   "edition": "2026-12-15-pm",
+   "order": 16,
+   "id": "2026-12-15-pm-016"
+  },
+  {
+   "topic": "chess",
+   "kind": "news",
+   "title": "Istanbul gets ready for the year's fast finish",
+   "body": "The FIDE World Rapid & Blitz Championships run in Istanbul from 26 to 30 December. Magnus Carlsen arrives as defending champion in both open events, with Arjun Erigaisi, Praggnanandhaa and Nihal Sarin among those named in the field. The open rapid is 13 rounds at 15 minutes plus 10 seconds a move. The open blitz is 19 rounds at 3+2, then a knockout for the top four.",
+   "q": "How many rounds are in the open rapid and the open blitz Swiss?",
+   "a": "13 in the rapid and 19 in the blitz, followed by a top-four knockout in the blitz.",
+   "source": {
+    "name": "FIDE",
+    "url": "https://www.fide.com/istanbul-prepares-for-a-spectacular-end-to-the-chess-year/"
+   },
+   "edition": "2026-12-15-pm",
+   "order": 15,
+   "id": "2026-12-15-pm-015"
+  },
+  {
+   "topic": "ai",
+   "kind": "news",
+   "title": "An open voice model that listens while it talks",
+   "body": "Fish Audio released Realtime1-Mini with open weights on 14 December. It works in full duplex, so it can listen and speak at the same time, as people do on a call. A small companion model checks every 320 milliseconds to judge whose turn it is. The main model has 35 billion parameters but wakes only about 3 billion for each token.",
+   "hook": "Wonder: how do you know, mid-conversation, that someone is about to finish?",
+   "source": {
+    "name": "ComfyUI Wiki",
+    "url": "https://comfyui-wiki.com/en/news/2026-12-14-fish-realtime1-mini"
+   },
+   "edition": "2026-12-15-pm",
+   "order": 14,
+   "id": "2026-12-15-pm-014"
+  },
+  {
+   "topic": "craft",
+   "kind": "idea",
+   "title": "Java 16: stream.toList() has a small difference",
+   "body": "Since Java 16 you can end a stream with .toList() instead of .collect(Collectors.toList()). It's shorter, but not identical. The list from stream.toList() is unmodifiable, so add() throws UnsupportedOperationException. Collectors.toList() makes no promise about mutability, though in practice you get an ArrayList. Both allow nulls; List.of does not.",
+   "q": "What happens if you call add() on the result of stream.toList()?",
+   "a": "It throws UnsupportedOperationException, because the list is unmodifiable.",
+   "edition": "2026-12-15-pm",
+   "order": 13,
+   "id": "2026-12-15-pm-013"
+  },
+  {
+   "topic": "writing",
+   "kind": "story",
+   "title": "The map-seller's blank sheet",
+   "body": "Ibrahim sold maps outside the railway station: districts, rivers, bus routes. At the bottom of the pile he kept one sheet that was entirely blank. A boy asked what place it showed. 'Somewhere nobody has asked me about yet,' said Ibrahim, and sold it to him for a rupee. Years later a young woman stopped at the stall. 'My father gave me this,' she said, unfolding a sheet crowded with lanes, wells and mango trees. 'He says you'll want to see how it turned out.'",
+   "who": "Original",
+   "edition": "2026-12-15-pm",
+   "order": 12,
+   "id": "2026-12-15-pm-012"
+  },
+  {
+   "topic": "space",
+   "kind": "news",
+   "title": "The galaxy with fuel it doesn't use",
+   "body": "Astronomers studied a galaxy seen as it was about 700 million years after the Big Bang. RUBIES-UDS-QG-z7 holds around 16 billion Suns' worth of stars, yet it has already stopped making new ones. The puzzle: a reservoir of cold gas, the raw material for stars, is still there. The team's favoured explanation is an outflow driven by a past active phase of its central black hole.",
+   "hook": "Wonder: what else, besides fuel, does a star need to begin?",
+   "source": {
+    "name": "Universe Today",
+    "url": "https://www.universetoday.com/articles/this-galaxy-has-lots-of-gas-but-refuses-to-form-stars"
+   },
+   "edition": "2026-12-15-pm",
+   "order": 11,
+   "id": "2026-12-15-pm-011"
+  },
+  {
+   "topic": "computing",
+   "kind": "fact",
+   "title": "ELIZA, the program that mostly asked questions",
+   "body": "In 1966 Joseph Weizenbaum of MIT published ELIZA, a program that held typed conversations. Its best-known script, DOCTOR, imitated a therapist by spotting keywords and turning statements back into questions. It had no understanding of the topic. Weizenbaum was struck by how readily people felt understood by it.",
+   "q": "How did ELIZA keep a conversation going?",
+   "a": "It matched keywords and patterns, then rephrased the person's own words, often as a question.",
+   "edition": "2026-12-15-pm",
+   "order": 10,
+   "id": "2026-12-15-pm-010"
+  },
+  {
+   "topic": "wisdom",
+   "kind": "quote",
+   "title": "Keep the kindness, drop the hurt",
+   "body": "To forget a kindness is not good. To forget a wrong the very day it is done: that is good.",
+   "who": "Thirukkural 108 (own rendering)",
+   "hook": "Wonder: whose small kindness comes to mind first?",
+   "edition": "2026-12-15-pm",
+   "order": 9,
+   "id": "2026-12-15-pm-009"
+  },
+  {
+   "topic": "facts",
+   "kind": "fact",
+   "title": "Why Wednesday is Mercury's day twice over",
+   "body": "In Latin, Wednesday was dies Mercurii, Mercury's day, which lives on in French mercredi. In Sanskrit it is Budhavara, and Budha is also the planet Mercury. English swapped in the god Woden, who was matched with Mercury. The planetary week spread across languages, with the planets kept in the same order.",
+   "hook": "Wonder: which planets are hiding in the other six days?",
+   "edition": "2026-12-15-pm",
+   "order": 8,
+   "id": "2026-12-15-pm-008"
+  },
+  {
+   "topic": "history",
+   "kind": "fact",
+   "title": "Tolkappiyam, the grammar that describes a world",
+   "body": "Tolkappiyam is the oldest Tamil grammar that survives; scholars still debate its exact date. It has three books: Ezhuttu on sounds and letters, Sol on words, and Porul on subject matter. The third is the surprise. It sets out how poetry should speak of love, landscape and public life, so a grammar book also becomes a guide to feeling.",
+   "q": "What are the three books of Tolkappiyam?",
+   "a": "Ezhuttu (letters and sounds), Sol (words) and Porul (subject matter).",
+   "edition": "2026-12-15-pm",
+   "order": 7,
+   "id": "2026-12-15-pm-007"
+  },
+  {
+   "topic": "mind",
+   "kind": "idea",
+   "title": "The Stroop effect",
+   "body": "Write the word RED in blue ink and try to name the ink colour. You'll slow down. John Ridley Stroop published this in 1935, and it still works on nearly every fluent reader. Reading has become so automatic that you can't simply switch it off. The stumble is a side effect of a skill you practised for years.",
+   "q": "Why is it hard to name the ink colour of a mismatched colour word?",
+   "a": "Reading is automatic for fluent readers, so the word's meaning competes with the colour you're trying to name.",
+   "edition": "2026-12-15-pm",
+   "order": 6,
+   "id": "2026-12-15-pm-006"
+  },
+  {
+   "topic": "craft",
+   "kind": "idea",
+   "title": "HyperLogLog: count millions with a pinch of memory",
+   "body": "How many unique visitors today? A set of every ID grows with the crowd. HyperLogLog hashes each ID and remembers only the longest runs of leading zeros it has seen. Long runs are rare, so seeing one hints that many different IDs went by. Redis does this in at most 12 KB per counter, with a standard error of about 0.81%.",
+   "q": "Why does a long run of leading zeros suggest many unique items?",
+   "a": "In a random hash, each extra zero is half as likely, so you usually need many distinct items before a long run turns up.",
+   "edition": "2026-12-15-pm",
+   "order": 5,
+   "id": "2026-12-15-pm-005"
+  },
+  {
+   "topic": "chess",
+   "kind": "news",
+   "title": "A national title decided over 200 moves",
+   "body": "Lorenzo Lodici won the 2026 Italian Championship in Spilimbergo, beating defending champion Luca Moroni in the final. After drawn classical games, Lodici won the first rapid game, then held the second to a draw that ran to move 200. It's his second national title. Olga Zimina took the women's title, her fifth, in an Armageddon game.",
+   "hook": "Wonder: what keeps a mind steady on move 180?",
+   "source": {
+    "name": "FIDE",
+    "url": "https://www.fide.com/lorenzo-lodici-and-olga-zimina-claim-2026-italian-chess-championship-titles/"
+   },
+   "edition": "2026-12-15-pm",
+   "order": 4,
+   "id": "2026-12-15-pm-004"
+  },
+  {
+   "topic": "writing",
+   "kind": "poem",
+   "title": "Tuesday night, the bookmark",
+   "body": "I close the book at the part\nwhere the boat has not yet landed.\nLet them drift there till tomorrow,\nlanterns lit, the oars pulled in.\nThe shore will wait.\nIt has nowhere else to be.",
+   "who": "Original",
+   "edition": "2026-12-15-pm",
+   "order": 3,
+   "id": "2026-12-15-pm-003"
+  },
+  {
+   "topic": "ai",
+   "kind": "news",
+   "title": "An AI that goes looking for surprises",
+   "body": "Ai2's AutoDiscovery, an open-source tool on GitHub, hunts through research data for results that nobody expected. It ranks ideas by 'Bayesian surprise', meaning how much a finding would shift what you believed beforehand, and it can explore hundreds of hypotheses. People still do the confirming: researchers checked one of its findings in a separate dataset and in the lab.",
+   "q": "What is 'Bayesian surprise'?",
+   "a": "How much a new result changes your earlier belief. The bigger the shift, the bigger the surprise.",
+   "source": {
+    "name": "The AI Innovator",
+    "url": "https://theaiinnovator.com/microsoft-co-founders-nonprofit-builds-ai-tool-that-finds-what-scientists-might-miss/"
+   },
+   "edition": "2026-12-15-pm",
+   "order": 2,
+   "id": "2026-12-15-pm-002"
+  },
+  {
+   "topic": "adhd",
+   "kind": "tip",
+   "title": "Leave a breadcrumb when you're interrupted",
+   "body": "Someone calls your name mid-task. Before you turn, take five seconds to type or scribble half a line: 'was about to check the null case'. Coming back is hard mostly because the next step has evaporated. The breadcrumb keeps it on the page instead of in your head.",
+   "q": "What should the breadcrumb say?",
+   "a": "The very next step you were about to take, not a summary of the whole task.",
+   "edition": "2026-12-15-pm",
+   "order": 1,
+   "id": "2026-12-15-pm-001"
+  },
+  {
+   "topic": "space",
+   "kind": "news",
+   "title": "The Moon calls on Saturn",
+   "body": "On Thursday evening, 17 December, the Moon stands close to Saturn, high in the south after dark. Sky & Telescope puts the gap at about 6 degrees for North America; from India it will differ a little. Saturn is the steady, pale-yellow point that doesn't twinkle much. No equipment needed, just a minute outdoors.",
+   "hook": "Wonder: the Moon and Saturn look like neighbours, so how would you work out which one is farther?",
+   "source": {
+    "name": "Sky & Telescope",
+    "url": "https://skyandtelescope.org/astronomy-news/this-weeks-sky-at-a-glance-december-11-20/"
+   },
+   "edition": "2026-12-15-pm",
+   "order": 0,
+   "id": "2026-12-15-pm-000"
+  },
   {
    "topic": "mind",
    "kind": "recall",
@@ -9729,342 +10092,6 @@
    "edition": "2026-12-01-am",
    "order": 16,
    "id": "2026-12-01-am-016"
-  },
-  {
-   "topic": "craft",
-   "kind": "idea",
-   "title": "Read-your-writes consistency",
-   "body": "A user updates their profile, refreshes, and sees the old version, because the read went to a replica that hadn't caught up. Read-your-writes consistency promises that a user always sees their own changes. Common ways to get it: send that user's reads to the leader for a short while after a write, or remember the version they wrote and only read from replicas that have reached it.",
-   "hook": "Wonder: which screen in your app would feel most broken if it showed a user's old data?",
-   "edition": "2026-12-01-am",
-   "order": 15,
-   "id": "2026-12-01-am-015"
-  },
-  {
-   "topic": "chess",
-   "kind": "puzzle",
-   "title": "Réti's king chases two hares",
-   "body": "In Richard Réti's famous 1921 study, White has a king on h8 and a pawn on c6; Black has a king on a6 and a pawn on h5. The black pawn looks unstoppable and the white king seems hopelessly far away. Yet White draws with Kg7!, walking diagonally so that each step heads toward both the black pawn and the support of its own pawn at once.",
-   "q": "What's the key idea in the Réti study?",
-   "a": "A diagonal king walk can pursue two goals at the same time, because diagonal steps cover as much ground as straight ones.",
-   "edition": "2026-12-01-am",
-   "order": 14,
-   "id": "2026-12-01-am-014"
-  },
-  {
-   "topic": "writing",
-   "kind": "story",
-   "title": "The slow clock",
-   "who": "Original",
-   "body": "The clock in the old reading room ran four minutes slow, and nobody fixed it. Regulars said it was the only place in town that gave you four extra minutes. Students finished their last page under it; the retired postmaster finished his crossword. When a new librarian finally reached for the winding key, a small girl at the nearest table looked up and said, 'Please don't. That's where I keep my extra time.' The key went back in the drawer.",
-   "edition": "2026-12-01-am",
-   "order": 13,
-   "id": "2026-12-01-am-013"
-  },
-  {
-   "topic": "space",
-   "kind": "fact",
-   "title": "Titan has lakes, just not of water",
-   "body": "Saturn's moon Titan is the only place besides Earth where we've seen stable liquid lying on the surface. Its lakes and seas are filled with liquid methane and ethane, and the largest, Kraken Mare, is bigger than the Caspian Sea. Cassini's radar mapped them through Titan's thick orange haze.",
-   "hook": "Wonder: what would rain feel like if it were made of methane?",
-   "edition": "2026-12-01-am",
-   "order": 12,
-   "id": "2026-12-01-am-012"
-  },
-  {
-   "topic": "computing",
-   "kind": "fact",
-   "title": "Sketchpad, 1963: drawing on a computer",
-   "body": "For his MIT doctoral thesis in 1963, Ivan Sutherland built Sketchpad, which let a person draw directly on a screen with a light pen. You could draw a shape, copy it, and set rules such as 'these lines stay parallel', and the drawing kept to them. Many ideas behind today's design tools, and even object-oriented thinking, can be traced back to it.",
-   "q": "What input device did Sketchpad use?",
-   "a": "A light pen, pointed directly at the screen.",
-   "edition": "2026-12-01-am",
-   "order": 11,
-   "id": "2026-12-01-am-011"
-  },
-  {
-   "topic": "wisdom",
-   "kind": "quote",
-   "title": "In imagination",
-   "body": "There are more things, Lucilius, likely to frighten us than there are to crush us; we suffer more often in imagination than in reality.",
-   "who": "Seneca, Letter 13 (tr. Richard M. Gummere, 1917)",
-   "edition": "2026-12-01-am",
-   "order": 10,
-   "id": "2026-12-01-am-010"
-  },
-  {
-   "topic": "facts",
-   "kind": "fact",
-   "title": "The dot on an i has a name",
-   "body": "The little dot above a lowercase i or j is called a tittle. The word is old, from the Latin 'titulus', a small mark written above a letter, and it's the 'tittle' in the old phrase 'every jot and tittle'.",
-   "hook": "Wonder: how many other tiny marks in writing have names we never use?",
-   "edition": "2026-12-01-am",
-   "order": 9,
-   "id": "2026-12-01-am-009"
-  },
-  {
-   "topic": "mind",
-   "kind": "idea",
-   "title": "The split-attention effect",
-   "body": "When a diagram and its explanation sit apart, a legend in one corner and the labels in another, your mind spends effort just joining them up. Studies by John Sweller and Paul Chandler found people learn better when the words are placed right on the picture. When you make notes or slides, put the label where the eye already is.",
-   "q": "What's the simple fix for the split-attention effect?",
-   "a": "Put explanations directly on or next to the part of the picture they describe, instead of in a separate legend.",
-   "edition": "2026-12-01-am",
-   "order": 8,
-   "id": "2026-12-01-am-008"
-  },
-  {
-   "topic": "ai",
-   "kind": "news",
-   "title": "Cursor's cloud agents become a team thing",
-   "body": "Cursor has made its cloud agents 'multiplayer'. Several teammates can now steer the same running agent from Slack, Microsoft Teams, Jira, Linear or GitHub, and shared agents run under a team service account rather than one person's login. The idea is that an agent working on a ticket can take guidance from whoever knows that part of the code best.",
-   "hook": "Wonder: who on your team would you want to nudge an agent's work, and when?",
-   "source": {
-    "name": "DEV Community: AI Daily Digest, 30 Nov",
-    "url": "https://dev.to/hiroki-ii-ai/ai-daily-digest-november-30-2026-gemini-4-carbon-opens-wide-cursor-agents-go-multiplayer-and-1d1k"
-   },
-   "edition": "2026-12-01-am",
-   "order": 7,
-   "id": "2026-12-01-am-007"
-  },
-  {
-   "topic": "history",
-   "kind": "fact",
-   "title": "A temple wall that tells a dynasty's story",
-   "body": "The Vaikuntha Perumal temple in Kanchipuram was built in the 8th century under the Pallava king Nandivarman II. Its cloister walls carry carved panels showing scenes from Pallava history, including the choosing and crowning of Nandivarman himself, a rare case of a dynasty recording its own story in stone. Inside, Vishnu appears on three levels: standing, seated and reclining.",
-   "q": "In which three postures does Vishnu appear in the Vaikuntha Perumal temple?",
-   "a": "Standing, seated and reclining, on three levels.",
-   "edition": "2026-12-01-am",
-   "order": 6,
-   "id": "2026-12-01-am-006"
-  },
-  {
-   "topic": "adhd",
-   "kind": "tip",
-   "title": "Buy the second charger",
-   "body": "If you often hunt for the same thing, keys, charger, pen, reading glasses, consider keeping a duplicate where you need it: a charger in the bag and one by the bed, a pen in every room. It's not a failure of organising; it simply removes a search that costs time and attention every day. A small one-time expense can quietly buy back many minutes.",
-   "hook": "Wonder: which object do you look for most often in a week?",
-   "edition": "2026-12-01-am",
-   "order": 5,
-   "id": "2026-12-01-am-005"
-  },
-  {
-   "topic": "craft",
-   "kind": "idea",
-   "title": "Java 9: Stream.iterate with a stop condition",
-   "body": "Java 8's Stream.iterate(seed, next) runs forever unless you add limit(). Java 9 added a three-argument version that reads like a for loop: Stream.iterate(1, n -> n < 1000, n -> n * 2) gives 1, 2, 4 … 512 and stops on its own. It's handy when the end depends on the value, not on a count.",
-   "q": "What are the three arguments to Java 9's Stream.iterate?",
-   "a": "A seed, a hasNext predicate, and a next function, like the three parts of a for loop.",
-   "edition": "2026-12-01-am",
-   "order": 4,
-   "id": "2026-12-01-am-004"
-  },
-  {
-   "topic": "writing",
-   "kind": "poem",
-   "title": "First of December",
-   "who": "Original",
-   "body": "The calendar turns its last page\nwith the quiet of a door left ajar.\nOne month to go, it says,\nnot as a warning,\nbut the way a friend says\nthere's still tea in the pot.",
-   "edition": "2026-12-01-am",
-   "order": 3,
-   "id": "2026-12-01-am-003"
-  },
-  {
-   "topic": "chess",
-   "kind": "news",
-   "title": "Geneva: a rest day among old books",
-   "body": "The World Championship match is being played at the Fondation Martin Bodmer, a museum and library of rare books and manuscripts in Cologny, just outside Geneva. After six of fourteen games Sindarov leads Gukesh 4–2, with eight games still to come. This week's games fall on Monday, Wednesday, Thursday and Friday, so Tuesday is a quiet day for both players before Game 7.",
-   "hook": "Wonder: what would you do with a free day in a library full of centuries-old books?",
-   "source": {
-    "name": "Al Jazeera",
-    "url": "https://aljazeera.com/sports/2026/11/30/javokhir-sindarov-leads-gukesh-dommaraju-in-world-chess-championship-final"
-   },
-   "edition": "2026-12-01-am",
-   "order": 2,
-   "id": "2026-12-01-am-002"
-  },
-  {
-   "topic": "space",
-   "kind": "news",
-   "title": "The white dwarf that survived its own supernova",
-   "body": "Astronomers writing in Nature Astronomy describe SN 2024vjm, a faint, slow-fading explosion in the galaxy NGC 6744, more than 30 million light-years away. It looks like a partial Type Ia supernova: the white dwarf threw off just under a tenth of its mass and lived on. The BlackGEM survey in Chile caught it, and Euclid had happened to image the same spot about eleven months earlier, showing nothing there beforehand.",
-   "q": "Roughly how much of its mass did the white dwarf behind SN 2024vjm lose?",
-   "a": "Just under 10%, so it survived the explosion.",
-   "source": {
-    "name": "Space.com",
-    "url": "https://www.space.com/astronomy/stars/astronomers-discover-an-invincible-star-that-survived-its-own-supernova-explosion"
-   },
-   "edition": "2026-12-01-am",
-   "order": 1,
-   "id": "2026-12-01-am-001"
-  },
-  {
-   "topic": "ai",
-   "kind": "news",
-   "title": "Gemini 4 Carbon opens to everyone",
-   "body": "Google has made Gemini 4 Carbon generally available. Until now it was limited to a programme for cybersecurity defenders; it can now be used through the Gemini API in AI Studio, in the Gemini app, and in Google's Antigravity coding environment, where a '/swarm' preview lets several agents work on one task together. Google's own benchmark claims put it near the top for agentic coding, so it's worth trying on a real task of yours before trusting the leaderboard.",
-   "hook": "Wonder: what's one small, real task you'd use to judge a new model for yourself?",
-   "source": {
-    "name": "DEV Community: AI Daily Digest, 30 Nov",
-    "url": "https://dev.to/hiroki-ii-ai/ai-daily-digest-november-30-2026-gemini-4-carbon-opens-wide-cursor-agents-go-multiplayer-and-1d1k"
-   },
-   "edition": "2026-12-01-am",
-   "order": 0,
-   "id": "2026-12-01-am-000"
-  },
-  {
-   "topic": "mind",
-   "kind": "recall",
-   "title": "Quick retrieval: this edition",
-   "body": "Try these from memory before scrolling back.",
-   "q": "Three quick ones: Where was India's first sounding rocket launched? What did the Latin 'musculus' mean? How long does sunlight take to reach Earth?",
-   "a": "Thumba, near Thiruvananthapuram (1963); little mouse; about 8 minutes 20 seconds.",
-   "edition": "2026-11-30-pm",
-   "order": 30,
-   "id": "2026-11-30-pm-030"
-  },
-  {
-   "topic": "writing",
-   "kind": "poem",
-   "title": "Rest day",
-   "who": "Original",
-   "body": "No game tomorrow.\nThe board stays set on the shelf,\nthe kings still facing each other\nlike old friends who have run out of news.\nLet them rest.\nSo should you.",
-   "edition": "2026-11-30-pm",
-   "order": 29,
-   "id": "2026-11-30-pm-029"
-  },
-  {
-   "topic": "ai",
-   "kind": "idea",
-   "title": "Ask the agent to restate the task first",
-   "body": "Before an agent starts a larger job, ask it to restate the task in its own words: what it will change, what it will leave alone, and how you'll know it's done. It takes a minute to read. If the restatement is wrong, you've fixed a misunderstanding before it turned into a hundred lines of code.",
-   "hook": "Wonder: how often does a misunderstanding start with a sentence both sides thought was clear?",
-   "edition": "2026-11-30-pm",
-   "order": 28,
-   "id": "2026-11-30-pm-028"
-  },
-  {
-   "topic": "wisdom",
-   "kind": "quote",
-   "title": "Wisely and slow",
-   "body": "Wisely and slow; they stumble that run fast.",
-   "who": "Shakespeare, Romeo and Juliet, Act 2 Scene 3",
-   "edition": "2026-11-30-pm",
-   "order": 27,
-   "id": "2026-11-30-pm-027"
-  },
-  {
-   "topic": "facts",
-   "kind": "fact",
-   "title": "Bluetooth is named after a king",
-   "body": "Bluetooth takes its name from Harald 'Bluetooth' Gormsson, a 10th-century king who brought Danish tribes together. The engineers liked the idea of a technology that united different devices. Even the logo is a nod to him: it joins the Nordic runes for H and B, his initials.",
-   "q": "Whose initials are hidden in the Bluetooth logo?",
-   "a": "Harald Bluetooth's: the runes for H and B.",
-   "edition": "2026-11-30-pm",
-   "order": 26,
-   "id": "2026-11-30-pm-026"
-  },
-  {
-   "topic": "chess",
-   "kind": "idea",
-   "title": "Overloading: one defender, two jobs",
-   "body": "A piece is overloaded when it is guarding two things at once. Maybe a rook protects the back rank and also a knight on the side. Attack one duty, and when the defender answers, the other is left open. When you're stuck for a plan, ask of each enemy piece: what is it holding up? Any piece with two answers is a target.",
-   "hook": "Wonder: which of your own pieces is quietly doing two jobs right now?",
-   "edition": "2026-11-30-pm",
-   "order": 25,
-   "id": "2026-11-30-pm-025"
-  },
-  {
-   "topic": "craft",
-   "kind": "idea",
-   "title": "Fan-out makes the slow tail common",
-   "body": "Say each backend call is slow just 1% of the time. A page that waits for one call is slow 1% of the time. A page that fans out to 100 calls and waits for all of them is slow whenever any one is slow: 1 − 0.99^100, about 63% of the time. That's why large systems watch p99 latency, and use timeouts, hedged requests or partial results for big fan-outs.",
-   "q": "If each of 100 parallel calls is slow 1% of the time, about how often is at least one slow?",
-   "a": "About 63% of the time (1 − 0.99^100).",
-   "edition": "2026-11-30-pm",
-   "order": 24,
-   "id": "2026-11-30-pm-024"
-  },
-  {
-   "topic": "adhd",
-   "kind": "tip",
-   "title": "Leave gaps between appointments",
-   "body": "Back-to-back plans assume every transition takes zero minutes. They rarely do: finding keys, a last message, the walk to the next room. Put a short gap, ten or fifteen minutes, after anything that has a hard end. If you don't need it, it becomes a few quiet minutes to breathe. If you do, you arrive without the rush.",
-   "edition": "2026-11-30-pm",
-   "order": 23,
-   "id": "2026-11-30-pm-023"
-  },
-  {
-   "topic": "space",
-   "kind": "fact",
-   "title": "Sunlight is about eight minutes old",
-   "body": "Light from the Sun takes about 8 minutes and 20 seconds to reach Earth, crossing roughly 150 million kilometres. In early January, when we're closest, it arrives a few seconds sooner; in early July, a few seconds later. So when you step into the morning sun, the warmth on your face left the Sun's surface before you'd finished putting the kettle on.",
-   "hook": "Wonder: how old is the light from the nearest star after the Sun?",
-   "edition": "2026-11-30-pm",
-   "order": 22,
-   "id": "2026-11-30-pm-022"
-  },
-  {
-   "topic": "computing",
-   "kind": "fact",
-   "title": "Hamming's weekend frustration",
-   "body": "In the late 1940s, Richard Hamming at Bell Labs could use the relay computer only at weekends, when no operators were around. If the machine found an error, it simply dropped his job. He asked: if it can detect a mistake, why can't it fix one? His answer was the Hamming code, published in 1950: add three check bits to four data bits, and any single flipped bit can be found and corrected. Your phone and memory chips still use the same idea.",
-   "q": "In the classic Hamming (7,4) code, how many check bits protect four data bits?",
-   "a": "Three.",
-   "edition": "2026-11-30-pm",
-   "order": 21,
-   "id": "2026-11-30-pm-021"
-  },
-  {
-   "topic": "history",
-   "kind": "fact",
-   "title": "Andal's thirty verses for Margazhi",
-   "body": "In about the 8th century, the Tamil poet-saint Andal wrote the Thiruppavai, thirty short verses that open with the words 'Margazhi thingal', the month of Margazhi. To this day, through that month, which begins in mid-December, one verse is sung each morning in many homes and temples, often before dawn. Thirty verses, roughly thirty days: a calendar made of poems.",
-   "q": "How many verses are in Andal's Thiruppavai, and in which Tamil month are they sung?",
-   "a": "Thirty; in Margazhi (mid-December to mid-January).",
-   "edition": "2026-11-30-pm",
-   "order": 20,
-   "id": "2026-11-30-pm-020"
-  },
-  {
-   "topic": "writing",
-   "kind": "tip",
-   "title": "Let the object carry the feeling",
-   "body": "Instead of telling the reader a character is lonely, show the second cup she still sets out, or the slipper by the door no one moves. An object the character handles lets readers find the feeling themselves, and what they find they believe. Pick one ordinary thing, let it appear twice, and let the second time mean more than the first.",
-   "edition": "2026-11-30-pm",
-   "order": 19,
-   "id": "2026-11-30-pm-019"
-  },
-  {
-   "topic": "mind",
-   "kind": "idea",
-   "title": "The quiet eye",
-   "body": "Sports scientist Joan Vickers noticed that skilled performers hold their gaze steady on a target for a little longer just before they move: a golfer on the back of the ball before a putt, a basketball player on the rim before a free throw. She called this final, calm fixation the 'quiet eye'. In several studies, training people to lengthen it helped their accuracy. Before any careful action, one still look first.",
-   "hook": "Wonder: where do your eyes rest just before you do something precise?",
-   "edition": "2026-11-30-pm",
-   "order": 18,
-   "id": "2026-11-30-pm-018"
-  },
-  {
-   "topic": "facts",
-   "kind": "fact",
-   "title": "A muscle is a little mouse",
-   "body": "The word muscle comes from the Latin musculus, which means 'little mouse'. Romans thought a flexing muscle moving under the skin looked like a small mouse scurrying beneath a cloth. Greek used the same picture: mys meant both mouse and muscle.",
-   "q": "What does the Latin musculus, the root of 'muscle', literally mean?",
-   "a": "Little mouse.",
-   "edition": "2026-11-30-pm",
-   "order": 17,
-   "id": "2026-11-30-pm-017"
-  },
-  {
-   "topic": "ai",
-   "kind": "idea",
-   "title": "Give the agent a glossary",
-   "body": "Every project has its own words: 'the ledger' might mean one table, 'v2' one branch, 'the night job' one script. An agent can't guess these. Keep a short glossary file in the repo, a line per term, and point the agent to it at the start. You'll spend less time correcting it for solving the right problem in the wrong place.",
-   "hook": "Wonder: which word in your project would confuse a newcomer most?",
-   "edition": "2026-11-30-pm",
-   "order": 16,
-   "id": "2026-11-30-pm-016"
   }
  ]
 }
