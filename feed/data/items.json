@@ -1,6 +1,349 @@
 {
- "updated": "2026-12-14T17:14:05+00:00",
+ "updated": "2026-12-15T02:15:37+00:00",
  "items": [
+  {
+   "topic": "mind",
+   "kind": "recall",
+   "title": "Quick retrieval: this edition",
+   "body": "Try these without scrolling back:\n1. Which mineral did brucite become in the Venus chamber?\n2. In what year was the moth taped into the Harvard Mark II logbook?\n3. What does 'in medias res' mean?\n4. What does a dead-letter queue do with a message that keeps failing?\n5. Near which town is Kodumanal?",
+   "q": "How tall is Mauna Kea measured from its base on the sea floor?",
+   "a": "About 10,200 metres — taller than Everest.",
+   "edition": "2026-12-15-am",
+   "order": 29,
+   "id": "2026-12-15-am-029"
+  },
+  {
+   "topic": "writing",
+   "kind": "poem",
+   "title": "Haiku: Orion rising",
+   "body": "Over the water tank\nthe hunter climbs, belt first —\nchai cooling slowly",
+   "who": "Original",
+   "edition": "2026-12-15-am",
+   "order": 28,
+   "id": "2026-12-15-am-028"
+  },
+  {
+   "topic": "ai",
+   "kind": "idea",
+   "title": "Ask the agent what would change its mind",
+   "body": "When an agent recommends something — a library, a fix, a design — follow up with: 'What evidence would make you recommend something else?' A good answer names concrete checks (a benchmark, a failing case, a constraint). A vague one tells you the recommendation was more habit than reasoning.",
+   "q": "Why ask an agent what would change its recommendation?",
+   "a": "It reveals whether the choice rests on concrete, checkable evidence or just habit.",
+   "edition": "2026-12-15-am",
+   "order": 27,
+   "id": "2026-12-15-am-027"
+  },
+  {
+   "topic": "wisdom",
+   "kind": "quote",
+   "title": "Firm in thought",
+   "body": "Those who think a thing through will reach what they thought, just as they thought it, if only they stay firm in the thinking.",
+   "who": "Thirukkural 666 (own rendering)",
+   "hook": "Wonder: which one intention deserves your steadiness this week?",
+   "edition": "2026-12-15-am",
+   "order": 26,
+   "id": "2026-12-15-am-026"
+  },
+  {
+   "topic": "chess",
+   "kind": "news",
+   "title": "Wednesday's speed chess double bill",
+   "body": "The Speed Chess Championship continues on Wednesday 16 December. First, Denis Lazavik faces Praggnanandhaa in the opening quarterfinal at 9 a.m. ET (7:30 p.m. IST). Then new world champion Javokhir Sindarov plays Fabiano Caruana in the round of 16 at 12:30 p.m. ET (11 p.m. IST). The finals will be played live in London on 7 February 2027.",
+   "source": {
+    "name": "Chess.com",
+    "url": "https://chess.com/news/view/2026-speed-chess-championship-r16-nihal-niemann"
+   },
+   "edition": "2026-12-15-am",
+   "order": 25,
+   "id": "2026-12-15-am-025"
+  },
+  {
+   "topic": "craft",
+   "kind": "idea",
+   "title": "Lower the DNS TTL before you move",
+   "body": "Every DNS answer comes with a TTL: how many seconds resolvers may cache it. If your record says 86,400 (a day) and you switch servers, some users keep going to the old address for up to a day. The calm migration: lower the TTL to a few minutes a day or two before the move, switch, confirm, then raise it again.",
+   "hook": "Wonder: why must you lower the TTL well before the switch, not at the same moment?",
+   "edition": "2026-12-15-am",
+   "order": 24,
+   "id": "2026-12-15-am-024"
+  },
+  {
+   "topic": "facts",
+   "kind": "fact",
+   "title": "Only the males are peacocks",
+   "body": "Strictly, 'peacock' means the male. The female is a peahen, the chicks are peachicks, and together they're peafowl. India's national bird is the Indian peafowl. The famous 'tail' is actually a train of long upper tail coverts; the real tail feathers underneath are short and help hold the train up.",
+   "q": "What's the right word for peacocks and peahens together?",
+   "a": "Peafowl.",
+   "edition": "2026-12-15-am",
+   "order": 23,
+   "id": "2026-12-15-am-023"
+  },
+  {
+   "topic": "computing",
+   "kind": "fact",
+   "title": "COBOL, a language meant to read like English",
+   "body": "In 1959 a committee of industry and government experts (CODASYL) met to design a common business language; the result was COBOL, with its first specification in 1960. It borrowed heavily from Grace Hopper's FLOW-MATIC and aimed to read almost like English: ADD TAX TO TOTAL. Lots of COBOL still quietly runs payroll and banking systems today.",
+   "q": "Which earlier language strongly influenced COBOL?",
+   "a": "Grace Hopper's FLOW-MATIC.",
+   "edition": "2026-12-15-am",
+   "order": 22,
+   "id": "2026-12-15-am-022"
+  },
+  {
+   "topic": "space",
+   "kind": "fact",
+   "title": "Betelgeuse would swallow Mars",
+   "body": "Betelgeuse, the orange-red star at Orion's shoulder, is a red supergiant hundreds of times wider than the Sun. Put it where the Sun is and its surface would reach beyond the orbit of Mars. Orion climbs the eastern sky in the evenings this month: the reddish bright star is Betelgeuse, and the bluish-white one at the opposite corner is Rigel.",
+   "hook": "Wonder: what would sunrise look like from a planet orbiting Betelgeuse?",
+   "edition": "2026-12-15-am",
+   "order": 21,
+   "id": "2026-12-15-am-021"
+  },
+  {
+   "topic": "writing",
+   "kind": "story",
+   "title": "The letter-writer at the post office",
+   "body": "Velu sat at the post office door with a wooden box and a pen, writing letters for people who asked. Most dictated slowly. One old woman came every month and said only, 'Tell him I am well, and the tamarind tree has fruited.' Every month he wrote it, adding nothing. In March she came smiling with a reply in her hand and asked Velu to read it. It said: 'Then I am well too. Save me some tamarind.'",
+   "who": "Original",
+   "edition": "2026-12-15-am",
+   "order": 20,
+   "id": "2026-12-15-am-020"
+  },
+  {
+   "topic": "mind",
+   "kind": "idea",
+   "title": "Cognitive offloading, with a catch",
+   "body": "Writing things down, setting reminders, using a calendar — psychologists Evan Risko and Sam Gilbert call this cognitive offloading. It frees working memory for the thinking you actually want to do. The catch: once something is safely saved, we tend to remember it less ourselves. So offload logistics freely, and practise recalling the ideas you want to keep.",
+   "q": "What's the trade-off of offloading?",
+   "a": "It frees working memory, but you tend to remember the offloaded information less yourself.",
+   "edition": "2026-12-15-am",
+   "order": 19,
+   "id": "2026-12-15-am-019"
+  },
+  {
+   "topic": "history",
+   "kind": "fact",
+   "title": "Kodumanal, a Sangam-era bead town",
+   "body": "On the banks of the Noyyal river near Erode lies Kodumanal, an ancient craft town excavated since the 1980s. Archaeologists found workshops for beads of carnelian, beryl and quartz, iron-working remains, and potsherds inscribed in Tamil-Brahmi. Sangam poetry mentions 'Kodumanam' as a place famed for its gems.",
+   "hook": "Wonder: how far might a carnelian bead from the Noyyal have travelled?",
+   "edition": "2026-12-15-am",
+   "order": 18,
+   "id": "2026-12-15-am-018"
+  },
+  {
+   "topic": "ai",
+   "kind": "news",
+   "title": "Click: a phone agent that taps for you",
+   "body": "MementoAI released Click on Google Play on 14 December. Rather than only answering questions, it operates apps already installed on the phone — tapping and swiping through them to get a task done. Its release came a day before South Korea's 'AI for All' service begins.",
+   "q": "What makes Click different from a chat assistant?",
+   "a": "It operates the phone's existing apps, tapping and swiping to complete tasks.",
+   "source": {
+    "name": "AI Agent Store daily news, 14 Dec 2026",
+    "url": "https://aiagentstore.ai/ai-agent-news/daily/2026-12-14"
+   },
+   "edition": "2026-12-15-am",
+   "order": 17,
+   "id": "2026-12-15-am-017"
+  },
+  {
+   "topic": "adhd",
+   "kind": "tip",
+   "title": "One small win before the inbox",
+   "body": "Messages pull you into other people's priorities. Before you open email or chat, do one tiny thing of your own — two lines of a draft, one test, one paragraph read. It sets the day's first momentum in your direction, and it's small enough that starting doesn't need willpower.",
+   "hook": "Wonder: what's the smallest thing you could finish before checking anything?",
+   "edition": "2026-12-15-am",
+   "order": 16,
+   "id": "2026-12-15-am-016"
+  },
+  {
+   "topic": "chess",
+   "kind": "idea",
+   "title": "Réti's king chases two hares",
+   "body": "Richard Réti's 1921 study: White king h8, pawn c6; Black king a6, pawn h5; White to move. White's king looks hopelessly far from both pawns, yet it draws by walking diagonally — Kg7, Kf6, Ke5 — heading toward the black pawn and toward supporting its own at the same time. Black can stop one plan only by letting the other succeed.",
+   "q": "How does White's king draw in the Réti study?",
+   "a": "By walking diagonally, threatening to catch Black's pawn and to support its own pawn at once.",
+   "edition": "2026-12-15-am",
+   "order": 15,
+   "id": "2026-12-15-am-015"
+  },
+  {
+   "topic": "craft",
+   "kind": "idea",
+   "title": "Dead-letter queues: a quiet shelf for stuck messages",
+   "body": "Some messages fail every time: a malformed payload, a missing record. Retrying them forever blocks the queue and burns resources. A dead-letter queue catches a message after N failed attempts and parks it aside, so healthy messages keep flowing. Then you alert on the DLQ's size and replay messages once the bug is fixed.",
+   "hook": "Wonder: why is 'set it aside and keep going' often better than 'try again'?",
+   "edition": "2026-12-15-am",
+   "order": 14,
+   "id": "2026-12-15-am-014"
+  },
+  {
+   "topic": "writing",
+   "kind": "idea",
+   "title": "Start in the middle of things",
+   "body": "The Roman poet Horace praised Homer for rushing his listener 'in medias res' — into the middle of things. Open a scene after it has started: the argument is already on its second round, the train is already moving. The reader leans in to catch up, and you can slip the backstory in later, a sentence at a time.",
+   "q": "What does 'in medias res' mean, and who coined it?",
+   "a": "'Into the middle of things', from Horace's Ars Poetica.",
+   "edition": "2026-12-15-am",
+   "order": 13,
+   "id": "2026-12-15-am-013"
+  },
+  {
+   "topic": "space",
+   "kind": "news",
+   "title": "Jupiter and Mars take the late shift",
+   "body": "Sky & Telescope's guide for 11–20 December notes that Jupiter and Mars now rise in the late evening and stand high by dawn. If you're up early, look high in the sky before sunrise: Jupiter is the steady, bright creamy point; Mars is fainter and orange. Neither twinkles much — a quick way to tell planets from stars.",
+   "hook": "Wonder: why do planets shine steadily while stars twinkle?",
+   "source": {
+    "name": "Sky & Telescope",
+    "url": "https://skyandtelescope.org/astronomy-news/this-weeks-sky-at-a-glance-december-11-20/"
+   },
+   "edition": "2026-12-15-am",
+   "order": 12,
+   "id": "2026-12-15-am-012"
+  },
+  {
+   "topic": "computing",
+   "kind": "fact",
+   "title": "The moth wasn't the first 'bug'",
+   "body": "On 9 September 1947, operators of the Harvard Mark II found a moth trapped in a relay and taped it into the logbook with the note 'First actual case of bug being found.' The joke works because engineers already said 'bug' — Thomas Edison used it for glitches in the 1870s. The logbook page, moth and all, is at the Smithsonian's National Museum of American History.",
+   "q": "Why was the 1947 moth note funny?",
+   "a": "'Bug' already meant a technical glitch (Edison used it in the 1870s); this was a literal one.",
+   "edition": "2026-12-15-am",
+   "order": 11,
+   "id": "2026-12-15-am-011"
+  },
+  {
+   "topic": "wisdom",
+   "kind": "quote",
+   "title": "Everywhere is nowhere",
+   "body": "One who is everywhere is nowhere.",
+   "who": "Seneca, Letters to Lucilius 2 (own rendering of 'nusquam est qui ubique est')",
+   "hook": "Wonder: where would you most like to be fully present today?",
+   "edition": "2026-12-15-am",
+   "order": 10,
+   "id": "2026-12-15-am-010"
+  },
+  {
+   "topic": "ai",
+   "kind": "news",
+   "title": "Machine learning finds quasars from the young universe",
+   "body": "A team led by Daniel López-Cano at the University of São Paulo trained classifiers to sort sky-survey objects into stars, galaxies, nearby quasars and distant quasars. Pre-training on about 1.5 million simulated objects, then refining on about 15,000 real observations (including 242 distant quasars), worked best. It picked out quasars whose light set off about 10.6 billion years ago, when the universe was roughly 3.2 billion years old.",
+   "q": "Which training approach worked best for finding distant quasars?",
+   "a": "Combining simulated data for pre-training with real observations for refinement.",
+   "source": {
+    "name": "Universe Today",
+    "url": "https://www.universetoday.com/articles/ai-spots-ancient-quasars-hidden-in-deep-sky-surveys"
+   },
+   "edition": "2026-12-15-am",
+   "order": 9,
+   "id": "2026-12-15-am-009"
+  },
+  {
+   "topic": "facts",
+   "kind": "fact",
+   "title": "The tallest mountain starts underwater",
+   "body": "Everest has the highest summit above sea level, about 8,849 metres. But Mauna Kea in Hawaii rises from the Pacific floor: its summit is about 4,207 m above sea level, and measured from its base it's roughly 10,200 metres tall — more than a kilometre taller than Everest, with most of it hidden beneath the waves.",
+   "hook": "Wonder: what does 'tallest' even mean if you start measuring from the sea floor?",
+   "edition": "2026-12-15-am",
+   "order": 8,
+   "id": "2026-12-15-am-008"
+  },
+  {
+   "topic": "history",
+   "kind": "fact",
+   "title": "Uthiramerur's pot of palm leaves",
+   "body": "Inscriptions on the walls of a temple at Uthiramerur, near Kanchipuram, from the reign of the Chola king Parantaka I (around 920 CE), describe how the village chose its committee members. Names were written on palm-leaf tickets and put into a pot (the kudavolai system), and a young boy drew them out. The rules even listed who could stand: owners of some land, people of learning, and those of good conduct.",
+   "q": "What was the kudavolai system?",
+   "a": "Choosing village committee members by drawing palm-leaf name tickets from a pot, recorded at Uthiramerur around 920 CE.",
+   "edition": "2026-12-15-am",
+   "order": 7,
+   "id": "2026-12-15-am-007"
+  },
+  {
+   "topic": "mind",
+   "kind": "idea",
+   "title": "The expertise reversal effect",
+   "body": "Worked examples and step-by-step guidance help beginners a lot. But researchers in cognitive load theory, notably Slava Kalyuga and John Sweller, found the same guidance can slow down people who already know the material: they have to process instructions they no longer need. Good teaching fades the scaffolding as skill grows.",
+   "hook": "Wonder: which tutorial that once helped you would now get in your way?",
+   "edition": "2026-12-15-am",
+   "order": 6,
+   "id": "2026-12-15-am-006"
+  },
+  {
+   "topic": "craft",
+   "kind": "idea",
+   "title": "Java 15: text blocks",
+   "body": "Since Java 15 (JEP 378) you can write multi-line strings between triple quotes:\nString json = \"\"\"\n    {\"name\": \"Raghu\"}\n    \"\"\";\nJava strips the 'incidental' indentation, using the least-indented line (including the closing quotes) as the left margin. No more \\n and + chains for SQL, JSON or HTML snippets.",
+   "q": "What decides how much indentation a text block strips?",
+   "a": "The least-indented line, including the line with the closing triple quotes.",
+   "edition": "2026-12-15-am",
+   "order": 5,
+   "id": "2026-12-15-am-005"
+  },
+  {
+   "topic": "chess",
+   "kind": "news",
+   "title": "Nihal turns it around in bullet",
+   "body": "In the Speed Chess Championship round of 16, Nihal Sarin beat Hans Niemann 13.5–10.5. Niemann edged both the five-minute and three-minute sections 4.5–3.5, but Nihal took over in bullet, winning that section 6.5–1.5 after trailing by four points at one stage. He meets Hikaru Nakamura in the quarterfinals.",
+   "q": "Which time control decided Nihal's win over Niemann?",
+   "a": "Bullet (1+1), which Nihal won 6.5–1.5.",
+   "source": {
+    "name": "Chess.com",
+    "url": "https://chess.com/news/view/2026-speed-chess-championship-r16-nihal-niemann"
+   },
+   "edition": "2026-12-15-am",
+   "order": 4,
+   "id": "2026-12-15-am-004"
+  },
+  {
+   "topic": "writing",
+   "kind": "poem",
+   "title": "Tuesday morning, the first light on the tap",
+   "body": "The light comes in sideways\nand finds the steel tap first,\nas if checking it still works.\nThen the cup, then the spoon,\nthen my hand on the table,\neach thing being told, quietly,\nyou are here, you are here,\nyou made it to Tuesday.",
+   "who": "Original",
+   "edition": "2026-12-15-am",
+   "order": 3,
+   "id": "2026-12-15-am-003"
+  },
+  {
+   "topic": "ai",
+   "kind": "news",
+   "title": "Nvidia agents rewrite libraries to be smaller",
+   "body": "Nvidia researchers describe Nanolize, a method where AI agents rewrite software libraries from scratch while independent tests check the behaviour stays the same. Across nine open-source repositories, the rewritten code was 45.3% smaller on average when measured in tokens, and coding agents working with one rewritten computer-vision library used 36.5% fewer tokens.",
+   "hook": "Wonder: if code is read more by agents than by people, what does 'clean code' start to mean?",
+   "source": {
+    "name": "The Neuron, 14 Dec 2026 (paper: arXiv 2612.10354)",
+    "url": "https://theneuron.ai/digest/everything-that-happened-in-ai-today-december-14-2026"
+   },
+   "edition": "2026-12-15-am",
+   "order": 2,
+   "id": "2026-12-15-am-002"
+  },
+  {
+   "topic": "adhd",
+   "kind": "tip",
+   "title": "Give the rabbit hole a fence, not a wall",
+   "body": "When a curious tangent pulls at you mid-task, don't fight it head-on. Set a 15-minute 'explore' timer, follow the thread, and jot one line about what you found before returning. Curiosity gets fed, the main task gets you back, and the tangent's best bit is saved instead of lost.",
+   "q": "What do you write down before leaving a timed tangent?",
+   "a": "One line about what you found, so it's kept and you can return to the main task.",
+   "edition": "2026-12-15-am",
+   "order": 1,
+   "id": "2026-12-15-am-001"
+  },
+  {
+   "topic": "space",
+   "kind": "news",
+   "title": "Venus rocks that remember water",
+   "body": "A UTSA-led team baked six common minerals for 60 days inside NASA Glenn's GEER chamber, an 811-litre rig that recreates Venus's crushing pressure, lead-melting heat and a nine-gas atmosphere. Water-bearing minerals reacted with hydrogen fluoride to form fluorine-rich micas that stayed stable, and brucite turned into magnesite. Both could be fingerprints of an ancient wetter Venus for future missions like DAVINCI, VERITAS and EnVision to look for.",
+   "hook": "Wonder: how can a rock that's dry today still carry a memory of water?",
+   "source": {
+    "name": "ScienceDaily / UTSA",
+    "url": "https://www.sciencedaily.com/releases/2026/12/261209060238.htm"
+   },
+   "edition": "2026-12-15-am",
+   "order": 0,
+   "id": "2026-12-15-am-000"
+  },
   {
    "topic": "mind",
    "kind": "recall",
@@ -9722,343 +10065,6 @@
    "edition": "2026-11-30-pm",
    "order": 16,
    "id": "2026-11-30-pm-016"
-  },
-  {
-   "topic": "chess",
-   "kind": "news",
-   "title": "London's Super Rapid brings Carlsen to town",
-   "body": "The 16th XTX Markets London Chess Classic runs until 7 December. Alongside the ten-player Masters, led by reigning champion Nodirbek Abdusattorov, there's a Super Rapid featuring Magnus Carlsen, Maxime Vachier-Lagrave and Anish Giri. This year also adds a new ten-player Challengers event, whose winner earns a place in next year's Masters, plus open Swiss, blitz and weekend sections for club players.",
-   "source": {
-    "name": "London Chess Classic",
-    "url": "https://londonchessclassic.com"
-   },
-   "edition": "2026-11-30-pm",
-   "order": 15,
-   "id": "2026-11-30-pm-015"
-  },
-  {
-   "topic": "craft",
-   "kind": "idea",
-   "title": "Hinted handoff: hold the note for a friend",
-   "body": "In Dynamo-style stores such as Cassandra, a write meant for a replica that is briefly down doesn't have to fail. Another node accepts it along with a 'hint' saying who it was really for, then hands it over when that replica comes back. It keeps writes available during short outages. It isn't a full repair, though: if the hint is lost or the outage is long, read repair or anti-entropy has to catch up.",
-   "q": "In hinted handoff, what happens to a write meant for a replica that is down?",
-   "a": "Another node stores it with a hint and delivers it when the replica returns.",
-   "edition": "2026-11-30-pm",
-   "order": 14,
-   "id": "2026-11-30-pm-014"
-  },
-  {
-   "topic": "wisdom",
-   "kind": "quote",
-   "title": "Like a good book",
-   "body": "The company of good people is like a fine book: the more often you return to it, the more delight it gives.",
-   "who": "Thirukkural 783 (own rendering)",
-   "edition": "2026-11-30-pm",
-   "order": 13,
-   "id": "2026-11-30-pm-013"
-  },
-  {
-   "topic": "writing",
-   "kind": "story",
-   "title": "The borrowed umbrella",
-   "who": "Original",
-   "body": "Every rainy evening for a month, the umbrella went home with someone different from the bus stop. Nobody owned it. It had started as a forgotten thing on the bench, and now people left it there on purpose, dry and folded. On the first sunny day of December, a schoolboy found a note tied to the handle: 'Thank you for walking me home.' He read it, nodded, and tied his own note underneath.",
-   "edition": "2026-11-30-pm",
-   "order": 12,
-   "id": "2026-11-30-pm-012"
-  },
-  {
-   "topic": "space",
-   "kind": "news",
-   "title": "Black hole mergers may follow a simple rule",
-   "body": "A Penn State-led team writing in Physical Review Letters proposes a 'maximum entropy' rule for colliding black holes. Once you account for the energy and spin carried away by gravitational waves, the final black hole's mass and spin land within a few percent of the state with the greatest possible entropy, matching detailed supercomputer simulations. The authors present it as a conjecture, but a neat one: a messy crash that settles into the most disordered state allowed.",
-   "hook": "Wonder: why would something as violent as a black hole merger end up so tidy?",
-   "source": {
-    "name": "ScienceDaily / Penn State",
-    "url": "https://www.sciencedaily.com/releases/2026/11/261126063330.htm"
-   },
-   "edition": "2026-11-30-pm",
-   "order": 11,
-   "id": "2026-11-30-pm-011"
-  },
-  {
-   "topic": "computing",
-   "kind": "fact",
-   "title": "Hollerith's cards counted America in 1890",
-   "body": "The 1880 US census took most of a decade to tabulate by hand. For 1890, Herman Hollerith offered machines that read holes punched in cards: a pin passing through a hole closed an electrical circuit and advanced a counter dial. The headline count arrived in a fraction of the time. Hollerith's Tabulating Machine Company later became part of the firm renamed IBM in 1924.",
-   "q": "How did Hollerith's tabulator detect a hole in a card?",
-   "a": "A pin passed through the hole and closed an electrical circuit, advancing a counter.",
-   "edition": "2026-11-30-pm",
-   "order": 10,
-   "id": "2026-11-30-pm-010"
-  },
-  {
-   "topic": "mind",
-   "kind": "idea",
-   "title": "The tip-of-the-tongue state",
-   "body": "In 1966 Roger Brown and David McNeill at Harvard read people definitions of rare words and caught them in that 'I know it, I know it' feeling. Even without the word, people could often guess its first letter and how many syllables it had. Knowing a word and reaching it are separate steps. The kind move is to let it go and carry on: the word often turns up on its own a little later.",
-   "hook": "Wonder: if you can feel the shape of a word, where is the rest of it?",
-   "edition": "2026-11-30-pm",
-   "order": 9,
-   "id": "2026-11-30-pm-009"
-  },
-  {
-   "topic": "facts",
-   "kind": "fact",
-   "title": "Velcro began with burrs on a dog",
-   "body": "In 1941 the Swiss engineer George de Mestral came home from a walk to find burdock burrs stuck to his trousers and his dog's coat. Under a microscope he saw tiny hooks catching on loops of fabric and fur. Years of work later he patented a hook-and-loop fastener and named it Velcro, from the French velours (velvet) and crochet (hook).",
-   "q": "Which two French words make up the name 'Velcro'?",
-   "a": "Velours (velvet) and crochet (hook).",
-   "edition": "2026-11-30-pm",
-   "order": 8,
-   "id": "2026-11-30-pm-008"
-  },
-  {
-   "topic": "ai",
-   "kind": "news",
-   "title": "Shopping agents had a busy Cyber Week",
-   "body": "Data from the payments-protection company Forter suggests AI agents placed far more online orders this Cyber Week than last year, with agent-made orders from 26 to 29 November reported at about 113 times their 2025 level. Meta's Muse assistant was credited with 53% of agent orders in the week to 28 November. Whatever the exact numbers, the shift is clear: more people are letting an agent handle the checkout.",
-   "source": {
-    "name": "AI Agents Directory",
-    "url": "https://aiagentsdirectory.com/news/ai-agents-news-brief-november-29-2026"
-   },
-   "edition": "2026-11-30-pm",
-   "order": 7,
-   "id": "2026-11-30-pm-007"
-  },
-  {
-   "topic": "adhd",
-   "kind": "tip",
-   "title": "One sticky note that says 'Now'",
-   "body": "Keep a single sticky note at the edge of your screen with just one line: the thing you're doing right now. When an interruption pulls you away, that note is the first thing you see when you come back, and it answers 'where was I?' before your mind wanders off to find out. Change it whenever the task changes. One note, never a list.",
-   "edition": "2026-11-30-pm",
-   "order": 6,
-   "id": "2026-11-30-pm-006"
-  },
-  {
-   "topic": "history",
-   "kind": "fact",
-   "title": "Thumba, 1963: a rocket from a fishing village",
-   "body": "On 21 November 1963, India launched its first sounding rocket, a small American-made Nike-Apache, from Thumba near Thiruvananthapuram. The site was chosen because it lies close to the magnetic equator, ideal for studying the upper atmosphere. A local church, St Mary Magdalene, became the team's office and workshop, and rocket parts were moved around by bicycle and bullock cart. The church now houses a space museum.",
-   "hook": "Wonder: why would the magnetic equator be a good place to study the sky above it?",
-   "edition": "2026-11-30-pm",
-   "order": 5,
-   "id": "2026-11-30-pm-005"
-  },
-  {
-   "topic": "craft",
-   "kind": "tip",
-   "title": "Java 11: strip() is not the same as trim()",
-   "body": "trim() removes every character up to U+0020, which covers spaces, tabs and control characters but nothing beyond ASCII. strip(), added in Java 11, uses Character.isWhitespace, so it also removes Unicode spaces such as the em space (U+2003). One catch: the non-breaking space (U+00A0) is not counted as whitespace by isWhitespace, so neither method removes it. stripLeading() and stripTrailing() handle one end each.",
-   "q": "Which Java 11 method removes Unicode whitespace that trim() leaves behind?",
-   "a": "strip() (plus stripLeading and stripTrailing).",
-   "edition": "2026-11-30-pm",
-   "order": 4,
-   "id": "2026-11-30-pm-004"
-  },
-  {
-   "topic": "writing",
-   "kind": "poem",
-   "title": "The last evening of November",
-   "who": "Original",
-   "body": "The month folds itself like a letter\nno one needs to answer.\nOn the terrace, the clothesline sways empty,\nthe pegs lined up like small birds.\nTomorrow has a new page.\nTonight only asks for one more cup\nand the lamp left on a little longer.",
-   "edition": "2026-11-30-pm",
-   "order": 3,
-   "id": "2026-11-30-pm-003"
-  },
-  {
-   "topic": "chess",
-   "kind": "news",
-   "title": "Geneva: the road from Game 6 to Game 14",
-   "body": "Game 6 of the World Championship was set for Monday, with Gukesh taking White and Sindarov leading 3–2. Tuesday 1 December is a rest day. Then come Games 7, 8 and 9 on Wednesday to Friday, another rest day on Saturday, Games 10 to 12 on 6–8 December, and the last two classical games on 10 and 11 December. If the 14 games end level at 7–7, tiebreaks follow on 12 December.",
-   "q": "How many classical games are in the Gukesh–Sindarov match, and what score sends it to tiebreaks?",
-   "a": "14 games; tiebreaks if it ends 7–7.",
-   "source": {
-    "name": "FERZ Chess Club",
-    "url": "https://www.ferz.co/blog/world-chess-championship-2026"
-   },
-   "edition": "2026-11-30-pm",
-   "order": 2,
-   "id": "2026-11-30-pm-002"
-  },
-  {
-   "topic": "space",
-   "kind": "news",
-   "title": "Mars' north-pole ice is cleaner than we thought",
-   "body": "Researchers from the University of Washington have re-measured the water ice at Mars' north pole by combining NASA's Phoenix lander data with years of orbiter brightness readings. The exposed older ice holds only about 3% dust, far less than earlier estimates of up to 25%. The cap is layered like an ice-cream sandwich: dusty frost settles in winter, then vanishes in summer to reveal the cleaner ice beneath. The study appears in npj Space Exploration.",
-   "q": "Roughly how much dust is in Mars' exposed north-polar ice, by the new estimate?",
-   "a": "About 3%, versus older estimates of up to 25%.",
-   "source": {
-    "name": "ScienceDaily / University of Washington",
-    "url": "https://www.sciencedaily.com/releases/2026/11/261127203631.htm"
-   },
-   "edition": "2026-11-30-pm",
-   "order": 1,
-   "id": "2026-11-30-pm-001"
-  },
-  {
-   "topic": "ai",
-   "kind": "news",
-   "title": "Evolving Profile: a local memory for coding agents",
-   "body": "A new open-source project called Evolving Profile offers coding agents a memory that lives on your own machine. The idea is that an agent can keep what it has learned about you and your projects, such as preferred style and past decisions, across sessions, without sending that profile to a server. It's one of several small tools this week aimed at making agents feel less like they start from zero every morning.",
-   "hook": "Wonder: what would you want a coding assistant to remember about you, and what would you rather it forgot?",
-   "source": {
-    "name": "AI Agents Directory",
-    "url": "https://aiagentsdirectory.com/news/ai-agents-news-brief-november-29-2026"
-   },
-   "edition": "2026-11-30-pm",
-   "order": 0,
-   "id": "2026-11-30-pm-000"
-  },
-  {
-   "topic": "mind",
-   "kind": "recall",
-   "title": "Quick retrieval: this edition",
-   "body": "Try these from memory before scrolling back.",
-   "q": "Three quick ones: Where was the Evershed effect found? What kind of ball did the first trackball use? How many karanas are carved in Thanjavur's Big Temple?",
-   "a": "Kodaikanal; a Canadian five-pin bowling ball; 81.",
-   "edition": "2026-11-30-am",
-   "order": 30,
-   "id": "2026-11-30-am-030"
-  },
-  {
-   "topic": "writing",
-   "kind": "poem",
-   "title": "Morning star",
-   "who": "Original",
-   "body": "Venus, low over the water tank,\nso bright the crows seem to wait for it.\nI make the first coffee by its light.\nBy the time the milk boils, it's gone,\nas if it only came to see me start.",
-   "edition": "2026-11-30-am",
-   "order": 29,
-   "id": "2026-11-30-am-029"
-  },
-  {
-   "topic": "ai",
-   "kind": "idea",
-   "title": "Let the agent write the commit message, then read it as a review",
-   "body": "Before you accept an agent's change, ask it to write the commit message: what changed and why, in a few lines. If the message describes something you didn't ask for, or can't explain the why, the diff probably has the same problem. A short summary is a quick way to spot scope creep.",
-   "edition": "2026-11-30-am",
-   "order": 28,
-   "id": "2026-11-30-am-028"
-  },
-  {
-   "topic": "facts",
-   "kind": "fact",
-   "title": "One Mercury day lasts two Mercury years",
-   "body": "Mercury spins once every 59 Earth days and circles the Sun every 88. Put together, from one sunrise to the next on Mercury takes about 176 Earth days, which is two full Mercurian years. Stand in the right place and you'd even see the Sun pause and briefly back up in the sky.",
-   "hook": "Wonder: what would a calendar look like where a day is longer than a year?",
-   "edition": "2026-11-30-am",
-   "order": 27,
-   "id": "2026-11-30-am-027"
-  },
-  {
-   "topic": "craft",
-   "kind": "idea",
-   "title": "Java 11: Optional.isEmpty",
-   "body": "Negating isPresent() reads awkwardly: if (!result.isPresent()). Since Java 11 you can write if (result.isEmpty()). Small, but conditions that read the way you'd say them out loud are easier to review. Better still, ask whether map, orElse or ifPresentOrElse removes the if entirely.",
-   "edition": "2026-11-30-am",
-   "order": 26,
-   "id": "2026-11-30-am-026"
-  },
-  {
-   "topic": "space",
-   "kind": "fact",
-   "title": "Why Venus shines brightest as a crescent",
-   "body": "Venus is at its 'greatest brilliancy' in the dawn sky right now. Oddly, that moment comes when it is only about a quarter lit, not when it's full. When Venus is full it's on the far side of the Sun and small; as a crescent it's much closer, so its disc looks far bigger. Brightness peaks where the growing size and the shrinking lit fraction balance out.",
-   "q": "Is Venus brightest when full or when a crescent?",
-   "a": "As a crescent, about a quarter lit, because it's much closer and appears much larger.",
-   "source": {
-    "name": "EarthSky",
-    "url": "https://earthsky.org/astronomy-essentials/venus-brightest-greatest-brilliancy-greatest-illuminated-extent-2/"
-   },
-   "edition": "2026-11-30-am",
-   "order": 25,
-   "id": "2026-11-30-am-025"
-  },
-  {
-   "topic": "wisdom",
-   "kind": "quote",
-   "title": "First, what you would be",
-   "who": "Epictetus, Discourses III.23",
-   "body": "First say to yourself what you would be; and then do what you have to do.",
-   "edition": "2026-11-30-am",
-   "order": 24,
-   "id": "2026-11-30-am-024"
-  },
-  {
-   "topic": "chess",
-   "kind": "idea",
-   "title": "The windmill",
-   "body": "A windmill is a rook-and-bishop tactic: the rook gives discovered check, steps away to capture something, then steps back to discover check again, over and over, while the king can only shuffle. The best-known example is Torre–Lasker, Moscow 1925, where Carlos Torre's windmill swept up a pile of Lasker's pieces. When you see a rook and bishop lined up on a king, check for a turning windmill.",
-   "q": "In a windmill, what lets the rook keep capturing?",
-   "a": "Each rook move uncovers check from another piece (usually a bishop), so the opponent must answer the check and can't save the pieces.",
-   "edition": "2026-11-30-am",
-   "order": 23,
-   "id": "2026-11-30-am-023"
-  },
-  {
-   "topic": "mind",
-   "kind": "fact",
-   "title": "The Stroop effect",
-   "body": "Name the ink colour of the word RED printed in blue, and you'll be slower than if it were printed in red. John Ridley Stroop described this in 1935. Reading is so practised that it runs automatically and has to be held back. It's a neat window into how a fluent skill keeps working whether you've asked it to or not.",
-   "hook": "Wonder: which of your skills now runs on its own like that?",
-   "edition": "2026-11-30-am",
-   "order": 22,
-   "id": "2026-11-30-am-022"
-  },
-  {
-   "topic": "computing",
-   "kind": "fact",
-   "title": "Plankalkül, a language ahead of its machines",
-   "body": "Between 1942 and 1945 Konrad Zuse designed Plankalkül ('plan calculus'), the first high-level programming language: it had variables, arrays, loops and conditionals, and he even sketched chess-playing routines in it. There was no compiler to run it on the machines of the day. It was finally published in full in 1972, and a working implementation came only decades later.",
-   "q": "Who designed Plankalkül, and why wasn't it used at the time?",
-   "a": "Konrad Zuse; no compiler or machine of the 1940s could run it.",
-   "edition": "2026-11-30-am",
-   "order": 21,
-   "id": "2026-11-30-am-021"
-  },
-  {
-   "topic": "writing",
-   "kind": "story",
-   "title": "The tea stall's spare tumbler",
-   "who": "Original",
-   "body": "Murugan keeps one steel tumbler apart from the rest, upside down on a nail. Nobody drinks from it. Customers ask; he shrugs. On rainy mornings an old man with a cloth bag stops by, never ordering, just standing under the awning. Murugan takes the tumbler off its nail, fills it, sets it down without a word. The man drinks, rinses it himself, and hangs it back on the nail, upside down, exactly as he found it.",
-   "edition": "2026-11-30-am",
-   "order": 20,
-   "id": "2026-11-30-am-020"
-  },
-  {
-   "topic": "facts",
-   "kind": "fact",
-   "title": "An ostrich's eye outweighs its brain",
-   "body": "Each eye of an ostrich is about 5 centimetres across, the largest eye of any land animal. A single eye is bigger than the bird's brain. Those big eyes let it spot movement across the open savanna from a long way off.",
-   "q": "Which is larger in an ostrich: one eye or its brain?",
-   "a": "One eye.",
-   "edition": "2026-11-30-am",
-   "order": 19,
-   "id": "2026-11-30-am-019"
-  },
-  {
-   "topic": "ai",
-   "kind": "news",
-   "title": "Ai2's RoboTrack teaches robots to follow points",
-   "body": "The Allen Institute for AI has released RoboTrack, a benchmark and training set for point tracking in robot manipulation, which means following exact spots on objects (a cup's handle, a cloth's corner) as a robot moves them. It includes RoboTrack-Bench, 307 test videos, plus about 15 million simulated tracks for training. Better tracking helps a robot see what its hands are actually doing.",
-   "source": {
-    "name": "Mind & Machine Weekly",
-    "url": "https://mindandmachineweekly.substack.com/p/mind-and-machine-weekly-29-november"
-   },
-   "edition": "2026-11-30-am",
-   "order": 18,
-   "id": "2026-11-30-am-018"
-  },
-  {
-   "topic": "history",
-   "kind": "fact",
-   "title": "Dance poses carved into the Big Temple",
-   "body": "Bharatanatyam draws on the Natya Shastra's 108 karanas, the classic units of movement. On the upper floor of the Brihadisvara temple in Thanjavur, built under Rajaraja Chola I and completed around 1010 CE, sculptors carved 81 of them as panels of Shiva dancing. The rest were left as blank, unfinished panels, which dancers and historians still wonder about.",
-   "hook": "Wonder: why might the carvers have stopped at 81?",
-   "edition": "2026-11-30-am",
-   "order": 17,
-   "id": "2026-11-30-am-017"
   }
  ]
 }
