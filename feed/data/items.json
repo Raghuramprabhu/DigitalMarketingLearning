@@ -1,6 +1,367 @@
 {
- "updated": "2026-12-15T17:18:31+00:00",
+ "updated": "2026-12-16T02:20:19+00:00",
  "items": [
+  {
+   "topic": "mind",
+   "kind": "recall",
+   "title": "Quick retrieval: this edition",
+   "body": "Try these without scrolling back:\n1. What did Parker Solar Probe notice about the direction of Venus's whistler waves?\n2. What does windowFixed(2) do with five elements?\n3. How many verses does the Thiruppavai have?\n4. Which piece did Saavedra promote to?\n5. Which number is TeX's version creeping towards?",
+   "q": "Why does a December full Moon climb so high?",
+   "a": "It sits opposite the low winter Sun, so it follows the Sun's high summer path.",
+   "edition": "2026-12-16-am",
+   "order": 30,
+   "id": "2026-12-16-am-030"
+  },
+  {
+   "topic": "writing",
+   "kind": "poem",
+   "title": "Haiku: Margazhi",
+   "body": "Before the first bus,\nrice flour falls from her fingers —\nthe street wakes in loops",
+   "who": "Original",
+   "edition": "2026-12-16-am",
+   "order": 29,
+   "id": "2026-12-16-am-029"
+  },
+  {
+   "topic": "ai",
+   "kind": "idea",
+   "title": "Ask for the commit message first",
+   "body": "Before the agent writes any code, ask for the commit message it expects to end up with: one line for what changes and two for why. If the message needs the word 'and' three times, the task is really three tasks. At the end, compare the message with the diff. Anything in the diff that the message doesn't explain deserves a question.",
+   "q": "What does a commit message full of 'and' tell you?",
+   "a": "The task is probably several tasks and should be split.",
+   "edition": "2026-12-16-am",
+   "order": 28,
+   "id": "2026-12-16-am-028"
+  },
+  {
+   "topic": "facts",
+   "kind": "fact",
+   "title": "The dandelion is a lion's tooth",
+   "body": "'Dandelion' comes from the French dent de lion, 'lion's tooth', after the jagged edges of its leaves. Each yellow head is really a crowd of tiny flowers, and each one can make a seed with its own parachute. Modern French mostly uses another name, pissenlit.",
+   "hook": "Wonder: which other plant names are hiding an animal?",
+   "edition": "2026-12-16-am",
+   "order": 27,
+   "id": "2026-12-16-am-027"
+  },
+  {
+   "topic": "chess",
+   "kind": "idea",
+   "title": "Saavedra's rook",
+   "body": "In 1895 a Glasgow newspaper printed an endgame that was thought to be a draw. White had only a king and a pawn about to promote, against a king and rook. If the pawn became a queen, Black had a trick that forced stalemate. Then Fernando Saavedra, a Spanish priest living in Glasgow, saw another way: promote to a rook. There's no stalemate, and White wins.",
+   "q": "Why is a rook better than a queen here?",
+   "a": "A queen lets Black force stalemate. A rook avoids that and still wins.",
+   "edition": "2026-12-16-am",
+   "order": 26,
+   "id": "2026-12-16-am-026"
+  },
+  {
+   "topic": "craft",
+   "kind": "idea",
+   "title": "Copy-on-write: readers never wait",
+   "body": "With Java's CopyOnWriteArrayList, every change makes a fresh copy of the underlying array and then swaps it in. Readers need no lock, and an iterator keeps seeing the list as it was when the loop began, so there's no ConcurrentModificationException. Writes are costly, though. It suits lists that are read often and rarely changed, such as event listeners.",
+   "q": "When is CopyOnWriteArrayList a poor choice?",
+   "a": "When writes are frequent or the list is large, because each write copies the whole array.",
+   "edition": "2026-12-16-am",
+   "order": 25,
+   "id": "2026-12-16-am-025"
+  },
+  {
+   "topic": "wisdom",
+   "kind": "quote",
+   "title": "Don't let 'difficult' decide",
+   "body": "Do not lose heart by saying 'this is too hard'. Steady effort brings its own greatness.",
+   "who": "Thirukkural 611 (own rendering)",
+   "hook": "Wonder: what would you try this week if 'hard' simply meant 'slow'?",
+   "edition": "2026-12-16-am",
+   "order": 24,
+   "id": "2026-12-16-am-024"
+  },
+  {
+   "topic": "space",
+   "kind": "news",
+   "title": "Ninety hours inside a pretend Enceladus",
+   "body": "How might carbon-rich molecules change the seabed of Saturn's moon Enceladus? At the Diamond Light Source in the UK, researchers sealed imitation asteroid rock in a sapphire tube about 0.6 mm wide, squeezed it to 108 bars and heated it to 150 °C. X-rays took a reading every 15 minutes for 90 hours. The organics sped up the breakdown of some minerals, so they may help shape the rock as well as sit in it.",
+   "hook": "Wonder: how small could you make a model ocean and still learn from it?",
+   "source": {
+    "name": "Universe Today",
+    "url": "https://www.universetoday.com/articles/carbon-rich-molecules-write-the-rules-of-enceladuss-ocean-floor"
+   },
+   "edition": "2026-12-16-am",
+   "order": 23,
+   "id": "2026-12-16-am-023"
+  },
+  {
+   "topic": "computing",
+   "kind": "fact",
+   "title": "TeX's version number is creeping up on pi",
+   "body": "Donald Knuth began TeX in the late 1970s because he was unhappy with how the new proofs of his own books looked. Since version 3, each update has added one more digit of pi: 3.1, 3.14, 3.141 and so on. Its sister program, Metafont, is approaching e. It's a joke with a point: the software is meant to settle down, not keep growing.",
+   "q": "What does a version number that approaches pi say about TeX?",
+   "a": "That it's converging. Each change is smaller, and the design is meant to stay stable.",
+   "edition": "2026-12-16-am",
+   "order": 22,
+   "id": "2026-12-16-am-022"
+  },
+  {
+   "topic": "writing",
+   "kind": "idea",
+   "title": "Give the scene a clock nobody mentions",
+   "body": "A kettle coming to the boil, a candle getting shorter, a train due at six: each one lets time press on a scene without anyone saying 'hurry'. Mention it once near the start, once in the middle, and let it finish at the end. The reader feels the minutes pass, and your characters can go on talking about something else.",
+   "hook": "Wonder: what's the quietest clock in the room you're in now?",
+   "edition": "2026-12-16-am",
+   "order": 21,
+   "id": "2026-12-16-am-021"
+  },
+  {
+   "topic": "ai",
+   "kind": "news",
+   "title": "Netflix gives its agents a room with a doorman",
+   "body": "Netflix engineers built a sandbox for AI agents that lets developers keep the tools and models they like. On Linux it uses bubblewrap and on macOS it uses seatbelt, so each agent gets its own closed-off files, processes and network. A proxy checks what goes in and out, and a central server hands out the rules.",
+   "q": "Why put the limits around the agent instead of inside its prompt?",
+   "a": "The walls hold whatever the model decides, and the same rules can cover any agent tool.",
+   "source": {
+    "name": "RIO Rundown",
+    "url": "https://riorundown.substack.com/p/ai-news-dec-15-2026-agent-safety"
+   },
+   "edition": "2026-12-16-am",
+   "order": 20,
+   "id": "2026-12-16-am-020"
+  },
+  {
+   "topic": "history",
+   "kind": "fact",
+   "title": "Rani ki Vav, a temple turned upside down",
+   "body": "At Patan in Gujarat, Queen Udayamati's 11th-century stepwell goes down into the earth through seven levels of carved stone, with more than 500 main sculptures on the way. Silt from the Saraswati river later filled it, which helped to keep the carvings sharp. UNESCO, which listed it in 2014, describes it as an inverted temple that honours the sanctity of water.",
+   "hook": "Wonder: how would a building feel if its holiest point were at the bottom?",
+   "edition": "2026-12-16-am",
+   "order": 19,
+   "id": "2026-12-16-am-019"
+  },
+  {
+   "topic": "mind",
+   "kind": "idea",
+   "title": "The goal-gradient effect",
+   "body": "We tend to speed up as the finish gets closer. In a 2006 study, café customers bought coffee more often as their stamp card filled up. A 12-stamp card with two stamps already on it also beat a blank 10-stamp card, though both needed ten coffees. So start your checklist with something you've already done.",
+   "q": "Why did the 12-stamp card work better, with the same ten coffees to buy?",
+   "a": "Two stamps were already there, so people felt they had started and were nearer the goal.",
+   "edition": "2026-12-16-am",
+   "order": 18,
+   "id": "2026-12-16-am-018"
+  },
+  {
+   "topic": "facts",
+   "kind": "news",
+   "title": "An early dolphin cousin that probably couldn't echolocate",
+   "body": "Researchers have described Olympicetus kahurangi, an early toothed whale from New Zealand that lived about 30 to 26 million years ago. Scans of its inner ear suggest it heard little or no ultrasound, so it probably didn't find its way by echoes as dolphins do now. That supports the idea that high-frequency hearing evolved twice among early toothed whales.",
+   "q": "Which part of the fossil hinted at how it heard?",
+   "a": "The cochlea in its inner ear, studied with micro-CT scans.",
+   "source": {
+    "name": "Sci.News",
+    "url": "https://www.sci.news/paleontology/olympicetus-kahurangi-15262.html"
+   },
+   "edition": "2026-12-16-am",
+   "order": 17,
+   "id": "2026-12-16-am-017"
+  },
+  {
+   "topic": "adhd",
+   "kind": "tip",
+   "title": "Write a break menu while you're calm",
+   "body": "A tired brain picks whatever is closest, and that's usually the phone. So choose earlier. Write a short menu of breaks you really like: two starters of two minutes (stretch, water), two mains of fifteen (a walk, one chess puzzle). Stick it near your desk. When you need a break, you only have to point.",
+   "hook": "Wonder: which break leaves you with more energy than you started with?",
+   "edition": "2026-12-16-am",
+   "order": 16,
+   "id": "2026-12-16-am-016"
+  },
+  {
+   "topic": "craft",
+   "kind": "idea",
+   "title": "Java 24: gatherers, your own middle step for streams",
+   "body": "Streams always let you write your own ending, a Collector. Since Java 24 you can write your own middle step too, a Gatherer. Some come ready-made: Stream.of(1,2,3,4,5).gather(Gatherers.windowFixed(2)).toList() gives [[1, 2], [3, 4], [5]]. There's also windowSliding, scan, fold and mapConcurrent.",
+   "q": "What does windowFixed(2) do with a leftover fifth element?",
+   "a": "It puts it in a final, smaller window: [5].",
+   "edition": "2026-12-16-am",
+   "order": 15,
+   "id": "2026-12-16-am-015"
+  },
+  {
+   "topic": "chess",
+   "kind": "idea",
+   "title": "The pawn breakthrough",
+   "body": "White has pawns on a5, b5 and c5. Black has pawns on a7, b7 and c7. Both kings are far away, and it looks locked. White plays b6! If axb6, then c6! bxc6, and a6 runs through. If cxb6, then a6! bxa6, and c6 runs through. White gives up two pawns so that the third can queen.",
+   "q": "After 1.b6 cxb6, what is White's key move?",
+   "a": "2.a6! After 2...bxa6, 3.c6 can't be stopped if Black's king is far away.",
+   "edition": "2026-12-16-am",
+   "order": 14,
+   "id": "2026-12-16-am-014"
+  },
+  {
+   "topic": "ai",
+   "kind": "news",
+   "title": "A dubbing model that can sing",
+   "body": "ElevenLabs released Dubbing v2.5 on 15 December. It carries a speaker's voice into more than 90 languages, and it handles songs as well as speech. You can give it one finished file, with voice and music mixed together, so nothing has to be separated first. The company reports 60% fewer word errors than its previous version; nobody outside has tested that yet.",
+   "hook": "Wonder: what must a translated song keep, the meaning, the rhyme or the rhythm?",
+   "source": {
+    "name": "AI Weekly",
+    "url": "https://aiweekly.co/alerts/elevenlabs-ships-dubbing-v25-says-it-can-sing-in-90-languages"
+   },
+   "edition": "2026-12-16-am",
+   "order": 13,
+   "id": "2026-12-16-am-013"
+  },
+  {
+   "topic": "writing",
+   "kind": "story",
+   "title": "The lamp-repairer's shelf",
+   "body": "Devaki mended lamps, and on her highest shelf stood one that she never sold. 'Is it broken?' a customer asked. 'It works perfectly,' she said. 'It's the first one I ever fixed. I got the wiring the wrong way round, so it turns on when you switch it off.' She clicked it off, and the shop filled with amber light. The customer laughed and put his own lamp down on the counter. 'Could you,' he said, 'do mine badly too?'",
+   "who": "Original",
+   "edition": "2026-12-16-am",
+   "order": 12,
+   "id": "2026-12-16-am-012"
+  },
+  {
+   "topic": "wisdom",
+   "kind": "quote",
+   "title": "The work of the morning",
+   "body": "In the morning when thou risest unwillingly, let this thought be present: I am rising to the work of a human being.",
+   "who": "Marcus Aurelius, Meditations 5.1 (tr. George Long)",
+   "hook": "Wonder: what small piece of today's work feels most human to you?",
+   "edition": "2026-12-16-am",
+   "order": 11,
+   "id": "2026-12-16-am-011"
+  },
+  {
+   "topic": "space",
+   "kind": "news",
+   "title": "Venus's whistles may not be lightning",
+   "body": "For decades, radio 'whistler' waves near Venus were taken as a hint of lightning. Data from Parker Solar Probe's 2024 flyby, which passed about 400 km above the surface, points elsewhere. Many of the waves travel towards the planet, not up from its clouds. The team's explanation is that they begin in the stretched magnetic tail behind Venus. Whether Venus has lightning at all is still open.",
+   "q": "Which clue suggested the waves weren't made by lightning below?",
+   "a": "Many were travelling towards the planet rather than away from it.",
+   "source": {
+    "name": "Universe Today",
+    "url": "https://www.universetoday.com/articles/lightning-on-venus-good-question"
+   },
+   "edition": "2026-12-16-am",
+   "order": 10,
+   "id": "2026-12-16-am-010"
+  },
+  {
+   "topic": "computing",
+   "kind": "fact",
+   "title": "BASIC ran at four in the morning, 1964",
+   "body": "On 1 May 1964, at about 4 a.m., the first BASIC programs ran at Dartmouth College. John Kemeny and Thomas Kurtz wanted every student to be able to use a computer, not only those in science and maths. So the commands were plain words such as PRINT and LET, and time-sharing let many people use one machine at once.",
+   "q": "Who was BASIC designed for?",
+   "a": "All students, including those outside science and mathematics.",
+   "edition": "2026-12-16-am",
+   "order": 9,
+   "id": "2026-12-16-am-009"
+  },
+  {
+   "topic": "facts",
+   "kind": "fact",
+   "title": "A muscle is a little mouse",
+   "body": "'Muscle' comes from the Latin musculus, which means 'little mouse'. The usual explanation is that a flexing muscle, the biceps above all, looked like a mouse moving under the skin. 'Mussel', the shellfish, goes back to the same Latin word.",
+   "hook": "Wonder: what would you have named it, seeing it move for the first time?",
+   "edition": "2026-12-16-am",
+   "order": 8,
+   "id": "2026-12-16-am-008"
+  },
+  {
+   "topic": "mind",
+   "kind": "idea",
+   "title": "The tip of the tongue",
+   "body": "In 1966 Roger Brown and David McNeill read people definitions of rare words. When someone was stuck with a word 'on the tip of the tongue', they could often still give its first letter or its number of syllables. So a word isn't stored as one lump. Its meaning, sound and shape can come back separately.",
+   "q": "What could people often recall about a word they couldn't say?",
+   "a": "Its first letter or how many syllables it had.",
+   "edition": "2026-12-16-am",
+   "order": 7,
+   "id": "2026-12-16-am-007"
+  },
+  {
+   "topic": "craft",
+   "kind": "idea",
+   "title": "The strangler fig: replace a system one branch at a time",
+   "body": "Martin Fowler borrowed this name from figs that grow around a host tree. Put a thin routing layer in front of the old system. Build one feature in the new system, send that route across, and watch it. Then do the next. The old code shrinks until nothing calls it. At every step you have a working system and an easy way back.",
+   "q": "What piece has to come first in a strangler fig migration?",
+   "a": "A routing layer in front, so that traffic can move one feature at a time.",
+   "edition": "2026-12-16-am",
+   "order": 6,
+   "id": "2026-12-16-am-006"
+  },
+  {
+   "topic": "chess",
+   "kind": "news",
+   "title": "Maghsoodloo takes a lively Titled Tuesday",
+   "body": "Parham Maghsoodloo won Chess.com's Titled Tuesday on 15 December with 9.5 points out of 11. Tuan Minh Le had begun with eight straight wins and finished on the same score, but Maghsoodloo had the better tiebreak. He beat Pranav Venkatesh in the last round. Wesley So came third with 9.",
+   "hook": "Wonder: after eight wins in a row, is the ninth game easier or harder?",
+   "source": {
+    "name": "Chess.com",
+    "url": "https://www.chess.com/news/view/maghsoodloo-wins-titled-tuesday-december-15-2026"
+   },
+   "edition": "2026-12-16-am",
+   "order": 5,
+   "id": "2026-12-16-am-005"
+  },
+  {
+   "topic": "history",
+   "kind": "fact",
+   "title": "Thirty songs for thirty mornings",
+   "body": "Mid-December brings the Tamil month of Margazhi, and with it the Thiruppavai. Andal, the only woman among the twelve Alvar poet-saints, composed its 30 verses over a thousand years ago. Tradition gives one verse to each day of the month. The poem opens by greeting Margazhi and its full Moon, then calls friends to wake and come along.",
+   "q": "Why does the Thiruppavai suit the month of Margazhi so neatly?",
+   "a": "It has 30 verses, and tradition sings one for each day of the month.",
+   "edition": "2026-12-16-am",
+   "order": 4,
+   "id": "2026-12-16-am-004"
+  },
+  {
+   "topic": "writing",
+   "kind": "poem",
+   "title": "Wednesday, the steam",
+   "body": "The idli steamer lifts its lid\nand lets a small cloud go.\nIt crosses the kitchen, unhurried,\ntouches the window,\nand becomes a place\nwhere someone can draw a fish.",
+   "who": "Original",
+   "edition": "2026-12-16-am",
+   "order": 3,
+   "id": "2026-12-16-am-003"
+  },
+  {
+   "topic": "ai",
+   "kind": "news",
+   "title": "When the model writes a program instead of an answer",
+   "body": "IBM researchers describe Programmatic Inference. Instead of replying straight away, a small model turns your request into a short Python program. Plain code handles what code does well, such as counting or checking a format, and the model is called only for the language parts. On instruction-following tests, the 3B and 8B Granite versions gained about 4.7 and 5.3 points over answering directly.",
+   "q": "Which parts of a request go to plain Python, and which to the model?",
+   "a": "Deterministic work, such as counting and checking, goes to Python. Work that depends on meaning goes to the model.",
+   "source": {
+    "name": "arXiv",
+    "url": "https://arxiv.org/pdf/2612.08326"
+   },
+   "edition": "2026-12-16-am",
+   "order": 2,
+   "id": "2026-12-16-am-002"
+  },
+  {
+   "topic": "adhd",
+   "kind": "tip",
+   "title": "Swap the tool, keep the task",
+   "body": "When a task goes flat, the task may not be the problem. It may just have stopped being new. Change one thing around it: pen instead of keyboard, whiteboard instead of notes app, standing instead of sitting. Many people with ADHD find that a little novelty brings interest back. Change only the tool, though, so you don't end up with a brand-new project.",
+   "hook": "Wonder: which tool in your drawer makes you want to write something?",
+   "edition": "2026-12-16-am",
+   "order": 1,
+   "id": "2026-12-16-am-001"
+  },
+  {
+   "topic": "space",
+   "kind": "news",
+   "title": "Why this month's full Moon rides so high",
+   "body": "The full Moon of 24 December arrives at 6:40 a.m. IST, about seven hours before the Moon's closest approach, 356,649 km away. It will also climb unusually high. Around the December solstice the Sun runs low in the northern sky, and a full Moon sits opposite the Sun, so it takes the Sun's high summer path instead. From much of India it passes not far from overhead around midnight.",
+   "q": "Why do December full Moons climb so high in the northern hemisphere?",
+   "a": "A full Moon is opposite the Sun. When the Sun's path is low, the Moon's is high.",
+   "source": {
+    "name": "Universe Today",
+    "url": "https://www.universetoday.com/articles/a-super-long-nights-moon-yule-moon"
+   },
+   "edition": "2026-12-16-am",
+   "order": 0,
+   "id": "2026-12-16-am-000"
+  },
   {
    "topic": "mind",
    "kind": "recall",
@@ -9741,357 +10102,6 @@
    "edition": "2026-12-01-pm",
    "order": 15,
    "id": "2026-12-01-pm-015"
-  },
-  {
-   "topic": "chess",
-   "kind": "fact",
-   "title": "Why the Dragon is called the Dragon",
-   "body": "In the Sicilian Dragon, Black's pawns on d6, e7, f7, g6 and h7 make a curved line. The Russian master Fyodor Dus-Chotimirsky is usually credited with naming it around 1901, because the shape reminded him of the constellation Draco, the dragon. The 'Hyperaccelerated' version, 2...g6, fianchettoes the bishop even earlier.",
-   "q": "What gave the Sicilian Dragon its name?",
-   "a": "Black's pawn shape was said to resemble the constellation Draco, the dragon.",
-   "edition": "2026-12-01-pm",
-   "order": 14,
-   "id": "2026-12-01-pm-014"
-  },
-  {
-   "topic": "space",
-   "kind": "news",
-   "title": "The Moon keeps visiting the Pleiades",
-   "body": "NASA's Astronomy Picture of the Day for 30 November shows the bright, nearly full Moon just beside the Pleiades, photographed from Dhaka. Right now the Moon's tilted, slowly turning orbit carries it across the cluster every month, sometimes hiding its stars. The caption says this run of monthly occultations continues until 2029; after that, the next series won't begin until 2042.",
-   "hook": "Wonder: where will you be when the Moon next slides over the Seven Sisters?",
-   "source": {
-    "name": "NASA APOD: Supermoon Before Star Cluster",
-    "url": "https://science.nasa.gov/image-article/apod-2026-november-30-supermoon-before-star-cluster/"
-   },
-   "edition": "2026-12-01-pm",
-   "order": 13,
-   "id": "2026-12-01-pm-013"
-  },
-  {
-   "topic": "writing",
-   "kind": "story",
-   "title": "The lending umbrella stand",
-   "who": "Original",
-   "body": "Outside the small post office stood an umbrella stand with a card: 'Take one if it rains. Bring one back when it doesn't.' For years the count never matched. Some weeks there were three umbrellas, some weeks eleven. Nobody knew who started it. The postmistress, asked once, only said, 'The town keeps it,' and went back to weighing a parcel. On the first wet evening of December, a boy took a green one, and the next morning returned it with a second, smaller umbrella, folded beside it like a younger brother.",
-   "edition": "2026-12-01-pm",
-   "order": 12,
-   "id": "2026-12-01-pm-012"
-  },
-  {
-   "topic": "computing",
-   "kind": "fact",
-   "title": "The moth in the logbook, 1947",
-   "body": "On 9 September 1947, operators of the Harvard Mark II found a moth caught in one of its relays. They taped it into the logbook with the note 'First actual case of bug being found.' Engineers had already called faults 'bugs' for decades, which is why the note is a joke. Grace Hopper, who worked on the Harvard machines, loved telling the story, and the page is now kept at the Smithsonian.",
-   "q": "Did the 1947 moth give us the word 'bug'?",
-   "a": "No. Engineers already used 'bug' for faults; the logbook note was a joke about finding a literal one.",
-   "edition": "2026-12-01-pm",
-   "order": 11,
-   "id": "2026-12-01-pm-011"
-  },
-  {
-   "topic": "wisdom",
-   "kind": "quote",
-   "title": "Thinking makes it so",
-   "body": "There is nothing either good or bad, but thinking makes it so.",
-   "who": "William Shakespeare, Hamlet (II.ii)",
-   "edition": "2026-12-01-pm",
-   "order": 10,
-   "id": "2026-12-01-pm-010"
-  },
-  {
-   "topic": "adhd",
-   "kind": "tip",
-   "title": "Write the next physical action",
-   "body": "'Sort out taxes' is a project, and projects are hard to start because the brain can't see the first move. Rewrite it as the next thing your hands would do: 'find last year's Form 16 in the blue folder'. A list of visible, physical actions is easier to begin than a list of fog.",
-   "q": "What's a better to-do item than 'Plan the trip'?",
-   "a": "A physical next action, like 'open the train booking site and check dates for the 20th'.",
-   "edition": "2026-12-01-pm",
-   "order": 9,
-   "id": "2026-12-01-pm-009"
-  },
-  {
-   "topic": "ai",
-   "kind": "news",
-   "title": "TSMC writes a design kit for AI agents",
-   "body": "TSMC has introduced an 'AI Design Kit' that packages process-specific chip-implementation guidance in a form AI agents can follow, alongside the usual design kit rather than replacing it. Its A14 process is the first supported node. In a demo, agents from Cadence and Synopsys produced an A14 place-and-route reference flow from a single natural-language request. TSMC's claims of big productivity gains are its own, not yet measured independently.",
-   "hook": "Wonder: what would a 'how we do things here' guide for agents look like in your own field?",
-   "source": {
-    "name": "DEV Community: AI Daily Digest, 30 Nov",
-    "url": "https://dev.to/hiroki-ii-ai/ai-daily-digest-november-30-2026-gemini-4-carbon-opens-wide-cursor-agents-go-multiplayer-and-1d1k"
-   },
-   "edition": "2026-12-01-pm",
-   "order": 8,
-   "id": "2026-12-01-pm-008"
-  },
-  {
-   "topic": "history",
-   "kind": "fact",
-   "title": "Muziris, the pepper port",
-   "body": "Muziris, on the Kerala coast near the Periyar river, was one of the great ports of the ancient Indian Ocean. A Sangam poem in the Akananuru describes Yavana ships arriving with gold and leaving with pepper, and a 2nd-century papyrus now in Vienna lists the cargo of a ship called the Hermapollon sailing from there. Excavations at Pattanam are helping locate the old town.",
-   "hook": "Wonder: how did a spice from Kerala's hills end up on Roman tables?",
-   "edition": "2026-12-01-pm",
-   "order": 7,
-   "id": "2026-12-01-pm-007"
-  },
-  {
-   "topic": "facts",
-   "kind": "fact",
-   "title": "'Catamaran' is a Tamil word",
-   "body": "The English word 'catamaran' comes from Tamil 'kattumaram', meaning 'tied wood': a raft made by binding logs together, still used by fishermen on the Coromandel coast. Sailors carried the word into English in the 1600s, and today it also names sleek two-hulled racing boats.",
-   "q": "What does the Tamil word 'kattumaram' mean?",
-   "a": "'Tied wood', a raft of logs bound together.",
-   "edition": "2026-12-01-pm",
-   "order": 6,
-   "id": "2026-12-01-pm-006"
-  },
-  {
-   "topic": "mind",
-   "kind": "idea",
-   "title": "The picture superiority effect",
-   "body": "Pictures are remembered better than words. In a 1967 study, Roger Shepard showed people over 600 pictures, one at a time; tested soon after, they picked out the ones they had seen about 97% of the time, better than they did with words or sentences. When you make notes, a small sketch beside the key idea gives memory a second door to come in by.",
-   "hook": "Wonder: what would you draw beside the one idea you most want to remember this week?",
-   "edition": "2026-12-01-pm",
-   "order": 5,
-   "id": "2026-12-01-pm-005"
-  },
-  {
-   "topic": "craft",
-   "kind": "idea",
-   "title": "Lamport clocks: counting instead of telling time",
-   "body": "Machines in a distributed system can't fully trust each other's wall clocks. In 1978 Leslie Lamport proposed a simple counter instead: each process adds one before every event, stamps the count on every message it sends, and on receiving a message sets its counter to max(its own, the message's) + 1. If event A could have caused event B, A's number is smaller. The reverse isn't promised: a smaller number doesn't prove a cause.",
-   "q": "What does a process do to its Lamport counter when a message arrives?",
-   "a": "Sets it to the larger of its own value and the message's timestamp, then adds one.",
-   "edition": "2026-12-01-pm",
-   "order": 4,
-   "id": "2026-12-01-pm-004"
-  },
-  {
-   "topic": "space",
-   "kind": "news",
-   "title": "Hera finds DART's crater on Dimorphos",
-   "body": "ESA's Hera spacecraft has photographed the crater left when NASA's DART probe struck the small moonlet Dimorphos in September 2022. The crater is roughly the width of a sports stadium and flattened one face of the 151-metre moonlet. Hera also spotted hundreds of boulders, a few metres across, that nobody had seen before. It will creep closer, to about 13 km, this month.",
-   "q": "Roughly how wide is Dimorphos, the moonlet DART struck?",
-   "a": "About 151 metres across.",
-   "source": {
-    "name": "Sci.News: Hera spots DART crater on Dimorphos",
-    "url": "https://www.sci.news/space/hera-crater-asteroid-moonlet-dimorphos-15224.html"
-   },
-   "edition": "2026-12-01-pm",
-   "order": 3,
-   "id": "2026-12-01-pm-003"
-  },
-  {
-   "topic": "ai",
-   "kind": "news",
-   "title": "Honeycomb's SRE agents are now generally available",
-   "body": "Observability company Honeycomb has made its AI site-reliability agents generally available. 'Goal Agents' run in the background toward a goal a team sets, such as keeping an eye on a new release, and report what they find. 'Personal Agents' answer one engineer's questions on demand inside Honeycomb, in Slack, or through MCP. Each finding links back to the query, trace or deploy it came from, so a person can check the evidence.",
-   "hook": "Wonder: which slow, watchful job on your team would suit a background agent with a single goal?",
-   "source": {
-    "name": "PR Newswire: Honeycomb's AI SRE Agents Now Generally Available",
-    "url": "https://www.prnewswire.com/news-releases/honeycombs-ai-sre-agents-now-generally-available-302953115.html"
-   },
-   "edition": "2026-12-01-pm",
-   "order": 2,
-   "id": "2026-12-01-pm-002"
-  },
-  {
-   "topic": "writing",
-   "kind": "poem",
-   "title": "Tuesday, the rest-day evening",
-   "who": "Original",
-   "body": "No board tonight, no clock,\njust the long table cleared\nand a glass of water\nmaking a small ring of light.\nEven a match between two minds\nleaves room for a quiet day.\nThe pieces sleep in their box,\neach one in its own felt bed.",
-   "edition": "2026-12-01-pm",
-   "order": 1,
-   "id": "2026-12-01-pm-001"
-  },
-  {
-   "topic": "chess",
-   "kind": "news",
-   "title": "Geneva: Sindarov wins Game 6, rest day today",
-   "body": "Javokhir Sindarov won Game 6 of the World Championship on Monday with the Black pieces, answering Gukesh's 1.e4 with the Hyperaccelerated Dragon (1...c5 2.Nf3 g6). His quick 10...f6 and an exchange sacrifice on move 13 led to a sharp fight that ended after 25 moves. Sindarov now leads 4–2 in a match to 7.5 points. Tuesday is a rest day; Game 7 is on Wednesday at 7:30 pm IST, with eight games still to come.",
-   "q": "What score does a player need to win this World Championship match?",
-   "a": "7.5 points out of a possible 14 classical games.",
-   "source": {
-    "name": "ChessBase India: World Championship 2026 Game 6",
-    "url": "https://chessbase.in/news/world-championship-2026-game-6-report"
-   },
-   "edition": "2026-12-01-pm",
-   "order": 0,
-   "id": "2026-12-01-pm-000"
-  },
-  {
-   "topic": "mind",
-   "kind": "recall",
-   "title": "Quick retrieval: this edition",
-   "body": "Try these from memory before scrolling back.",
-   "q": "Three quick ones: Where is the World Championship being played? What does 'Mamalla' mean? What are Titan's lakes made of?",
-   "a": "The Fondation Martin Bodmer library near Geneva; great wrestler; liquid methane and ethane.",
-   "edition": "2026-12-01-am",
-   "order": 31,
-   "id": "2026-12-01-am-031"
-  },
-  {
-   "topic": "writing",
-   "kind": "poem",
-   "title": "Night, the folded blanket",
-   "who": "Original",
-   "body": "The blanket kept since last winter\ncomes down from the top shelf\nsmelling faintly of the cupboard\nand of last year's quiet nights.\nIt doesn't ask what happened since.\nIt only does what it has always done.",
-   "edition": "2026-12-01-am",
-   "order": 30,
-   "id": "2026-12-01-am-030"
-  },
-  {
-   "topic": "mind",
-   "kind": "idea",
-   "title": "The Ulysses contract",
-   "body": "In the Odyssey, Odysseus has his crew tie him to the mast so he can hear the Sirens without steering toward them. Psychologists call this pre-commitment: deciding in a calm moment so that a later, tempted moment has fewer choices. Leaving the phone charger outside the bedroom is a small Ulysses contract.",
-   "q": "What is a 'Ulysses contract'?",
-   "a": "A pre-commitment made in a calm moment that limits your options later, like Odysseus tied to the mast.",
-   "edition": "2026-12-01-am",
-   "order": 29,
-   "id": "2026-12-01-am-029"
-  },
-  {
-   "topic": "wisdom",
-   "kind": "quote",
-   "title": "The best revenge",
-   "body": "The best way of avenging thyself is not to become like the wrong doer.",
-   "who": "Marcus Aurelius, Meditations 6.6 (tr. George Long, 1862)",
-   "edition": "2026-12-01-am",
-   "order": 28,
-   "id": "2026-12-01-am-028"
-  },
-  {
-   "topic": "facts",
-   "kind": "fact",
-   "title": "A jiffy is a real unit",
-   "body": "'In a jiffy' sounds vague, but scientists and engineers have given it real values. In electronics a jiffy is often one tick of the mains supply, 1/50 or 1/60 of a second, and some physicists have used it for the time light takes to travel one centimetre, about 33 trillionths of a second.",
-   "hook": "Wonder: how many jiffies have passed since you started reading this?",
-   "edition": "2026-12-01-am",
-   "order": 27,
-   "id": "2026-12-01-am-027"
-  },
-  {
-   "topic": "ai",
-   "kind": "news",
-   "title": "Gemini Notebook gets an API and an MCP server",
-   "body": "Google's Gemini Notebook, the tool formerly called NotebookLM, now has an API and a remote MCP server in public preview for personal accounts. The server offers a handful of tools for creating notebooks and adding sources, so an agent can gather reading material into a notebook for you.",
-   "hook": "Wonder: which pile of reading would you most like an agent to organise into a notebook?",
-   "source": {
-    "name": "This is not Average: AI Frontier Daily, 30 Nov",
-    "url": "https://kellyabbott1.substack.com/p/ai-frontier-daily-2026-11-30"
-   },
-   "edition": "2026-12-01-am",
-   "order": 26,
-   "id": "2026-12-01-am-026"
-  },
-  {
-   "topic": "craft",
-   "kind": "idea",
-   "title": "LSM trees: write first, sort later",
-   "body": "Log-structured merge trees, used in LevelDB, RocksDB and Cassandra, make writes fast by collecting them in memory, then flushing them to disk as sorted, unchangeable files. In the background, compaction merges those files and throws away old versions. Writes are cheap; reads may have to check a few files, which is why such systems often use Bloom filters to skip files quickly.",
-   "hook": "Wonder: what's the cost of making writes cheap, and who pays it later?",
-   "edition": "2026-12-01-am",
-   "order": 25,
-   "id": "2026-12-01-am-025"
-  },
-  {
-   "topic": "chess",
-   "kind": "idea",
-   "title": "Smothered mate",
-   "body": "A smothered mate happens when a king is trapped by its own pieces and a knight delivers check, since nothing can block a knight. The classic pattern, often called Philidor's Legacy: a queen check on g8 forces the rook to take, and then the knight mates on f7. The king's own guards become its walls.",
-   "q": "Why can only a knight deliver a true smothered mate?",
-   "a": "A knight's check can't be blocked, and the king has no free squares because its own pieces surround it.",
-   "edition": "2026-12-01-am",
-   "order": 24,
-   "id": "2026-12-01-am-024"
-  },
-  {
-   "topic": "space",
-   "kind": "fact",
-   "title": "Andromeda's light is older than our species",
-   "body": "The Andromeda Galaxy is about 2.5 million light-years away, so the faint smudge you can see from a dark site left it about 2.5 million years ago, long before modern humans existed. It's one of the most distant things you can see with your own eyes.",
-   "hook": "Wonder: what was happening on Earth when tonight's Andromeda light set out?",
-   "edition": "2026-12-01-am",
-   "order": 23,
-   "id": "2026-12-01-am-023"
-  },
-  {
-   "topic": "computing",
-   "kind": "fact",
-   "title": "The Mother of All Demos, December 1968",
-   "body": "On 9 December 1968 in San Francisco, Douglas Engelbart and his team gave a 90-minute live demonstration that showed the mouse, linked text you could click through, windows on one screen, shared editing, and video calling between two sites. Much of it would take decades to reach ordinary desks. The nickname 'the Mother of All Demos' came later.",
-   "q": "Who led the 1968 'Mother of All Demos'?",
-   "a": "Douglas Engelbart, with his team from SRI.",
-   "edition": "2026-12-01-am",
-   "order": 22,
-   "id": "2026-12-01-am-022"
-  },
-  {
-   "topic": "writing",
-   "kind": "idea",
-   "title": "Give your character two wants that can't both win",
-   "body": "A character who wants one thing is a straight line. One who wants two things that pull against each other, to be honest and to be liked, to leave home and to be needed there, becomes interesting. Every choice now costs something, and the reader leans in to see which want gives way.",
-   "hook": "Wonder: which two of your own wants quietly argue with each other?",
-   "edition": "2026-12-01-am",
-   "order": 21,
-   "id": "2026-12-01-am-021"
-  },
-  {
-   "topic": "history",
-   "kind": "fact",
-   "title": "Mamallapuram, the great wrestler's town",
-   "body": "Mamallapuram takes its name from 'Mamalla', meaning 'great wrestler', a title of the 7th-century Pallava king Narasimhavarman I. Many of the town's famous rock-cut monuments date from his time and the reigns that followed. The name honoured a king, but the stone carvings made the town remembered.",
-   "hook": "Wonder: which towns near you are named after a person's nickname?",
-   "edition": "2026-12-01-am",
-   "order": 20,
-   "id": "2026-12-01-am-020"
-  },
-  {
-   "topic": "facts",
-   "kind": "fact",
-   "title": "Owls turn their heads because their eyes can't",
-   "body": "An owl's eyes are long tubes held in place by bone, so they can't roll in their sockets the way ours do. To look around, an owl turns its whole head, as far as about 270 degrees, helped by extra neck bones and special blood vessels.",
-   "q": "Why does an owl turn its head so far?",
-   "a": "Its tube-shaped eyes are fixed in their sockets, so it can't move them to look around.",
-   "edition": "2026-12-01-am",
-   "order": 19,
-   "id": "2026-12-01-am-019"
-  },
-  {
-   "topic": "mind",
-   "kind": "idea",
-   "title": "The mere exposure effect",
-   "body": "In 1968 Robert Zajonc showed that people tend to like things more simply because they've seen them more often, made-up words, unfamiliar faces, odd symbols. Familiarity feels like warmth. It's worth knowing in both directions: give a new habit or skill some easy, repeated contact, and notice when 'I like this' might only mean 'I'm used to this'.",
-   "hook": "Wonder: what did you dislike at first that grew on you just by being around?",
-   "edition": "2026-12-01-am",
-   "order": 18,
-   "id": "2026-12-01-am-018"
-  },
-  {
-   "topic": "ai",
-   "kind": "news",
-   "title": "Coding agents tend to change more than they need",
-   "body": "A Microsoft Research preprint looked at 7,660 solved coding tasks from GitHub Copilot CLI across 18 models. On SWE-bench Verified, agent patches changed a median of about 2.3 times as many lines as the human fixes, and roughly 11% of the changed code wasn't needed at all. A gentle reminder to ask agents for the smallest change that works, and to read the diff.",
-   "q": "About how much larger were agent patches than human ones in the study?",
-   "a": "A median of about 2.3 times as many changed lines, with roughly 11% of agent code not needed.",
-   "source": {
-    "name": "DEV Community: AI Daily Digest, 30 Nov",
-    "url": "https://dev.to/hiroki-ii-ai/ai-daily-digest-november-30-2026-gemini-4-carbon-opens-wide-cursor-agents-go-multiplayer-and-1d1k"
-   },
-   "edition": "2026-12-01-am",
-   "order": 17,
-   "id": "2026-12-01-am-017"
-  },
-  {
-   "topic": "adhd",
-   "kind": "tip",
-   "title": "Ask for it in writing",
-   "body": "Spoken instructions can slip away before you get to act on them, especially when there are several steps. It's fine to ask, kindly and without apology, 'Could you send me that in a message?' Or write it down yourself and read it back. Moving the details from your head onto a page frees working memory for the actual task.",
-   "hook": "Wonder: which instructions do you usually get only by voice?",
-   "edition": "2026-12-01-am",
-   "order": 16,
-   "id": "2026-12-01-am-016"
   }
  ]
 }
