@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T17:18:41+00:00",
+ "updated": "2026-12-16T17:18:50+00:00",
  "items": [
   {
    "topic": "mind",
@@ -191,7 +191,7 @@
    "topic": "chess",
    "kind": "idea",
    "title": "The Vancura: defend from the side",
-   "body": "White has a rook on a8 and a pawn on a6. Black's king waits on g7, and the black rook sits on f6, attacking the pawn from the side. White's rook is stuck guarding it. If White's king walks over to protect the pawn and free the rook, Black gives checks along the files from the far side, then returns to the sixth rank when the king steps away. It's a draw. Josef Vancura published the idea in the 1920s.",
+   "body": "White has a rook on a8 and a pawn on a6. Black's king waits on g7, and the black rook sits on f6, attacking the pawn from the side. White's rook is stuck guarding it. If White's king walks over to protect the pawn and free the rook, Black gives checks from the side, along the ranks, then returns to the sixth rank when the king steps away. It's a draw. Josef Vancura published the idea in the 1920s.",
    "q": "In the Vancura position, from which direction does the defending rook attack the pawn?",
    "a": "From the side, along the pawn's rank.",
    "edition": "2026-12-16-pm",
