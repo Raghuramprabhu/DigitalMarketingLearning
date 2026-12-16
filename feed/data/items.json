@@ -1,6 +1,355 @@
 {
- "updated": "2026-12-16T02:20:19+00:00",
+ "updated": "2026-12-16T17:18:41+00:00",
  "items": [
+  {
+   "topic": "mind",
+   "kind": "recall",
+   "title": "Quick retrieval: this edition",
+   "body": "Try these without scrolling back:\n1. Which molecule did ALMA find on Titan?\n2. What does 'kattumaram' mean?\n3. Who wished for programs joined like garden hose?\n4. Where was a Tamil book printed in 1578?\n5. Which way do mature sunflowers face?",
+   "q": "Why can a HashSet hold both 2.0 and 2.00 as BigDecimals?",
+   "a": "equals compares scale as well as value, so it treats them as different.",
+   "edition": "2026-12-16-pm",
+   "order": 30,
+   "id": "2026-12-16-pm-030"
+  },
+  {
+   "topic": "writing",
+   "kind": "poem",
+   "title": "Haiku: ten forty",
+   "body": "One lamp, one teacup —\nthe ceiling fan's slow shadow\nturning no pages",
+   "who": "Original",
+   "edition": "2026-12-16-pm",
+   "order": 29,
+   "id": "2026-12-16-pm-029"
+  },
+  {
+   "topic": "ai",
+   "kind": "idea",
+   "title": "Show the agent one near miss",
+   "body": "A good example shows an agent the target. A near miss shows it the edge. Give one answer you'd accept and one that looks right but isn't, with a single line on why it fails. 'This summary is accurate, but it buries the decision in paragraph three.' That line carries the standard you'd otherwise have to explain at length.",
+   "q": "What does a near-miss example add that a good example doesn't?",
+   "a": "It shows where the boundary is, and why something plausible still fails.",
+   "edition": "2026-12-16-pm",
+   "order": 28,
+   "id": "2026-12-16-pm-028"
+  },
+  {
+   "topic": "facts",
+   "kind": "fact",
+   "title": "Grown-up sunflowers face the morning",
+   "body": "Young sunflowers follow the Sun from east to west, then swing back overnight to wait for dawn. Once the flower matures, it stops moving and mostly settles facing east. Researchers found that east-facing flowers warm up faster in the morning and get more visits from bees than flowers turned to the west.",
+   "hook": "Wonder: which way do you naturally face in the morning?",
+   "edition": "2026-12-16-pm",
+   "order": 27,
+   "id": "2026-12-16-pm-027"
+  },
+  {
+   "topic": "chess",
+   "kind": "puzzle",
+   "title": "How many squares are on a chessboard?",
+   "body": "Sixty-four is the quick answer. But 2×2 blocks are squares too, and so are 3×3 blocks, all the way up to the whole board. Start small: how many places can a 7×7 square sit? Then look for the pattern.",
+   "q": "How many squares of every size are there?",
+   "a": "204. That's 8² + 7² + 6² + … + 1².",
+   "edition": "2026-12-16-pm",
+   "order": 26,
+   "id": "2026-12-16-pm-026"
+  },
+  {
+   "topic": "writing",
+   "kind": "idea",
+   "title": "'Said' is nearly invisible, so let it be",
+   "body": "Readers slide straight past 'said'. They stop at 'exclaimed', 'retorted' and 'opined'. If a line of dialogue is strong, it already carries its tone. If you need more, give the speaker something to do: 'She turned the cup so the chip faced the wall. \"It's fine.\"' The action tells us who spoke, and how.",
+   "hook": "Wonder: what would your hands be doing if you said 'it's fine' and didn't mean it?",
+   "edition": "2026-12-16-pm",
+   "order": 25,
+   "id": "2026-12-16-pm-025"
+  },
+  {
+   "topic": "craft",
+   "kind": "idea",
+   "title": "Leases: a lock that lets go by itself",
+   "body": "If a machine takes a lock and then vanishes, everyone else waits forever. A lease fixes that by adding an end time: 'this is yours for ten seconds'. A healthy holder keeps renewing it. If the holder goes quiet, the lease runs out and someone else can take over. Clocks and pauses can still cause trouble, so renew well before the end, and stop work if you can't.",
+   "q": "What does a lease add to a lock?",
+   "a": "An expiry time, so it frees itself if the holder disappears.",
+   "edition": "2026-12-16-pm",
+   "order": 24,
+   "id": "2026-12-16-pm-024"
+  },
+  {
+   "topic": "wisdom",
+   "kind": "quote",
+   "title": "The teacher's lesson",
+   "body": "Men learn while they teach.",
+   "who": "Seneca, Letters to Lucilius 7 (tr. Gummere)",
+   "hook": "Wonder: what could you explain to someone this week, just to learn it better?",
+   "edition": "2026-12-16-pm",
+   "order": 23,
+   "id": "2026-12-16-pm-023"
+  },
+  {
+   "topic": "computing",
+   "kind": "fact",
+   "title": "The most famous teapot in graphics, 1975",
+   "body": "Martin Newell at the University of Utah needed an everyday object to test his 3D software. At tea, his wife Sandra suggested the teapot. He sketched it, then described its curves as numbers. It was round, had a hole in its handle and could cast a shadow on itself, so it made a good test. Others borrowed the data, and it became graphics' standard example. The real pot is at the Computer History Museum.",
+   "q": "Why was a teapot a good test for 3D graphics?",
+   "a": "It has curves, a hole in the handle, and parts that can cast shadows on each other.",
+   "edition": "2026-12-16-pm",
+   "order": 22,
+   "id": "2026-12-16-pm-022"
+  },
+  {
+   "topic": "adhd",
+   "kind": "tip",
+   "title": "Take a photo before you take it apart",
+   "body": "Before you unplug the cables, clear the desk or stop halfway through a job, take one photo. It records where everything was without asking your working memory to hold on to it. It takes two seconds, and it makes starting again much easier. Delete it when you're done.",
+   "hook": "Wonder: what half-finished thing near you deserves a photo right now?",
+   "edition": "2026-12-16-pm",
+   "order": 21,
+   "id": "2026-12-16-pm-021"
+  },
+  {
+   "topic": "space",
+   "kind": "fact",
+   "title": "Tonight's quiet target: the Triangulum Galaxy",
+   "body": "M33 is a spiral galaxy about 2.7 million light-years away, some 60,000 light-years across, with around 40 billion stars. We see it face-on, so its light is spread thin and it's much harder to spot than Andromeda. On December evenings it rides high over India. Use binoculars under a dark sky: find Andromeda, go to the star Mirach, then continue about the same distance on the other side.",
+   "source": {
+    "name": "EarthSky",
+    "url": "https://earthsky.org/clusters-nebulae-galaxies/triangulum-galaxy-m33-a-binocular-challenge/"
+   },
+   "hook": "Wonder: what was Earth like when that light set out?",
+   "edition": "2026-12-16-pm",
+   "order": 20,
+   "id": "2026-12-16-pm-020"
+  },
+  {
+   "topic": "mind",
+   "kind": "idea",
+   "title": "Turning a shape in your head takes time",
+   "body": "In 1971 Roger Shepard and Jacqueline Metzler showed people pairs of block figures and asked whether they were the same shape. The farther one figure was turned from the other, the longer the answer took, and the increase was close to a straight line. It's as if people were really rotating the object in their minds, at a steady speed.",
+   "q": "What did Shepard and Metzler find about the angle between two figures?",
+   "a": "The bigger the angle, the longer people took, in an almost straight line.",
+   "edition": "2026-12-16-pm",
+   "order": 19,
+   "id": "2026-12-16-pm-019"
+  },
+  {
+   "topic": "history",
+   "kind": "fact",
+   "title": "Darasuram's chariot hall and singing steps",
+   "body": "The Airavatesvara temple at Darasuram, near Kumbakonam, was built in the 12th century under the Chola king Rajaraja II. One of its halls is carved as a chariot, with stone wheels and horses. Near the entrance is a small flight of stone steps known for giving out different notes when tapped. UNESCO added the temple to the Great Living Chola Temples in 2004.",
+   "hook": "Wonder: did the mason hear the notes first, or find them by accident?",
+   "edition": "2026-12-16-pm",
+   "order": 18,
+   "id": "2026-12-16-pm-018"
+  },
+  {
+   "topic": "ai",
+   "kind": "news",
+   "title": "An assistant that can drive a Mac as you talk",
+   "body": "OpenAI introduced Skydive on 14 December. It lets ChatGPT see a Mac's screen and operate it in real time, from typed or spoken instructions. OpenAI says it responds 17 times faster than ChatGPT's earlier computer use, and that a set of desktop test tasks now takes about 2 minutes instead of 11, with similar accuracy. Those are the company's own figures.",
+   "source": {
+    "name": "dentro.de/ai",
+    "url": "https://dentro.de/ai/news/"
+   },
+   "hook": "Wonder: which small chore on your computer would you happily say aloud?",
+   "edition": "2026-12-16-pm",
+   "order": 17,
+   "id": "2026-12-16-pm-017"
+  },
+  {
+   "topic": "facts",
+   "kind": "fact",
+   "title": "Nutmeg and mace grow in one fruit",
+   "body": "Split the fruit of the nutmeg tree and you find a brown seed wrapped in a bright red, lacy covering. The seed is nutmeg. The lace, once it's dried, is mace. So one tree gives two spices, which many kitchens keep in separate jars without ever introducing them. The tree comes from the Banda Islands in Indonesia.",
+   "q": "Which part of the fruit is mace?",
+   "a": "The red, lacy covering around the nutmeg seed.",
+   "edition": "2026-12-16-pm",
+   "order": 16,
+   "id": "2026-12-16-pm-016"
+  },
+  {
+   "topic": "writing",
+   "kind": "story",
+   "title": "The lost-umbrella shelf",
+   "body": "The station's lost-property clerk, Murugan, opened each forgotten umbrella once a month so that the cloth wouldn't crease. One evening a girl saw him through the glass, standing under eleven open umbrellas in a dry room. 'Is it raining in there?' she asked. 'Not yet,' he said, 'but they like to practise.' She came back the next day with her own umbrella. It hadn't been lost. She just thought it might enjoy the company.",
+   "who": "Original",
+   "edition": "2026-12-16-pm",
+   "order": 15,
+   "id": "2026-12-16-pm-015"
+  },
+  {
+   "topic": "craft",
+   "kind": "idea",
+   "title": "LSM trees: write now, tidy later",
+   "body": "Changing records in place means jumping around the disk. A log-structured merge tree collects new writes in memory, in sorted order, then saves them to disk as one unchanging file. In the background, it merges the small files into larger ones. Writes become quick and smooth. Reads may have to look in several files, so Bloom filters help skip the ones that can't have the key. RocksDB and Cassandra work this way.",
+   "hook": "Wonder: where else does 'drop it in the tray, sort it later' work well?",
+   "edition": "2026-12-16-pm",
+   "order": 14,
+   "id": "2026-12-16-pm-014"
+  },
+  {
+   "topic": "chess",
+   "kind": "idea",
+   "title": "The Vancura: defend from the side",
+   "body": "White has a rook on a8 and a pawn on a6. Black's king waits on g7, and the black rook sits on f6, attacking the pawn from the side. White's rook is stuck guarding it. If White's king walks over to protect the pawn and free the rook, Black gives checks along the files from the far side, then returns to the sixth rank when the king steps away. It's a draw. Josef Vancura published the idea in the 1920s.",
+   "q": "In the Vancura position, from which direction does the defending rook attack the pawn?",
+   "a": "From the side, along the pawn's rank.",
+   "edition": "2026-12-16-pm",
+   "order": 13,
+   "id": "2026-12-16-pm-013"
+  },
+  {
+   "topic": "ai",
+   "kind": "news",
+   "title": "How much memory does that model need?",
+   "body": "Sebastian Raschka has given his free LLM Memory Calculator a fresh look. Pick an open-weight model and it shows how much memory it uses, now with a diagram of the model's architecture alongside. The first step is simple enough to do in your head: parameters times bytes per parameter. Seven billion parameters at two bytes each is about 14 GB, before you add working memory for the conversation.",
+   "source": {
+    "name": "dentro.de/ai",
+    "url": "https://dentro.de/ai/news/"
+   },
+   "q": "Roughly how much memory do 7 billion parameters need at 2 bytes each?",
+   "a": "About 14 GB, for the weights alone.",
+   "edition": "2026-12-16-pm",
+   "order": 12,
+   "id": "2026-12-16-pm-012"
+  },
+  {
+   "topic": "wisdom",
+   "kind": "quote",
+   "title": "The right moment",
+   "body": "A help given at the right time may be small in itself, yet it is larger than the world.",
+   "who": "Thirukkural 102 (our rendering)",
+   "hook": "Wonder: whose small, well-timed help do you still remember?",
+   "edition": "2026-12-16-pm",
+   "order": 11,
+   "id": "2026-12-16-pm-011"
+  },
+  {
+   "topic": "space",
+   "kind": "fact",
+   "title": "Uranus rolls along on its side",
+   "body": "Most planets spin a little like tilted tops. Uranus is tipped by about 98 degrees, so it nearly lies on its side as it goes round the Sun. One orbit takes about 84 years, so each pole gets roughly 42 years of sunlight followed by 42 years of night. A giant collision long ago is the leading explanation, though it isn't settled.",
+   "q": "Why does a pole on Uranus get about 42 years of daylight?",
+   "a": "The planet is tipped about 98° and takes 84 years to orbit, so each pole faces the Sun for half of that.",
+   "edition": "2026-12-16-pm",
+   "order": 10,
+   "id": "2026-12-16-pm-010"
+  },
+  {
+   "topic": "adhd",
+   "kind": "tip",
+   "title": "Keep it where you'd look first",
+   "body": "When you finally find a lost thing, don't put it back in its 'proper' place. Ask where you looked for it first, and make that its new home. Your first guess shows where your mind already files it. That way the system fits your memory, and your memory doesn't have to learn the system.",
+   "hook": "Wonder: where do you always look first for your keys?",
+   "edition": "2026-12-16-pm",
+   "order": 9,
+   "id": "2026-12-16-pm-009"
+  },
+  {
+   "topic": "computing",
+   "kind": "fact",
+   "title": "The pipe, a garden hose for programs",
+   "body": "In a 1964 note, Doug McIlroy wished that programs could be joined like lengths of garden hose, screwing in another piece when the data needed a new kind of massage. In 1973 Ken Thompson added pipes to Unix, by most accounts in a single night. The small | character has been joining little tools into bigger ones ever since.",
+   "hook": "Wonder: which two tools in your day are waiting for a pipe between them?",
+   "edition": "2026-12-16-pm",
+   "order": 8,
+   "id": "2026-12-16-pm-008"
+  },
+  {
+   "topic": "facts",
+   "kind": "fact",
+   "title": "'Catamaran' is a Tamil word",
+   "body": "It comes from kattumaram: kattu, 'to tie', and maram, 'wood'. The original was a simple craft of logs lashed together, used by fishers on the Coromandel coast. English speakers later stretched the word to cover boats with two hulls, which is what it usually means now.",
+   "q": "What does 'kattumaram' literally mean?",
+   "a": "Tied wood.",
+   "edition": "2026-12-16-pm",
+   "order": 7,
+   "id": "2026-12-16-pm-007"
+  },
+  {
+   "topic": "mind",
+   "kind": "idea",
+   "title": "Beanbags and the gift of variety",
+   "body": "In a 1978 study, Kerr and Booth had children toss beanbags at a target. One group practised only at the distance they would be tested on. The other practised at a nearer and a farther distance, but never at the test distance. The varied group did better on the test. Later studies have been mixed, so it's no law, but the idea is useful: a little variety can teach the rule, not just the one case.",
+   "hook": "Wonder: what could you practise from slightly too near and slightly too far?",
+   "edition": "2026-12-16-pm",
+   "order": 6,
+   "id": "2026-12-16-pm-006"
+  },
+  {
+   "topic": "history",
+   "kind": "fact",
+   "title": "A Tamil book printed in 1578",
+   "body": "Thambiran Vanakkam was printed at Kollam in October 1578. It was a 16-page Christian prayer book, translated into Tamil by the Portuguese Jesuit Henrique Henriques. It is generally counted as the first book printed in an Indian script. Metal type had to be made for letters that had mostly lived on palm leaves until then.",
+   "q": "Which language was the first book printed in an Indian script?",
+   "a": "Tamil: Thambiran Vanakkam, printed at Kollam in 1578.",
+   "edition": "2026-12-16-pm",
+   "order": 5,
+   "id": "2026-12-16-pm-005"
+  },
+  {
+   "topic": "ai",
+   "kind": "news",
+   "title": "Lyria 4 plans the song before it plays",
+   "body": "Google DeepMind released Lyria 4, a music model, on 15 December. It works out a song's structure first and then generates tracks of up to five minutes. You can hum a melody or upload one part, then change a single section or instrument without redoing the rest. Every track carries a SynthID watermark that marks it as AI-made.",
+   "source": {
+    "name": "dentro.de/ai",
+    "url": "https://dentro.de/ai/news/"
+   },
+   "hook": "Wonder: if you could only hum one line to it, which tune would you choose?",
+   "edition": "2026-12-16-pm",
+   "order": 4,
+   "id": "2026-12-16-pm-004"
+  },
+  {
+   "topic": "chess",
+   "kind": "news",
+   "title": "Two leaders at the National Junior in Kolkata",
+   "body": "After seven rounds of India's National Junior Championship, GM Ilamparthi A R and Paras Dilip Bhoir shared the Open lead on 6 out of 7. Both won in round seven, and they were paired to meet in round eight on 16 December. The girls' event had a three-way tie, also on 6: Cera Dagariya, Shubhi Gupta and Sneha Halder.",
+   "source": {
+    "name": "ChessBase India",
+    "url": "https://chessbase.in/news/national-junior-championship-2026-round-7-report"
+   },
+   "hook": "Wonder: would you play differently against the one person level with you?",
+   "edition": "2026-12-16-pm",
+   "order": 3,
+   "id": "2026-12-16-pm-003"
+  },
+  {
+   "topic": "writing",
+   "kind": "poem",
+   "title": "Wednesday night, the spare blanket",
+   "body": "The spare blanket comes down from the loft\nstill folded the way last year left it.\nSomeone shakes it once,\nand a whole December\nopens across the bed.",
+   "who": "Original",
+   "edition": "2026-12-16-pm",
+   "order": 2,
+   "id": "2026-12-16-pm-002"
+  },
+  {
+   "topic": "craft",
+   "kind": "idea",
+   "title": "Java: 2.0 and 2.00 are not equal",
+   "body": "new BigDecimal(\"2.0\").equals(new BigDecimal(\"2.00\")) is false. BigDecimal remembers its scale, the number of digits after the point, and equals checks that too. compareTo looks only at the value, so it returns 0. That leads to a nice oddity: put both in a HashSet and you get two entries, but a TreeSet keeps just one.",
+   "q": "How do you check that two BigDecimals have the same numeric value?",
+   "a": "Use a.compareTo(b) == 0, because equals also compares scale.",
+   "edition": "2026-12-16-pm",
+   "order": 1,
+   "id": "2026-12-16-pm-001"
+  },
+  {
+   "topic": "space",
+   "kind": "news",
+   "title": "A building block turns up in Titan's haze",
+   "body": "Astronomers using the ALMA telescopes have made the first definite detection of methanimine (CH2NH) on Saturn's moon Titan. It's a small molecule, linked to glycine and to adenine, one of the letters of DNA. There is very little of it: roughly 0.1 to 1 part per billion in Titan's upper haze. The first hint came in data from December 2024 and January 2025, and later observations added two more matching signals. Cassini had seen a possible trace years ago but couldn't be sure.",
+   "source": {
+    "name": "Sci.News",
+    "url": "https://www.sci.news/astronomy/alma-methanimine-titan-15265.html"
+   },
+   "hook": "Wonder: how do you recognise one molecule in a billion from across the solar system?",
+   "edition": "2026-12-16-pm",
+   "order": 0,
+   "id": "2026-12-16-pm-000"
+  },
   {
    "topic": "mind",
    "kind": "recall",
@@ -9757,351 +10106,6 @@
    "edition": "2026-12-02-am",
    "order": 14,
    "id": "2026-12-02-am-014"
-  },
-  {
-   "topic": "ai",
-   "kind": "news",
-   "title": "Amazon releases Ergo, an open-weight model for agents",
-   "body": "AWS also introduced Amazon Ergo, an open-weight model aimed at agentic coding and knowledge work, trained on its own Trainium chips. AWS was candid that it isn't quite as strong as the leading closed models; the appeal is that teams can download it, run it where they like and tune it for their own agents.",
-   "q": "What does 'open-weight' let a team do that an API-only model doesn't?",
-   "a": "Download the model itself, run it on their own infrastructure and fine-tune it.",
-   "source": {
-    "name": "ITPro",
-    "url": "https://www.itpro.com/it-infrastructure/live/aws-re-invent-2026-all-the-news-updates-and-announcements-from-the-day-one-keynote"
-   },
-   "edition": "2026-12-02-am",
-   "order": 13,
-   "id": "2026-12-02-am-013"
-  },
-  {
-   "topic": "writing",
-   "kind": "story",
-   "title": "The library's slowest borrower",
-   "who": "Original",
-   "body": "Mrs. Iyer renewed the same atlas every three weeks for two years. The librarian finally asked where she was going. 'Nowhere,' she said, 'I'm on page 212.' She showed him: a pencilled dotted line from Madurai, across seas and mountains, now crossing a desert in Chile. 'My husband and I walk around the block every evening. I added up forty years of it. This is how far we have got.' When she reached the last page, she returned the atlas and borrowed a book about stars.",
-   "edition": "2026-12-02-am",
-   "order": 12,
-   "id": "2026-12-02-am-012"
-  },
-  {
-   "topic": "chess",
-   "kind": "idea",
-   "title": "The exchange sacrifice",
-   "body": "Giving up a rook for a bishop or knight is called 'sacrificing the exchange'. On paper you lose about two points of material, but you may gain a dominant minor piece, broken enemy pawns, or a king that can't hide. Tigran Petrosian was famous for doing it quietly, as defence, to kill an opponent's attack before it began.",
-   "q": "In chess, what does 'the exchange' refer to?",
-   "a": "The difference between a rook and a minor piece (bishop or knight).",
-   "edition": "2026-12-02-am",
-   "order": 11,
-   "id": "2026-12-02-am-011"
-  },
-  {
-   "topic": "computing",
-   "kind": "fact",
-   "title": "Babbage's engine, finally built in 1991",
-   "body": "Charles Babbage designed his Difference Engine No. 2 in the 1840s but never built it. In 1991, for the bicentenary of his birth, London's Science Museum completed the calculating section from his drawings, using tolerances achievable in his era. It worked, computing results to 31 digits. Its printer, also Babbage's design, was finished in 2000.",
-   "q": "What did the 1991 Science Museum build prove about Babbage's design?",
-   "a": "That it worked: built to his drawings, the engine calculated correctly.",
-   "edition": "2026-12-02-am",
-   "order": 10,
-   "id": "2026-12-02-am-010"
-  },
-  {
-   "topic": "wisdom",
-   "kind": "quote",
-   "title": "Hold every hour",
-   "body": "Hold every hour in your grasp. Lay hold of to-day's task, and you will not need to depend so much upon to-morrow's.",
-   "who": "Seneca, Letters to Lucilius 1 (tr. Richard M. Gummere, 1917)",
-   "edition": "2026-12-02-am",
-   "order": 9,
-   "id": "2026-12-02-am-009"
-  },
-  {
-   "topic": "mind",
-   "kind": "idea",
-   "title": "Semantic satiation",
-   "body": "Say a word aloud thirty times, 'spoon, spoon, spoon...', and it starts to sound strange and empty. This is semantic satiation, a name coined by psychologist Leon Jakobovits James in 1962. Repeating the word briefly tires the link between its sound and its meaning. The meaning comes back within moments, as if nothing happened.",
-   "hook": "Wonder: what word would you least like to lose for a few seconds?",
-   "edition": "2026-12-02-am",
-   "order": 8,
-   "id": "2026-12-02-am-008"
-  },
-  {
-   "topic": "facts",
-   "kind": "fact",
-   "title": "'Algorithm' is a person's name",
-   "body": "The word 'algorithm' comes from al-Khwarizmi, a 9th-century scholar in Baghdad's House of Wisdom. Latin translations of his book on Hindu–Arabic numerals rendered his name as 'Algoritmi', and the name drifted into a word for step-by-step methods. Another of his books gave us 'algebra', from al-jabr in its title.",
-   "q": "Which everyday maths word comes from the title of al-Khwarizmi's book?",
-   "a": "Algebra (from al-jabr).",
-   "edition": "2026-12-02-am",
-   "order": 7,
-   "id": "2026-12-02-am-007"
-  },
-  {
-   "topic": "craft",
-   "kind": "idea",
-   "title": "Java 25: ScopedValue, context without ThreadLocal",
-   "body": "Scoped values became final in Java 25 (JEP 506). You declare a key once, static final ScopedValue<User> USER = ScopedValue.newInstance(), then bind it for a block: ScopedValue.where(USER, user).run(() -> handle()). Anything called inside can read USER.get(). The binding is immutable and ends when the block ends, so there's nothing to clean up, and it works well with many virtual threads.",
-   "q": "How long does a ScopedValue binding last?",
-   "a": "Only for the block passed to run (or call); it ends automatically when that block finishes.",
-   "edition": "2026-12-02-am",
-   "order": 6,
-   "id": "2026-12-02-am-006"
-  },
-  {
-   "topic": "adhd",
-   "kind": "tip",
-   "title": "Let time be something you can see",
-   "body": "Time is hard to feel when it's invisible. A visual timer, the kind with a coloured disc that shrinks, or even an analogue clock with a sticky arrow at the stop time, turns '20 minutes' into a shape you can glance at. Many people with ADHD find a picture of time easier to work with than a number.",
-   "hook": "Wonder: what's one task today you could put under a visible clock?",
-   "edition": "2026-12-02-am",
-   "order": 5,
-   "id": "2026-12-02-am-005"
-  },
-  {
-   "topic": "space",
-   "kind": "news",
-   "title": "A crescent Moon joins Venus and Spica",
-   "body": "Early risers get a gentle pairing this week. On 4 December the crescent Moon lines up with brilliant Venus and the star Spica low in the southeast before dawn, and on 5 December an even thinner crescent makes a small triangle with them. Look about an hour before sunrise.",
-   "hook": "Wonder: Spica is two stars, Venus is a planet, the Moon is a moon. How many kinds of light are in that one patch of sky?",
-   "source": {
-    "name": "BBC Sky at Night Magazine",
-    "url": "https://www.skyatnightmagazine.com/news/moon-planets-1-5-december-2026"
-   },
-   "edition": "2026-12-02-am",
-   "order": 4,
-   "id": "2026-12-02-am-004"
-  },
-  {
-   "topic": "history",
-   "kind": "fact",
-   "title": "Kallanai, a dam still at work",
-   "body": "The Kallanai, or Grand Anicut, across the Kaveri near Thanjavur is traditionally credited to the Chola king Karikalan, around the 2nd century CE. Built of unshaped stones set across the riverbed, it diverts water into channels for the delta's fields. It is often called one of the oldest water-regulating structures in the world still in use; the British engineer Arthur Cotton studied and strengthened it in the 19th century.",
-   "q": "Which river does the Kallanai stand on?",
-   "a": "The Kaveri.",
-   "edition": "2026-12-02-am",
-   "order": 3,
-   "id": "2026-12-02-am-003"
-  },
-  {
-   "topic": "ai",
-   "kind": "news",
-   "title": "AWS gives each agent its own identity",
-   "body": "At re:Invent in Las Vegas on 1 December, AWS announced IAM for Agents, which gives every agent and sub-agent its own verifiable identity and credentials. Alongside it came Greenlight, now in preview: you describe rules in plain English, it turns them into checked policies, and it blocks tool calls that break them before they run.",
-   "hook": "Wonder: if your agents each had a badge, which doors would you leave unlocked?",
-   "source": {
-    "name": "ITPro",
-    "url": "https://www.itpro.com/it-infrastructure/live/aws-re-invent-2026-all-the-news-updates-and-announcements-from-the-day-one-keynote"
-   },
-   "edition": "2026-12-02-am",
-   "order": 2,
-   "id": "2026-12-02-am-002"
-  },
-  {
-   "topic": "writing",
-   "kind": "poem",
-   "title": "Morning, the kettle's first sound",
-   "who": "Original",
-   "body": "Before the kettle sings\nit hums, a low thought\nnot yet ready to be said.\nI wait with it,\ntwo cups out on the counter,\nthe window still deciding\nwhat colour the day will be.",
-   "edition": "2026-12-02-am",
-   "order": 1,
-   "id": "2026-12-02-am-001"
-  },
-  {
-   "topic": "chess",
-   "kind": "news",
-   "title": "Geneva: Game 7 this evening, Sindarov with White",
-   "body": "After Tuesday's rest day, the World Championship match resumes today with Game 7 at 3 pm in Geneva (7:30 pm IST). Javokhir Sindarov leads Gukesh 4–2 and has the white pieces, as he does in every odd-numbered game. Eight games remain at most; the first to 7.5 points takes the title.",
-   "q": "Who has White in the odd-numbered games of the Geneva match?",
-   "a": "Javokhir Sindarov.",
-   "source": {
-    "name": "ChessBase India",
-    "url": "https://chessbase.in/news/world-championship-2026-game-6-report"
-   },
-   "edition": "2026-12-02-am",
-   "order": 0,
-   "id": "2026-12-02-am-000"
-  },
-  {
-   "topic": "mind",
-   "kind": "recall",
-   "title": "Quick retrieval: this edition",
-   "body": "Try these from memory before scrolling back.",
-   "q": "Three quick ones: What does 'kattumaram' mean? Which star cluster is the Moon passing in front of every month until 2029? What did Galileo use to measure lunar mountains?",
-   "a": "Tied wood; the Pleiades; the lengths of their shadows.",
-   "edition": "2026-12-01-pm",
-   "order": 31,
-   "id": "2026-12-01-pm-031"
-  },
-  {
-   "topic": "writing",
-   "kind": "poem",
-   "title": "Night, the first cold tap",
-   "who": "Original",
-   "body": "December arrives through the tap:\nthe water runs a little colder,\nsurprised, as if it too\nhad forgotten the year was ending.\nI hold my hands under it anyway,\nthen dry them slowly,\nthe towel warm from the day's last sun.",
-   "edition": "2026-12-01-pm",
-   "order": 30,
-   "id": "2026-12-01-pm-030"
-  },
-  {
-   "topic": "mind",
-   "kind": "idea",
-   "title": "Learning underwater, remembering underwater",
-   "body": "In a 1975 study, Duncan Godden and Alan Baddeley had divers learn word lists either on the beach or underwater, then recall them in the same place or the other one. Words learned underwater were recalled better underwater, and words learned on land were recalled better on land. Memory carries some of its surroundings with it, so practise, at least sometimes, in conditions like the ones where you'll need it.",
-   "hook": "Wonder: where will you actually use what you're learning, and could you practise there once?",
-   "edition": "2026-12-01-pm",
-   "order": 29,
-   "id": "2026-12-01-pm-029"
-  },
-  {
-   "topic": "facts",
-   "kind": "fact",
-   "title": "Mulligatawny is 'pepper water'",
-   "body": "Mulligatawny soup takes its name from Tamil 'milagu-thanni', 'pepper water', a thin, peppery broth much like rasam. In colonial Madras, British cooks adapted it into a thicker soup, and the name travelled with it to English menus.",
-   "q": "What does 'milagu-thanni' mean?",
-   "a": "Pepper water.",
-   "edition": "2026-12-01-pm",
-   "order": 28,
-   "id": "2026-12-01-pm-028"
-  },
-  {
-   "topic": "ai",
-   "kind": "idea",
-   "title": "Ask what it didn't check",
-   "body": "When an agent finishes, it usually tells you what it did. Add one more question: 'What did you not check, and what are you least sure about?' Agents can often name the untested edge case or the file they skimmed, and that short list tells you exactly where to spend your own review time.",
-   "hook": "Wonder: which question would you ask a new colleague after their first task?",
-   "edition": "2026-12-01-pm",
-   "order": 27,
-   "id": "2026-12-01-pm-027"
-  },
-  {
-   "topic": "chess",
-   "kind": "idea",
-   "title": "The fortress: a wall the stronger side can't break",
-   "body": "Sometimes the side that is behind in material can build a position the other side simply cannot break into. A classic example: king and bishop plus a rook's pawn against a lone king. If the bishop doesn't control the queening square and the defending king reaches that corner, it's a draw, however long White tries. Knowing your fortresses turns some lost-looking endgames into calm half-points.",
-   "q": "Why is bishop and rook's pawn against a lone king sometimes a draw?",
-   "a": "If the bishop can't control the promotion square, the defending king sits in the corner and can't be driven out.",
-   "edition": "2026-12-01-pm",
-   "order": 26,
-   "id": "2026-12-01-pm-026"
-  },
-  {
-   "topic": "craft",
-   "kind": "idea",
-   "title": "Java 9: CompletableFuture timeouts",
-   "body": "Since Java 9, a CompletableFuture can carry its own deadline. orTimeout(2, TimeUnit.SECONDS) completes it exceptionally with a TimeoutException if it isn't done in time. completeOnTimeout(fallback, 2, TimeUnit.SECONDS) completes it with a fallback value instead. Both are cleaner than blocking on get(timeout) in another thread.\n\nprice.completeOnTimeout(cachedPrice, 300, TimeUnit.MILLISECONDS)",
-   "q": "What's the difference between orTimeout and completeOnTimeout?",
-   "a": "orTimeout fails the future with a TimeoutException; completeOnTimeout finishes it with a fallback value.",
-   "edition": "2026-12-01-pm",
-   "order": 25,
-   "id": "2026-12-01-pm-025"
-  },
-  {
-   "topic": "wisdom",
-   "kind": "quote",
-   "title": "Find the truth in it",
-   "body": "Whatever is said, and whoever says it, wisdom is seeing the truth in the thing itself.",
-   "who": "Thirukkural 423 (own rendering)",
-   "edition": "2026-12-01-pm",
-   "order": 24,
-   "id": "2026-12-01-pm-024"
-  },
-  {
-   "topic": "computing",
-   "kind": "fact",
-   "title": "Zuse's Z3, 1941",
-   "body": "In Berlin in 1941, Konrad Zuse completed the Z3, an electromechanical computer built from about 2,600 telephone relays. It worked in binary, used floating-point numbers, and read its programs from punched film. It is often called the first working programmable, fully automatic digital computer. A replica built in the 1960s can be seen at the Deutsches Museum in Munich.",
-   "q": "What did Zuse's Z3 read its programs from?",
-   "a": "Punched film, holes punched in old movie film.",
-   "edition": "2026-12-01-pm",
-   "order": 23,
-   "id": "2026-12-01-pm-023"
-  },
-  {
-   "topic": "adhd",
-   "kind": "tip",
-   "title": "Set a check-in alarm for hyperfocus",
-   "body": "Deep focus is a gift, but it can run straight through meals, water and stiff shoulders. Before you start something absorbing, set a gentle alarm for 60 or 90 minutes. When it rings, you don't have to stop: just drink some water, stretch, and decide on purpose whether to keep going.",
-   "hook": "Wonder: what's the kindest sound you could choose for that alarm?",
-   "edition": "2026-12-01-pm",
-   "order": 22,
-   "id": "2026-12-01-pm-022"
-  },
-  {
-   "topic": "space",
-   "kind": "fact",
-   "title": "Galileo turns his telescope to the Moon",
-   "body": "On 30 November 1609, Galileo began a series of observations of the Moon through a telescope he had built, magnifying about 20 times. He drew its changing face night after night and saw that the line between light and shadow was ragged: mountains and craters, not a perfect polished sphere. He even estimated the heights of lunar mountains from their shadows, and published it all in Sidereus Nuncius in March 1610.",
-   "q": "How did Galileo estimate the heights of mountains on the Moon?",
-   "a": "From the lengths of the shadows they cast.",
-   "edition": "2026-12-01-pm",
-   "order": 21,
-   "id": "2026-12-01-pm-021"
-  },
-  {
-   "topic": "history",
-   "kind": "fact",
-   "title": "Rajaraja's great land survey",
-   "body": "Around 1001 CE, the Chola king Rajaraja I had the land of his kingdom measured and recorded, so that revenue could be assessed field by field. Inscriptions from his reign refer to this survey, and land was described down to small fractions of a unit. It is one of the earliest large, systematic land surveys known in South Indian history.",
-   "q": "Roughly when did Rajaraja Chola I order his land survey?",
-   "a": "Around 1001 CE.",
-   "edition": "2026-12-01-pm",
-   "order": 20,
-   "id": "2026-12-01-pm-020"
-  },
-  {
-   "topic": "writing",
-   "kind": "idea",
-   "title": "Give a minor character an errand of their own",
-   "body": "Side characters feel like furniture when they exist only to help the hero. Give one a small errand of their own: the shopkeeper is counting change because she's saving for her daughter's bus pass, the guard keeps glancing at a cricket score. A single private purpose makes the world feel full of other lives going on just off the page.",
-   "hook": "Wonder: what is the waiter in your story hoping will happen after his shift?",
-   "edition": "2026-12-01-pm",
-   "order": 19,
-   "id": "2026-12-01-pm-019"
-  },
-  {
-   "topic": "ai",
-   "kind": "news",
-   "title": "Gemini API: old model names now point to newer models",
-   "body": "Google has begun answering requests for some older Gemini API model names with newer models: from 1 December, calls to gemini-2.5-pro are served by gemini-3.8-flash, and gemini-2.5-flash by gemini-3.5-flash-lite. The model string in your code doesn't change and calls still succeed, but behaviour can, including function calling and thinking settings. A good day to re-run your tests if you use those names.",
-   "hook": "Wonder: which of your projects names a model and has no test to notice if it changes?",
-   "source": {
-    "name": "DEV Community: AI Daily Digest, 1 Dec",
-    "url": "https://dev.to/hiroki-ii-ai/ai-daily-digest-december-1-2026-anthropic-hits-the-brakes-openai-proposes-a-superintelligence-3oj4"
-   },
-   "edition": "2026-12-01-pm",
-   "order": 18,
-   "id": "2026-12-01-pm-018"
-  },
-  {
-   "topic": "facts",
-   "kind": "fact",
-   "title": "A snail's tongue is covered in teeth",
-   "body": "Snails and slugs eat with a radula, a ribbon-like tongue lined with rows of tiny teeth, thousands of them in many species. It works like a file, scraping food as it moves. Worn teeth at the front are replaced from behind. Limpets, sea snails, have radula teeth hardened with an iron mineral, among the strongest materials known in nature.",
-   "hook": "Wonder: what does a garden snail sound like eating, if you listen closely?",
-   "edition": "2026-12-01-pm",
-   "order": 17,
-   "id": "2026-12-01-pm-017"
-  },
-  {
-   "topic": "mind",
-   "kind": "idea",
-   "title": "The end-of-history illusion",
-   "body": "In a 2013 study of about 19,000 people, Jordi Quoidbach, Daniel Gilbert and Timothy Wilson found that people at every age agreed they had changed a lot over the past ten years, yet expected to change very little in the next ten. We see our past growth clearly and underestimate the growth still ahead. It's a kind reason to hold today's tastes and plans a little loosely.",
-   "q": "What is the end-of-history illusion?",
-   "a": "Believing you've changed a lot in the past but will change little in the future.",
-   "edition": "2026-12-01-pm",
-   "order": 16,
-   "id": "2026-12-01-pm-016"
-  },
-  {
-   "topic": "craft",
-   "kind": "idea",
-   "title": "Java 21: Math.clamp",
-   "body": "Keeping a number inside a range used to mean Math.max(min, Math.min(max, value)), which is easy to write backwards. Java 21 added Math.clamp(value, min, max), with versions for int, long, float and double. It throws IllegalArgumentException if min is greater than max, so a mistake shows up instead of hiding.\n\nint volume = Math.clamp(requested, 0, 100);",
-   "hook": "Wonder: where in your code is a hand-rolled min/max quietly doing a clamp?",
-   "edition": "2026-12-01-pm",
-   "order": 15,
-   "id": "2026-12-01-pm-015"
   }
  ]
 }
