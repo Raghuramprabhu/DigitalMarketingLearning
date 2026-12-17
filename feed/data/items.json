@@ -1,6 +1,342 @@
 {
- "updated": "2026-12-16T17:18:50+00:00",
+ "updated": "2026-12-17T02:19:05+00:00",
  "items": [
+  {
+   "topic": "mind",
+   "kind": "recall",
+   "title": "Quick retrieval: this edition",
+   "body": "Try these without scrolling back:\n1. How was the pristine galaxy UMP-DLA-1 found?\n2. Which port does the Vienna papyrus mention?\n3. Which two symbols does Huffman coding join first?\n4. What are ruby and sapphire both made of?\n5. Why can't a knight tour from a1 to h8?",
+   "q": "What does a connection pool save you from doing each time?",
+   "a": "Opening a new connection, with its greeting, security and login steps.",
+   "edition": "2026-12-17-am",
+   "order": 28,
+   "id": "2026-12-17-am-028"
+  },
+  {
+   "topic": "facts",
+   "kind": "fact",
+   "title": "Velcro began with a walk and a dog",
+   "body": "In 1941 the Swiss engineer George de Mestral came home from a walk with burrs stuck to his clothes and his dog. Under a microscope he saw that each burr was covered in tiny hooks that caught on loops of cloth and fur. Turning that into a fastener took him years. The name joins two French words: velours, velvet, and crochet, hook.",
+   "q": "Which two French words make up 'Velcro'?",
+   "a": "Velours (velvet) and crochet (hook).",
+   "edition": "2026-12-17-am",
+   "order": 27,
+   "id": "2026-12-17-am-027"
+  },
+  {
+   "topic": "writing",
+   "kind": "poem",
+   "title": "Haiku: first quarter",
+   "body": "Half the Moon is lit —\nthe other half, unhurried,\nkeeps its place in line",
+   "who": "Original",
+   "edition": "2026-12-17-am",
+   "order": 26,
+   "id": "2026-12-17-am-026"
+  },
+  {
+   "topic": "craft",
+   "kind": "idea",
+   "title": "Connection pools: keep the line open",
+   "body": "Opening a database connection takes several trips back and forth, for the greeting, the security and the login. Doing that for every query is like redialling after each sentence. A pool keeps a few connections open and lends them out. Bigger isn't always better. The database has only so many cores and disks, so a smaller pool with a short queue often finishes sooner than a crowd all working at once.",
+   "q": "Why can a smaller connection pool be faster?",
+   "a": "The database can only do so much at once. Extra connections compete and add switching overhead.",
+   "edition": "2026-12-17-am",
+   "order": 25,
+   "id": "2026-12-17-am-025"
+  },
+  {
+   "topic": "ai",
+   "kind": "idea",
+   "title": "Give the agent your glossary",
+   "body": "Every project has private words. Does 'customer' mean the person who pays or the person who uses it? Is an 'order' still an order before payment? People learn this by being around. An agent can only guess, and it guesses politely. Ten lines of 'when we say X, we mean Y' remove a whole family of quiet mistakes. Writing them may also show you where the team doesn't agree.",
+   "q": "Why does a short glossary help an agent?",
+   "a": "It replaces guesses about your project's private meanings with definitions.",
+   "edition": "2026-12-17-am",
+   "order": 24,
+   "id": "2026-12-17-am-024"
+  },
+  {
+   "topic": "wisdom",
+   "kind": "quote",
+   "title": "Small cheer",
+   "body": "Small cheer and great welcome makes a merry feast.",
+   "who": "Shakespeare, The Comedy of Errors, Act 3 Scene 1",
+   "hook": "Wonder: which simple meal do you remember because of who opened the door?",
+   "edition": "2026-12-17-am",
+   "order": 23,
+   "id": "2026-12-17-am-023"
+  },
+  {
+   "topic": "space",
+   "kind": "news",
+   "title": "An odd pair that may have been born this way",
+   "body": "V3101 Cyg, about 353 light-years away, is a white dwarf drawing gas from a tiny companion of roughly 43 Jupiter masses. Astronomers used Hubble to separate their light. Usually such a small partner is a star that has been slowly whittled down. This one looks more like a brown dwarf from the start, the best candidate of its kind so far. The story began in 2019, when the Japanese amateur Hideo Nishimura saw it flare and passed the word on.",
+   "source": {
+    "name": "Universe Today",
+    "url": "https://www.universetoday.com/articles/a-dead-white-dwarf-and-a-failed-brown-dwarf-make-an-unlikely-pair"
+   },
+   "hook": "Wonder: what have amateurs noticed first in a field you love?",
+   "edition": "2026-12-17-am",
+   "order": 22,
+   "id": "2026-12-17-am-022"
+  },
+  {
+   "topic": "history",
+   "kind": "fact",
+   "title": "Kallanai, a dam that still works",
+   "body": "Kallanai, near Tiruchirappalli, is a long stone barrier across the Kaveri. Tradition credits the Chola king Karikalan, about 2,000 years ago. It was never meant to stop the river. It nudges the water towards the fields of the delta. British engineers studied and added to it in the 19th century, and it still guides the Kaveri today.",
+   "q": "What was Kallanai built to do with the river?",
+   "a": "To divert it towards the fields, not to block it.",
+   "edition": "2026-12-17-am",
+   "order": 21,
+   "id": "2026-12-17-am-021"
+  },
+  {
+   "topic": "adhd",
+   "kind": "tip",
+   "title": "Read the last paragraph first",
+   "body": "A long document can feel like a tunnel. So look at the far end first. Read the title, then the final paragraph, then the headings. Now you know where it's going, and each section has somewhere to fit. You aren't cheating. You're giving your attention a map, and that is much easier than asking it to hold everything until the end.",
+   "hook": "Wonder: which waiting document would feel lighter if you already knew how it ended?",
+   "edition": "2026-12-17-am",
+   "order": 20,
+   "id": "2026-12-17-am-020"
+  },
+  {
+   "topic": "computing",
+   "kind": "fact",
+   "title": "The sideways smile, 1982",
+   "body": "On 19 September 1982 Scott Fahlman posted to a message board at Carnegie Mellon University. Jokes there kept being taken seriously, so he suggested marking them with three characters, :-) and told people to read it sideways. He thought it was a small joke for a few friends. The original post was lost for years, then recovered from old backup tapes in 2002.",
+   "q": "What problem was :-) invented to solve?",
+   "a": "Telling jokes apart from serious posts in plain text.",
+   "edition": "2026-12-17-am",
+   "order": 19,
+   "id": "2026-12-17-am-019"
+  },
+  {
+   "topic": "writing",
+   "kind": "idea",
+   "title": "Let the listener do something",
+   "body": "In a long speech, the person listening often disappears. Bring them back with one small action: she folds the bus ticket, he stops stirring. It breaks up the block of talk, and it tells us how the words are landing without anyone having to say so. Often the listener's hands are the real story.",
+   "hook": "Wonder: what do your hands do when someone tells you something important?",
+   "edition": "2026-12-17-am",
+   "order": 18,
+   "id": "2026-12-17-am-018"
+  },
+  {
+   "topic": "facts",
+   "kind": "fact",
+   "title": "'Corundum' comes from Tamil",
+   "body": "Ruby and sapphire are the same mineral, corundum, which is crystallised aluminium oxide. Tiny traces of chromium make it red. Iron and titanium make it blue. The mineral's name is usually traced to the Tamil word kurundam. Pure corundum has no colour at all, so the jewel part is really a very small impurity.",
+   "q": "What is the difference between a ruby and a sapphire?",
+   "a": "Only the trace elements. Both are corundum.",
+   "edition": "2026-12-17-am",
+   "order": 17,
+   "id": "2026-12-17-am-017"
+  },
+  {
+   "topic": "mind",
+   "kind": "idea",
+   "title": "The picture superiority effect",
+   "body": "People usually remember pictures better than words for the same things. In a well-known 1973 study, Lionel Standing showed people thousands of photographs, for a few seconds each, and they later recognised most of them. One explanation is that a picture gets stored twice, as an image and as a name. A word is often stored only once.",
+   "q": "What is one explanation for why pictures stick?",
+   "a": "They tend to be stored both as an image and as a word.",
+   "edition": "2026-12-17-am",
+   "order": 16,
+   "id": "2026-12-17-am-016"
+  },
+  {
+   "topic": "ai",
+   "kind": "news",
+   "title": "Claude Code can talk a task through with you",
+   "body": "Anthropic has added voice conversations to Claude Code, in beta. In a web or desktop session you can describe a coding task aloud and hear Claude answer. It's open to Pro, Max, Ultra and Team plans. Terminal and mobile support haven't been announced. Explaining a bug aloud often helps you find it, and programmers have long done that with rubber ducks. This one answers back.",
+   "source": {
+    "name": "The Neuron",
+    "url": "https://www.theneuron.ai/digest/everything-that-happened-in-ai-today-december-16-2026/"
+   },
+   "hook": "Wonder: what would you notice about your own code if you had to say it out loud?",
+   "edition": "2026-12-17-am",
+   "order": 15,
+   "id": "2026-12-17-am-015"
+  },
+  {
+   "topic": "chess",
+   "kind": "puzzle",
+   "title": "Can a knight tour from corner to corner?",
+   "body": "A knight starts on a1 and wants to visit all 64 squares, each exactly once, finishing on h8. There are huge numbers of knight's tours, so it sounds hopeful. Before you try any moves, look at the colours of the squares.",
+   "q": "Can it be done?",
+   "a": "No. The tour takes 63 moves, and each one changes colour. After an odd number of moves the knight is on the opposite colour, but a1 and h8 are the same colour.",
+   "edition": "2026-12-17-am",
+   "order": 14,
+   "id": "2026-12-17-am-014"
+  },
+  {
+   "topic": "craft",
+   "kind": "idea",
+   "title": "Read your own writes",
+   "body": "You change your profile photo, refresh, and the old one is back. Nothing was lost. Your write went to the main database, but your read came from a copy that hadn't caught up yet. 'Read-your-writes' is a promise to avoid exactly this. One simple way is to send a person's reads to the main database for a few seconds after they save something. Other people can wait a moment. The author shouldn't have to.",
+   "hook": "Wonder: which bugs in your app are really just copies catching up?",
+   "edition": "2026-12-17-am",
+   "order": 13,
+   "id": "2026-12-17-am-013"
+  },
+  {
+   "topic": "writing",
+   "kind": "story",
+   "title": "The spare chair at the tea stall",
+   "body": "Every morning Kannan set out six stools for his five regulars. 'Who is the sixth for?' asked the new boy. 'For whoever is tired today,' said Kannan. Weeks passed. A postman used it, then a bride's uncle, then a goat. One slow morning the boy found Kannan sitting there himself, looking at the road with a glass of his own tea. The boy picked up the kettle and, without a word, asked the others who wanted more.",
+   "who": "Original",
+   "edition": "2026-12-17-am",
+   "order": 12,
+   "id": "2026-12-17-am-012"
+  },
+  {
+   "topic": "space",
+   "kind": "fact",
+   "title": "Tonight, the half Moon shows its mountains",
+   "body": "The Moon is at first quarter today, so it's up from around midday until about midnight. Point binoculars or a small telescope at the line between the bright and dark halves. Along that line the Sun is only just rising, so every crater rim throws a long shadow. A full Moon is much brighter but looks flatter, because the light falls from straight above and the shadows almost vanish.",
+   "source": {
+    "name": "TheSkyLive",
+    "url": "https://theskylive.com/moon/2026-12-17"
+   },
+   "q": "Why do craters stand out best near the line between light and dark?",
+   "a": "The Sun is low there, so even small hills and rims cast long shadows.",
+   "edition": "2026-12-17-am",
+   "order": 11,
+   "id": "2026-12-17-am-011"
+  },
+  {
+   "topic": "wisdom",
+   "kind": "quote",
+   "title": "Right and true",
+   "body": "If it is not right, do not do it: if it is not true, do not say it.",
+   "who": "Marcus Aurelius, Meditations 12.17 (tr. George Long)",
+   "hook": "Wonder: how much quieter would a day be with just these two filters?",
+   "edition": "2026-12-17-am",
+   "order": 10,
+   "id": "2026-12-17-am-010"
+  },
+  {
+   "topic": "computing",
+   "kind": "fact",
+   "title": "Huffman coding began as homework, 1951",
+   "body": "At MIT, Robert Fano let his students choose between a final exam and a term paper on finding the most efficient binary code. David Huffman chose the paper, got stuck, and was close to giving up when it came to him: build the code tree from the bottom, joining the two rarest symbols first. It was provably optimal, and better than his teacher's own method. ZIP and JPEG files still use it.",
+   "q": "Which two symbols does Huffman coding join first?",
+   "a": "The two least frequent ones.",
+   "edition": "2026-12-17-am",
+   "order": 9,
+   "id": "2026-12-17-am-009"
+  },
+  {
+   "topic": "facts",
+   "kind": "fact",
+   "title": "The kiwifruit was renamed for its trip abroad",
+   "body": "For years New Zealanders called it the Chinese gooseberry. It came from China, and it isn't a gooseberry. In 1959 the Auckland fruit company Turners and Growers began selling it abroad as 'kiwifruit', after the country's small, round, brown and fuzzy bird. The name suited it so well that most people now assume the fruit began there.",
+   "q": "Where does the kiwifruit originally come from?",
+   "a": "China.",
+   "edition": "2026-12-17-am",
+   "order": 8,
+   "id": "2026-12-17-am-008"
+  },
+  {
+   "topic": "adhd",
+   "kind": "tip",
+   "title": "Give each room a landing basket",
+   "body": "Things that belong elsewhere can turn a two-minute tidy into a tour of the house. You carry a cup to the kitchen, notice the post, and the first room is forgotten. Keep one basket in the room you're in and drop every wanderer into it. Finish the room first. Deliver the basket once, at the end.",
+   "hook": "Wonder: how many rooms did your last tidy-up visit?",
+   "edition": "2026-12-17-am",
+   "order": 7,
+   "id": "2026-12-17-am-007"
+  },
+  {
+   "topic": "ai",
+   "kind": "news",
+   "title": "Small models that only choose",
+   "body": "Two new models do one modest job: they pick. Google's Gemini Decision 2 returns scores instead of text, for sorting and routing. Nvidia's open Nemotron 3.5 Decision, with 8 billion parameters, chooses among an agent's permitted next steps and gives each one a confidence score. The idea is simple. If the answer is always one of five options, you don't need a model that writes paragraphs.",
+   "source": {
+    "name": "The Neuron",
+    "url": "https://www.theneuron.ai/digest/everything-that-happened-in-ai-today-december-16-2026/"
+   },
+   "q": "What does a decision model return?",
+   "a": "A score for each allowed option, not free-form text.",
+   "edition": "2026-12-17-am",
+   "order": 6,
+   "id": "2026-12-17-am-006"
+  },
+  {
+   "topic": "history",
+   "kind": "fact",
+   "title": "A shipping contract from the pepper coast",
+   "body": "A papyrus in the Austrian National Library in Vienna, from the 2nd century CE, deals with trade between Roman Egypt and Muziris, the old port on the Kerala coast. One side lists a cargo: 60 containers of Gangetic nard, a fragrant plant oil, along with ivory and cloth. Tamil Sangam poems remember the same port, as Muciri, where ships came with gold and left with pepper.",
+   "source": {
+    "name": "Google Arts & Culture",
+    "url": "https://artsandculture.google.com/asset/muzuris-papyrus/pgEfEaSKzCNECw?hl=en"
+   },
+   "hook": "Wonder: which of your papers would tell the best story in 1,900 years?",
+   "edition": "2026-12-17-am",
+   "order": 5,
+   "id": "2026-12-17-am-005"
+  },
+  {
+   "topic": "mind",
+   "kind": "idea",
+   "title": "Test yourself later, not straight away",
+   "body": "Right after reading something, you feel sure you'll remember it. It's still sitting in your mind, so of course it feels easy. In 1991 Thomas Nelson and John Dunlosky showed that if people wait a little before judging what they know, their predictions become far more accurate. Look away, do something else for a few minutes, then ask yourself.",
+   "q": "Why is your confidence misleading right after you study?",
+   "a": "The material is still in short-term memory, so you're not yet testing what will last.",
+   "edition": "2026-12-17-am",
+   "order": 4,
+   "id": "2026-12-17-am-004"
+  },
+  {
+   "topic": "chess",
+   "kind": "news",
+   "title": "Eight leaders with three rounds to go",
+   "body": "Round eight of the National Junior Championship in Kolkata untied nothing. Ilamparthi A R and Paras Dilip Bhoir drew with each other, the chasers caught up, and eight players now share the Open lead on 6.5 out of 8. In the girls' event, Cera Dagariya, Shubhi Gupta and Sneha Halder are still level, also on 6.5. Round nine starts today, 17 December, at 3 pm IST.",
+   "source": {
+    "name": "ChessBase India",
+    "url": "https://chessbase.in/news/national-junior-championship-2026-round-8-report"
+   },
+   "hook": "Wonder: is it easier to play as one leader of eight, or as the only one?",
+   "edition": "2026-12-17-am",
+   "order": 3,
+   "id": "2026-12-17-am-003"
+  },
+  {
+   "topic": "writing",
+   "kind": "poem",
+   "title": "Thursday, the two buckets",
+   "body": "Two buckets under one tap.\nThe first fills with a drum's voice,\nthen a flute's,\nthen it hushes.\nThe second one, waiting,\nalready knows the tune.",
+   "who": "Original",
+   "edition": "2026-12-17-am",
+   "order": 2,
+   "id": "2026-12-17-am-002"
+  },
+  {
+   "topic": "craft",
+   "kind": "idea",
+   "title": "Java: 127 == 127, but 128 may not be",
+   "body": "Write Integer a = 127, b = 127, and a == b is true. Try 128 and it's usually false. On objects, == asks 'is this the same object?', not 'is this the same number?'. Java keeps ready-made Integer objects for -128 to 127 and hands out the same ones each time. Beyond that range, you usually get a new object. Use equals, or plain int.",
+   "q": "Why can == be true for two Integers of 127 but false for 128?",
+   "a": "Integers from -128 to 127 are cached and shared. Outside that range you usually get separate objects.",
+   "edition": "2026-12-17-am",
+   "order": 1,
+   "id": "2026-12-17-am-001"
+  },
+  {
+   "topic": "space",
+   "kind": "news",
+   "title": "A galaxy almost untouched by stars",
+   "body": "Astronomers have found the most chemically pristine galaxy seen so far, UMP-DLA-1. We see it as it was about 1.1 billion years after the Big Bang. Carbon there is about 11,000 times rarer than in our Solar System, and it probably holds fewer than 10,000 stars. It's too faint to see directly. It happened to drift in front of a bright quasar, and the Gemini South telescope read the shadow its gas left in the light.",
+   "source": {
+    "name": "Sci.News",
+    "url": "https://www.sci.news/astronomy/most-chemically-pristine-galaxy-15269.html"
+   },
+   "q": "How do you study a galaxy that's too faint to see?",
+   "a": "Look at the light of a brighter object behind it, and read what the galaxy's gas has absorbed.",
+   "edition": "2026-12-17-am",
+   "order": 0,
+   "id": "2026-12-17-am-000"
+  },
   {
    "topic": "mind",
    "kind": "recall",
@@ -9775,337 +10111,6 @@
    "edition": "2026-12-02-pm",
    "order": 12,
    "id": "2026-12-02-pm-012"
-  },
-  {
-   "topic": "ai",
-   "kind": "news",
-   "title": "A database branch for every agent",
-   "body": "AWS described database branching for Amazon Aurora: an agent can get its own isolated copy of a production database to test changes on, without touching the live data. If the experiment goes wrong, the branch can simply be thrown away.",
-   "hook": "Wonder: what would you let an agent try if mistakes cost nothing?",
-   "source": {
-    "name": "ITPro",
-    "url": "https://www.itpro.com/it-infrastructure/live/aws-re-invent-2026-all-the-news-updates-and-announcements-from-the-day-one-keynote"
-   },
-   "edition": "2026-12-02-pm",
-   "order": 11,
-   "id": "2026-12-02-pm-011"
-  },
-  {
-   "topic": "wisdom",
-   "kind": "quote",
-   "title": "Our own opinion",
-   "who": "Marcus Aurelius, Meditations 12.4 (George Long translation)",
-   "body": "I have often wondered how it is that every man loves himself more than all the rest of men, but yet sets less value on his own opinion of himself than on the opinion of others.",
-   "edition": "2026-12-02-pm",
-   "order": 10,
-   "id": "2026-12-02-pm-010"
-  },
-  {
-   "topic": "history",
-   "kind": "fact",
-   "title": "Hampi's musical pillars",
-   "body": "In the Vittala temple at Hampi, built in the Vijayanagara period in the sixteenth century, slender stone pillars are carved around the main pillars of the hall. Tapped gently, they give off different ringing tones. The same temple courtyard holds the famous stone chariot.",
-   "hook": "Wonder: how would a sculptor tune a note into stone before cutting it?",
-   "edition": "2026-12-02-pm",
-   "order": 9,
-   "id": "2026-12-02-pm-009"
-  },
-  {
-   "topic": "mind",
-   "kind": "idea",
-   "title": "Interleaving: mix the practice",
-   "body": "Practising one kind of problem in a block (AAA, BBB, CCC) feels smooth. Mixing them (ABC, BCA, CAB) feels clumsier, yet in many studies it leads to better results on later tests. The mix forces you to decide which method fits each problem, and that choosing is exactly the skill a real test or a real job asks for.",
-   "q": "Why does interleaved practice help even though it feels harder?",
-   "a": "It makes you pick the right method for each problem, which blocked practice lets you skip.",
-   "edition": "2026-12-02-pm",
-   "order": 8,
-   "id": "2026-12-02-pm-008"
-  },
-  {
-   "topic": "facts",
-   "kind": "fact",
-   "title": "An octopus has three hearts",
-   "body": "Two small hearts push blood through the gills, and a third sends it around the body. The blood is blue, because it carries oxygen with a copper-based molecule, haemocyanin, rather than the iron-based haemoglobin we use.",
-   "hook": "Wonder: why might copper suit cold, low-oxygen water better than iron?",
-   "edition": "2026-12-02-pm",
-   "order": 7,
-   "id": "2026-12-02-pm-007"
-  },
-  {
-   "topic": "computing",
-   "kind": "fact",
-   "title": "ENIAC, programmed by hand",
-   "body": "ENIAC was shown to the public in February 1946 at the University of Pennsylvania. It used about 18,000 vacuum tubes and had no stored program: to give it a new problem, its programmers rewired plugboards and set rows of switches, which could take days. Six women, including Kay McNulty, Betty Jennings and Frances Bilas, worked out how to do that programming largely from wiring diagrams.",
-   "q": "How was ENIAC given a new problem to solve?",
-   "a": "By rewiring plugboards and setting switches; it had no stored program.",
-   "edition": "2026-12-02-pm",
-   "order": 6,
-   "id": "2026-12-02-pm-006"
-  },
-  {
-   "topic": "adhd",
-   "kind": "tip",
-   "title": "Borrow a body double",
-   "body": "Many people with ADHD find dull tasks easier with someone else quietly nearby, even if that person is doing something entirely different. It's often called body doubling. A friend on a video call, a library table, or a co-working session all count. Nobody has to supervise; their calm presence just helps you stay put.",
-   "hook": "Wonder: who could you sit beside for twenty minutes this week, each doing your own thing?",
-   "edition": "2026-12-02-pm",
-   "order": 5,
-   "id": "2026-12-02-pm-005"
-  },
-  {
-   "topic": "craft",
-   "kind": "idea",
-   "title": "Idempotency keys: same request, same answer",
-   "body": "A client sends 'pay ₹500', the network hiccups, and the client retries. Did the payment happen once or twice? An idempotency key fixes this: the client attaches a unique ID to the request, and the server stores the result under that ID. A retry with the same key gets the saved result back instead of a second payment. Keys usually expire after a day or so.",
-   "q": "What does the server return when it sees an idempotency key it has already processed?",
-   "a": "The stored result of the first request, without doing the work again.",
-   "edition": "2026-12-02-pm",
-   "order": 4,
-   "id": "2026-12-02-pm-004"
-  },
-  {
-   "topic": "space",
-   "kind": "news",
-   "title": "Gaia's fourth map of the Milky Way",
-   "body": "The European Space Agency released Gaia Data Release 4 today: about 1.5 trillion measurements of roughly two billion stars and other objects, drawn from five and a half years of the telescope's observations. Gaia itself finished its work in 2025, but astronomers will be reading this map for years, and a fifth release is planned for later this decade.",
-   "q": "About how many stars and other objects are in Gaia DR4?",
-   "a": "Roughly two billion.",
-   "source": {
-    "name": "Space.com",
-    "url": "https://space.com/astronomy/watch-live-europe-unveils-gaia-space-telescopes-largest-goldmine-of-cosmic-data-today"
-   },
-   "edition": "2026-12-02-pm",
-   "order": 3,
-   "id": "2026-12-02-pm-003"
-  },
-  {
-   "topic": "ai",
-   "kind": "news",
-   "title": "AWS Context: a map of what your data means",
-   "body": "At re:Invent this week AWS made AWS Context generally available. It builds a 'context graph' that tells agents what a company's tables and terms actually mean, so an agent asking about 'active customers' finds the right definition instead of guessing. AWS says creating the graphs is free.",
-   "hook": "Wonder: which word at your work means three different things to three different teams?",
-   "source": {
-    "name": "SiliconANGLE",
-    "url": "https://siliconangle.com/2026/12/02/proof-beats-promises-five-takeaways-from-matt-garmans-aws-reinvent-keynote/"
-   },
-   "edition": "2026-12-02-pm",
-   "order": 2,
-   "id": "2026-12-02-pm-002"
-  },
-  {
-   "topic": "writing",
-   "kind": "poem",
-   "title": "Evening, the bus window",
-   "who": "Original",
-   "body": "The bus window fogs\nand someone draws a small sun on it\nwith one finger.\nAt every stop it fades a little,\nthe streetlights moving through it,\nand by my stop it is only\na round, clear place\nto look out of.",
-   "edition": "2026-12-02-pm",
-   "order": 1,
-   "id": "2026-12-02-pm-001"
-  },
-  {
-   "topic": "chess",
-   "kind": "news",
-   "title": "Geneva: Game 7 opens with a French Exchange",
-   "body": "Javokhir Sindarov, leading 4–2, had White in Game 7 this evening and steered into a French Exchange: 1.e4 e6 2.d4 d5 3.exd5 exd5, a quiet, symmetrical pawn structure. The result wasn't in when this edition went out. Game 8 is tomorrow, 3 December, at 3 pm Geneva time (7:30 pm IST), with Gukesh taking White.",
-   "q": "Which pawn trade on move 3 defines the French Exchange?",
-   "a": "White plays exd5 and Black recaptures exd5, leaving symmetrical pawns.",
-   "source": {
-    "name": "ChessBase India",
-    "url": "https://chessbase.in/news-bites/game-7-starts-sindarov-goes-for-the-french-exchange"
-   },
-   "edition": "2026-12-02-pm",
-   "order": 0,
-   "id": "2026-12-02-pm-000"
-  },
-  {
-   "topic": "mind",
-   "kind": "recall",
-   "title": "Quick retrieval: this edition",
-   "body": "Try these from memory before scrolling back.",
-   "q": "Three quick ones: Which chess move wins in Fool's mate? Who is 'algorithm' named after? Which star of the Winter Triangle is closest to us?",
-   "a": "2...Qh4#; al-Khwarizmi; Sirius.",
-   "edition": "2026-12-02-am",
-   "order": 30,
-   "id": "2026-12-02-am-030"
-  },
-  {
-   "topic": "writing",
-   "kind": "poem",
-   "title": "Night, the stairs counted",
-   "who": "Original",
-   "body": "Eleven stairs to the terrace.\nI count them going up,\nforget to count them coming down,\nthe stars having taken\nthe numbers out of my pocket.\nDownstairs, the house\nis warm and asks nothing.",
-   "edition": "2026-12-02-am",
-   "order": 29,
-   "id": "2026-12-02-am-029"
-  },
-  {
-   "topic": "ai",
-   "kind": "idea",
-   "title": "Deny by default",
-   "body": "A calm way to give agents tools: start with nothing allowed, then grant each permission for a reason you can say aloud. 'Can read the calendar; can draft, not send, emails.' Allow-lists are easy to review and fail safe; a block-list has to imagine every bad action in advance. The same rule served firewalls for decades and suits agents just as well.",
-   "q": "Why is an allow-list safer than a block-list for agent tools?",
-   "a": "Anything not explicitly granted is refused, so unforeseen actions fail safe instead of slipping through.",
-   "edition": "2026-12-02-am",
-   "order": 28,
-   "id": "2026-12-02-am-028"
-  },
-  {
-   "topic": "facts",
-   "kind": "fact",
-   "title": "The fruit named the colour",
-   "body": "In English the fruit came first. 'Orange' arrived via Old French from Sanskrit nāraṅga, through Persian and Arabic, and only in the early 1500s did people start using it for the colour too. Before that, an English speaker might have described a robin's breast or a sunset as 'yellow-red'.",
-   "hook": "Wonder: what colour would you name after a fruit, if there were a spare one?",
-   "edition": "2026-12-02-am",
-   "order": 27,
-   "id": "2026-12-02-am-027"
-  },
-  {
-   "topic": "chess",
-   "kind": "puzzle",
-   "title": "Fool's mate: the fastest finish",
-   "body": "White plays 1.f3, Black replies 1...e5, White plays 2.g4. Black to move and mate in one.",
-   "q": "What's Black's mating move?",
-   "a": "2...Qh4#. The queen checks along the opened diagonal, and the king has no escape. This two-move mate is called Fool's mate.",
-   "edition": "2026-12-02-am",
-   "order": 26,
-   "id": "2026-12-02-am-026"
-  },
-  {
-   "topic": "craft",
-   "kind": "idea",
-   "title": "The sidecar: help that rides alongside",
-   "body": "A sidecar is a helper process deployed next to each service instance, sharing its network and lifecycle. It handles cross-cutting chores, TLS, retries, metrics, log shipping, so the service code stays focused. Service meshes are largely built from sidecars. The trade-off is extra memory and an extra hop on every call, which is why some newer designs move these jobs into shared node-level agents.",
-   "hook": "Wonder: which chore in your services is copied into every codebase and could ride alongside instead?",
-   "edition": "2026-12-02-am",
-   "order": 25,
-   "id": "2026-12-02-am-025"
-  },
-  {
-   "topic": "adhd",
-   "kind": "tip",
-   "title": "Build a launch pad",
-   "body": "Pick one spot near the door, a tray, a hook, a basket, where keys, wallet, badge, earphones and anything leaving the house tomorrow must live. When an item comes in, it goes there; when something needs to go out, it waits there. One fixed spot removes a dozen small searches from the busiest minutes of the morning.",
-   "q": "What's the one rule of a launch pad?",
-   "a": "Everything that goes in and out with you lives in that one spot.",
-   "edition": "2026-12-02-am",
-   "order": 24,
-   "id": "2026-12-02-am-024"
-  },
-  {
-   "topic": "computing",
-   "kind": "fact",
-   "title": "Leibniz counts in ones and zeros, 1703",
-   "body": "Gottfried Wilhelm Leibniz described base-2 arithmetic in a paper presented to the Paris Academy of Sciences in 1703, showing how any number can be written with only 0 and 1. He was delighted to find, through a letter from the missionary Joachim Bouvet, that the hexagrams of the Chinese I Ching could be read the same way. Two centuries later, binary became the language of machines.",
-   "hook": "Wonder: what would counting feel like if you only had two fingers?",
-   "edition": "2026-12-02-am",
-   "order": 23,
-   "id": "2026-12-02-am-023"
-  },
-  {
-   "topic": "space",
-   "kind": "idea",
-   "title": "Find the Winter Triangle",
-   "body": "December evenings bring the Winter Triangle up in the east. Start at Orion's Belt: follow it down-left to Sirius, the brightest star of the night. Orion's reddish shoulder, Betelgeuse, is the second corner, and Procyon, to the left of Orion, is the third. Sirius is only about 8.6 light-years away, one reason it outshines the rest.",
-   "q": "Which three stars make the Winter Triangle?",
-   "a": "Sirius, Betelgeuse and Procyon.",
-   "source": {
-    "name": "NASA Science",
-    "url": "https://science.nasa.gov/solar-system/skywatching/skywatching-tips/whats-up-december-2026-skywatching-tips-from-nasa/"
-   },
-   "edition": "2026-12-02-am",
-   "order": 22,
-   "id": "2026-12-02-am-022"
-  },
-  {
-   "topic": "wisdom",
-   "kind": "quote",
-   "title": "Your own friend",
-   "body": "Lift yourself by your own self; do not let yourself sink. The self alone is its own friend, and the self alone its own foe.",
-   "who": "Bhagavad Gita 6.5 (own rendering)",
-   "edition": "2026-12-02-am",
-   "order": 21,
-   "id": "2026-12-02-am-021"
-  },
-  {
-   "topic": "ai",
-   "kind": "news",
-   "title": "An agent that handles a return end to end",
-   "body": "AWS described Resolutions for Amazon Connect, an AI agent for customer service that can look up an order, confirm a delivery problem, send a return label and start a refund. AWS says it connects to more than 200 systems, and anything it can't resolve is handed to a person.",
-   "hook": "Wonder: what's the cleanest hand-off you've ever had from a machine to a human?",
-   "source": {
-    "name": "AI Agent Store",
-    "url": "https://aiagentstore.ai/ai-agent-news/daily/2026-12-01"
-   },
-   "edition": "2026-12-02-am",
-   "order": 20,
-   "id": "2026-12-02-am-020"
-  },
-  {
-   "topic": "mind",
-   "kind": "idea",
-   "title": "The Zeigarnik effect, gently",
-   "body": "In 1927 Bluma Zeigarnik, prompted by a waiter who remembered unpaid orders but forgot paid ones, found people recalled interrupted tasks better than finished ones. Later studies are mixed on how strong the effect is, but the practical lesson is kind: an unfinished task tends to tug at attention, so writing down where you stopped can quiet the tug.",
-   "q": "What observation prompted Zeigarnik's study?",
-   "a": "A waiter remembering unpaid orders but forgetting them once paid.",
-   "edition": "2026-12-02-am",
-   "order": 19,
-   "id": "2026-12-02-am-019"
-  },
-  {
-   "topic": "writing",
-   "kind": "idea",
-   "title": "Let the place change the conversation",
-   "body": "The same talk reads differently on a moving train, in a hospital corridor, or while two people fold laundry. Before writing a key conversation, ask where it would be hardest, or most awkward, or most tender to have it. Setting can interrupt, overhear, or give hands something to do, and the dialogue gets quieter and truer around it.",
-   "hook": "Wonder: where would your characters least want to have this conversation?",
-   "edition": "2026-12-02-am",
-   "order": 18,
-   "id": "2026-12-02-am-018"
-  },
-  {
-   "topic": "history",
-   "kind": "fact",
-   "title": "Brahmagupta writes rules for zero",
-   "body": "In 628 CE, the mathematician Brahmagupta finished the Brahmasphutasiddhanta in Bhinmal, in today's Rajasthan. It is among the first texts to treat zero as a number in its own right, with rules for adding, subtracting and multiplying with it, and with negative numbers, which he described as debts and positives as fortunes.",
-   "q": "How did Brahmagupta describe negative and positive numbers?",
-   "a": "As debts and fortunes.",
-   "edition": "2026-12-02-am",
-   "order": 17,
-   "id": "2026-12-02-am-017"
-  },
-  {
-   "topic": "craft",
-   "kind": "idea",
-   "title": "Event sourcing: keep the diary, not just the balance",
-   "body": "Most systems store the current state, a balance of 500. Event sourcing stores what happened instead: deposited 1000, withdrew 300, withdrew 200. The current state is a fold over those events. You get a full audit trail and can rebuild past states or new views for free. The costs: replaying long histories (so you snapshot), and events are forever, so their shape needs care.",
-   "hook": "Wonder: which table in your system would you most like to be able to rewind?",
-   "edition": "2026-12-02-am",
-   "order": 16,
-   "id": "2026-12-02-am-016"
-  },
-  {
-   "topic": "facts",
-   "kind": "fact",
-   "title": "Black, white and green pepper are one berry",
-   "body": "Black, white and green peppercorns all come from the same vine, Piper nigrum, native to the Western Ghats. Green ones are picked unripe and preserved. Black ones are unripe berries dried until the skin darkens and wrinkles. White pepper is the seed with its outer layer soaked off. Only the processing differs.",
-   "q": "How is white pepper made?",
-   "a": "By removing the outer layer of the pepper berry, leaving just the seed.",
-   "edition": "2026-12-02-am",
-   "order": 15,
-   "id": "2026-12-02-am-015"
-  },
-  {
-   "topic": "space",
-   "kind": "news",
-   "title": "Europa Clipper waves past home tomorrow",
-   "body": "On 3 December, NASA's Europa Clipper swings past Earth for a gravity assist, borrowing a little of our planet's orbital speed to reshape its path toward Jupiter. It is due to arrive in 2030 to study icy Europa and the ocean beneath its shell. Earth barely notices; the spacecraft gains a great deal.",
-   "hook": "Wonder: what's the smallest push that changed your direction for years?",
-   "source": {
-    "name": "NASA Science",
-    "url": "https://science.nasa.gov/solar-system/skywatching/skywatching-tips/whats-up-december-2026-skywatching-tips-from-nasa/"
-   },
-   "edition": "2026-12-02-am",
-   "order": 14,
-   "id": "2026-12-02-am-014"
   }
  ]
 }
