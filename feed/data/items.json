@@ -1,6 +1,354 @@
 {
- "updated": "2026-12-17T02:19:05+00:00",
+ "updated": "2026-12-17T17:19:14+00:00",
  "items": [
+  {
+   "topic": "mind",
+   "kind": "recall",
+   "title": "Quick retrieval: this edition",
+   "body": "Try these without scrolling back:\n1. How long do half of the Sun's tiny whirlpools last?\n2. What did Conway say a system's design copies?\n3. Which old book described the smothered mate?\n4. How many hearts does an octopus have?\n5. What was the Manchester Baby's first program looking for?",
+   "q": "What did Euler count in order to solve the bridges puzzle?",
+   "a": "The number of bridges touching each piece of land.",
+   "edition": "2026-12-17-pm",
+   "order": 30,
+   "id": "2026-12-17-pm-030"
+  },
+  {
+   "topic": "writing",
+   "kind": "poem",
+   "title": "Haiku: kettle",
+   "body": "Kettle off the flame —\none last small sigh of steam, then\nthe kitchen listens",
+   "who": "Original",
+   "edition": "2026-12-17-pm",
+   "order": 29,
+   "id": "2026-12-17-pm-029"
+  },
+  {
+   "topic": "facts",
+   "kind": "puzzle",
+   "title": "Seven bridges, one walk",
+   "body": "The city of Königsberg had two river banks and two islands, joined by seven bridges. People wondered if you could take a walk that crossed every bridge exactly once. Leonhard Euler looked at it in the 1730s and ignored almost everything: streets, distances, the shape of the islands. He only counted how many bridges touched each piece of land: 5, 3, 3 and 3. Each time you pass through a place, you use up two bridges, one in and one out.",
+   "q": "So, is the walk possible?",
+   "a": "No. Only the start and the end may have an odd number of bridges, and here all four places do. This was the beginning of graph theory.",
+   "edition": "2026-12-17-pm",
+   "order": 28,
+   "id": "2026-12-17-pm-028"
+  },
+  {
+   "topic": "wisdom",
+   "kind": "quote",
+   "title": "The obstacle on the road",
+   "body": "That which is a hindrance is made a furtherance to an act; and that which is an obstacle on the road helps us on this road.",
+   "who": "Marcus Aurelius, Meditations 5.20 (tr. George Long)",
+   "edition": "2026-12-17-pm",
+   "order": 27,
+   "id": "2026-12-17-pm-027"
+  },
+  {
+   "topic": "ai",
+   "kind": "news",
+   "title": "A one-person project with a crew of agents",
+   "body": "A post on Google's Open Source Blog describes how Sean DesPortes builds Oneiromancy, an open-source fantasy football app. One agent researches, another codes and a third reviews, each with its own separate context. Decisions are logged in an issue tracker. Over 520 changes, he reports, his review time fell from 12 minutes an issue to 1.3. One rule he gives the agents is to open the page in a browser and ask whether it looks like an AI made it.",
+   "hook": "Why might a reviewer who hasn't seen the coder's reasoning catch more?",
+   "source": {
+    "name": "Google Open Source Blog",
+    "url": "https://opensource.googleblog.com/2026/12/building-an-autonomous-agent-pipeline-for-an-open-source-fantasy-football-app.html"
+   },
+   "edition": "2026-12-17-pm",
+   "order": 26,
+   "id": "2026-12-17-pm-026"
+  },
+  {
+   "topic": "facts",
+   "kind": "fact",
+   "title": "Orange was a fruit before it was a colour",
+   "body": "English had the fruit's name first. The word travelled from Sanskrit naranga, probably from a Dravidian language before that, through Persian and Arabic to Europe, and somewhere on the way it lost its 'n'. Only around the early 1500s did 'orange' start to name the colour. Before that, people managed with 'yellow-red'. That's one reason the robin, with its orange front, is still called a redbreast.",
+   "hook": "Which colour around you has no good name yet?",
+   "edition": "2026-12-17-pm",
+   "order": 25,
+   "id": "2026-12-17-pm-025"
+  },
+  {
+   "topic": "history",
+   "kind": "fact",
+   "title": "The queen who turned brick into stone",
+   "body": "Sembiyan Mahadevi was a Chola queen of the 10th century. Over several decades she had old brick shrines in the Kaveri region rebuilt in stone, and often had their earlier inscriptions copied onto the new walls so the records weren't lost. The great temple at Thanjavur was built by her grand-nephew Rajaraja I, in a land that already had skilled stone builders at work.",
+   "q": "What did Sembiyan Mahadevi do with many old brick temples?",
+   "a": "She had them rebuilt in stone, often with their older inscriptions copied over.",
+   "edition": "2026-12-17-pm",
+   "order": 24,
+   "id": "2026-12-17-pm-024"
+  },
+  {
+   "topic": "adhd",
+   "kind": "tip",
+   "title": "Read with one question in your hand",
+   "body": "When your eyes slide over a page and nothing sticks, attention may just need a job. Before you start, write one question on a scrap of paper: 'What would I do differently after this?' Now you're hunting, and hunting is far more interesting than absorbing. When you find the answer, you may stop. A chapter that answered your question has done its work.",
+   "edition": "2026-12-17-pm",
+   "order": 23,
+   "id": "2026-12-17-pm-023"
+  },
+  {
+   "topic": "craft",
+   "kind": "idea",
+   "title": "Feature flags: shipping is not the same as switching on",
+   "body": "A feature flag is a small 'if' around new code, controlled by a setting. It separates two events that usually get tangled: putting code on the server, and letting people use it. You can deploy on Monday, switch it on for ten people on Tuesday, and switch it off in seconds if it misbehaves. The price is that each flag adds another path to test, so write down a removal date when you create one.",
+   "q": "Which two events does a feature flag separate?",
+   "a": "Deploying the code, and releasing the feature to users.",
+   "edition": "2026-12-17-pm",
+   "order": 22,
+   "id": "2026-12-17-pm-022"
+  },
+  {
+   "topic": "chess",
+   "kind": "news",
+   "title": "A chess camp you can just walk into",
+   "body": "ChessBase India's Big Chess Winter Camp opened on 16 December at Phoenix Marketcity in Mumbai and runs to the 20th. It's free, for any age or level, and you can drop in between 4 and 8 pm. One of this year's puzzle sheets is made from positions in the Gukesh–Sindarov world title match. There's an online version as well.",
+   "hook": "If a game of yours became a puzzle sheet, which position would you choose?",
+   "source": {
+    "name": "ChessBase India",
+    "url": "https://chessbase.in/news-bites/big-chess-winter-camp-2026-day-1"
+   },
+   "edition": "2026-12-17-pm",
+   "order": 21,
+   "id": "2026-12-17-pm-021"
+  },
+  {
+   "topic": "computing",
+   "kind": "fact",
+   "title": "Sketchpad, 1963: drawing with a computer",
+   "body": "For his PhD at MIT, Ivan Sutherland wrote a program that let you draw straight onto a screen with a light pen. You could ask for two lines to be parallel and it would make them so. You could also make a master drawing, place many copies, then change the master and see every copy change. Today's design tools, and much of object-oriented thinking, carry that idea.",
+   "hook": "Where do you still use 'change the master, change every copy' today?",
+   "edition": "2026-12-17-pm",
+   "order": 20,
+   "id": "2026-12-17-pm-020"
+  },
+  {
+   "topic": "writing",
+   "kind": "idea",
+   "title": "Let an object change hands",
+   "body": "To show a relationship shifting without explaining it, pass one thing between two people twice. In the first scene she lends him her pen and watches until it comes back. In the last, he pats his pocket, finds it still there, and she says, 'Keep it.' The pen is the same. What has changed is everything around it, and the reader works that out alone.",
+   "edition": "2026-12-17-pm",
+   "order": 19,
+   "id": "2026-12-17-pm-019"
+  },
+  {
+   "topic": "space",
+   "kind": "news",
+   "title": "Friday, before dawn: Venus near the scales",
+   "body": "Venus is brilliant in the south-east before sunrise just now. On Friday 18 December it's about five degrees, roughly three fingers at arm's length, from the star Zubenelgenubi. The name is Arabic for 'the southern claw', from the days when these stars belonged to Scorpius. Today they're in Libra, the scales. Venus moves a little each morning, and at Christmas it passes between the two claws.",
+   "q": "What does 'Zubenelgenubi' mean?",
+   "a": "The southern claw, from when its stars were counted as part of the Scorpion.",
+   "source": {
+    "name": "When the Curves Line Up",
+    "url": "https://whenthecurveslineup.com/2026/12/09/2026-december-18-venus-near-the-scorpions-claws-jupiter-and-mars-separate/"
+   },
+   "edition": "2026-12-17-pm",
+   "order": 18,
+   "id": "2026-12-17-pm-018"
+  },
+  {
+   "topic": "mind",
+   "kind": "idea",
+   "title": "Unfinished tasks: what holds up",
+   "body": "You may have heard that we remember unfinished tasks better than finished ones. Bluma Zeigarnik reported it in the 1920s, but when researchers pooled the studies in 2025, they found no reliable memory advantage. A neighbouring finding by Maria Ovsiankina did better: people who are interrupted tend to go back and finish. So leaving a task half-done may not help you remember it, but it can help you return.",
+   "hook": "What half-finished thing has been gently pulling at you?",
+   "edition": "2026-12-17-pm",
+   "order": 17,
+   "id": "2026-12-17-pm-017"
+  },
+  {
+   "topic": "ai",
+   "kind": "idea",
+   "title": "What 'temperature' really does",
+   "body": "A language model doesn't pick a word. It gives every possible next word a score. Temperature divides those scores before they become chances. Turn it low and small gaps become large ones, so the favourite nearly always wins. Turn it high and the gaps shrink, so outsiders get a turn. It adds no knowledge and no creativity. It only changes how often the model takes its second choice.",
+   "q": "What does a low temperature do to the likeliest word's chances?",
+   "a": "It raises them, so the top choice is picked nearly every time.",
+   "edition": "2026-12-17-pm",
+   "order": 16,
+   "id": "2026-12-17-pm-016"
+  },
+  {
+   "topic": "facts",
+   "kind": "fact",
+   "title": "An octopus has three hearts",
+   "body": "Two of them push blood through the gills, one for each side. The third sends it round the rest of the body. The blood is blue, too, because it carries oxygen with a copper-based protein, haemocyanin, where ours uses iron. The main heart pauses when an octopus swims by jet, which may be one reason it often prefers to crawl.",
+   "q": "Why is octopus blood blue?",
+   "a": "Its oxygen-carrying protein, haemocyanin, is built around copper, not iron.",
+   "edition": "2026-12-17-pm",
+   "order": 15,
+   "id": "2026-12-17-pm-015"
+  },
+  {
+   "topic": "chess",
+   "kind": "idea",
+   "title": "The smothered mate",
+   "body": "A king can be trapped by his own friends. Say Black's king is on h8, with his own rook on g8 and pawns on g7 and h7. A white knight lands on f7: checkmate. Nothing can block a knight's check, and every escape square is taken by a black piece. The showy route is to give up the queen on g8 first, so that the rook has to capture and shut the last door. Lucena's book described the idea in 1497.",
+   "q": "Why would White sacrifice a queen on g8 before playing the knight to f7?",
+   "a": "It forces Black's rook to g8, which takes away the king's last free square.",
+   "edition": "2026-12-17-pm",
+   "order": 14,
+   "id": "2026-12-17-pm-014"
+  },
+  {
+   "topic": "writing",
+   "kind": "story",
+   "title": "The wrong-number baker",
+   "body": "For years the bakery's phone number was one digit away from the weather office's. People rang to ask about rain. At first Yusuf told them they'd misdialled. Then he began to look out of the window. 'Clouds in the east,' he'd say, 'but thin ones.' One day the weather office itself rang. 'People say you're kinder than us,' said a voice. 'What do you tell them?' Yusuf looked at the sky, then at the tray. 'That it may rain,' he said, 'and that the bread is warm.'",
+   "who": "Original",
+   "edition": "2026-12-17-pm",
+   "order": 13,
+   "id": "2026-12-17-pm-013"
+  },
+  {
+   "topic": "craft",
+   "kind": "idea",
+   "title": "Java: EnumMap, an array in disguise",
+   "body": "If a map's keys are an enum, try new EnumMap<>(Day.class). An enum has a fixed list of values, each with a position, so there's nothing to hash. EnumMap simply keeps an array and uses that position as the index. It's compact and quick, and it iterates in the order the constants were declared, so MONDAY comes before TUESDAY without any sorting.",
+   "q": "Why doesn't EnumMap need hashing?",
+   "a": "Each enum constant has a fixed position, which it uses as an array index.",
+   "edition": "2026-12-17-pm",
+   "order": 12,
+   "id": "2026-12-17-pm-012"
+  },
+  {
+   "topic": "history",
+   "kind": "fact",
+   "title": "Vedanthangal, where villagers looked after the birds",
+   "body": "Vedanthangal, south of Chennai, is one of India's oldest protected places for birds. Villagers guarded the lake long before there were wildlife laws, because water enriched by bird droppings was good for their fields. In the late 1790s they asked the British collector to stop people shooting there, and he agreed. Between roughly November and March, thousands of water birds still gather in its trees.",
+   "hook": "Which other old habits were quietly good ecology?",
+   "edition": "2026-12-17-pm",
+   "order": 11,
+   "id": "2026-12-17-pm-011"
+  },
+  {
+   "topic": "ai",
+   "kind": "news",
+   "title": "A shared rulebook for agents that touch machines",
+   "body": "Anthropic and Arm are widening the Model Hardware Standard, a common way for AI agents to operate physical devices safely. It now reaches robots, sensors and factory equipment, and AWS is adding support to its Strands Agents toolkit. It's still a research preview, with an open-source release being prepared. Software mistakes can often be undone. A moved object is harder to un-move, so shared rules matter more here.",
+   "hook": "What is the physical world's version of an undo button?",
+   "source": {
+    "name": "dentro.de AI news",
+    "url": "https://dentro.de/ai/news/"
+   },
+   "edition": "2026-12-17-pm",
+   "order": 10,
+   "id": "2026-12-17-pm-010"
+  },
+  {
+   "topic": "mind",
+   "kind": "idea",
+   "title": "Mix the practice, not just repeat it",
+   "body": "In a 2008 study, Nate Kornell and Robert Bjork showed people paintings by a dozen artists. Some artists' works came all together, others were shuffled. Shuffling led to better recognition of each artist's style in new paintings. Yet most people felt that grouping had taught them more. Mixing makes you notice what sets things apart, and that effort can feel like failing when it's really learning.",
+   "q": "In the painting study, which order taught artists' styles better: grouped or shuffled?",
+   "a": "Shuffled, though most people believed grouping had worked better.",
+   "edition": "2026-12-17-pm",
+   "order": 9,
+   "id": "2026-12-17-pm-009"
+  },
+  {
+   "topic": "space",
+   "kind": "fact",
+   "title": "The moon that rises in the west",
+   "body": "Phobos, the larger moon of Mars, goes round the planet in about 7 hours 39 minutes. Mars takes more than 24 hours to turn once. So Phobos outruns the ground beneath it. From the surface you'd see it come up in the west, cross the sky in a few hours and set in the east, and then do it again before the day was over.",
+   "q": "Why does Phobos rise in the west on Mars?",
+   "a": "It orbits faster than Mars spins, so it overtakes the surface below it.",
+   "edition": "2026-12-17-pm",
+   "order": 8,
+   "id": "2026-12-17-pm-008"
+  },
+  {
+   "topic": "wisdom",
+   "kind": "quote",
+   "title": "Speak simply, listen finely",
+   "body": "Put your own thoughts so plainly that they enter with ease, and find the fine meaning in what others say: that is wisdom.",
+   "who": "Thirukkural 424 (own rendering)",
+   "edition": "2026-12-17-pm",
+   "order": 7,
+   "id": "2026-12-17-pm-007"
+  },
+  {
+   "topic": "computing",
+   "kind": "fact",
+   "title": "The Baby that ran the first stored program, 1948",
+   "body": "On 21 June 1948 a machine in Manchester, nicknamed the Baby, ran a program held in its own electronic memory, the first computer to do so. The program had 17 instructions and looked for the highest proper factor of 2 to the power 18. It tried numbers one by one for 52 minutes and got it right: 131,072. The memory was a cathode-ray tube, storing bits as spots of charge.",
+   "q": "What was new about the Manchester Baby in 1948?",
+   "a": "It was the first computer to run a program stored in its own electronic memory.",
+   "edition": "2026-12-17-pm",
+   "order": 6,
+   "id": "2026-12-17-pm-006"
+  },
+  {
+   "topic": "adhd",
+   "kind": "tip",
+   "title": "Borrow a quiet companion",
+   "body": "Some tasks get easier when another person is simply in the room, doing their own thing. People with ADHD often call this body doubling. The research is still thin, but many find it useful and it's easy to try. It can be a friend on a silent video call, or a library table. Say what you'll work on, work, then say how it went. Nobody has to chat, which suits introverts well.",
+   "edition": "2026-12-17-pm",
+   "order": 5,
+   "id": "2026-12-17-pm-005"
+  },
+  {
+   "topic": "craft",
+   "kind": "idea",
+   "title": "Conway's law: software takes the shape of its teams",
+   "body": "In 1968 Melvin Conway published a simple observation: an organisation that designs a system will produce a design that copies its own communication structure. If three teams build a compiler, you tend to get a compiler in three stages. It follows from first principles. Two parts can only fit well if the people making them talk. So before drawing the boxes, look at who speaks to whom.",
+   "hook": "Could you guess a company's org chart from its app?",
+   "edition": "2026-12-17-pm",
+   "order": 4,
+   "id": "2026-12-17-pm-004"
+  },
+  {
+   "topic": "chess",
+   "kind": "news",
+   "title": "Sindarov wins his first event match as champion",
+   "body": "Six days after taking the world title, Javokhir Sindarov beat Fabiano Caruana 13.5–8.5 in the Speed Chess Championship on 16 December. He won all three parts, from five-minute games down to one-minute ones. Alireza Firouzja is next. In the other match that day, Denis Lazavik beat Praggnanandhaa 14–7 to reach the semifinals in London.",
+   "hook": "Which part of chess skill survives when you have one minute, and which part disappears?",
+   "source": {
+    "name": "Chess.com",
+    "url": "https://www.chess.com/news/view/2026-speed-chess-championship-r16-sindarov-caruana-qf-lazavik-praggnanandhaa"
+   },
+   "edition": "2026-12-17-pm",
+   "order": 3,
+   "id": "2026-12-17-pm-003"
+  },
+  {
+   "topic": "ai",
+   "kind": "news",
+   "title": "Gemini learns to listen while it talks",
+   "body": "Google has introduced Gemini Live Duplex 1, its first full-duplex model. It can see, listen and speak all at once, where most voice assistants wait for you to finish, then take their turn. It went straight to first place on one independent speech-to-speech ranking. People do this without thinking: every 'mm-hm' is a small sound made while still listening.",
+   "q": "What does 'full duplex' mean in a conversation?",
+   "a": "Both sides can send and receive at the same time, so you can listen while you talk.",
+   "source": {
+    "name": "dentro.de AI news",
+    "url": "https://dentro.de/ai/news/"
+   },
+   "edition": "2026-12-17-pm",
+   "order": 2,
+   "id": "2026-12-17-pm-002"
+  },
+  {
+   "topic": "writing",
+   "kind": "poem",
+   "title": "Thursday night, the slippers",
+   "body": "Two slippers by the door,\none pointing in, one pointing out,\nas if the day\nhadn't quite decided.\nI turn the second one around.",
+   "who": "Original",
+   "edition": "2026-12-17-pm",
+   "order": 1,
+   "id": "2026-12-17-pm-001"
+  },
+  {
+   "topic": "space",
+   "kind": "news",
+   "title": "Tiny whirlpools on the Sun",
+   "body": "The Inouye Solar Telescope in Hawaii has picked out 201 little whirlpools of plasma on the Sun's surface. On average they're about 39 km across, smaller than many cities, and half of them last less than a second and a half. A camera taking 740 frames a second made them visible. Simulations had predicted they'd be there. One open question is whether they help to warm the Sun's outer atmosphere, and these images don't settle it.",
+   "hook": "What else might be there, only too quick for us to see?",
+   "source": {
+    "name": "Sky & Telescope",
+    "url": "https://skyandtelescope.org/astronomy-news/solar-telescope-reveals-tiny-whirlpools-on-the-sun/"
+   },
+   "edition": "2026-12-17-pm",
+   "order": 0,
+   "id": "2026-12-17-pm-000"
+  },
   {
    "topic": "mind",
    "kind": "recall",
@@ -9761,356 +10109,6 @@
    "edition": "2026-12-03-am",
    "order": 12,
    "id": "2026-12-03-am-012"
-  },
-  {
-   "topic": "wisdom",
-   "kind": "quote",
-   "title": "Learn, then live it",
-   "who": "Thirukkural 391 (own rendering)",
-   "body": "Learn fully and without flaw what is worth learning; then stand by it, and let your life follow what you learned.",
-   "edition": "2026-12-03-am",
-   "order": 11,
-   "id": "2026-12-03-am-011"
-  },
-  {
-   "topic": "history",
-   "kind": "fact",
-   "title": "Aryabhata, aged 23",
-   "body": "The astronomer Aryabhata wrote the Aryabhatiya in 499 CE, noting in the text that he was 23 years old. In its compact verses he proposed that the Earth turns on its axis, which explains why the stars appear to move across the sky. In 1975 India named its first satellite Aryabhata in his honour.",
-   "q": "What was India's first satellite named after?",
-   "a": "The astronomer Aryabhata, author of the Aryabhatiya (499 CE).",
-   "edition": "2026-12-03-am",
-   "order": 10,
-   "id": "2026-12-03-am-010"
-  },
-  {
-   "topic": "ai",
-   "kind": "news",
-   "title": "Ai2 releases DR Tulu 2, a small open research agent",
-   "body": "The Allen Institute for AI has released DR Tulu 2, an open deep-research agent built on a 4-billion-parameter model. Ai2 reports it leads open research agents on nine of ten benchmarks it tested. It was trained with DR-Anything, a framework that lets agents practise in simulated search environments.",
-   "hook": "Wonder: how much of 'research skill' is knowing when to search again?",
-   "source": {
-    "name": "Hugging Face blog (Ai2)",
-    "url": "https://huggingface.co/blog/allenai/dr-tulu2"
-   },
-   "edition": "2026-12-03-am",
-   "order": 9,
-   "id": "2026-12-03-am-009"
-  },
-  {
-   "topic": "computing",
-   "kind": "fact",
-   "title": "Ada Lovelace's Note G, 1843",
-   "body": "Ada Lovelace, born on 10 December 1815, translated an Italian article about Charles Babbage's planned Analytical Engine and added notes three times longer than the original. In Note G she set out a step-by-step method for the engine to compute Bernoulli numbers. She also suggested such a machine might work with symbols beyond numbers, even composing music.",
-   "q": "What did Ada Lovelace's Note G show the Analytical Engine computing?",
-   "a": "Bernoulli numbers.",
-   "edition": "2026-12-03-am",
-   "order": 8,
-   "id": "2026-12-03-am-008"
-  },
-  {
-   "topic": "facts",
-   "kind": "fact",
-   "title": "Wombats make cube-shaped droppings",
-   "body": "Wombats are the only animals known to produce cube-shaped droppings. A 2018 study led by Patricia Yang at Georgia Tech found the shaping happens in the last part of the intestine, where the wall has stiffer and more flexible bands that press the droppings into corners. Wombats leave them on rocks and logs as markers.",
-   "hook": "Wonder: why would a flat-sided shape be useful for a territory marker?",
-   "edition": "2026-12-03-am",
-   "order": 7,
-   "id": "2026-12-03-am-007"
-  },
-  {
-   "topic": "adhd",
-   "kind": "tip",
-   "title": "Decide what 'done' looks like",
-   "body": "Open-ended tasks can stretch forever, because there is always one more thing to tweak. Before you start, write one line: 'Done means…' (the email is sent; the first page is drafted; the shelf is clear). When you reach that line, stop and enjoy it. Improving it can be a separate, later task.",
-   "edition": "2026-12-03-am",
-   "order": 6,
-   "id": "2026-12-03-am-006"
-  },
-  {
-   "topic": "craft",
-   "kind": "idea",
-   "title": "Bloom filters: a quick 'definitely not'",
-   "body": "A Bloom filter is a small bit array plus a few hash functions. To add an item, set the bits its hashes point to. To check an item, look at those bits: if any is 0, the item is definitely not there; if all are 1, it is probably there. Databases like Cassandra use them to skip files that can't contain a key, saving disk reads. The trade: no false negatives, a tunable rate of false positives, and you can't easily remove items.",
-   "q": "Can a Bloom filter give a false negative?",
-   "a": "No. It can give false positives ('probably there'), but 'not there' is always correct.",
-   "edition": "2026-12-03-am",
-   "order": 5,
-   "id": "2026-12-03-am-005"
-  },
-  {
-   "topic": "mind",
-   "kind": "idea",
-   "title": "The generation effect",
-   "body": "In 1978 Norman Slamecka and Peter Graf found that people remember words better when they produce them than when they simply read them. Completing 'hot – c___' leaves a stronger trace than reading 'hot – cold'. A small way to use it: before reading an answer, cover it and try to produce even part of it yourself.",
-   "q": "Which sticks better: a word you read, or a word you complete yourself?",
-   "a": "The one you complete yourself (the generation effect).",
-   "edition": "2026-12-03-am",
-   "order": 4,
-   "id": "2026-12-03-am-004"
-  },
-  {
-   "topic": "writing",
-   "kind": "poem",
-   "title": "Morning, the frost on the bike seat",
-   "who": "Original",
-   "body": "Someone's bicycle by the gate\nwears a thin white coat of frost,\nthe seat silvered, the bell gone quiet.\nBy eight the sun will find it\nand take the coat back, gently,\nthe way a mother lifts a blanket\nfrom a child who is already awake.",
-   "edition": "2026-12-03-am",
-   "order": 3,
-   "id": "2026-12-03-am-003"
-  },
-  {
-   "topic": "chess",
-   "kind": "news",
-   "title": "Geneva: Game 7 drawn, Sindarov still two clear",
-   "body": "Game 7 of the World Championship ended in a draw on Wednesday. Gukesh, with Black in an Exchange French, managed to create some chances, but Javokhir Sindarov defended accurately. Sindarov leads 4.5–2.5 in the 14-game match, where 7.5 points wins the title.",
-   "q": "How many points does a player need to win this 14-game match?",
-   "a": "7.5",
-   "source": {
-    "name": "Chess.com",
-    "url": "https://www.chess.com/news/view/2026-fide-world-chess-championship-game-7"
-   },
-   "edition": "2026-12-03-am",
-   "order": 2,
-   "id": "2026-12-03-am-002"
-  },
-  {
-   "topic": "space",
-   "kind": "news",
-   "title": "Tonight: M37, a cluster near Capella",
-   "body": "Look east a couple of hours after sunset for Capella, the bright yellowish star of Auriga. Not far from it sits M37, an open cluster of hundreds of stars. In binoculars it is a soft, grainy glow; a small telescope begins to split it into a sprinkle of tiny points.",
-   "q": "Which bright star helps you find the cluster M37?",
-   "a": "Capella, in the constellation Auriga.",
-   "source": {
-    "name": "Space.com",
-    "url": "https://www.space.com/stargazing/night-sky-december-2026-what-to-see-tonight"
-   },
-   "edition": "2026-12-03-am",
-   "order": 1,
-   "id": "2026-12-03-am-001"
-  },
-  {
-   "topic": "ai",
-   "kind": "news",
-   "title": "FrontierCS 2: can agents improve on published research code?",
-   "body": "Berkeley's AI research lab has released FrontierCS 2, a benchmark built from 48 published computer-science papers across 13 fields. Each paper's own code is removed, and an agent gets five hours to write something that does better. In the first results, Claude Opus 5.5 running in Claude Code succeeded on 28 of the 48 papers, with two Gemini 4 models close behind at 26 each.",
-   "hook": "Wonder: which kinds of papers are still out of reach, and why?",
-   "source": {
-    "name": "Berkeley AI Research blog",
-    "url": "https://bair.berkeley.edu/blog/2026/12/02/fcs2/"
-   },
-   "edition": "2026-12-03-am",
-   "order": 0,
-   "id": "2026-12-03-am-000"
-  },
-  {
-   "topic": "mind",
-   "kind": "recall",
-   "title": "Quick retrieval: this edition",
-   "body": "Try these from memory before scrolling back.",
-   "q": "Three quick ones: Where does the French Defence get its name? How many hearts does an octopus have? What does an idempotency key stop a retry from doing?",
-   "a": "An 1834 London–Paris correspondence match; three; doing the work (like a payment) twice.",
-   "edition": "2026-12-02-pm",
-   "order": 30,
-   "id": "2026-12-02-pm-030"
-  },
-  {
-   "topic": "writing",
-   "kind": "poem",
-   "title": "Night, the drying clothes",
-   "who": "Original",
-   "body": "On the balcony line\nthe clothes hang still,\nholding the shape of the day\nthey were washed in.\nBy morning they will be light\nand ready to be someone again.\nFor now they rest, like me,\nunder the same few stars.",
-   "edition": "2026-12-02-pm",
-   "order": 29,
-   "id": "2026-12-02-pm-029"
-  },
-  {
-   "topic": "ai",
-   "kind": "idea",
-   "title": "Ask the agent what it would do with more time",
-   "body": "At the end of an agent's task, ask: 'If you had another hour, what would you check or improve?' The answer is often a short, honest list of loose ends: tests it skipped, edge cases it noticed, assumptions it made. It's a gentle way to find what to review first.",
-   "hook": "Wonder: what's on your own 'one more hour' list today?",
-   "edition": "2026-12-02-pm",
-   "order": 28,
-   "id": "2026-12-02-pm-028"
-  },
-  {
-   "topic": "facts",
-   "kind": "fact",
-   "title": "Bubble wrap began as wallpaper",
-   "body": "In 1957 two American engineers, Alfred Fielding and Marc Chavannes, sealed two shower curtains together to trap air bubbles, hoping to sell it as textured wallpaper. It didn't catch on as wallpaper. A few years later it found its real calling as packing material.",
-   "edition": "2026-12-02-pm",
-   "order": 27,
-   "id": "2026-12-02-pm-027"
-  },
-  {
-   "topic": "chess",
-   "kind": "idea",
-   "title": "The stalemate trap with a queen",
-   "body": "King and queen against a lone king is an easy win, but there is one classic slip. With the black king on a8, the white queen on c7 and White's king far away, Black has no legal move and is not in check: stalemate, and a draw. When the enemy king is cornered, slow down and leave it a square until your own king arrives.",
-   "q": "Black king a8, White queen c7, Black to move. What is the result?",
-   "a": "Stalemate, a draw.",
-   "edition": "2026-12-02-pm",
-   "order": 26,
-   "id": "2026-12-02-pm-026"
-  },
-  {
-   "topic": "wisdom",
-   "kind": "quote",
-   "title": "Guard the tongue",
-   "who": "Thirukkural 127 (own rendering)",
-   "body": "Whatever else you leave unguarded, guard your tongue. Those who don't will grieve over the slips of their own words.",
-   "edition": "2026-12-02-pm",
-   "order": 25,
-   "id": "2026-12-02-pm-025"
-  },
-  {
-   "topic": "craft",
-   "kind": "idea",
-   "title": "Backpressure: let the slow side say 'wait'",
-   "body": "When a producer makes data faster than a consumer can handle it, something has to give: memory fills, latency climbs, or messages are dropped. Backpressure lets the consumer signal how much it can take. Reactive Streams does this with request(n); a bounded queue does it by blocking the producer when it's full. The whole pipeline then runs at the pace of its slowest step, calmly.",
-   "q": "In Reactive Streams, how does a subscriber tell the publisher how much it can take?",
-   "a": "By calling request(n).",
-   "edition": "2026-12-02-pm",
-   "order": 24,
-   "id": "2026-12-02-pm-024"
-  },
-  {
-   "topic": "space",
-   "kind": "fact",
-   "title": "Mars is brightening toward February",
-   "body": "Mars sits in Leo this month, rising a little earlier each night and getting brighter every week, from about magnitude +0.5 at the start of December to −0.1 by the end. Earth is catching up with it, and the two planets will be closest in their orbits around opposition on 19 February 2027.",
-   "q": "When is Mars at opposition in early 2027?",
-   "a": "19 February 2027.",
-   "source": {
-    "name": "BBC Sky at Night Magazine",
-    "url": "https://www.skyatnightmagazine.com/news/stargazing-december-2026"
-   },
-   "edition": "2026-12-02-pm",
-   "order": 23,
-   "id": "2026-12-02-pm-023"
-  },
-  {
-   "topic": "writing",
-   "kind": "idea",
-   "title": "Let the character be wrong for a good reason",
-   "body": "A mistake readers forgive is one they understand. If a character misreads a letter, show what they were hoping it would say. The error then tells us who they are, and when the truth arrives it lands as a feeling, not just a plot turn.",
-   "edition": "2026-12-02-pm",
-   "order": 22,
-   "id": "2026-12-02-pm-022"
-  },
-  {
-   "topic": "adhd",
-   "kind": "tip",
-   "title": "A two-line shutdown note",
-   "body": "Before you stop work for the day, write two lines: what you were doing, and the very next step. Your brain can let go once it trusts the thread is saved, and tomorrow you start from a sentence instead of a blank.",
-   "hook": "Wonder: what would tonight's two lines say?",
-   "edition": "2026-12-02-pm",
-   "order": 21,
-   "id": "2026-12-02-pm-021"
-  },
-  {
-   "topic": "history",
-   "kind": "fact",
-   "title": "Srirangam's tower, finished in 1987",
-   "body": "The great south gateway tower, the Rajagopuram, of the Ranganathaswamy temple at Srirangam was begun centuries ago and left unfinished. Work resumed in the 1980s, and the completed tower of thirteen tiers, about 73 metres tall, was consecrated in 1987. It is one of the tallest temple towers in Asia.",
-   "q": "In what decade was Srirangam's Rajagopuram finally completed?",
-   "a": "The 1980s (consecrated in 1987).",
-   "edition": "2026-12-02-pm",
-   "order": 20,
-   "id": "2026-12-02-pm-020"
-  },
-  {
-   "topic": "ai",
-   "kind": "news",
-   "title": "Budgets for every Bedrock user",
-   "body": "AWS also showed Amazon Bedrock Gateway, now in limited preview. It sits in front of the models a company uses and lets teams set spending limits per user, track costs and route each request to a suitable model, so a simple question doesn't go to the most expensive one.",
-   "hook": "Wonder: which of your questions really need the biggest model?",
-   "source": {
-    "name": "SiliconANGLE",
-    "url": "https://siliconangle.com/2026/12/02/proof-beats-promises-five-takeaways-from-matt-garmans-aws-reinvent-keynote/"
-   },
-   "edition": "2026-12-02-pm",
-   "order": 19,
-   "id": "2026-12-02-pm-019"
-  },
-  {
-   "topic": "computing",
-   "kind": "fact",
-   "title": "TIFRAC, made in Mumbai",
-   "body": "In 1960 the Tata Institute of Fundamental Research in Mumbai completed TIFRAC, one of the first computers designed and built in India. It used vacuum tubes and ferrite-core memory, and for several years it handled calculations for Indian scientists before commercial machines arrived.",
-   "hook": "Wonder: what would it take to build a computer from scratch with 1950s parts?",
-   "edition": "2026-12-02-pm",
-   "order": 18,
-   "id": "2026-12-02-pm-018"
-  },
-  {
-   "topic": "mind",
-   "kind": "idea",
-   "title": "Guess before you learn",
-   "body": "Trying to answer a question before you've studied the topic, even when you get it wrong, tends to help you remember the right answer once you learn it. Researchers call it the pretesting effect. The guess seems to prepare a slot in your mind for the answer to land in. So before a chapter, glance at its questions and take a quick guess.",
-   "q": "What is the pretesting effect?",
-   "a": "Guessing an answer before studying improves memory for the correct answer later, even when the guess was wrong.",
-   "edition": "2026-12-02-pm",
-   "order": 17,
-   "id": "2026-12-02-pm-017"
-  },
-  {
-   "topic": "facts",
-   "kind": "fact",
-   "title": "Seahorse fathers give birth",
-   "body": "In seahorses, the female places her eggs into a pouch on the male's belly. He carries them, keeps them supplied with oxygen, and weeks later releases tiny, fully formed seahorses into the water.",
-   "hook": "Wonder: what other animals share the care so evenly?",
-   "edition": "2026-12-02-pm",
-   "order": 16,
-   "id": "2026-12-02-pm-016"
-  },
-  {
-   "topic": "craft",
-   "kind": "idea",
-   "title": "Java 23: Markdown in doc comments",
-   "body": "Since Java 23 (JEP 467) you can write Javadoc in Markdown. Start each line with three slashes, ///, and use backticks for code, asterisks for emphasis and [Name] links to other classes. No more <p> and {@code} tags sprinkled through your comments.",
-   "q": "What starts a Markdown documentation comment in Java 23?",
-   "a": "Three slashes: ///",
-   "edition": "2026-12-02-pm",
-   "order": 15,
-   "id": "2026-12-02-pm-015"
-  },
-  {
-   "topic": "space",
-   "kind": "news",
-   "title": "A Christmas Eve supermoon",
-   "body": "December's full Moon, often called the Cold Moon, falls on 23–24 December and arrives close to perigee, its nearest point to Earth, so it counts as a supermoon. The best moment is moonrise: look east about 20 to 30 minutes after sunset, when it sits low and golden over the horizon.",
-   "q": "What is the name for the Moon's closest point to Earth in its orbit?",
-   "a": "Perigee.",
-   "source": {
-    "name": "BBC Sky at Night Magazine",
-    "url": "https://www.skyatnightmagazine.com/news/stargazing-december-2026"
-   },
-   "edition": "2026-12-02-pm",
-   "order": 14,
-   "id": "2026-12-02-pm-014"
-  },
-  {
-   "topic": "writing",
-   "kind": "story",
-   "title": "The bookshop's waiting chair",
-   "who": "Original",
-   "body": "The old bookshop had one chair, by the window, and a sign on it: 'For people who are waiting for someone.' Students waited there for friends. A grandfather waited there for a granddaughter at her tuition class next door. Nobody ever bought anything from that chair, and the owner never minded. 'Someone who waits among books,' she said, 'comes back when they have time.' She was right. They always did.",
-   "edition": "2026-12-02-pm",
-   "order": 13,
-   "id": "2026-12-02-pm-013"
-  },
-  {
-   "topic": "chess",
-   "kind": "fact",
-   "title": "Why it's called the French",
-   "body": "The French Defence (1.e4 e6) takes its name from an 1834 correspondence match between London and Paris. The Paris players used 1...e6 against London's 1.e4 and won that game, and the name stuck. It has been a solid, patient choice for Black ever since.",
-   "q": "Which match gave the French Defence its name?",
-   "a": "An 1834 correspondence match between London and Paris.",
-   "edition": "2026-12-02-pm",
-   "order": 12,
-   "id": "2026-12-02-pm-012"
   }
  ]
 }
