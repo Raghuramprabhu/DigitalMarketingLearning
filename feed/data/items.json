@@ -1,6 +1,362 @@
 {
- "updated": "2026-12-18T02:20:23+00:00",
+ "updated": "2026-12-18T17:18:51+00:00",
  "items": [
+  {
+   "topic": "mind",
+   "kind": "recall",
+   "title": "Quick retrieval: this edition",
+   "body": "Try these without scrolling back:\n1. Which answer from a Bloom filter is certain?\n2. What was Tony Hoare working on when he thought of Quicksort?\n3. Why are the light spots under a tree round?\n4. Where does the rook go first in the Lucena position?\n5. Which lake opens Ponniyin Selvan?",
+   "q": "What did Ilango tell the girl to do in her quiet new house?",
+   "a": "Go home and laugh in every room.",
+   "edition": "2026-12-18-pm",
+   "order": 30,
+   "id": "2026-12-18-pm-030"
+  },
+  {
+   "topic": "writing",
+   "kind": "poem",
+   "title": "Haiku: late scooter",
+   "body": "one scooter goes home —\nthe whole street listens to it,\nthen the street lets go",
+   "who": "Original",
+   "edition": "2026-12-18-pm",
+   "order": 29,
+   "id": "2026-12-18-pm-029"
+  },
+  {
+   "topic": "ai",
+   "kind": "news",
+   "title": "An Australian model built from two others",
+   "body": "Matilda Quokka 1 is a new open reasoning model with 40 billion parameters. Its makers at Maincode, in Australia, didn't start from nothing. They built it from two Qwen models that were already trained. They estimate the base took 240 to 580 times less computing than training from scratch, and report the best average among 13 open models on 24 tests. Those figures are their own for now.",
+   "source": {
+    "name": "The Neuron",
+    "url": "https://www.theneuron.ai/digest/everything-that-happened-in-ai-today-december-18-2026/"
+   },
+   "hook": "What could you make by joining two things you already have?",
+   "edition": "2026-12-18-pm",
+   "order": 28,
+   "id": "2026-12-18-pm-028"
+  },
+  {
+   "topic": "facts",
+   "kind": "fact",
+   "title": "Jackfruit carries a Malayalam name",
+   "body": "The 'jack' in jackfruit isn't a person. Portuguese traders on the Malabar coast heard the Malayalam word chakka and wrote it as jaca, and English turned that into jack. It's the largest fruit that grows on a tree, and big ones can pass 30 kg. Like a pineapple, it's really a crowd: each golden bulb inside grew from its own flower.",
+   "q": "Which language gave English the 'jack' in jackfruit?",
+   "a": "Malayalam, from chakka, by way of Portuguese jaca.",
+   "edition": "2026-12-18-pm",
+   "order": 27,
+   "id": "2026-12-18-pm-027"
+  },
+  {
+   "topic": "craft",
+   "kind": "idea",
+   "title": "Idempotency keys: press twice, pay once",
+   "body": "The app sends 'pay ₹500' and the connection drops. Did it go through? If the app simply tries again, you might pay twice. So it attaches a unique key to the request and reuses that key for every retry. The server stores the key with the result. When it sees the same key again, it returns the saved answer and does nothing new. It's the lift button idea: pressing it again doesn't call a second lift.",
+   "q": "When should a client create a new idempotency key?",
+   "a": "For each new intended action, never for a retry of the same one.",
+   "edition": "2026-12-18-pm",
+   "order": 26,
+   "id": "2026-12-18-pm-026"
+  },
+  {
+   "topic": "writing",
+   "kind": "idea",
+   "title": "Let your ear do the second draft",
+   "body": "Read your paragraph aloud, slowly, to an empty room. You'll trip somewhere. Don't explain the trip away, just mark the place. The eye forgives a tangled sentence because it already knows what you meant, but the breath doesn't. Most stumbles turn out to be one of three things: a sentence carrying two ideas, a word you'd never say, or a rhythm that repeats once too often.",
+   "hook": "Which sentence of yours has never been heard by anyone?",
+   "edition": "2026-12-18-pm",
+   "order": 25,
+   "id": "2026-12-18-pm-025"
+  },
+  {
+   "topic": "mind",
+   "kind": "idea",
+   "title": "The stranger who changed mid-sentence",
+   "body": "In a 1998 study, Daniel Simons and Daniel Levin had someone ask a passer-by for directions. Two people carrying a door walked between them, and behind it a different person took over. About half of the passers-by carried on without noticing. It's called change blindness. We seem to keep the gist of a scene rather than a full recording, and it feels complete because we can always look again.",
+   "q": "What does change blindness suggest about how we hold a scene in mind?",
+   "a": "We keep the gist, not every detail.",
+   "edition": "2026-12-18-pm",
+   "order": 24,
+   "id": "2026-12-18-pm-024"
+  },
+  {
+   "topic": "chess",
+   "kind": "news",
+   "title": "Chess where you can't see everything",
+   "body": "In Fog of War chess, you see only the squares your own pieces can move to. The rest of the board is hidden. Chess.com held eight open qualifying arenas for its championship on 17 December, with one winner from each going through to the finals, set for 11:30 pm IST on the 18th. Each move does two jobs here. It goes somewhere, and it lights up a new patch of the board.",
+   "source": {
+    "name": "Chess.com",
+    "url": "https://www.chess.com/news/view/announcing-chesscom-fog-of-war-championship-2026"
+   },
+   "hook": "Would you make a weaker move just to see more?",
+   "edition": "2026-12-18-pm",
+   "order": 23,
+   "id": "2026-12-18-pm-023"
+  },
+  {
+   "topic": "wisdom",
+   "kind": "quote",
+   "title": "The gentle rain",
+   "body": "The quality of mercy is not strain'd,\nIt droppeth as the gentle rain from heaven\nUpon the place beneath.",
+   "who": "Shakespeare, The Merchant of Venice, Act 4 Scene 1",
+   "edition": "2026-12-18-pm",
+   "order": 22,
+   "id": "2026-12-18-pm-022"
+  },
+  {
+   "topic": "computing",
+   "kind": "fact",
+   "title": "The bug that hid in binary search",
+   "body": "Binary search looks too simple to get wrong. Find the middle, (low + high) / 2, and go left or right. In 2006 Joshua Bloch explained that Java's own version had carried a bug for about nine years. With a huge array, low + high can grow past the largest int and turn negative. The fix is tiny: low + (high - low) / 2, or (low + high) >>> 1. The idea had been right all along. The numbers had edges.",
+   "q": "Why is low + (high - low) / 2 safer?",
+   "a": "It never forms a sum bigger than high, so it can't overflow.",
+   "edition": "2026-12-18-pm",
+   "order": 21,
+   "id": "2026-12-18-pm-021"
+  },
+  {
+   "topic": "adhd",
+   "kind": "tip",
+   "title": "Give the weekend one peg",
+   "body": "A completely open Saturday can feel like fog, and a packed one can feel like work. Try hanging it on a single peg: one small thing at a fixed time, such as a walk at five or coffee with a book at ten. Everything else may drift around it. Time is easier to feel when there's one landmark in it, and if the peg falls out, nothing else falls with it.",
+   "edition": "2026-12-18-pm",
+   "order": 20,
+   "id": "2026-12-18-pm-020"
+  },
+  {
+   "topic": "space",
+   "kind": "fact",
+   "title": "Next week's Moon: past the Pleiades, then very close",
+   "body": "On Monday evening, the bright Moon will be near the Pleiades, the small misty cluster in Taurus. Binoculars will help, because moonlight drowns the fainter stars. Full Moon comes at 6:58 am IST on Thursday, 24 December, so Wednesday night is a good time to look. It's the closest full Moon of 2026. Your eye may not notice the extra size, but it's a pleasant thing to know while looking up.",
+   "source": {
+    "name": "EarthSky",
+    "url": "https://earthsky.org/astronomy-essentials/visible-planets-tonight-mars-jupiter-venus-saturn-mercury/"
+   },
+   "hook": "Why would the Moon's distance change at all?",
+   "edition": "2026-12-18-pm",
+   "order": 19,
+   "id": "2026-12-18-pm-019"
+  },
+  {
+   "topic": "ai",
+   "kind": "news",
+   "title": "Ask in Arabic, and it listens in Arabic",
+   "body": "Nvidia tried a speech model on Arabic recordings with one small change: the instruction was written in Arabic instead of English. The word error rate dropped by 11.28 percentage points. With English instructions, 2,317 of 6,189 clips came back in some other script, including one in Tamil. With Arabic ones, only 422 did. It's one model and one test set, but the language of the request was clearly a clue.",
+   "source": {
+    "name": "Daily AI Report",
+    "url": "https://dailyai.report/archive/2026-12-18"
+   },
+   "q": "What was the only thing changed between the two tests?",
+   "a": "The language of the instruction.",
+   "edition": "2026-12-18-pm",
+   "order": 18,
+   "id": "2026-12-18-pm-018"
+  },
+  {
+   "topic": "history",
+   "kind": "fact",
+   "title": "The same little cubes, from city to city",
+   "body": "The Indus cities weighed things with small, polished stone cubes, many made of banded chert. The smaller ones double as they go: 1, 2, 4, 8, 16, 32, 64. The common '16' weighs about 13.7 grams. What's striking is how closely weights from distant towns agree. We can't yet read what those people wrote, but we know they had settled on what 'the same amount' meant.",
+   "q": "What pattern do the smaller Indus weights follow?",
+   "a": "Doubling: 1, 2, 4, 8, 16 and so on.",
+   "edition": "2026-12-18-pm",
+   "order": 17,
+   "id": "2026-12-18-pm-017"
+  },
+  {
+   "topic": "craft",
+   "kind": "idea",
+   "title": "Java 21: threads light enough to waste",
+   "body": "A classic Java thread is tied to an operating-system thread, so a few thousand are expensive. A virtual thread is managed by the JVM. When it waits on a network call, it steps off its carrier thread and something else climbs on. So you can give each request its own thread and write plain, blocking code:\n\nExecutors.newVirtualThreadPerTaskExecutor()\n\nThey don't make calculations faster. They make waiting cheap.",
+   "q": "Which kind of work gains most from virtual threads?",
+   "a": "Work that mostly waits, such as network or database calls. CPU-heavy work doesn't gain.",
+   "edition": "2026-12-18-pm",
+   "order": 16,
+   "id": "2026-12-18-pm-016"
+  },
+  {
+   "topic": "facts",
+   "kind": "fact",
+   "title": "Cicadas that count in primes",
+   "body": "In eastern North America, some cicadas live underground for 13 or 17 years, then come up together by the million. Both numbers are prime. One idea is that a prime cycle rarely lines up with the shorter cycles of predators. Another is that it keeps different broods from mixing. Nobody is certain. What's clear is that a small insect is keeping time in the dark, probably by the yearly rise of sap in tree roots.",
+   "hook": "How would you count to seventeen if you never saw a calendar?",
+   "edition": "2026-12-18-pm",
+   "order": 15,
+   "id": "2026-12-18-pm-015"
+  },
+  {
+   "topic": "ai",
+   "kind": "idea",
+   "title": "The context window is a desk, not a library",
+   "body": "A model can use only two things: what training left in its weights, and what is on its desk right now. The desk is the context window. Every file, message and tool result takes up room, and the page you need can get lost under the rest. So giving an agent more isn't always kinder. Put out the three pages that matter, and tell it which shelf holds the others.",
+   "q": "What two places can a model's knowledge come from while it answers?",
+   "a": "Its trained weights, and whatever is in the context window.",
+   "edition": "2026-12-18-pm",
+   "order": 14,
+   "id": "2026-12-18-pm-014"
+  },
+  {
+   "topic": "chess",
+   "kind": "idea",
+   "title": "The Lucena position: build a bridge",
+   "body": "You have a rook and a pawn one step from queening. Your king stands on the queening square, and the enemy king is cut off to one side. But if your king steps out, checks chase it. The answer is to bring your rook to the fourth rank first. Then walk the king out, and when the checks come, drop the rook in between as a shield. Your pawn goes through. It's called building a bridge, and rook endings are full of roads that lead to it.",
+   "q": "In the Lucena position, what is the rook on the fourth rank for?",
+   "a": "To block the checks later, so the king has shelter and the pawn can queen.",
+   "edition": "2026-12-18-pm",
+   "order": 13,
+   "id": "2026-12-18-pm-013"
+  },
+  {
+   "topic": "writing",
+   "kind": "story",
+   "title": "The shop that repaired echoes",
+   "body": "People brought Ilango their echoes in tins. A well had stopped answering. A stairwell had begun to mumble. He would open the lid, listen, and tighten something nobody could see. One evening a girl brought an empty tin. 'It's our new house,' she said. 'It doesn't say anything back.' He thought about it, then handed her the tin unopened. 'Nothing's broken. Go home and laugh in every room. It's only shy.'",
+   "who": "Original",
+   "edition": "2026-12-18-pm",
+   "order": 12,
+   "id": "2026-12-18-pm-012"
+  },
+  {
+   "topic": "space",
+   "kind": "fact",
+   "title": "The day itself is a little longer now",
+   "body": "Near the December solstice, the time from one noon to the next runs about half a minute over 24 hours, everywhere on Earth. Here's why: Earth moves along its orbit while it spins, so it must turn slightly extra to face the Sun again. In December it's near its closest point to the Sun and moving faster, and the Sun's slanted path adds more. This year's solstice falls at 2:20 am IST on Tuesday, 22 December.",
+   "source": {
+    "name": "EarthSky",
+    "url": "https://earthsky.org/astronomy-essentials/longest-days-of-year-accompany-the-december-solstice/"
+   },
+   "q": "Why must Earth turn a bit more than one full spin between two noons?",
+   "a": "It has moved along its orbit in the meantime, so the Sun's direction has shifted.",
+   "edition": "2026-12-18-pm",
+   "order": 11,
+   "id": "2026-12-18-pm-011"
+  },
+  {
+   "topic": "wisdom",
+   "kind": "quote",
+   "title": "Larger than the sea",
+   "body": "When someone helps without weighing what might come back, the kindness of it is larger than the sea.",
+   "who": "Thirukkural 103 (own rendering)",
+   "edition": "2026-12-18-pm",
+   "order": 10,
+   "id": "2026-12-18-pm-010"
+  },
+  {
+   "topic": "computing",
+   "kind": "fact",
+   "title": "A sorting trick from a translation job",
+   "body": "Around 1960, Tony Hoare was a visiting student in Moscow, working on translating Russian into English by machine. The dictionary sat in alphabetical order on a long tape, so it helped to sort each sentence's words first. His idea was to pick one word, put the smaller ones on one side and the larger on the other, then repeat on each side. We call it Quicksort, and its descendants still run inside many standard libraries.",
+   "q": "What does Quicksort do after splitting the items around the chosen one?",
+   "a": "The same thing again, on each side.",
+   "edition": "2026-12-18-pm",
+   "order": 9,
+   "id": "2026-12-18-pm-009"
+  },
+  {
+   "topic": "adhd",
+   "kind": "tip",
+   "title": "Set two alarms: 'landing' and 'landed'",
+   "body": "One alarm asks you to stop in the middle of a thought, so it's easy to swipe away. Try two. The first, ten minutes early, means 'start landing': finish the line, save, jot down the next step. The second means 'landed': stand up. Give them different sounds. Stopping is a small task of its own, and it goes better with a little runway.",
+   "edition": "2026-12-18-pm",
+   "order": 8,
+   "id": "2026-12-18-pm-008"
+  },
+  {
+   "topic": "history",
+   "kind": "fact",
+   "title": "The lake that still fills Chennai's glasses",
+   "body": "Near Kattumannarkoil lies Veeranam, a long reservoir dug in the 10th century under the Cholas. Its name comes from Viranarayana, a title of King Parantaka I. Kalki opens Ponniyin Selvan beside it, with a young rider gazing at its water in the month of Aadi. Today a pipeline carries Veeranam water more than 200 km north to Chennai.",
+   "q": "Whose title gave Veeranam lake its name?",
+   "a": "Parantaka I, who was called Viranarayana.",
+   "edition": "2026-12-18-pm",
+   "order": 7,
+   "id": "2026-12-18-pm-007"
+  },
+  {
+   "topic": "facts",
+   "kind": "fact",
+   "title": "The coins of light under a tree",
+   "body": "Look at the ground under a leafy tree on a sunny day. The gaps between leaves have all sorts of ragged shapes, yet many of the light spots are round. Each small gap works like a pinhole camera and throws a picture of the Sun on the ground. During a partial solar eclipse, the same spots turn into little crescents.",
+   "q": "Why are the light spots round when the gaps between leaves aren't?",
+   "a": "Each spot is an image of the Sun, made by a pinhole, so it takes the Sun's shape.",
+   "edition": "2026-12-18-pm",
+   "order": 6,
+   "id": "2026-12-18-pm-006"
+  },
+  {
+   "topic": "mind",
+   "kind": "idea",
+   "title": "Bouba and kiki",
+   "body": "Picture two shapes, one like a soft blob and one like a spiky star. Which is 'bouba' and which is 'kiki'? Most people give the blob 'bouba'. Wolfgang Köhler noticed this kind of match in the 1920s with other made-up words, and V. S. Ramachandran and Edward Hubbard made it famous in 2001. It has since turned up in speakers of many languages. Perhaps sounds and shapes were never quite strangers.",
+   "hook": "Does your own name sound round or pointed?",
+   "edition": "2026-12-18-pm",
+   "order": 5,
+   "id": "2026-12-18-pm-005"
+  },
+  {
+   "topic": "craft",
+   "kind": "idea",
+   "title": "Bloom filters: a firm no, a soft yes",
+   "body": "Is this username taken? Asking the database every time is slow. A Bloom filter keeps a row of bits, all zero at first. Adding an item hashes it several ways and sets those bits to 1. To check an item, look at its bits. If any is 0, it was never added. If all are 1, it's probably there, because other items may have set the same bits. So a 'no' is certain, and a 'yes' needs a second look.",
+   "q": "Which answer from a Bloom filter can you trust completely?",
+   "a": "'No'. A 'yes' only means probably.",
+   "edition": "2026-12-18-pm",
+   "order": 4,
+   "id": "2026-12-18-pm-004"
+  },
+  {
+   "topic": "chess",
+   "kind": "news",
+   "title": "Carlsen had to win the same game twice",
+   "body": "Magnus Carlsen beat Movahed 14–7 in the Speed Chess Championship, and Abdusattorov beat Keymer 16.5–7.5. In one King's Indian, with about two seconds left, Carlsen missed a lovely king move that steps straight into a check. The win slipped, so he had to earn it all over again. The two winners were paired to meet each other in Friday night's quarterfinal.",
+   "source": {
+    "name": "Chess.com",
+    "url": "https://www.chess.com/news/view/2026-speed-chess-championship-r16-carlsen-movahed-abdusattorov-keymer"
+   },
+   "hook": "Why do moves that walk into a check feel wrong even when they're best?",
+   "edition": "2026-12-18-pm",
+   "order": 3,
+   "id": "2026-12-18-pm-003"
+  },
+  {
+   "topic": "ai",
+   "kind": "news",
+   "title": "270 biology hunches, open to anyone",
+   "body": "Anthropic has published Claude Conjectures, a public catalogue of 270 possible discoveries in biology. Claude agents combed public DNA and protein data and produced 2.3 million leads, and human scientists chose which to keep. None of them is proven. Each is a guess that still needs a laboratory, and the company says it wants to hear about the ones that turn out wrong too.",
+   "source": {
+    "name": "The Neuron",
+    "url": "https://www.theneuron.ai/digest/everything-that-happened-in-ai-today-december-18-2026/"
+   },
+   "hook": "If guesses become cheap, what becomes precious?",
+   "edition": "2026-12-18-pm",
+   "order": 2,
+   "id": "2026-12-18-pm-002"
+  },
+  {
+   "topic": "writing",
+   "kind": "poem",
+   "title": "Friday night, the two keys",
+   "body": "One key for the gate,\none for the door.\nBetween them, eleven steps\nwhere I belong to no one\nand the jasmine is awake.",
+   "who": "Original",
+   "edition": "2026-12-18-pm",
+   "order": 1,
+   "id": "2026-12-18-pm-001"
+  },
+  {
+   "topic": "space",
+   "kind": "news",
+   "title": "A ring of carbon in a cloud with no star yet",
+   "body": "About 550 light-years away in Taurus sits L1544, a cold, dense clump of gas that may one day become a star. Using the 100-metre Green Bank radio telescope, astronomers have found benzonitrile there, a molecule built around a six-sided carbon ring. The signal suggests it is drifting inwards with the falling gas. Some of that carbon may end up in future planets, though that part is still a suggestion.",
+   "source": {
+    "name": "Universe Today",
+    "url": "https://www.universetoday.com/articles/the-importance-of-finding-carbon-in-a-prestellar-core"
+   },
+   "q": "Why look for benzonitrile when plain benzene is the simpler ring?",
+   "a": "Benzene can't be detected in radio observations, so benzonitrile acts as its stand-in.",
+   "edition": "2026-12-18-pm",
+   "order": 0,
+   "id": "2026-12-18-pm-000"
+  },
   {
    "topic": "mind",
    "kind": "recall",
@@ -9767,347 +10123,6 @@
    "edition": "2026-12-04-am",
    "order": 13,
    "id": "2026-12-04-am-013"
-  },
-  {
-   "topic": "chess",
-   "kind": "idea",
-   "title": "The opposition: kings face to face",
-   "body": "When two kings stand on the same file with one square between them, the player who does NOT have to move is said to have the opposition. In king-and-pawn endings this often decides everything: the side with the opposition can make the other king step aside and let a pawn through, or block it for a draw.",
-   "q": "If the kings face each other with one square between, who 'has the opposition'?",
-   "a": "The player who is not on move.",
-   "edition": "2026-12-04-am",
-   "order": 12,
-   "id": "2026-12-04-am-012"
-  },
-  {
-   "topic": "wisdom",
-   "kind": "quote",
-   "title": "The promontory",
-   "who": "Marcus Aurelius, Meditations 4.49 (tr. George Long)",
-   "body": "Be like the promontory against which the waves continually break, but it stands firm and tames the fury of the water around it.",
-   "edition": "2026-12-04-am",
-   "order": 11,
-   "id": "2026-12-04-am-011"
-  },
-  {
-   "topic": "computing",
-   "kind": "fact",
-   "title": "Grace Hopper's nanosecond",
-   "body": "Grace Hopper liked to hand out pieces of wire about 30 cm (11.8 inches) long. That's roughly how far light travels in a billionth of a second. She used them to show why distance matters inside and between computers: every signal has to make the trip.",
-   "q": "Why was Grace Hopper's 'nanosecond' wire about 30 cm long?",
-   "a": "It's about how far light travels in one nanosecond.",
-   "edition": "2026-12-04-am",
-   "order": 10,
-   "id": "2026-12-04-am-010"
-  },
-  {
-   "topic": "ai",
-   "kind": "news",
-   "title": "Smart glasses read the room for blind students",
-   "body": "Students at the Royal National College for the Blind in Hereford, England, are trying Meta smart glasses paired with Be My Eyes. The glasses can describe what's in front of them or connect to a sighted volunteer, leaving both hands free for a cane or guide dog's harness.",
-   "source": {
-    "name": "The Neuron",
-    "url": "https://www.theneuron.ai/digest/everything-that-happened-in-ai-today-december-3-2026/"
-   },
-   "edition": "2026-12-04-am",
-   "order": 9,
-   "id": "2026-12-04-am-009"
-  },
-  {
-   "topic": "facts",
-   "kind": "fact",
-   "title": "'Ginger' has Dravidian roots",
-   "body": "The word 'ginger' travelled to English through Latin and Greek, and before that from a Prakrit word, singabera. Many etymologists trace it further back to a Dravidian source, close to Tamil 'inji ver', ginger root.",
-   "q": "Which Tamil phrase is often linked to the origin of 'ginger'?",
-   "a": "Inji ver, 'ginger root'.",
-   "edition": "2026-12-04-am",
-   "order": 8,
-   "id": "2026-12-04-am-008"
-  },
-  {
-   "topic": "mind",
-   "kind": "idea",
-   "title": "Chunking: how chess masters remember",
-   "body": "In the 1970s, William Chase and Herbert Simon showed chess positions briefly to masters and beginners. Masters rebuilt real game positions far better, because they saw familiar groups of pieces, not single pieces. With randomly scattered pieces, their advantage almost vanished. Expertise is largely a library of meaningful chunks.",
-   "hook": "Wonder: what patterns in your own work do you see at a glance that a newcomer would read piece by piece?",
-   "edition": "2026-12-04-am",
-   "order": 7,
-   "id": "2026-12-04-am-007"
-  },
-  {
-   "topic": "history",
-   "kind": "fact",
-   "title": "A zero carved in Gwalior, 876 CE",
-   "body": "On a wall of the small Chaturbhuj temple at Gwalior Fort is an inscription dated 876 CE. It records gifts, including a garden 270 hastas long, and the '0' in 270 is written as a small circle. It is one of the oldest surviving dated examples of zero written as a circle in a place-value number.",
-   "q": "In which city is the 876 CE temple inscription with an early written zero?",
-   "a": "Gwalior, at the Chaturbhuj temple.",
-   "edition": "2026-12-04-am",
-   "order": 6,
-   "id": "2026-12-04-am-006"
-  },
-  {
-   "topic": "adhd",
-   "kind": "tip",
-   "title": "Keep a 'waiting for' list",
-   "body": "Some tasks are stuck on someone else: a reply, a delivery, a signature. Put them on one short 'waiting for' list with the date you asked. Your head no longer has to hold them, and a weekly glance tells you which ones deserve a gentle nudge.",
-   "edition": "2026-12-04-am",
-   "order": 5,
-   "id": "2026-12-04-am-005"
-  },
-  {
-   "topic": "craft",
-   "kind": "idea",
-   "title": "Java 12: Collectors.teeing",
-   "body": "Collectors.teeing sends one stream into two collectors at once, then combines both results. For example, teeing(counting(), summingInt(Order::total), (n, sum) -> sum / n) computes an average in a single pass, without streaming the list twice.",
-   "q": "What does Collectors.teeing take as its third argument?",
-   "a": "A function that merges the two collectors' results into one.",
-   "edition": "2026-12-04-am",
-   "order": 4,
-   "id": "2026-12-04-am-004"
-  },
-  {
-   "topic": "space",
-   "kind": "news",
-   "title": "Webb's close-up of three pillars in Carina",
-   "body": "A new Webb close-up, released on 3 December, zooms into the region around the massive star WR 25 in the Carina Nebula, about 7,500 light-years away. In infrared it shows three cold pillars of gas with young protostars forming at their tips, plus a small globule hiding another young star.",
-   "hook": "Wonder: the light in this picture left Carina around the time farming was spreading on Earth.",
-   "source": {
-    "name": "Friends of NASA (ESA/Webb, NASA & CSA, M. Reiter)",
-    "url": "https://www.friendsofnasa.org/2026/12/stars-of-carina-nebula-james-webb-space.html"
-   },
-   "edition": "2026-12-04-am",
-   "order": 3,
-   "id": "2026-12-04-am-003"
-  },
-  {
-   "topic": "writing",
-   "kind": "poem",
-   "title": "Friday, the fishing boats come in",
-   "who": "Original",
-   "body": "Before the tea stalls open,\nthe boats come in on the same tide\nthat took them out.\nNets fold over the gunwale like grey cloth,\nand someone's grandmother\nis already choosing\nthe silver ones by the eye.",
-   "edition": "2026-12-04-am",
-   "order": 2,
-   "id": "2026-12-04-am-002"
-  },
-  {
-   "topic": "ai",
-   "kind": "news",
-   "title": "Mirai: a Mac assistant that works offline",
-   "body": "Mirai has previewed an AI assistant for Macs that runs tasks locally on Apple Silicon, including with no internet connection, so there are no per-request charges. It needs macOS 27 and is in closed beta for now.",
-   "hook": "Wonder: which of your daily tasks would you happily hand to a model that never leaves your laptop?",
-   "source": {
-    "name": "The Neuron",
-    "url": "https://www.theneuron.ai/digest/everything-that-happened-in-ai-today-december-3-2026/"
-   },
-   "edition": "2026-12-04-am",
-   "order": 1,
-   "id": "2026-12-04-am-001"
-  },
-  {
-   "topic": "chess",
-   "kind": "news",
-   "title": "Geneva: Game 9 this evening, Sindarov leads 5–3",
-   "body": "The World Championship match resumes today with Game 9 at 15:00 in Geneva (7:30 pm IST). Javokhir Sindarov leads Gukesh 5–3 with six games left in the 14-game match; the first player to 7½ points takes the title. Saturday 5 December is a rest day, and Game 10 follows on Sunday.",
-   "q": "How many points does a player need to win the 14-game title match outright?",
-   "a": "7½ points.",
-   "source": {
-    "name": "Chess Live Feed",
-    "url": "https://chesslivefeed.com/match/game/9"
-   },
-   "edition": "2026-12-04-am",
-   "order": 0,
-   "id": "2026-12-04-am-000"
-  },
-  {
-   "topic": "mind",
-   "kind": "recall",
-   "title": "Quick retrieval: this edition",
-   "body": "Try these from memory before scrolling back.",
-   "q": "1) In which Java version did virtual threads become final? 2) What is the planet orbiting Pollux called? 3) Why is the Kanyakumari statue 133 feet tall?",
-   "a": "1) Java 21. 2) Thestias. 3) The Thirukkural has 133 chapters.",
-   "edition": "2026-12-03-pm",
-   "order": 30,
-   "id": "2026-12-03-pm-030"
-  },
-  {
-   "topic": "facts",
-   "kind": "fact",
-   "title": "A group of flamingos is a flamboyance",
-   "body": "A gathering of flamingos is often called a 'flamboyance', one of English's more playful collective nouns. Others include a 'parliament' of owls and a 'murder' of crows. Many of these names come from fifteenth-century lists of hunting terms, and some were probably jokes even then.",
-   "q": "What is a group of flamingos called?",
-   "a": "A flamboyance.",
-   "edition": "2026-12-03-pm",
-   "order": 29,
-   "id": "2026-12-03-pm-029"
-  },
-  {
-   "topic": "writing",
-   "kind": "poem",
-   "title": "Evening, the jasmine seller",
-   "who": "Original",
-   "body": "At the corner, the jasmine seller\nmeasures flowers by the length of her arm,\nelbow to fingertip, a cubit of white.\nShe threads the last of them by streetlight,\nand the whole road smells\nof something quietly kept,\nthe way a song stays after the singer stops.",
-   "edition": "2026-12-03-pm",
-   "order": 28,
-   "id": "2026-12-03-pm-028"
-  },
-  {
-   "topic": "craft",
-   "kind": "idea",
-   "title": "Consistent hashing: move only a few keys",
-   "body": "With plain 'hash mod N', adding one server reshuffles almost every key. Consistent hashing places servers and keys on a ring; each key belongs to the next server clockwise. Add or remove a server and only the keys in its stretch of the ring move. Giving each server many 'virtual nodes' on the ring spreads the load evenly.",
-   "hook": "Wonder: why does 'hash mod N' move nearly every key when N changes?",
-   "edition": "2026-12-03-pm",
-   "order": 27,
-   "id": "2026-12-03-pm-027"
-  },
-  {
-   "topic": "wisdom",
-   "kind": "quote",
-   "title": "As deep as the water",
-   "who": "Thirukkural 595 (own rendering)",
-   "body": "The lily's stem grows as tall as the water is deep; a person rises as high as their spirit reaches.",
-   "edition": "2026-12-03-pm",
-   "order": 26,
-   "id": "2026-12-03-pm-026"
-  },
-  {
-   "topic": "ai",
-   "kind": "idea",
-   "title": "Ask for the rollback plan first",
-   "body": "Before an agent changes anything real, such as a database, a config or a deployment, ask it to write down how to undo the change. If it can't describe a clean rollback, that's a sign the change is bigger or riskier than it looks. And if something does go wrong, the steps are already there, written calmly in advance.",
-   "edition": "2026-12-03-pm",
-   "order": 25,
-   "id": "2026-12-03-pm-025"
-  },
-  {
-   "topic": "computing",
-   "kind": "fact",
-   "title": "PARAM 8000, India's first supercomputer",
-   "body": "In 1991 the Centre for Development of Advanced Computing (C-DAC) in Pune unveiled PARAM 8000, a parallel machine built from many processors working together. The team, led by Vijay Bhatkar, built it after India found it hard to import a supercomputer. 'Param' means 'supreme' in Sanskrit, and the PARAM family has continued ever since.",
-   "q": "Which organisation built PARAM 8000?",
-   "a": "C-DAC, in Pune, in 1991.",
-   "edition": "2026-12-03-pm",
-   "order": 24,
-   "id": "2026-12-03-pm-024"
-  },
-  {
-   "topic": "chess",
-   "kind": "news",
-   "title": "London: Abdusattorov and 17-year-old Samunenkov share the lead",
-   "body": "After six rounds of the London Chess Classic Masters, defending champion Nodirbek Abdusattorov and 17-year-old Ihor Samunenkov shared first place on 4½/6. Samunenkov won four games in a row after losing in round 1, while Abdusattorov beat Levon Aronian. In the Challengers, Carissa Yip led on 5/6, a point clear. The event runs until 4 December.",
-   "source": {
-    "name": "ChessBase",
-    "url": "https://en.chessbase.com/post/london-chess-classic-2026-6"
-   },
-   "edition": "2026-12-03-pm",
-   "order": 23,
-   "id": "2026-12-03-pm-023"
-  },
-  {
-   "topic": "history",
-   "kind": "fact",
-   "title": "Bhimbetka's painted rock shelters",
-   "body": "In 1957 the archaeologist V. S. Wakankar, travelling by train in Madhya Pradesh, noticed rock formations that reminded him of shelters he had seen in Europe. They turned out to be Bhimbetka: hundreds of rock shelters, many painted with hunters, dancers and animals over thousands of years. They became a UNESCO World Heritage Site in 2003.",
-   "hook": "Wonder: what would people thousands of years from now make of our drawings?",
-   "edition": "2026-12-03-pm",
-   "order": 22,
-   "id": "2026-12-03-pm-022"
-  },
-  {
-   "topic": "adhd",
-   "kind": "tip",
-   "title": "Try a steady background sound",
-   "body": "Some people with ADHD find that a steady sound, such as rain, a fan, or 'brown noise', makes it easier to settle into focus. Research is still mixed and it doesn't help everyone, so treat it as an experiment: try twenty minutes with sound and twenty without on similar tasks, and keep whichever felt easier.",
-   "edition": "2026-12-03-pm",
-   "order": 21,
-   "id": "2026-12-03-pm-021"
-  },
-  {
-   "topic": "space",
-   "kind": "fact",
-   "title": "Pollux has a planet",
-   "body": "Pollux, the brighter of the Gemini twins, is an orange giant about 34 light-years away. In 2006 astronomers confirmed a giant planet circling it, at least about twice the mass of Jupiter, found from the tiny wobble it gives the star. In 2015 a public naming contest gave the planet the name Thestias. Pollux rises in the east in the evenings this month.",
-   "q": "What is the name of the planet orbiting Pollux?",
-   "a": "Thestias.",
-   "edition": "2026-12-03-pm",
-   "order": 20,
-   "id": "2026-12-03-pm-020"
-  },
-  {
-   "topic": "writing",
-   "kind": "idea",
-   "title": "Swap the adverb for a sharper verb",
-   "body": "'She walked slowly' asks two words to do one job. 'She drifted', 'she trudged', 'she ambled' each carry the speed and a feeling too. When you spot an adverb leaning on a weak verb, try finding the single verb that already means both. Keep the adverb only when it adds something the verb can't.",
-   "edition": "2026-12-03-pm",
-   "order": 19,
-   "id": "2026-12-03-pm-019"
-  },
-  {
-   "topic": "facts",
-   "kind": "fact",
-   "title": "A banana is a berry, a strawberry isn't",
-   "body": "Botanically, a berry is a fleshy fruit that grows from a single flower's ovary, usually with several seeds inside. Bananas, tomatoes and grapes qualify. Strawberries don't: the red flesh grows from the base of the flower, and the 'seeds' on the outside are each tiny fruits.",
-   "hook": "Wonder: what are those little specks on a strawberry, really?",
-   "edition": "2026-12-03-pm",
-   "order": 18,
-   "id": "2026-12-03-pm-018"
-  },
-  {
-   "topic": "craft",
-   "kind": "idea",
-   "title": "Circuit breakers: stop knocking on a closed door",
-   "body": "When a downstream service is failing, retrying every request only adds load and makes callers wait. A circuit breaker counts failures; past a threshold it 'opens' and fails fast for a while without calling the service. After a pause it goes 'half-open' and lets a few trial requests through. If they succeed, it closes again; if not, it stays open a little longer.",
-   "q": "What does a circuit breaker do in the half-open state?",
-   "a": "Lets a few trial requests through to test whether the service has recovered.",
-   "edition": "2026-12-03-pm",
-   "order": 17,
-   "id": "2026-12-03-pm-017"
-  },
-  {
-   "topic": "mind",
-   "kind": "idea",
-   "title": "The spacing effect, in one rule",
-   "body": "Studying the same material across several sessions beats one long session of the same total length, an effect seen in experiments for well over a century. A simple rule: review something new the next day, then a few days later, then a week or two after that. Each return, when you've half forgotten, does more than rereading while it's fresh.",
-   "q": "Which works better: one two-hour session or four 30-minute sessions on different days?",
-   "a": "Four spaced sessions (the spacing effect).",
-   "edition": "2026-12-03-pm",
-   "order": 16,
-   "id": "2026-12-03-pm-016"
-  },
-  {
-   "topic": "ai",
-   "kind": "news",
-   "title": "A delivery robot learns to share the pavement",
-   "body": "Serve Robotics has introduced a navigation model trained on its delivery robots' own experience of moving among people. The company reports about a third fewer human interventions and robots moving more than 50% faster in crowded places.",
-   "hook": "Wonder: what unwritten rules do people follow when they pass each other on a pavement?",
-   "source": {
-    "name": "The Neuron daily digest",
-    "url": "https://www.theneuron.ai/digest/everything-that-happened-in-ai-today-december-3-2026/"
-   },
-   "edition": "2026-12-03-pm",
-   "order": 15,
-   "id": "2026-12-03-pm-015"
-  },
-  {
-   "topic": "wisdom",
-   "kind": "quote",
-   "title": "Love all, trust a few",
-   "who": "Shakespeare, All's Well That Ends Well, Act 1 Scene 1",
-   "body": "Love all, trust a few,\nDo wrong to none.",
-   "edition": "2026-12-03-pm",
-   "order": 14,
-   "id": "2026-12-03-pm-014"
-  },
-  {
-   "topic": "computing",
-   "kind": "fact",
-   "title": "Dijkstra's twenty-minute algorithm",
-   "body": "In 1956 Edsger Dijkstra was shopping in Amsterdam with his fiancée and stopped for coffee on a café terrace. In about twenty minutes, with no pencil and paper, he worked out how to find the shortest route between two cities. He published it in 1959, and versions of it still help map apps and network routers find their way.",
-   "q": "Where did Dijkstra devise his shortest-path algorithm?",
-   "a": "On a café terrace in Amsterdam, in about twenty minutes, in 1956.",
-   "edition": "2026-12-03-pm",
-   "order": 13,
-   "id": "2026-12-03-pm-013"
   }
  ]
 }
