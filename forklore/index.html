@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Forklore Chess</title>
+<meta name="description" content="Touch a square. Someone made history there.">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#F0AE35">
+<meta name="color-scheme" content="light only">
+<link rel="icon" href="logo.svg" type="image/svg+xml">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs id="defs"><pattern id="ht" width="10" height="10" patternUnits="userSpaceOnUse" patternTransform="rotate(30)"><circle cx="5" cy="5" r="2.1" fill="var(--ink)"/></pattern></defs></svg>
+
+<main id="home">
+  <header class="top">
+    <h1>Forklore</h1>
+    <p>Touch a square. Someone made history there.</p>
+  </header>
+  <div class="frame"><div id="board" class="board"></div></div>
+  <p id="say" class="say" role="status" aria-live="polite">I only walk in L-shapes. Be patient with me.</p>
+  <nav id="cast" class="cast" aria-label="The four stories"></nav>
+  <details class="src"><summary>Where the facts come from</summary>
+    <ul>
+      <li><a href="https://en.wikipedia.org/wiki/Paul_Morphy">Paul Morphy, Wikipedia</a></li>
+      <li><a href="https://wikiwand.com/en/articles/Mir_Sultan_Khan">Sultan Khan, Wikipedia</a>, <a href="https://www.chess.com/article/view/sultan-khan-biography-daniel-king">Chess.com on Capablanca’s words</a>, and the <a href="https://m.washingtontimes.com/news/2020/may/26/peeling-back-the-legend-mir-sultan-khan-remains-an/">Capablanca game</a></li>
+      <li><a href="https://wikiwand.com/en/articles/Vera_Menchik">Vera Menchik, Wikipedia</a>, and the <a href="https://tartajubow.blogspot.com/2025/09/the-vera-menchik-club.html">Thomas game</a></li>
+      <li><a href="https://chess.com/players/mikhail-tal">Mikhail Tal, Chess.com</a>, <a href="https://billwallchess.blogspot.com/2020/11/mikhail-tal-1936-1992.html">Bill Wall on his childhood</a>, and <a href="https://en.chessbase.com/post/newsdetail.asp?newsid=8285">ChessBase on his last game</a></li>
+    </ul>
+    <p>Some details are disputed. Sultan Khan’s birth year is also given as 1905. Speech bubbles are invented.</p>
+  </details>
+</main>
+
+<div id="sheet" class="sheet" hidden><div class="card" role="dialog" aria-modal="true" aria-labelledby="cname"></div></div>
+
+<section id="story" hidden aria-live="polite">
+  <header class="bar">
+    <button id="back" class="ic" aria-label="Previous page"><svg viewBox="0 0 24 24"><path d="M15 5l-7 7 7 7"/></svg></button>
+    <div id="prog" class="prog" aria-hidden="true"></div>
+    <button id="close" class="ic" aria-label="Back to the board"><svg viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18"/></svg></button>
+  </header>
+  <div id="stage"></div>
+</section>
+
+<script src="pieces.js"></script>
+<script src="data.js"></script>
+<script src="scenes.js"></script>
+<script src="stories.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
