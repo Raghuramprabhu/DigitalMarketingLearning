@@ -1,6 +1,363 @@
 {
- "updated": "2026-12-19T02:19:26+00:00",
+ "updated": "2026-12-19T17:19:20+00:00",
  "items": [
+  {
+   "topic": "mind",
+   "kind": "recall",
+   "title": "Quick retrieval: this edition",
+   "body": "Try these from memory:\n1. Where was Dijkstra sitting when he found the shortest path?\n2. How many moves does a king take to walk its triangle?\n3. What does a database write before it changes the data?\n4. How many threads does one saffron flower give?\n5. Which side of the Moon has the thinner crust?",
+   "q": "How far had the watchman's son got with his tables?",
+   "a": "Up to fourteen.",
+   "edition": "2026-12-19-pm",
+   "order": 30,
+   "id": "2026-12-19-pm-030"
+  },
+  {
+   "topic": "writing",
+   "kind": "poem",
+   "title": "Haiku: solstice near",
+   "body": "the long night coming —\nthe jasmine seller ties on\none more arm's length",
+   "who": "Original",
+   "edition": "2026-12-19-pm",
+   "order": 29,
+   "id": "2026-12-19-pm-029"
+  },
+  {
+   "topic": "ai",
+   "kind": "news",
+   "title": "When should an agent tidy its desk?",
+   "body": "As an agent works, its history grows, and each step sends it all again. Clearing old notes sounds like an obvious saving. But text the model has seen before is usually billed at a lower rate, and changing it can lose that discount. A new preprint, LazySweep, replayed 7,215 recorded sessions to find good moments to clear up. Its schedule came within 6.8% of the cheapest one possible with hindsight. Most of the evidence is from replays.",
+   "source": {
+    "name": "Sam on AI",
+    "url": "https://samonai.substack.com/p/ai-brief-december-18-2026"
+   },
+   "hook": "Is there a pile on your desk that costs more to sort than to leave?",
+   "edition": "2026-12-19-pm",
+   "order": 28,
+   "id": "2026-12-19-pm-028"
+  },
+  {
+   "topic": "facts",
+   "kind": "fact",
+   "title": "Three threads to a flower",
+   "body": "Saffron is the dried red tip from the middle of a small purple crocus. Each flower offers just three threads, usually picked by hand in autumn. It takes roughly 150 flowers to make a single gram. The plant can't set seed on its own, either. People have kept it going by dividing and replanting its corms, season after season, for thousands of years.",
+   "hook": "What else survives only because people keep passing it on?",
+   "edition": "2026-12-19-pm",
+   "order": 27,
+   "id": "2026-12-19-pm-027"
+  },
+  {
+   "topic": "chess",
+   "kind": "news",
+   "title": "Carlsen goes through, and two matches wait",
+   "body": "Magnus Carlsen edged past Nodirbek Abdusattorov 12.5–10.5 in their Speed Chess Championship quarterfinal, and said he was happy to have survived. He and Denis Lazavik have places in the London finals in February. The other two will be decided on Monday, 21 December. Nihal Sarin plays Hikaru Nakamura at 8:30 pm IST, and Sindarov meets Alireza Firouzja at midnight.",
+   "source": {
+    "name": "Chess.com",
+    "url": "https://www.chess.com/news/view/2026-speed-chess-championship-qf-carlsen-abdusattorov"
+   },
+   "hook": "What changes in your thinking when you have one minute instead of five?",
+   "edition": "2026-12-19-pm",
+   "order": 26,
+   "id": "2026-12-19-pm-026"
+  },
+  {
+   "topic": "wisdom",
+   "kind": "quote",
+   "title": "Use and habit",
+   "body": "How use doth breed a habit in a man!",
+   "who": "Shakespeare, The Two Gentlemen of Verona, Act 5 Scene 4",
+   "hook": "Which of your habits began as something you did just once?",
+   "edition": "2026-12-19-pm",
+   "order": 25,
+   "id": "2026-12-19-pm-025"
+  },
+  {
+   "topic": "craft",
+   "kind": "idea",
+   "title": "Tombstones: deleting by leaving a note",
+   "body": "Three servers hold the same record, and one is offline when you delete it. If the other two simply erase it, what happens when the third wakes up? It still has the record, and may helpfully copy it back. So many distributed databases don't erase at first. They write a small marker that says 'deleted at this time'. The marker spreads like any other update, and gets cleared away once every copy should have seen it.",
+   "hook": "When is 'nothing here' different from 'something was removed'?",
+   "edition": "2026-12-19-pm",
+   "order": 24,
+   "id": "2026-12-19-pm-024"
+  },
+  {
+   "topic": "mind",
+   "kind": "idea",
+   "title": "The baker and Mr. Baker",
+   "body": "Show two people the same face. Tell one that the man is a baker, and tell the other that his name is Baker. Later, the job is easier to remember than the name, though the word is the same. 'Baker' the job brings flour, ovens and warm bread with it. 'Baker' the name brings almost nothing. So when you meet someone new, hang one small picture on the name.",
+   "q": "Why is a job easier to recall than the same word used as a surname?",
+   "a": "The job is linked to many things you already know.",
+   "edition": "2026-12-19-pm",
+   "order": 23,
+   "id": "2026-12-19-pm-023"
+  },
+  {
+   "topic": "space",
+   "kind": "news",
+   "title": "The year's shortest season is about to begin",
+   "body": "The December solstice comes at 2:20 am IST on Tuesday, 22 December. The stretch from there to the March equinox is the shortest of the four seasons, at 88.99 days. The longest, from June to September, lasts 93.65. The reason is a tidy bit of physics: Earth is closest to the Sun in early January, so it moves a little faster along this part of its orbit.",
+   "source": {
+    "name": "EarthSky",
+    "url": "https://earthsky.org/tonight/years-shortest-season-starts-with-december-solstice/"
+   },
+   "q": "Why is the season after the December solstice the shortest?",
+   "a": "Earth is near its closest point to the Sun, so it moves fastest.",
+   "edition": "2026-12-19-pm",
+   "order": 22,
+   "id": "2026-12-19-pm-022"
+  },
+  {
+   "topic": "ai",
+   "kind": "idea",
+   "title": "Ask for the changes, not the whole page",
+   "body": "When an AI hands back your whole document, you have to hunt for what moved. Ask for a short list of changes instead: the old line, the new line and a reason in a few words. Now you can say yes or no to each one. You read less, you miss less, and the piece stays yours. Programmers have worked this way for decades. They call it a diff.",
+   "hook": "Where else would you rather see the change than the result?",
+   "edition": "2026-12-19-pm",
+   "order": 21,
+   "id": "2026-12-19-pm-021"
+  },
+  {
+   "topic": "computing",
+   "kind": "fact",
+   "title": "The internet's polite first memo, 1969",
+   "body": "In April 1969, a graduate student named Steve Crocker had to write up some early notes on how the ARPANET's computers might talk. He worried about sounding as if he were in charge. So he called the series 'Request for Comments'. RFC 1 was the first. There are now more than nine thousand, and they describe much of how the internet works. Its standards still carry the name of a shy invitation.",
+   "q": "Why did Crocker choose the name 'Request for Comments'?",
+   "a": "So the notes would sound like an invitation, not an order.",
+   "edition": "2026-12-19-pm",
+   "order": 20,
+   "id": "2026-12-19-pm-020"
+  },
+  {
+   "topic": "facts",
+   "kind": "fact",
+   "title": "Butterflies taste with their feet",
+   "body": "A butterfly has taste sensors on its feet. When a female lands on a leaf, she can tell by standing on it whether it's the right plant for her eggs. This matters because many caterpillars eat only a few kinds of plant. So when you see one touch down on leaf after leaf, hardly stopping, she may be shopping for someone else's breakfast.",
+   "q": "Why would a butterfly want to taste a leaf she won't eat?",
+   "a": "To check that it's the right food plant for her caterpillars.",
+   "edition": "2026-12-19-pm",
+   "order": 19,
+   "id": "2026-12-19-pm-019"
+  },
+  {
+   "topic": "writing",
+   "kind": "story",
+   "title": "The slow lift",
+   "body": "The lift in Meenakshi Apartments took a full minute to reach the fifth floor. At the yearly meeting, everyone agreed to replace it.\n\nThe engineer came and asked what people did during that minute. Mr. Rao said he learnt the names of the children on three. Farida said she'd been teaching the watchman's son his tables, one floor at a time. The boy said they were up to fourteen.\n\nThe engineer oiled the door, polished the mirror and sent a very small bill.\n\nUnder 'work done' he had written: tested up to fourteen. Runs perfectly.",
+   "who": "Original",
+   "edition": "2026-12-19-pm",
+   "order": 18,
+   "id": "2026-12-19-pm-018"
+  },
+  {
+   "topic": "history",
+   "kind": "fact",
+   "title": "Aryabhata's boat",
+   "body": "In 499 CE, Aryabhata explained why the stars seem to cross the sky. Picture a man in a boat moving forward, he wrote. The things on the bank, which are standing still, seem to him to slide backwards. In the same way, the fixed stars seem to move west because the Earth is turning. He wrote this in a tiny book of verses, at about the age of 23.",
+   "q": "In Aryabhata's comparison, what does the moving boat stand for?",
+   "a": "The turning Earth.",
+   "edition": "2026-12-19-pm",
+   "order": 17,
+   "id": "2026-12-19-pm-017"
+  },
+  {
+   "topic": "adhd",
+   "kind": "tip",
+   "title": "Let 'read later' expire",
+   "body": "A read-later list grows into a pile that looks at you. Try giving it the rule of a fruit bowl: whatever's still there after two weeks may go. You aren't failing those articles. They were interesting on the day you saved them, and that was already worth something. If one really matters, it'll find its way back to you. A short list is also one you might actually open.",
+   "hook": "Which saved thing would you be glad to let go of tonight?",
+   "edition": "2026-12-19-pm",
+   "order": 16,
+   "id": "2026-12-19-pm-016"
+  },
+  {
+   "topic": "chess",
+   "kind": "idea",
+   "title": "Triangulation: lose a move on purpose",
+   "body": "Sometimes a king and pawn ending would be won, if only it were the other side's turn. Chess has no pass button, but a king can make one. It walks a small triangle and takes three moves to come back to where it began. If the enemy king can only shuffle between two good squares, it can't keep step. You reach the very same position, and now it's their move.",
+   "q": "What does a king gain by triangulating?",
+   "a": "The same position, with the opponent to move.",
+   "edition": "2026-12-19-pm",
+   "order": 15,
+   "id": "2026-12-19-pm-015"
+  },
+  {
+   "topic": "ai",
+   "kind": "news",
+   "title": "A library shelf for scans, notes and genes",
+   "body": "Google has released EmbeddingGemma for Biomedicine. It turns medical images, clinical text and gene-activity profiles into lists of numbers that can be compared, so a picture and a paragraph about the same thing can end up close together. It's built for searching and sorting, and it doesn't write advice. Google says it can run offline on local machines. It's a tool for developers, who still need to test it for any medical use.",
+   "source": {
+    "name": "Sam on AI",
+    "url": "https://samonai.substack.com/p/ai-brief-december-18-2026"
+   },
+   "hook": "What would you search for if pictures and words shared one shelf?",
+   "edition": "2026-12-19-pm",
+   "order": 14,
+   "id": "2026-12-19-pm-014"
+  },
+  {
+   "topic": "craft",
+   "kind": "tip",
+   "title": "Java 8: LongAdder, many tills instead of one",
+   "body": "When many threads bump one AtomicLong, they queue for the same spot in memory and keep retrying. LongAdder opens more tills. Under contention it spreads the count over several cells, and sum() adds them up:\n\nLongAdder hits = new LongAdder();\nhits.increment();\nlong total = hits.sum();\n\nIt suits counters you write often and read rarely. While threads are still writing, sum() isn't an exact snapshot, so don't use it to hand out unique numbers.",
+   "q": "When is LongAdder a better choice than AtomicLong?",
+   "a": "When many threads update a counter and you read it only now and then.",
+   "edition": "2026-12-19-pm",
+   "order": 13,
+   "id": "2026-12-19-pm-013"
+  },
+  {
+   "topic": "wisdom",
+   "kind": "quote",
+   "title": "Like a good book",
+   "body": "A good book gives new delight each time it's read. So does friendship with fine people, each time you meet.",
+   "who": "Thirukkural 783, rendered afresh",
+   "edition": "2026-12-19-pm",
+   "order": 12,
+   "id": "2026-12-19-pm-012"
+  },
+  {
+   "topic": "space",
+   "kind": "news",
+   "title": "Did a warm young Earth shape the Moon's face?",
+   "body": "The Moon's near side has big dark plains and a thinner crust, about 30 to 40 km against 50 to 60 km on the far side. Robert Citron of the Southwest Research Institute has modelled one possible reason. Heat from the glowing young Earth kept the near side warmer, and currents in the Moon's early magma ocean carried crystals round to the far side. Others prefer tides or an impact, so the question is still open.",
+   "source": {
+    "name": "Sky & Telescope",
+    "url": "https://skyandtelescope.org/astronomy-news/earthshine-may-have-given-the-moon-its-mottled-face/"
+   },
+   "hook": "How could we tell which explanation is right?",
+   "edition": "2026-12-19-pm",
+   "order": 11,
+   "id": "2026-12-19-pm-011"
+  },
+  {
+   "topic": "writing",
+   "kind": "idea",
+   "title": "Give the place an opinion",
+   "body": "A room described from nowhere is only a list. Let the place seem to want something. The sofa faces the door as if it's expecting someone. The staircase makes everyone go up in single file. The house isn't really thinking, of course. You've chosen details that lean one way, and the reader feels the lean before they can name it.",
+   "hook": "What does the room you're in seem to want people to do?",
+   "edition": "2026-12-19-pm",
+   "order": 10,
+   "id": "2026-12-19-pm-010"
+  },
+  {
+   "topic": "computing",
+   "kind": "fact",
+   "title": "The shortest path, found over coffee",
+   "body": "In 1956, Edsger Dijkstra was out shopping in Amsterdam with his fiancée. They got tired and sat down on a café terrace. Over coffee he wondered about the shortest route between two cities, and in about twenty minutes he had the algorithm that now carries his name. He worked it out without pencil or paper. He later said that this almost forces you to avoid every complexity you can.",
+   "q": "What did Dijkstra not have with him that kept his algorithm simple?",
+   "a": "Pencil and paper.",
+   "edition": "2026-12-19-pm",
+   "order": 9,
+   "id": "2026-12-19-pm-009"
+  },
+  {
+   "topic": "facts",
+   "kind": "fact",
+   "title": "Congee is kanji",
+   "body": "The English word congee, for rice porridge, comes from the Tamil kanji. It probably travelled with Portuguese traders, who met the dish on India's coasts. English speakers later used the word for rice porridges all over East Asia, which have their own names at home, such as zhou in Mandarin and juk in Cantonese. A bowl at a Hong Kong breakfast can carry a Tamil name on an English menu.",
+   "q": "Which language gave English the word 'congee'?",
+   "a": "Tamil, from kanji.",
+   "edition": "2026-12-19-pm",
+   "order": 8,
+   "id": "2026-12-19-pm-008"
+  },
+  {
+   "topic": "mind",
+   "kind": "idea",
+   "title": "Why you walked in and forgot why",
+   "body": "You cross into the kitchen and the reason is gone. In 2011, Gabriel Radvansky's team found that people forgot more after passing through a doorway than after walking the same distance in one room. One idea is that the mind files experience into scenes, and a doorway starts a new one. Later studies found the effect is small, and shows mostly when your mind is already full. Going back to the first room can help.",
+   "hook": "What else in your day works like a doorway?",
+   "edition": "2026-12-19-pm",
+   "order": 7,
+   "id": "2026-12-19-pm-007"
+  },
+  {
+   "topic": "history",
+   "kind": "fact",
+   "title": "A Tamil label on an Egyptian shore",
+   "body": "At Quseir al-Qadim, a Roman-era port on Egypt's Red Sea coast, archaeologists found a piece of a storage jar with writing in Tamil-Brahmi. It's about two thousand years old. The words were read as 'paanai oRi', a pot held in a rope net. It isn't a king's boast or a prayer. It's closer to a kitchen label, and that may be why it feels so near.",
+   "q": "What did the Tamil words on the Egyptian potsherd describe?",
+   "a": "A pot hung in a rope net.",
+   "edition": "2026-12-19-pm",
+   "order": 6,
+   "id": "2026-12-19-pm-006"
+  },
+  {
+   "topic": "ai",
+   "kind": "news",
+   "title": "Mistral's big models that mostly rest",
+   "body": "Mistral has posted two open-weight preview models, made with Nvidia and nicknamed NemoChonks. The smaller one, Nano, has about 95 billion parameters, yet only about 7 billion work on any one word. That's the mixture-of-experts idea: keep a big staff, and call just the few you need. Both models read text and images. The licence is free for most people, with a paid contract for very large companies.",
+   "source": {
+    "name": "AI Weekly",
+    "url": "https://aiweekly.co/alerts/mistral-ships-nemochonks-nano-and-flash-as-open-weights"
+   },
+   "q": "In a mixture-of-experts model, why can a huge model run like a small one?",
+   "a": "Only a few of its experts are active for each token.",
+   "edition": "2026-12-19-pm",
+   "order": 5,
+   "id": "2026-12-19-pm-005"
+  },
+  {
+   "topic": "adhd",
+   "kind": "tip",
+   "title": "Put the first thing on top, already open",
+   "body": "A closed laptop, a shut book and a capped pen are three small doors between you and the task. Before you stop tonight, leave tomorrow's thing in its open state: the book face up at the page, the file on screen, the pen uncapped beside the paper. You won't have to decide to begin. You'll sit down and find you're already inside it.",
+   "hook": "What would 'already open' look like for tomorrow's first thing?",
+   "edition": "2026-12-19-pm",
+   "order": 4,
+   "id": "2026-12-19-pm-004"
+  },
+  {
+   "topic": "chess",
+   "kind": "news",
+   "title": "Six players and some snow in Shusha",
+   "body": "The Vugar Gashimov Memorial began today in Shusha, Azerbaijan. Six players meet each other twice, with rapid games on 19 and 20 December and blitz on the 21st. Raunak Sadhwani of India is playing it for the first time, alongside top seed Hans Niemann and young Yağız Kaan Erdoğmuş. The average age is 21. It was snowing on the rest day, at about -7°C, which sounds like good weather for staying in with a chessboard.",
+   "source": {
+    "name": "ChessBase India",
+    "url": "https://chessbase.in/news/12th-vugar-gashimov-memorial-2026-preview-report"
+   },
+   "hook": "Does a cold day outside change how long you're willing to think?",
+   "edition": "2026-12-19-pm",
+   "order": 3,
+   "id": "2026-12-19-pm-003"
+  },
+  {
+   "topic": "craft",
+   "kind": "idea",
+   "title": "Write-ahead logs: say it, then do it",
+   "body": "A database that edits its files directly could lose power halfway and be left with half a change. So it first adds one line to a log: 'I'm about to set balance to 900.' Once that line is safely on disk, it can update the real pages whenever it likes. After a restart, it reads the log and finishes what it had promised. Adding to the end of one file is also quicker than writing in many scattered places.",
+   "q": "What must be safely on disk before a change counts as committed?",
+   "a": "Its log record. The data pages can follow later.",
+   "edition": "2026-12-19-pm",
+   "order": 2,
+   "id": "2026-12-19-pm-002"
+  },
+  {
+   "topic": "writing",
+   "kind": "poem",
+   "title": "Saturday night, the last auto",
+   "body": "The last auto turns at the corner\nand takes its small music with it.\nOne gate clicks. One light goes off\nin a kitchen that has finished its work.\n\nThe street lies down the way a dog does,\nturning once, then once again,\nand finding that the first place\nwas all right after all.",
+   "who": "Original",
+   "edition": "2026-12-19-pm",
+   "order": 1,
+   "id": "2026-12-19-pm-001"
+  },
+  {
+   "topic": "space",
+   "kind": "news",
+   "title": "The galaxy's oldest firework",
+   "body": "Around 11 billion years ago, the young Milky Way merged with a galaxy about a quarter of its size. A team led from the University of Barcelona has now matched that meeting to a group of star clusters that all formed within a few hundred million years. The authors call the burst of new stars a 'firework'. The visitor's core may still be with us, as the great cluster Omega Centauri.",
+   "source": {
+    "name": "EarthSky",
+    "url": "https://earthsky.org/space/milky-way-collision-gaia-sausage-starburst-omega-centauri/"
+   },
+   "q": "Which star cluster may be the core of that ancient visitor?",
+   "a": "Omega Centauri.",
+   "edition": "2026-12-19-pm",
+   "order": 0,
+   "id": "2026-12-19-pm-000"
+  },
   {
    "topic": "mind",
    "kind": "recall",
@@ -9779,364 +10136,6 @@
    "edition": "2026-12-05-am",
    "order": 13,
    "id": "2026-12-05-am-013"
-  },
-  {
-   "topic": "writing",
-   "kind": "story",
-   "title": "The ferry's spare oar",
-   "body": "The ferry had an engine, so nobody knew why Selvi kept an oar under the bench. Each morning she checked it the way you'd check a sleeping child. One foggy day the engine coughed and went quiet in mid-river. Selvi took out the oar, nodded at the schoolboy beside her, and the two of them rowed, slowly, while the passengers counted the strokes aloud. On the far bank the boy asked if he could come and check it tomorrow too.",
-   "edition": "2026-12-05-am",
-   "order": 12,
-   "id": "2026-12-05-am-012"
-  },
-  {
-   "topic": "computing",
-   "kind": "fact",
-   "title": "Spacewar!, 1962",
-   "body": "In 1962 Steve Russell and friends at MIT wrote Spacewar! for the DEC PDP-1. Two little spaceships, the 'needle' and the 'wedge', duelled around a star whose gravity pulled at them. Later additions gave it a real star map in the background and a hyperspace button. Copies spread to other PDP-1 sites, making it one of the first computer games played beyond a single lab.",
-   "q": "Which computer was Spacewar! written for?",
-   "a": "The DEC PDP-1, at MIT.",
-   "edition": "2026-12-05-am",
-   "order": 11,
-   "id": "2026-12-05-am-011"
-  },
-  {
-   "topic": "chess",
-   "kind": "news",
-   "title": "London: Abdusattorov wins again",
-   "body": "Nodirbek Abdusattorov won the London Chess Classic Masters with 7 points from 9 rounds, beating Luke McShane in the final round. It is his second London title in a row. Igor Samunenkov, the 17-year-old who had shared the lead, finished second on 6 points, ahead of Levon Aronian on 5.5.",
-   "hook": "Wonder: what does a 17-year-old take home from finishing ahead of Aronian?",
-   "source": {
-    "name": "Zamin.uz",
-    "url": "https://zamin.uz/en/sport/228924-nodirbek-abdusattorov-wins-london-chess-classic-2026.html"
-   },
-   "edition": "2026-12-05-am",
-   "order": 10,
-   "id": "2026-12-05-am-010"
-  },
-  {
-   "topic": "mind",
-   "kind": "idea",
-   "title": "Dual coding: words plus a picture",
-   "body": "Allan Paivio proposed that we store words and images in partly separate systems. When you learn something both ways, say a short explanation plus a simple sketch or diagram, you have two routes back to it later. You don't need to be an artist: boxes, arrows and a timeline are enough. The key is that the picture shows the idea, not just decorates it.",
-   "q": "Who proposed dual coding theory?",
-   "a": "Allan Paivio.",
-   "edition": "2026-12-05-am",
-   "order": 9,
-   "id": "2026-12-05-am-009"
-  },
-  {
-   "topic": "ai",
-   "kind": "news",
-   "title": "Salesforce's open model that hears a request and acts",
-   "body": "Salesforce released SOV-Omni-1-Mini, an open-weight voice-agent model under Apache 2.0. It pairs a speech encoder with Google's Gemma 4 so a spoken request can turn straight into either a reply or a tool call, without first going through a separate transcription step.",
-   "q": "What two kinds of output can SOV-Omni-1-Mini produce from speech?",
-   "a": "A spoken-style reply or a tool call.",
-   "source": {
-    "name": "SiliconANGLE",
-    "url": "https://siliconangle.com/2026/12/03/salesforce-open-weight-ai-model-that-turns-spoken-requests-into-actions/"
-   },
-   "edition": "2026-12-05-am",
-   "order": 8,
-   "id": "2026-12-05-am-008"
-  },
-  {
-   "topic": "history",
-   "kind": "fact",
-   "title": "Kailasanathar, Kanchipuram's sandstone temple",
-   "body": "The Kailasanathar temple in Kanchipuram was built around the start of the 8th century by the Pallava king Narasimhavarman II, also called Rajasimha. It is one of the earliest large structural stone temples in Tamil Nadu, built of sandstone rather than carved from a cliff, and its courtyard is ringed by small shrines like a row of little rooms.",
-   "hook": "Wonder: what did builders learn at Mamallapuram's rock-cut temples before they began stacking stone?",
-   "edition": "2026-12-05-am",
-   "order": 7,
-   "id": "2026-12-05-am-007"
-  },
-  {
-   "topic": "adhd",
-   "kind": "tip",
-   "title": "Schedule the start, not only the due date",
-   "body": "A deadline tells you when something must be finished, but not when to begin, so the start keeps sliding. Put a start time on the calendar too, with the first tiny step written in the event: 'Tue 10:00, open the report and write the headings.' When the reminder pops up, you only have to do that one step.",
-   "q": "What goes inside the calendar event besides the start time?",
-   "a": "The first tiny step, so there's nothing to decide when it pops up.",
-   "edition": "2026-12-05-am",
-   "order": 6,
-   "id": "2026-12-05-am-006"
-  },
-  {
-   "topic": "space",
-   "kind": "news",
-   "title": "A 30-year movie of Tycho's supernova",
-   "body": "In November 1572, Tycho Brahe watched a new star blaze in Cassiopeia. Its remains, about 8,000 to 10,000 light-years away, are still expanding. Astronomers led by P. Frank Winkler of Middlebury College combined nearly three decades of images into a movie of the blast wave and tracked 46 glowing filaments. Most race outward at around 8 million km/h, while a few have slowed, perhaps where they meet gas the star shed long ago.",
-   "hook": "Wonder: what would it take for something moving at 8 million km/h to look slow?",
-   "source": {
-    "name": "Universe Today",
-    "url": "https://www.universetoday.com/articles/a-30-year-movie-of-tychos-supernovas-expanding-blast-wave"
-   },
-   "edition": "2026-12-05-am",
-   "order": 5,
-   "id": "2026-12-05-am-005"
-  },
-  {
-   "topic": "craft",
-   "kind": "idea",
-   "title": "The outbox: save the message with the data",
-   "body": "A service that updates its database and then publishes an event has a gap: it might crash between the two. With the transactional outbox pattern, you write the event into an 'outbox' table in the same database transaction as the change. A separate relay reads the outbox and publishes the events, retrying until they go out. Either both the change and the event are saved, or neither is. Consumers should still be idempotent, since the relay may send an event twice.",
-   "q": "Why is the event written to an outbox table in the same transaction?",
-   "a": "So the data change and the event are saved together or not at all; a relay publishes it afterwards.",
-   "edition": "2026-12-05-am",
-   "order": 4,
-   "id": "2026-12-05-am-004"
-  },
-  {
-   "topic": "facts",
-   "kind": "fact",
-   "title": "Koalas have fingerprints",
-   "body": "Koalas have fingerprints with loops and whorls so like ours that, under a microscope, they are hard to tell apart from human prints. Their nearest relatives don't share them, so the ridges probably evolved separately, helping koalas grip branches and feel the leaves they choose to eat.",
-   "hook": "Wonder: why would two animals so far apart arrive at the same tiny pattern?",
-   "edition": "2026-12-05-am",
-   "order": 3,
-   "id": "2026-12-05-am-003"
-  },
-  {
-   "topic": "writing",
-   "kind": "poem",
-   "title": "Saturday, the window-seat light",
-   "body": "No bell to answer, no bus to chase.\nThe sun finds the window seat\nand settles there like a cat,\nwarming one cushion, then the next.\nI bring my tea and a book I've started twice.\nToday, the third time,\nthe light and I both stay.",
-   "edition": "2026-12-05-am",
-   "order": 2,
-   "id": "2026-12-05-am-002"
-  },
-  {
-   "topic": "ai",
-   "kind": "news",
-   "title": "Qwen4-35B-A3B: a big model that wakes up small",
-   "body": "Alibaba released Qwen4-35B-A3B with open weights under the Apache 2.0 licence. It is a mixture-of-experts model: about 35 billion parameters in total, but only around 3 billion are active for each token, which keeps it quick and light. It accepts text, images and video and has a context window of a million tokens.",
-   "hook": "Wonder: if only a tenth of a model works on each word, how does it decide which tenth?",
-   "source": {
-    "name": "The Decoder",
-    "url": "https://the-decoder.com/alibabas-new-open-qwen-model-runs-tasks-for-0-55-roughly-6x-cheaper-than-its-predecessor/"
-   },
-   "edition": "2026-12-05-am",
-   "order": 1,
-   "id": "2026-12-05-am-001"
-  },
-  {
-   "topic": "chess",
-   "kind": "news",
-   "title": "Geneva: Game 9 drawn, rest day today",
-   "body": "Game 9 of the world championship match in Geneva ended in a draw after 41 moves. Gukesh answered Sindarov's first move with 1...g6, the Modern Defence, and both players had to hurry through a lively time scramble before it settled. Sindarov leads 5.5–3.5 with five games left. Today is a rest day; Game 10 is on Sunday, with Gukesh playing White.",
-   "q": "What is the match score after Game 9?",
-   "a": "Sindarov 5.5, Gukesh 3.5, with five games left.",
-   "source": {
-    "name": "The Tribune (ANI)",
-    "url": "https://www.tribuneindia.com/news/fide/world-chess-championship-seesaw-battle-in-game-9-ends-in-draw-amid-time-scramble"
-   },
-   "edition": "2026-12-05-am",
-   "order": 0,
-   "id": "2026-12-05-am-000"
-  },
-  {
-   "topic": "mind",
-   "kind": "recall",
-   "title": "Quick retrieval: this edition",
-   "body": "Three quick ones from today. Try before peeking.",
-   "q": "1) What do a token bucket's two numbers control? 2) Which Sanskrit word gave us 'sugar'? 3) Who wrote the first Unix, and on what?",
-   "a": "1) Refill rate = average, bucket size = burst. 2) Śarkarā. 3) Ken Thompson, on a spare PDP-7.",
-   "edition": "2026-12-04-pm",
-   "order": 29,
-   "id": "2026-12-04-pm-029"
-  },
-  {
-   "topic": "facts",
-   "kind": "fact",
-   "title": "On Venus, a day outlasts a year",
-   "body": "Venus spins so slowly, and backwards, that one turn on its axis takes about 243 Earth days, while one trip around the Sun takes about 225. So a Venusian day is longer than its year.",
-   "hook": "Wonder: how would birthdays work if they came before sunset?",
-   "edition": "2026-12-04-pm",
-   "order": 28,
-   "id": "2026-12-04-pm-028"
-  },
-  {
-   "topic": "ai",
-   "kind": "tip",
-   "title": "Ask for TODOs, not guesses",
-   "body": "Tell the agent: 'If you're unsure about a detail, leave a clearly marked TODO instead of guessing.' You then get a short list of real open questions, rather than confident code that quietly fills gaps with assumptions.",
-   "q": "What should an agent leave instead of guessing an uncertain detail?",
-   "a": "A clearly marked TODO.",
-   "edition": "2026-12-04-pm",
-   "order": 27,
-   "id": "2026-12-04-pm-027"
-  },
-  {
-   "topic": "computing",
-   "kind": "fact",
-   "title": "Git, written in a couple of weeks",
-   "body": "In April 2005 Linus Torvalds began writing Git after the Linux kernel lost access to its previous version-control tool. Within days Git was tracking its own source code, and by June it was managing kernel releases. The name, he joked, was British slang for an unpleasant person.",
-   "hook": "Wonder: what makes a tool you write for yourself spread so far?",
-   "edition": "2026-12-04-pm",
-   "order": 26,
-   "id": "2026-12-04-pm-026"
-  },
-  {
-   "topic": "writing",
-   "kind": "story",
-   "title": "The paper-boat shop",
-   "who": "Original",
-   "body": "The shop sold nothing but folded paper boats, one rupee each. Children bought them after the rain. Old men bought them too, quietly, and walked to the gutter by the temple to set them sailing. 'Why so cheap?' a visitor asked. The shopkeeper folded another. 'They only have to reach the corner,' he said. 'After that, they belong to the water.'",
-   "edition": "2026-12-04-pm",
-   "order": 25,
-   "id": "2026-12-04-pm-025"
-  },
-  {
-   "topic": "space",
-   "kind": "news",
-   "title": "Dragonfly's rotors meet the wind tunnel",
-   "body": "NASA engineers at Langley are testing rotor blades for Dragonfly, the car-sized drone headed for Saturn's moon Titan. Titan's thick air and low gravity make flying there easier than on Earth. Dragonfly is set to launch in July 2028 and arrive in late 2034.",
-   "q": "When is Dragonfly due to reach Titan?",
-   "a": "Late 2034, after a July 2028 launch.",
-   "source": {
-    "name": "Starlust weekly recap",
-    "url": "https://starlust.org/space-weekly-recap-november-28-december-4-2026-key-stories-you-may-have-missed/"
-   },
-   "edition": "2026-12-04-pm",
-   "order": 24,
-   "id": "2026-12-04-pm-024"
-  },
-  {
-   "topic": "wisdom",
-   "kind": "quote",
-   "title": "Two eyes",
-   "who": "Thirukkural 392 (own rendering)",
-   "body": "Numbers and letters, people say, are the two eyes of all who live.",
-   "edition": "2026-12-04-pm",
-   "order": 23,
-   "id": "2026-12-04-pm-023"
-  },
-  {
-   "topic": "chess",
-   "kind": "news",
-   "title": "London Chess Classic: final round today",
-   "body": "The 16th London Chess Classic plays its ninth and final Masters round today, 4 December. Defending champion Nodirbek Abdusattorov heads a ten-player field that includes Levon Aronian, Vasyl Ivanchuk, Nihal Sarin and Michael Adams. A rapid event follows on 5 and 6 December.",
-   "source": {
-    "name": "ChessBase",
-    "url": "https://en.chessbase.com/post/london-chess-classic-abdusattorov-aronian-ivanchuk-and-the-next-generation"
-   },
-   "edition": "2026-12-04-pm",
-   "order": 22,
-   "id": "2026-12-04-pm-022"
-  },
-  {
-   "topic": "craft",
-   "kind": "idea",
-   "title": "CRDTs: counters that merge without arguing",
-   "body": "A grow-only counter (G-Counter) keeps one number per server. Each server only increases its own slot; to merge two copies you take the larger value in each slot, and the total is the sum. Merges can happen in any order, any number of times, and every replica still ends up with the same count. That's the idea behind conflict-free replicated data types.",
-   "hook": "Wonder: why does taking the maximum per slot make merges safe to repeat?",
-   "edition": "2026-12-04-pm",
-   "order": 21,
-   "id": "2026-12-04-pm-021"
-  },
-  {
-   "topic": "facts",
-   "kind": "fact",
-   "title": "Sugar and jaggery are word cousins",
-   "body": "Both words trace back to Sanskrit śarkarā. 'Sugar' travelled through Persian and Arabic (sukkar) into European languages. 'Jaggery' came into English through Portuguese, from the Malayalam chakkara, itself from the same Sanskrit root.",
-   "q": "Which Sanskrit word lies behind both 'sugar' and 'jaggery'?",
-   "a": "Śarkarā.",
-   "edition": "2026-12-04-pm",
-   "order": 20,
-   "id": "2026-12-04-pm-020"
-  },
-  {
-   "topic": "adhd",
-   "kind": "tip",
-   "title": "Rehearse the first five minutes",
-   "body": "Before a task you've been dodging, picture just its first five minutes in detail: which chair, which file, which sentence you'll type first. A clear opening scene makes starting feel familiar instead of foggy, and you don't have to plan the rest yet.",
-   "edition": "2026-12-04-pm",
-   "order": 19,
-   "id": "2026-12-04-pm-019"
-  },
-  {
-   "topic": "ai",
-   "kind": "news",
-   "title": "IBM's small models that read page layouts",
-   "body": "IBM released Granite Docling V2 in 500M and 2B sizes under the Apache 2.0 licence. They turn a picture of a page into a structured description that keeps headings, positions, reading order and table layout, which Docling can then export as Markdown, HTML or JSON. IBM openly lists its known slips, such as missing small print.",
-   "source": {
-    "name": "Sam on AI, Dec 3 brief",
-    "url": "https://samonai.substack.com/p/ai-brief-december-3-2026"
-   },
-   "edition": "2026-12-04-pm",
-   "order": 18,
-   "id": "2026-12-04-pm-018"
-  },
-  {
-   "topic": "history",
-   "kind": "fact",
-   "title": "Sanchi's gateways, carved by ivory workers",
-   "body": "The four carved stone gateways (toranas) around the Great Stupa at Sanchi in Madhya Pradesh date to about the 1st century BCE. An inscription on the southern gateway says one of its carvings was the gift of the ivory carvers of nearby Vidisha, which helps explain the fine, delicate detail cut into the sandstone.",
-   "q": "Which craftsmen does an inscription at Sanchi credit with carving part of a gateway?",
-   "a": "The ivory carvers of Vidisha.",
-   "edition": "2026-12-04-pm",
-   "order": 17,
-   "id": "2026-12-04-pm-017"
-  },
-  {
-   "topic": "writing",
-   "kind": "tip",
-   "title": "Drop 'began to' and 'started to'",
-   "body": "'She began to laugh' is almost always weaker than 'She laughed.' Keep 'began' only when the start is the point, when something interrupts it. Search a draft for began, started and proceeded; most can simply go.",
-   "hook": "Wonder: what other small words quietly slow your sentences down?",
-   "edition": "2026-12-04-pm",
-   "order": 16,
-   "id": "2026-12-04-pm-016"
-  },
-  {
-   "topic": "mind",
-   "kind": "idea",
-   "title": "The testing effect",
-   "body": "In a well-known 2006 study, Henry Roediger and Jeffrey Karpicke had students either re-read a passage or practise recalling it. Re-reading looked better after five minutes, but a week later the recall group remembered clearly more. Pulling something out of memory strengthens it more than looking at it again.",
-   "q": "After a week, which helped more: re-reading or practising recall?",
-   "a": "Practising recall.",
-   "edition": "2026-12-04-pm",
-   "order": 15,
-   "id": "2026-12-04-pm-015"
-  },
-  {
-   "topic": "space",
-   "kind": "news",
-   "title": "A cargo ship named for Jim Lovell",
-   "body": "Northrop Grumman's Cygnus XL cargo craft, named after Apollo 13 commander Jim Lovell, was caught by the space station's robotic arm Canadarm2 on 1 December. NASA astronauts Jessica Watkins and Luke Delaney ran the arm, and Anil Menon took the photo. It carried about 4,990 kg of supplies and experiments, including studies on food production and radiation sensing.",
-   "source": {
-    "name": "Space.com",
-    "url": "https://www.space.com/space-exploration/international-space-station/robotic-arm-snags-cargo-spacecraft-high-above-earth-space-photo-of-the-day-for-dec-3-2026"
-   },
-   "edition": "2026-12-04-pm",
-   "order": 14,
-   "id": "2026-12-04-pm-014"
-  },
-  {
-   "topic": "craft",
-   "kind": "tip",
-   "title": "Java 15: String.formatted",
-   "body": "Since Java 15 you can call formatted on the template itself:\n\"Hello %s, you have %d new notes\".formatted(name, count)\nIt does the same as String.format but reads left to right, and it pairs nicely with text blocks.",
-   "q": "What is the instance-method alternative to String.format added in Java 15?",
-   "a": "String.formatted(...), called on the template string.",
-   "edition": "2026-12-04-pm",
-   "order": 13,
-   "id": "2026-12-04-pm-013"
-  },
-  {
-   "topic": "ai",
-   "kind": "news",
-   "title": "MolmoWeb 2: an open agent that browses by looking",
-   "body": "The Allen Institute for AI (Ai2) released MolmoWeb 2, browser agents that work from screenshots of web pages, in 4B, 9B and 27B sizes. Unusually, it shares the weights, the training data and the code. Training began with examples and was then refined with reinforcement learning on live websites.",
-   "q": "What does Ai2 share with MolmoWeb 2 besides the model weights?",
-   "a": "The training data and the code.",
-   "source": {
-    "name": "Sam on AI, Dec 3 brief",
-    "url": "https://samonai.substack.com/p/ai-brief-december-3-2026"
-   },
-   "edition": "2026-12-04-pm",
-   "order": 12,
-   "id": "2026-12-04-pm-012"
   }
  ]
 }
