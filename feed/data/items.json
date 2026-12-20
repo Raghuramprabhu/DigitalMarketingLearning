@@ -1,6 +1,355 @@
 {
- "updated": "2026-12-20T02:19:16+00:00",
+ "updated": "2026-12-20T17:20:19+00:00",
  "items": [
+  {
+   "topic": "mind",
+   "kind": "recall",
+   "title": "Quick retrieval: this edition",
+   "body": "Try these from memory:\n1. Where did Lambton measure his first line?\n2. Which number does Kaprekar's routine settle on?\n3. How many things can most people see at a glance, without counting?\n4. What was the ping tool named after?\n5. Which planet has the early evening to itself this week?",
+   "q": "What could the old man tell from the bus window?",
+   "a": "Which towns had jaggery, rain, or someone frying onions late.",
+   "edition": "2026-12-20-pm",
+   "order": 30,
+   "id": "2026-12-20-pm-030"
+  },
+  {
+   "topic": "facts",
+   "kind": "fact",
+   "title": "Ginger has been travelling for two thousand years",
+   "body": "The English word 'ginger' came through Latin and Greek from Indian languages. The Greek was zingiberis. The trail leads back to a Middle Indian word and, many scholars think, to an old Dravidian one, related to 'inji', which is still the word in Tamil and Malayalam. And the part in your tea isn't a root. It's a rhizome, an underground stem, which is why it can sprout from its little bumps.",
+   "q": "Is ginger a root?",
+   "a": "No, it's a rhizome, an underground stem.",
+   "edition": "2026-12-20-pm",
+   "order": 29,
+   "id": "2026-12-20-pm-029"
+  },
+  {
+   "topic": "ai",
+   "kind": "news",
+   "title": "Ten careful moves against Stockfish",
+   "body": "How well do language models play chess? Epoch AI's Precision Chess test gives each one ten moves against the Stockfish engine, from shuffled starting positions. It doesn't count wins. It counts how much each move gives away, in hundredths of a pawn. The best score on the published list is about 61, a little over half a pawn a move. Shuffling the pieces matters, because memorised openings stop helping.",
+   "hook": "What would ten of your own moves show that a win or a loss would hide?",
+   "source": {
+    "name": "AI.info",
+    "url": "https://ai.info/news/epoch-ai-precision-chess-benchmark"
+   },
+   "edition": "2026-12-20-pm",
+   "order": 28,
+   "id": "2026-12-20-pm-028"
+  },
+  {
+   "topic": "writing",
+   "kind": "tip",
+   "title": "Give your narrator something to do with their hands",
+   "body": "When two characters talk for a page, their voices can start to float. Put a small job between them: shelling peas, folding a sheet, fixing a plug. The job gives you pauses that don't need explaining. It also gives the characters a way to avoid a question. Someone who starts shelling faster has answered without speaking. Choose a job that needs both of them, and it'll show you how they get along.",
+   "hook": "Which two-person chore would tell you most about a friendship?",
+   "edition": "2026-12-20-pm",
+   "order": 27,
+   "id": "2026-12-20-pm-027"
+  },
+  {
+   "topic": "craft",
+   "kind": "idea",
+   "title": "Reservoir sampling: a fair pick from an endless line",
+   "body": "You want one random item from a stream, but you don't know how long it is and can't store it. Keep the first item. When the second arrives, swap to it with a chance of 1 in 2. For the third, 1 in 3. For the nth, 1 in n. Whenever the stream stops, every item had the same chance of being the one in your hand. To keep k items, take the nth with chance k in n, and let it replace one of yours at random.",
+   "q": "With what chance do you swap to the 10th item, if you're keeping just one?",
+   "a": "1 in 10.",
+   "edition": "2026-12-20-pm",
+   "order": 26,
+   "id": "2026-12-20-pm-026"
+  },
+  {
+   "topic": "chess",
+   "kind": "puzzle",
+   "title": "Where the 960 comes from",
+   "body": "In Chess960, the back-row pieces are shuffled before the game, with two rules. The bishops must stand on opposite colours, and the king must be somewhere between the rooks. Now count. One bishop has 4 light squares, the other has 4 dark ones. The queen takes any of the 6 squares left. The knights share the next 5 in 10 ways. Three squares remain, and they can only go rook, king, rook.",
+   "q": "What do you multiply to get the number of starting positions?",
+   "a": "4 × 4 × 6 × 10 × 1 = 960.",
+   "edition": "2026-12-20-pm",
+   "order": 25,
+   "id": "2026-12-20-pm-025"
+  },
+  {
+   "topic": "computing",
+   "kind": "fact",
+   "title": "Ping is the sound of sonar",
+   "body": "In December 1983, Mike Muuss had a network that was misbehaving, so he wrote a small tool in an evening to find out why. It sends a tiny message to another machine and times the echo. That's how sonar works, so he named it ping, after the sound. The longer name you may have read, Packet InterNet Groper, was made up by someone else afterwards to fit the letters. The tool is still on nearly every computer.",
+   "q": "What was ping named after?",
+   "a": "The sound of sonar, which also sends a pulse and times the echo.",
+   "edition": "2026-12-20-pm",
+   "order": 24,
+   "id": "2026-12-20-pm-024"
+  },
+  {
+   "topic": "space",
+   "kind": "news",
+   "title": "Saturn has the evening to itself",
+   "body": "On Monday evening, about an hour after sunset, Saturn is the only bright planet up, standing high towards the south. Jupiter and Mars follow a few hours later, rising in the east well before midnight. Venus waits for the dawn, low in the south-east. The guide this comes from is written for the United States, so heights will differ a little in India. The order stays the same: one for dusk, two for the night, one for the morning.",
+   "hook": "Saturn doesn't twinkle much. Could you pick it out by that alone?",
+   "source": {
+    "name": "When the Curves Line Up",
+    "url": "https://whenthecurveslineup.com/2026/12/12/2026-december-21-the-winter-solstice-and-the-shortest-day/"
+   },
+   "edition": "2026-12-20-pm",
+   "order": 23,
+   "id": "2026-12-20-pm-023"
+  },
+  {
+   "topic": "wisdom",
+   "kind": "quote",
+   "title": "Only this much",
+   "body": "Confine thyself to the present.",
+   "who": "Marcus Aurelius, Meditations 7.29 (tr. George Long)",
+   "hook": "What is actually in front of you right now, and nothing more?",
+   "edition": "2026-12-20-pm",
+   "order": 22,
+   "id": "2026-12-20-pm-022"
+  },
+  {
+   "topic": "history",
+   "kind": "fact",
+   "title": "The iron pillar that kept its skin",
+   "body": "In Delhi's Qutb complex stands an iron pillar over seven metres tall, made about 1,600 years ago in the Gupta period. It has stood in the open for centuries with very little rust. It isn't magic, or a lost alloy. The iron is rich in phosphorus, left there by the old way of smelting. With Delhi's wetting and drying, that helped a thin protective layer form on the surface. In a way, the first rust keeps out the rest.",
+   "q": "Which element in the iron helps protect the Delhi pillar?",
+   "a": "Phosphorus, which helps a thin protective layer form.",
+   "edition": "2026-12-20-pm",
+   "order": 21,
+   "id": "2026-12-20-pm-021"
+  },
+  {
+   "topic": "facts",
+   "kind": "fact",
+   "title": "Why clocks go clockwise",
+   "body": "Stand in the northern hemisphere and watch the shadow on a sundial laid flat. It goes from west, through north, to east, which is the direction we now call clockwise. Mechanical clocks grew up in northern lands, and the usual explanation is that their hands copied the shadow people already knew. In southern places such as Sydney, the shadow on a flat sundial goes the other way round.",
+   "q": "Which way does a flat sundial's shadow move in Sydney?",
+   "a": "Anticlockwise.",
+   "edition": "2026-12-20-pm",
+   "order": 20,
+   "id": "2026-12-20-pm-020"
+  },
+  {
+   "topic": "adhd",
+   "kind": "tip",
+   "title": "Let the kettle be your timer",
+   "body": "Setting a timer is itself a small task, and the phone it lives on is full of doors. Borrow something that ends by itself instead. Tidy until the kettle clicks. Answer messages until the washing machine stops. Read until the rice cooker's light changes. The end comes from outside, so you don't have to watch the clock or decide when you've done enough. Choose something safe to leave for a minute if you get absorbed.",
+   "hook": "What in your home already finishes with a sound?",
+   "edition": "2026-12-20-pm",
+   "order": 19,
+   "id": "2026-12-20-pm-019"
+  },
+  {
+   "topic": "ai",
+   "kind": "news",
+   "title": "Your notes, with sound effects",
+   "body": "Google's Gemini Notebook, which used to be called NotebookLM, is getting two new ways to present your sources. Immersive Audio Overviews, in beta, add music, sound effects and several speakers. The other turns your documents into a comic, drawn with the Nano Banana 3 image model. Both are for adults and will arrive over the coming weeks. A playful format can get you to start. It's still worth checking the facts against the source.",
+   "hook": "Which dull document of yours would make the best comic?",
+   "source": {
+    "name": "AI.info",
+    "url": "https://ai.info/news/gemini-notebook-immersive-audio-comics"
+   },
+   "edition": "2026-12-20-pm",
+   "order": 18,
+   "id": "2026-12-20-pm-018"
+  },
+  {
+   "topic": "mind",
+   "kind": "fact",
+   "title": "Four at a glance",
+   "body": "Drop three coins on a table and you know there are three without counting. Drop seven and you have to count or group them. The quick sense is called subitizing, and for most people it runs out at around four. Past that, each extra item adds a little time. The dots on a die get round it with a familiar pattern. It's a handy limit to design with: a list in groups of three or four can be seen before it's read.",
+   "q": "What is subitizing?",
+   "a": "Knowing how many things there are at a glance, without counting, up to about four.",
+   "edition": "2026-12-20-pm",
+   "order": 17,
+   "id": "2026-12-20-pm-017"
+  },
+  {
+   "topic": "writing",
+   "kind": "poem",
+   "title": "Haiku: eve of the solstice",
+   "body": "under the long night\nthe neighbour's lamp and my lamp\nshare a single wall",
+   "who": "Original",
+   "edition": "2026-12-20-pm",
+   "order": 16,
+   "id": "2026-12-20-pm-016"
+  },
+  {
+   "topic": "chess",
+   "kind": "idea",
+   "title": "Giving a rook for a knight",
+   "body": "A rook is usually worth more than a knight or bishop, so handing one over for a minor piece looks like a slip. Done on purpose, it's called an exchange sacrifice. Tigran Petrosian was famous for it. Against Reshevsky in Zurich in 1953, he quietly put a rook where a bishop could take it. The reward was a fine square for his knight and a blockade that held the draw. A rook needs open lines. In a closed position, a well-placed knight can be the better piece.",
+   "hook": "Which of your pieces is worth less today than its number says?",
+   "edition": "2026-12-20-pm",
+   "order": 15,
+   "id": "2026-12-20-pm-015"
+  },
+  {
+   "topic": "craft",
+   "kind": "idea",
+   "title": "Request coalescing: one errand for the whole queue",
+   "body": "A popular cache entry expires, and a thousand requests miss it in the same moment. If each one asks the database, it answers the same question a thousand times. With coalescing, the first request goes to fetch it and the rest wait for that one answer, then share it. Go programmers know the pattern as singleflight. In Java, a map of key to CompletableFuture does the job. Remove the entry when it's done, including when it fails.",
+   "q": "What do the other requests do while the first one fetches?",
+   "a": "They wait for its answer and share it, instead of asking the database again.",
+   "edition": "2026-12-20-pm",
+   "order": 14,
+   "id": "2026-12-20-pm-014"
+  },
+  {
+   "topic": "ai",
+   "kind": "tip",
+   "title": "Let a fresh chat do the review",
+   "body": "If you ask a model to check its own work in the same conversation, everything it has just argued is still in front of it. That tends to pull it towards agreeing with itself. Open a new chat instead. Give it the result and the original goal, leave out the reasoning, and ask what doesn't hold up. It's the same model, but it now reads your draft the way a stranger would. It can still miss things, so keep the final look for yourself.",
+   "hook": "What do you only notice in your own writing after a night away from it?",
+   "edition": "2026-12-20-pm",
+   "order": 13,
+   "id": "2026-12-20-pm-013"
+  },
+  {
+   "topic": "space",
+   "kind": "fact",
+   "title": "On Venus, a day takes its time",
+   "body": "Venus goes round the Sun in about 225 Earth days, but takes about 243 to turn once on its axis. It also turns the opposite way to most planets. Put the two motions together, and one sunrise follows another after about 117 Earth days. If you could see the Sun through the clouds, it would rise in the west. So a full spin there lasts longer than a year, while a day from sunrise to sunrise is shorter than one.",
+   "q": "Roughly how long is it from one sunrise to the next on Venus?",
+   "a": "About 117 Earth days.",
+   "edition": "2026-12-20-pm",
+   "order": 12,
+   "id": "2026-12-20-pm-012"
+  },
+  {
+   "topic": "writing",
+   "kind": "story",
+   "title": "The seat by the window",
+   "body": "The night bus to Tenkasi had one window that wouldn't close. Nobody wanted the seat, so the conductor sold it last, with an apology.\n\nThat night it went to an old man with a cloth bag. At every town he put his face to the gap. \"Jaggery,\" he said softly. Later, \"Rain, but not here.\" Then, \"Someone is frying onions very late.\"\n\nBy midnight, the passengers nearby had stopped looking at their phones.\n\nIn the morning a mechanic came with a new latch. The conductor signed the form, put the latch in his pocket, and raised the price of the seat by two rupees.",
+   "who": "Original",
+   "edition": "2026-12-20-pm",
+   "order": 11,
+   "id": "2026-12-20-pm-011"
+  },
+  {
+   "topic": "facts",
+   "kind": "puzzle",
+   "title": "The number that pulls others in: 6174",
+   "body": "Take any four-digit number whose digits aren't all the same. Arrange the digits from largest to smallest, then from smallest to largest, and subtract. Repeat with the result, keeping any leading zeros. Within seven rounds you land on 6174, and there you stay. D. R. Kaprekar, a schoolteacher in Devlali, Maharashtra, found it in 1949. He simply loved playing with numbers.",
+   "q": "What does 7641 minus 1467 give?",
+   "a": "6174, which is why the number never leaves once it arrives.",
+   "edition": "2026-12-20-pm",
+   "order": 10,
+   "id": "2026-12-20-pm-010"
+  },
+  {
+   "topic": "computing",
+   "kind": "fact",
+   "title": "Hamming and the weekend machine",
+   "body": "In the late 1940s, Richard Hamming ran jobs at Bell Labs on a relay computer at weekends. When it met an error with nobody there, it dropped his job and went on to the next. He reasoned that if a machine can tell there's an error, perhaps it can find where it is and fix it. His answer, published in 1950, adds a few check bits that overlap. The pattern of checks that fail points to the exact bit that flipped.",
+   "q": "How does a Hamming code find the wrong bit?",
+   "a": "The check bits overlap, so the pattern of failed checks points to its position.",
+   "edition": "2026-12-20-pm",
+   "order": 9,
+   "id": "2026-12-20-pm-009"
+  },
+  {
+   "topic": "mind",
+   "kind": "fact",
+   "title": "You know how a zip works, until you explain it",
+   "body": "In 2002, Leonid Rozenblit and Frank Keil asked people how well they understood everyday things such as zips and locks. Then they asked for a step-by-step explanation. After trying, people lowered their own ratings. They called it the illusion of explanatory depth. Being able to use a thing, and to picture it, feels a lot like knowing how it works. The gap isn't a failing. It's a good place to get curious.",
+   "hook": "Can you say, step by step, how a zip holds?",
+   "edition": "2026-12-20-pm",
+   "order": 8,
+   "id": "2026-12-20-pm-008"
+  },
+  {
+   "topic": "history",
+   "kind": "fact",
+   "title": "The line that began in Madras, 1802",
+   "body": "In April 1802, William Lambton began measuring a line on flat ground near St Thomas Mount in Madras. It was about 12 km long, and his team laid a steel chain along it again and again, shading it because heat makes metal grow. From that one careful length, the rest could be worked out by measuring angles. Triangle by triangle, it grew into the Great Trigonometrical Survey, which in time reached the Himalaya.",
+   "q": "Why shade a steel chain while measuring with it?",
+   "a": "Heat makes the metal expand, which would spoil the length.",
+   "edition": "2026-12-20-pm",
+   "order": 7,
+   "id": "2026-12-20-pm-007"
+  },
+  {
+   "topic": "adhd",
+   "kind": "tip",
+   "title": "Ask to see a finished one",
+   "body": "\"Put together a short report\" can stall you because the end of it is invisible. Before you start, ask whoever wants it for one they liked. You'll see the length, the tone and the level of polish in half a minute, with nothing to guess. If nobody has an example, sketch the empty headings and ask, \"Is this the shape?\" Once you can see the end, the first step is usually easier to find.",
+   "hook": "Which task on your list would get lighter if you could see a finished one?",
+   "edition": "2026-12-20-pm",
+   "order": 6,
+   "id": "2026-12-20-pm-006"
+  },
+  {
+   "topic": "wisdom",
+   "kind": "quote",
+   "title": "The ripe fruit",
+   "body": "To use a harsh word when a kind one is at hand is to pick the unripe fruit while the ripe one hangs beside it.",
+   "who": "Thirukkural 100 (own rendering)",
+   "edition": "2026-12-20-pm",
+   "order": 5,
+   "id": "2026-12-20-pm-005"
+  },
+  {
+   "topic": "chess",
+   "kind": "news",
+   "title": "Round seven in Buenos Aires: half a point in it",
+   "body": "Aryan Tari of Norway led the Magistral Szmetan-Giardelli with 5 points after seven of its nine rounds. Faustino Oro, the 13-year-old Argentine champion, was next on 4.5. Ivan Cheparinov, Julio Granda Zuniga and Alexei Shirov shared third on 4. It's a ten-player all-play-all with long games, and it's due to finish on Monday, 21 December.",
+   "hook": "With two rounds left, would you rather be the leader or the one just behind?",
+   "source": {
+    "name": "The Week in Chess",
+    "url": "https://theweekinchess.com/chessnews/events/magistral-szmetan-giardelli-2026"
+   },
+   "edition": "2026-12-20-pm",
+   "order": 4,
+   "id": "2026-12-20-pm-004"
+  },
+  {
+   "topic": "craft",
+   "kind": "tip",
+   "title": "Java 21: Math.clamp keeps a number in its lane",
+   "body": "To hold a value between two limits, people used to write Math.max(min, Math.min(max, value)), then pause to check which went inside which. Java 21 added Math.clamp(value, min, max), which reads the way you'd say it. A volume of 130 with limits 0 and 100 comes back as 100. If you pass a minimum larger than the maximum, it throws an IllegalArgumentException, so a swapped pair gets noticed early.",
+   "q": "What does Math.clamp(130, 0, 100) return?",
+   "a": "100, the nearest value inside the limits.",
+   "edition": "2026-12-20-pm",
+   "order": 3,
+   "id": "2026-12-20-pm-003"
+  },
+  {
+   "topic": "ai",
+   "kind": "news",
+   "title": "A weather model that learns where the rain goes",
+   "body": "The UK's Met Office and the Alan Turing Institute have released FastNet v2, a weather model that learns from past weather data. It now estimates rainfall, on a global grid with squares of about 31 km. The team reports about 13% lower overall error than its 10 km physics-based model on selected measures, though the two were checked against different references. Near the ground, some short-range errors grew. It's for research, not for public forecasts.",
+   "hook": "What can a model learn from old weather without being told any physics?",
+   "source": {
+    "name": "AI.info",
+    "url": "https://ai.info/news/met-office-fastnet-v2-weather-model"
+   },
+   "edition": "2026-12-20-pm",
+   "order": 2,
+   "id": "2026-12-20-pm-002"
+  },
+  {
+   "topic": "writing",
+   "kind": "poem",
+   "title": "Sunday night, the school shoes",
+   "body": "Two shoes by the door,\npolished, facing out.\nOne lace is already loose.\n\nAll evening they have held\nthe shape of somebody running,\nand kept it very still.",
+   "who": "Original",
+   "edition": "2026-12-20-pm",
+   "order": 1,
+   "id": "2026-12-20-pm-001"
+  },
+  {
+   "topic": "space",
+   "kind": "news",
+   "title": "A week of company for the Moon",
+   "body": "After Thursday's full Moon, the Moon calls on one neighbour after another. On the 24th it's in Gemini, near the twin stars Castor and Pollux. On the 25th it's beside the Beehive, a star cluster in Cancer that shows best in binoculars. By the 27th it has reached Leo, with Jupiter and the star Regulus close by and Mars further east. The Moon shifts by about 13 degrees a day, so each night's view is a new arrangement.",
+   "hook": "If you looked at the same hour each night, which way would the Moon seem to have moved?",
+   "source": {
+    "name": "Secrets of the Universe",
+    "url": "https://secretsofuniverse.in/blog/the-sky-this-week-december-21-27-2026"
+   },
+   "edition": "2026-12-20-pm",
+   "order": 0,
+   "id": "2026-12-20-pm-000"
+  },
   {
    "topic": "mind",
    "kind": "recall",
@@ -9777,356 +10126,6 @@
    "edition": "2026-12-06-am",
    "order": 13,
    "id": "2026-12-06-am-013"
-  },
-  {
-   "topic": "wisdom",
-   "kind": "quote",
-   "title": "The tortoise and the five senses",
-   "body": "Like a tortoise drawing in its five limbs, one who learns in a single life to gather in the five senses finds shelter that lasts through seven births.",
-   "who": "Thirukkural 126 (own rendering)",
-   "edition": "2026-12-06-am",
-   "order": 12,
-   "id": "2026-12-06-am-012"
-  },
-  {
-   "topic": "computing",
-   "kind": "fact",
-   "title": "Lisp, 1958",
-   "body": "John McCarthy designed Lisp at MIT in 1958, which makes it one of the oldest programming languages still in use. It treated code as lists that programs could build and change, and it brought ideas like garbage collection and the if-then-else expression into wide use.",
-   "hook": "Wonder: what would it feel like if your program could read its own source as ordinary data?",
-   "edition": "2026-12-06-am",
-   "order": 11,
-   "id": "2026-12-06-am-011"
-  },
-  {
-   "topic": "chess",
-   "kind": "idea",
-   "title": "Pawn islands",
-   "body": "A pawn island is a group of pawns on neighbouring files with no friendly pawns beside it. Fewer islands usually means a healthier structure, because every island needs its own protection. Capablanca's rule of thumb: the side with fewer pawn islands tends to have the easier endgame.",
-   "q": "Is it generally better to have more or fewer pawn islands?",
-   "a": "Fewer.",
-   "edition": "2026-12-06-am",
-   "order": 10,
-   "id": "2026-12-06-am-010"
-  },
-  {
-   "topic": "adhd",
-   "kind": "tip",
-   "title": "Sort tasks by energy, not only by priority",
-   "body": "Next to each task, jot a little label: high, medium or low energy. When your battery is low, pick from the low list (filing, replying, tidying) instead of staring at the big task. You still make progress, and the big task waits for a better hour.",
-   "q": "What do you pick when your energy is low?",
-   "a": "Something from the low-energy list, so progress continues.",
-   "edition": "2026-12-06-am",
-   "order": 9,
-   "id": "2026-12-06-am-009"
-  },
-  {
-   "topic": "ai",
-   "kind": "news",
-   "title": "MiniMax M4 arrives with a million-token window",
-   "body": "MiniMax made its M4 model available through its API, with a context window of one million tokens. The open weights are marked 'coming soon', so for now it can only be used as a hosted service.",
-   "source": {
-    "name": "MiniMax",
-    "url": "https://www.minimax.io/blog/m4"
-   },
-   "edition": "2026-12-06-am",
-   "order": 8,
-   "id": "2026-12-06-am-008"
-  },
-  {
-   "topic": "history",
-   "kind": "fact",
-   "title": "Jantar Mantar, a sundial the size of a building",
-   "body": "In the 1720s and 1730s, Sawai Jai Singh II built stone observatories in Jaipur, Delhi, Ujjain, Varanasi and Mathura. Jaipur's Samrat Yantra is a giant sundial whose shadow moves visibly across its curved scale, letting local time be read to within a few seconds. The Jaipur site is a UNESCO World Heritage Site.",
-   "hook": "Wonder: why does a bigger sundial tell time more precisely?",
-   "edition": "2026-12-06-am",
-   "order": 7,
-   "id": "2026-12-06-am-007"
-  },
-  {
-   "topic": "facts",
-   "kind": "fact",
-   "title": "'Serendipity' was coined in a letter",
-   "body": "Horace Walpole invented the word 'serendipity' in a 1754 letter, inspired by a Persian fairy tale, The Three Princes of Serendip, whose heroes kept discovering things they weren't looking for. Serendip is an old name for Sri Lanka.",
-   "q": "Serendip is an old name for which island?",
-   "a": "Sri Lanka.",
-   "edition": "2026-12-06-am",
-   "order": 6,
-   "id": "2026-12-06-am-006"
-  },
-  {
-   "topic": "mind",
-   "kind": "idea",
-   "title": "Elaborative interrogation: ask 'why would that be true?'",
-   "body": "When you read a fact, pause and ask why it makes sense, then answer in your own words. Studies on this 'elaborative interrogation' find it helps facts stick, because it ties the new fact to things you already know. It works best when you already have a little background in the subject.",
-   "hook": "Wonder: which fact from today could you explain the 'why' of, right now?",
-   "edition": "2026-12-06-am",
-   "order": 5,
-   "id": "2026-12-06-am-005"
-  },
-  {
-   "topic": "craft",
-   "kind": "idea",
-   "title": "Java 16: records",
-   "body": "A record is a class whose whole job is to carry data. Write `record Point(int x, int y) {}` and Java gives you the constructor, the accessors x() and y(), equals, hashCode and a readable toString. Fields are final, so a record is a natural fit for values you pass around but never change.",
-   "q": "Which methods does a Java record generate for you?",
-   "a": "A constructor, accessors, equals, hashCode and toString.",
-   "edition": "2026-12-06-am",
-   "order": 4,
-   "id": "2026-12-06-am-004"
-  },
-  {
-   "topic": "writing",
-   "kind": "poem",
-   "title": "Sunday, the courtyard broom",
-   "body": "The coconut-rib broom\nwrites long soft lines in the dust,\nthen erases them.\n\nNo one reads the courtyard's letter.\nIt is sent anyway, every morning,\nto the sun.",
-   "edition": "2026-12-06-am",
-   "order": 3,
-   "id": "2026-12-06-am-003"
-  },
-  {
-   "topic": "space",
-   "kind": "news",
-   "title": "Europa Clipper's flyby went to plan",
-   "body": "NASA's Europa Clipper made its closest pass of Earth at 3:14 p.m. EST on 3 December, about 3,228 km (2,006 miles) up. The spacecraft is healthy, used the pass to calibrate its instruments, and remains on course to reach Jupiter's moon Europa in 2030.",
-   "q": "Roughly how high above Earth did Europa Clipper pass on 3 December?",
-   "a": "About 3,228 km (2,006 miles).",
-   "source": {
-    "name": "NASA",
-    "url": "https://science.nasa.gov/blogs/europa-clipper/2026/12/03/nasas-europa-clipper-successfully-completes-earth-gravity-assist/"
-   },
-   "edition": "2026-12-06-am",
-   "order": 2,
-   "id": "2026-12-06-am-002"
-  },
-  {
-   "topic": "ai",
-   "kind": "news",
-   "title": "Copilot Fusion borrows everyone's models",
-   "body": "Copilot Fusion reached the top of Artificial Analysis's Coding Agent Index. Its trick is routing: rather than relying on one model, it sends each request to whichever Anthropic or OpenAI model suits it.",
-   "hook": "Wonder: when a team of models beats each member alone, is the skill in the models or in the dispatcher?",
-   "source": {
-    "name": "daily.dev",
-    "url": "https://daily.dev/posts/copilot-fusion-tops-the-coding-agent-index-by-borrowing-everyone-s-models-ftyh9w0fe"
-   },
-   "edition": "2026-12-06-am",
-   "order": 1,
-   "id": "2026-12-06-am-001"
-  },
-  {
-   "topic": "chess",
-   "kind": "news",
-   "title": "Geneva: Game 10 today, Gukesh with White",
-   "body": "Sunday brings Game 10 of the world championship match in Geneva. Javokhir Sindarov leads D. Gukesh 5.5–3.5 after Gukesh held a difficult Game 9, and Gukesh has the white pieces today. The match is scheduled for 14 games, so four would remain after this one.",
-   "q": "In a 14-game match, how many games remain after Game 10?",
-   "a": "Four.",
-   "source": {
-    "name": "Lichess broadcast",
-    "url": "https://lichess.org/broadcast/fide-world-chess-championship-2026/game-10/NhfhTSep/nC4lSdLF"
-   },
-   "edition": "2026-12-06-am",
-   "order": 0,
-   "id": "2026-12-06-am-000"
-  },
-  {
-   "topic": "mind",
-   "kind": "recall",
-   "title": "Quick retrieval: this edition",
-   "body": "Try answering before you peek:\n1. What does Fortran stand for?\n2. Who coined 'desirable difficulties'?\n3. What's Scotland's national animal?\n4. What protects Delhi's iron pillar from rust?\n5. At what time in India does Game 10 begin?",
-   "q": "Can you answer all five from memory?",
-   "a": "1. FORmula TRANslation. 2. Robert Bjork. 3. The unicorn. 4. A thin protective film, helped by high phosphorus in the iron. 5. 19:30.",
-   "edition": "2026-12-05-pm",
-   "order": 30,
-   "id": "2026-12-05-pm-030"
-  },
-  {
-   "topic": "facts",
-   "kind": "fact",
-   "title": "Pencils never had lead",
-   "body": "Pencil 'lead' is graphite mixed with clay. When a large deposit of very pure graphite was found at Borrowdale in England's Lake District in the 1500s, people thought it was a kind of lead and called it plumbago, 'lead ore'. The name stuck, though no lead has ever been involved.",
-   "hook": "Wonder: what other everyday words are fossils of old mistakes?",
-   "edition": "2026-12-05-pm",
-   "order": 29,
-   "id": "2026-12-05-pm-029"
-  },
-  {
-   "topic": "writing",
-   "kind": "poem",
-   "title": "Saturday evening, the streetlights",
-   "body": "They come on one by one,\nnot all at once,\nas if each lamp\nwere checking with its neighbour:\nis it time?\nYes, it's time.\nThe street lets out a breath of amber.",
-   "edition": "2026-12-05-pm",
-   "order": 28,
-   "id": "2026-12-05-pm-028"
-  },
-  {
-   "topic": "ai",
-   "kind": "idea",
-   "title": "One worked example beats three rules",
-   "body": "Describing a format in rules ('use short headings, keep bullets parallel, end with a summary') leaves room for interpretation. Pasting one finished example of what you want, and saying 'like this', usually gets closer on the first try. If you have a good past output, it's often the best instruction you can give an agent.",
-   "hook": "Wonder: which of your saved outputs would make the best example to hand an agent?",
-   "edition": "2026-12-05-pm",
-   "order": 27,
-   "id": "2026-12-05-pm-027"
-  },
-  {
-   "topic": "wisdom",
-   "kind": "quote",
-   "title": "In our power",
-   "body": "Of things some are in our power, and others are not.",
-   "who": "Epictetus, Enchiridion 1 (tr. George Long)",
-   "edition": "2026-12-05-pm",
-   "order": 26,
-   "id": "2026-12-05-pm-026"
-  },
-  {
-   "topic": "craft",
-   "kind": "idea",
-   "title": "Dead-letter queues: a shelf for stuck messages",
-   "body": "Some messages will fail no matter how often you retry them: a malformed payload, a missing customer ID. Rather than retrying forever and blocking the queue, move a message to a dead-letter queue after a few attempts. The main flow keeps moving, and the stuck messages wait on their own shelf, where a person or a script can inspect, fix and replay them.",
-   "q": "Where does a message go after it fails too many retries?",
-   "a": "To a dead-letter queue, for inspection and replay.",
-   "edition": "2026-12-05-pm",
-   "order": 25,
-   "id": "2026-12-05-pm-025"
-  },
-  {
-   "topic": "chess",
-   "kind": "news",
-   "title": "December's rating list",
-   "body": "FIDE's December 2026 rating list is out. Magnus Carlsen stays on top at 2804, with Fabiano Caruana and Hikaru Nakamura level on 2792 and Javokhir Sindarov fourth at 2782. Wei Yi completes the top five on 2758. This month's list also counted the 45-minute 'Fast Classic' games from Budapest toward classical ratings.",
-   "q": "Who is fourth on the December 2026 FIDE list?",
-   "a": "Javokhir Sindarov, 2782.",
-   "source": {
-    "name": "ChessBase",
-    "url": "https://en.chessbase.com/post/fide-ratings-december-2026"
-   },
-   "edition": "2026-12-05-pm",
-   "order": 24,
-   "id": "2026-12-05-pm-024"
-  },
-  {
-   "topic": "computing",
-   "kind": "fact",
-   "title": "The first website ran on a NeXT",
-   "body": "In March 1989 Tim Berners-Lee at CERN wrote a proposal for linking documents across computers; his manager Mike Sendall scribbled 'vague but exciting' on it. By the end of 1990 the first web server was running at CERN on a NeXT computer, and the first web page explained what the World Wide Web was and how to use it. Its address, info.cern.ch, still works.",
-   "q": "What did Mike Sendall write on Berners-Lee's proposal?",
-   "a": "'Vague but exciting'.",
-   "edition": "2026-12-05-pm",
-   "order": 23,
-   "id": "2026-12-05-pm-023"
-  },
-  {
-   "topic": "space",
-   "kind": "news",
-   "title": "Hubble's sea of bulge stars",
-   "body": "NASA has shared a Hubble image, taken on 25 November, of a crowded field of stars toward the Milky Way's central bulge, glowing in many colours. It belongs to a survey that will help astronomers make sense of future observations by the Nancy Grace Roman Space Telescope, which will study this same region to characterise its stars and search for planets.",
-   "hook": "Wonder: how many of those tiny coloured dots have planets of their own?",
-   "source": {
-    "name": "NASA",
-    "url": "https://www.nasa.gov/image-article/hubble-spots-sea-of-stars/"
-   },
-   "edition": "2026-12-05-pm",
-   "order": 22,
-   "id": "2026-12-05-pm-022"
-  },
-  {
-   "topic": "writing",
-   "kind": "idea",
-   "title": "Plant it early, pay it off late",
-   "body": "If something matters at the end of a story, let the reader glimpse it early, in passing, while their attention is elsewhere: the spare key, the old song, the scar on a hand. When it returns, the ending feels earned rather than convenient. The reverse also holds: anything you linger on early will make readers expect it to matter.",
-   "q": "Why mention an important object early but lightly?",
-   "a": "So its later return feels earned, not convenient.",
-   "edition": "2026-12-05-pm",
-   "order": 21,
-   "id": "2026-12-05-pm-021"
-  },
-  {
-   "topic": "adhd",
-   "kind": "tip",
-   "title": "Give the task a 'done for today' line",
-   "body": "Open-ended tasks can feel endless, which makes them hard to start. Before you begin, write one line saying where today's session stops: 'draft the first two sections' or 'sort the top shelf only'. Reaching it counts as a finished day, even if the whole project isn't. Stopping at a line you chose also makes it easier to pick up tomorrow.",
-   "hook": "Wonder: what's a small, clear stopping point for the thing you've been avoiding?",
-   "edition": "2026-12-05-pm",
-   "order": 20,
-   "id": "2026-12-05-pm-020"
-  },
-  {
-   "topic": "history",
-   "kind": "fact",
-   "title": "Madhava's endless sums",
-   "body": "Around 1400, Madhava of Sangamagrama in Kerala worked out infinite series for π, sine and cosine, including π/4 = 1 − 1/3 + 1/5 − 1/7 + …. He founded the Kerala school of astronomy and mathematics, and his results survive through students' texts such as Jyeṣṭhadeva's Yuktibhāṣā, written in Malayalam. European mathematicians found the same series about 250 years later.",
-   "q": "Which series for π is linked to Madhava?",
-   "a": "π/4 = 1 − 1/3 + 1/5 − 1/7 + … (the Madhava–Leibniz series).",
-   "edition": "2026-12-05-pm",
-   "order": 19,
-   "id": "2026-12-05-pm-019"
-  },
-  {
-   "topic": "ai",
-   "kind": "news",
-   "title": "AI tools that never leave your browser",
-   "body": "A developer has shared a free set of AI tools that run entirely inside the browser using WebGPU, so your files are never uploaded anywhere. The set covers image editing, background removal, upscaling, format conversion, audio transcription, text-to-speech, separating vocals and reducing noise. It's a small sign of how much useful AI can now run on an ordinary laptop's graphics chip.",
-   "q": "Which browser technology lets these tools run on your own GPU?",
-   "a": "WebGPU.",
-   "source": {
-    "name": "Daily AI Report, 5 Dec 2026",
-    "url": "https://dailyai.report/archive/2026-12-05"
-   },
-   "edition": "2026-12-05-pm",
-   "order": 18,
-   "id": "2026-12-05-pm-018"
-  },
-  {
-   "topic": "mind",
-   "kind": "fact",
-   "title": "The Moon illusion",
-   "body": "A full Moon rising over the horizon looks enormous, yet if you measure it, it's the same size as when it's high in the sky; it's even very slightly farther away. The air isn't magnifying it. The effect happens in the brain, and scientists still debate exactly why, though the nearby trees and rooftops seem to play a part in how big we judge it.",
-   "hook": "Wonder: next full Moon, does the illusion fade if you look at it upside down between your legs?",
-   "edition": "2026-12-05-pm",
-   "order": 17,
-   "id": "2026-12-05-pm-017"
-  },
-  {
-   "topic": "facts",
-   "kind": "fact",
-   "title": "Bananas curve towards the sky",
-   "body": "Bananas start growing pointing down along the hanging bunch, then bend upwards as they develop, turning away from gravity and towards the light. That's why they have their familiar curve. Botanists call growing against gravity negative geotropism.",
-   "q": "Why are bananas curved?",
-   "a": "They bend upward as they grow, away from gravity and towards light (negative geotropism).",
-   "edition": "2026-12-05-pm",
-   "order": 16,
-   "id": "2026-12-05-pm-016"
-  },
-  {
-   "topic": "craft",
-   "kind": "tip",
-   "title": "Java 11: the built-in HttpClient",
-   "body": "Since Java 11, java.net.http.HttpClient is part of the standard library. Build a client once, then send requests: client.send(request, BodyHandlers.ofString()) for a blocking call, or sendAsync(...) for a CompletableFuture. It speaks HTTP/2 when the server allows it. For many small services, it means one less dependency.",
-   "q": "Which method gives you a CompletableFuture instead of blocking?",
-   "a": "sendAsync.",
-   "edition": "2026-12-05-pm",
-   "order": 15,
-   "id": "2026-12-05-pm-015"
-  },
-  {
-   "topic": "chess",
-   "kind": "idea",
-   "title": "The square of the pawn",
-   "body": "Can a lone king catch a passed pawn? Draw an imaginary square: one side runs from the pawn to its promotion square, and the square extends sideways from there. If the defending king can step inside that square on its move, it catches the pawn. If not, the pawn queens. One catch: a pawn still on its starting rank can jump two squares, so count it as if it already stood one rank further.",
-   "q": "How do you adjust the square for a pawn on its starting rank?",
-   "a": "Draw it as if the pawn were one rank further up, because of the double step.",
-   "edition": "2026-12-05-pm",
-   "order": 14,
-   "id": "2026-12-05-pm-014"
-  },
-  {
-   "topic": "writing",
-   "kind": "story",
-   "title": "The lighthouse library",
-   "body": "The lighthouse keeper had read every book on the island twice. So each autumn he left one on the rocks, wrapped in oilcloth, with a note: take this, leave another. By spring there was always something new: a cookbook, a tide table, once a child's drawing of the lighthouse with far too many windows. He pinned that one by the lamp. It was, he decided, the best book of the year.",
-   "edition": "2026-12-05-pm",
-   "order": 13,
-   "id": "2026-12-05-pm-013"
   }
  ]
 }
