@@ -1,6 +1,353 @@
 {
- "updated": "2026-12-19T17:19:20+00:00",
+ "updated": "2026-12-20T02:19:16+00:00",
  "items": [
+  {
+   "topic": "mind",
+   "kind": "recall",
+   "title": "Quick retrieval: this edition",
+   "body": "Try these from memory:\n1. How many neighbours does a starling follow?\n2. What did the Gwalior zero help to count?\n3. In a skewer, which piece stands in front?\n4. What does Files.mismatch return when two files are the same?\n5. Where did Konrad Zuse build his first computer?",
+   "q": "What did the woman say the faulty box was doing?",
+   "a": "Saying goodnight.",
+   "edition": "2026-12-20-am",
+   "order": 30,
+   "id": "2026-12-20-am-030"
+  },
+  {
+   "topic": "writing",
+   "kind": "poem",
+   "title": "Haiku: Sunday, unhurried",
+   "body": "Sunday newspaper —\nthe crossword's one empty square\nleft for the evening",
+   "who": "Original",
+   "edition": "2026-12-20-am",
+   "order": 29,
+   "id": "2026-12-20-am-029"
+  },
+  {
+   "topic": "ai",
+   "kind": "idea",
+   "title": "Why a model can stumble over spelling",
+   "body": "A language model doesn't usually see letters. Text is first cut into chunks called tokens, often whole words or pieces of words, and each becomes a number. \"Strawberry\" might arrive as two or three chunks, with its letters tucked out of sight. So counting letters means recalling how a chunk is spelled, not looking at it. If the count matters, ask the model to write a line of code instead.",
+   "q": "Why is letter-counting awkward for a language model?",
+   "a": "It sees tokens, which are chunks of text, rather than individual letters.",
+   "edition": "2026-12-20-am",
+   "order": 28,
+   "id": "2026-12-20-am-028"
+  },
+  {
+   "topic": "facts",
+   "kind": "fact",
+   "title": "Snakes and ladders was once about living well",
+   "body": "The board game came from India, where versions called gyan chaupar were played for centuries. The squares had names. Ladders rose from virtues such as generosity, and snakes slid down from faults such as vanity. The last square was liberation. When the game reached Victorian Britain the morals were adapted, and later they mostly faded. The dice, snakes and ladders stayed.",
+   "hook": "If you drew your own board, what would the longest ladder be called?",
+   "edition": "2026-12-20-am",
+   "order": 27,
+   "id": "2026-12-20-am-027"
+  },
+  {
+   "topic": "wisdom",
+   "kind": "quote",
+   "title": "Choose the unbeatable word",
+   "body": "Speak a word only when you know there is no other that could better it.",
+   "who": "Thirukkural 645 (own rendering)",
+   "hook": "Which word in your last message could be swapped for a truer one?",
+   "edition": "2026-12-20-am",
+   "order": 26,
+   "id": "2026-12-20-am-026"
+  },
+  {
+   "topic": "chess",
+   "kind": "fact",
+   "title": "Elo is a person, not an acronym",
+   "body": "Chess ratings are called Elo after Arpad Elo, a Hungarian-born physics professor in Milwaukee and a strong player himself. His idea was to treat a rating as a prediction. The gap between two players gives an expected score. Do better than expected and you gain points, do worse and you lose some. So beating someone far below you barely moves the number, because it told us little that was new.",
+   "q": "Why does beating a much lower-rated player gain you so little?",
+   "a": "The result was already expected, so it adds little new information.",
+   "edition": "2026-12-20-am",
+   "order": 25,
+   "id": "2026-12-20-am-025"
+  },
+  {
+   "topic": "ai",
+   "kind": "tip",
+   "title": "Ask the agent to leave a note for the next one",
+   "body": "A fresh session starts with no idea what the last one learned. Before you close a long task, ask for a short handover: what is done, what was tried and dropped, and what comes next. The middle part is the one people forget, and it stops the next session walking down the same dead end. Keep it to half a page, and read it once yourself.",
+   "hook": "What would you want to know if you had to pick this up cold?",
+   "edition": "2026-12-20-am",
+   "order": 24,
+   "id": "2026-12-20-am-024"
+  },
+  {
+   "topic": "craft",
+   "kind": "idea",
+   "title": "CRDTs: edits that agree in any order",
+   "body": "Two people edit offline, then reconnect. Who wins? A conflict-free replicated data type avoids the question by merging so that order doesn't matter. Take a counter. Each device keeps its own tally, and a merge takes the larger value for each device. The total is the sum. Merge twice, or in any order, and the answer is the same. The cost is some extra bookkeeping.",
+   "q": "Why can a CRDT counter be merged twice without harm?",
+   "a": "It takes the larger tally for each device, so repeating the merge changes nothing.",
+   "edition": "2026-12-20-am",
+   "order": 23,
+   "id": "2026-12-20-am-023"
+  },
+  {
+   "topic": "history",
+   "kind": "fact",
+   "title": "A zero in a garden record",
+   "body": "In a small temple on the way up to Gwalior fort, an inscription from 876 CE records gifts to the temple. One is a piece of land for a flower garden, 270 hastas long. Another is fifty garlands a day. Both numbers are written with a small round zero, much like ours. It is one of the oldest firmly dated zeros of this kind in India, and it was put there to keep track of flowers.",
+   "q": "What was the Gwalior zero helping to record?",
+   "a": "A flower garden 270 hastas long, and fifty garlands a day.",
+   "edition": "2026-12-20-am",
+   "order": 22,
+   "id": "2026-12-20-am-022"
+  },
+  {
+   "topic": "adhd",
+   "kind": "tip",
+   "title": "Reset to the start, not to perfect",
+   "body": "Tidying has no natural end, which makes it hard to begin. Try a smaller target: put the space back to where the next task can start. For cooking, that might be a clear counter and a clean pan. For writing, an empty chair and an open notebook. Everything else can stay as it is.",
+   "hook": "What is the least that tomorrow's first task needs?",
+   "edition": "2026-12-20-am",
+   "order": 21,
+   "id": "2026-12-20-am-021"
+  },
+  {
+   "topic": "space",
+   "kind": "news",
+   "title": "Moon shelters built like a puzzle",
+   "body": "How would you build on the Moon without mortar, glue or bolts? A new preprint suggests blocks of baked lunar soil, shaped a little like starfish, that lock together into a pyramid. It would take 361 of them, and 324 would be identical. The result would stand 6.1 metres tall, with about 21 square metres of full headroom. So far it has been tested only in simulation, and the airlock is still an open question.",
+   "source": {
+    "name": "Universe Today",
+    "url": "https://www.universetoday.com/articles/future-moon-bases-could-look-like-ancient-pyramids"
+   },
+   "q": "What holds the blocks together?",
+   "a": "Their interlocking shapes, with no mortar, glue or bolts.",
+   "edition": "2026-12-20-am",
+   "order": 20,
+   "id": "2026-12-20-am-020"
+  },
+  {
+   "topic": "mind",
+   "kind": "fact",
+   "title": "Why a new word is suddenly everywhere",
+   "body": "You learn an unusual word, and within days you meet it three times. The world probably hasn't changed. Your attention now has a hook for that word, so you notice it where you used to slide past. Each sighting also feels like proof. The linguist Arnold Zwicky called this the frequency illusion. It's a pleasant sign that something has been learned.",
+   "hook": "What have you started seeing everywhere lately?",
+   "edition": "2026-12-20-am",
+   "order": 19,
+   "id": "2026-12-20-am-019"
+  },
+  {
+   "topic": "computing",
+   "kind": "fact",
+   "title": "Bluetooth is named after a king",
+   "body": "Harald Gormsson, a tenth-century Danish king nicknamed Bluetooth, is remembered for bringing Danish lands together. In the 1990s, when companies wanted one short-range radio standard for their gadgets, Intel's Jim Kardach suggested his name as a placeholder. The planned replacement names fell through, so it stayed. The logo joins two old runes, the ones for H and B.",
+   "q": "Which two letters are hidden in the Bluetooth logo?",
+   "a": "H and B, for Harald Bluetooth, written as runes.",
+   "edition": "2026-12-20-am",
+   "order": 18,
+   "id": "2026-12-20-am-018"
+  },
+  {
+   "topic": "writing",
+   "kind": "story",
+   "title": "The shelf of nearly",
+   "body": "The carpenter kept a shelf for things that had nearly worked. A stool with one proud leg. A box whose lid sang when it closed. A spoon too deep for soup.\n\nHis apprentice asked why he didn't burn them.\n\n\"Ask the box,\" he said.\n\nA woman came in that week looking for something to keep letters in. She opened the box, closed it, and heard the small note it made. She did it again.\n\n\"It's faulty,\" the apprentice said, being honest.\n\n\"It says goodnight,\" said the woman, and paid for it.\n\nThe carpenter dusted the gap on the shelf and looked hopefully at the spoon.",
+   "who": "Original",
+   "edition": "2026-12-20-am",
+   "order": 17,
+   "id": "2026-12-20-am-017"
+  },
+  {
+   "topic": "facts",
+   "kind": "fact",
+   "title": "There's a word for the unread pile",
+   "body": "Tsundoku is the Japanese word for buying books and letting them pile up unread. It's a pun that goes back to the 19th century: tsunde-oku means to pile things up and leave them for later, and doku is to read. It isn't usually meant as a harsh word. The pile can also be seen as a small map of things you were curious about.",
+   "hook": "Which book in your pile still makes you curious?",
+   "edition": "2026-12-20-am",
+   "order": 16,
+   "id": "2026-12-20-am-016"
+  },
+  {
+   "topic": "ai",
+   "kind": "news",
+   "title": "Making practice and performance match",
+   "body": "When a language model learns by trial and error, one program writes its answers and another does the training. Tiny rounding differences can make them disagree about how likely each word was. A new preprint, IsoExec, makes the two compute identical results. It reports no mismatches across six test workloads, and 4.1% to 28.7% less time per generated token. These are the authors' own early results.",
+   "source": {
+    "name": "Sam on AI",
+    "url": "https://samonai.substack.com/p/ai-brief-december-19-2026"
+   },
+   "hook": "Where do two tools of yours quietly give slightly different answers?",
+   "edition": "2026-12-20-am",
+   "order": 15,
+   "id": "2026-12-20-am-015"
+  },
+  {
+   "topic": "chess",
+   "kind": "idea",
+   "title": "The skewer: a pin turned around",
+   "body": "In a pin, the less valuable piece stands in front and can't safely move. A skewer swaps the order. The valuable piece is in front, it has to step aside, and the piece behind it falls. Only bishops, rooks and queens can do it, because they work along lines. It turns up often in endgames, when a king and a rook land on the same open line.",
+   "q": "How does a skewer differ from a pin?",
+   "a": "In a skewer the more valuable piece is in front, so it moves and exposes the one behind.",
+   "edition": "2026-12-20-am",
+   "order": 14,
+   "id": "2026-12-20-am-014"
+  },
+  {
+   "topic": "craft",
+   "kind": "tip",
+   "title": "Java 12: Files.mismatch finds the first difference",
+   "body": "Files.mismatch(pathA, pathB) compares two files and returns the position of the first byte that differs. If they are identical, it returns -1. If one file is just the beginning of the other, you get the shorter file's length. It saves writing a read loop, and it tells you where the files part ways as well as whether they do.",
+   "q": "What does Files.mismatch return for two identical files?",
+   "a": "-1, because there is no mismatching position.",
+   "edition": "2026-12-20-am",
+   "order": 13,
+   "id": "2026-12-20-am-013"
+  },
+  {
+   "topic": "wisdom",
+   "kind": "quote",
+   "title": "On opinions",
+   "body": "Men are disturbed not by the things which happen, but by the opinions about the things.",
+   "who": "Epictetus, Enchiridion 5 (tr. George Long)",
+   "hook": "What happened today, and what did you add to it?",
+   "edition": "2026-12-20-am",
+   "order": 12,
+   "id": "2026-12-20-am-012"
+  },
+  {
+   "topic": "space",
+   "kind": "idea",
+   "title": "Why stars twinkle and planets mostly don't",
+   "body": "A star is so far away that its light reaches us as a single point. Moving pockets of warm and cool air nudge that point about, and we see a flicker. A planet is close enough to be a tiny disc. Its light comes from many points, whose flickers average out into a steady glow. Try it this evening: Saturn should look calmer than the stars around it. Low near the horizon, though, even a planet can shimmer.",
+   "q": "Why does a planet's light look steadier?",
+   "a": "It is a tiny disc, so many small flickers average out.",
+   "edition": "2026-12-20-am",
+   "order": 11,
+   "id": "2026-12-20-am-011"
+  },
+  {
+   "topic": "writing",
+   "kind": "tip",
+   "title": "Give the title a job",
+   "body": "A title can do more than name the subject. It can carry the setting, the season or the one fact the story shouldn't stop to explain. Call a piece \"The Last Day of the Mango Season\" and the first line needn't mention summer, fruit or endings. Try moving your most awkward line of background up into the title, then see whether the opening breathes.",
+   "hook": "What could your title say so that your first paragraph doesn't have to?",
+   "edition": "2026-12-20-am",
+   "order": 10,
+   "id": "2026-12-20-am-010"
+  },
+  {
+   "topic": "history",
+   "kind": "fact",
+   "title": "The bronze that begins as wax",
+   "body": "Chola bronzes, the dancing Nataraja among them, were made by the lost-wax method. The sculptor shapes the whole figure in wax, then coats it in clay. Heat melts the wax away and leaves a hollow. Molten metal fills it, and the clay is broken to free the figure. So each mould is used only once, and no two pieces are exactly alike. Sculptors in Swamimalai, near Kumbakonam, still work this way.",
+   "q": "Why is every lost-wax bronze one of a kind?",
+   "a": "The wax model melts and the clay mould is broken, so neither can be reused.",
+   "edition": "2026-12-20-am",
+   "order": 9,
+   "id": "2026-12-20-am-009"
+  },
+  {
+   "topic": "ai",
+   "kind": "news",
+   "title": "Proofs written by agents, checked line by line",
+   "body": "Google Research has described a team of AI agents that looks for mathematical proofs, with verified results in several fields. Some were checked in Lean 4, a language where every step must follow from the last or the computer refuses it. Finding a proof can take wandering and luck. Checking one can be mechanical. That gap makes mathematics a good place to let a model guess freely.",
+   "source": {
+    "name": "Rio Rundown",
+    "url": "https://riorundown.substack.com/p/ai-news-dec-19-2026-open-models-and"
+   },
+   "hook": "Where in your own work is checking much easier than finding?",
+   "edition": "2026-12-20-am",
+   "order": 8,
+   "id": "2026-12-20-am-008"
+  },
+  {
+   "topic": "facts",
+   "kind": "fact",
+   "title": "A starling watches about seven neighbours",
+   "body": "A flock of starlings can turn like one piece of cloth, with no leader. Researchers filming flocks over Rome worked out that each bird responds to its nearest six or seven neighbours, however near or far those are. That seems to help the flock hold together as it stretches and squeezes. A huge, smooth shape comes out of many small, local choices.",
+   "q": "What does each starling keep track of?",
+   "a": "Its nearest six or seven neighbours, rather than the whole flock.",
+   "edition": "2026-12-20-am",
+   "order": 7,
+   "id": "2026-12-20-am-007"
+  },
+  {
+   "topic": "mind",
+   "kind": "fact",
+   "title": "Walking helps ideas, not every kind of thinking",
+   "body": "In a 2014 Stanford study, people came up with more uses for everyday objects while walking than while sitting. It worked on a treadmill facing a blank wall, so scenery wasn't the whole story. Some of the benefit lasted after they sat down again. But on puzzles with a single right answer, walking didn't help, and scores dipped slightly.",
+   "q": "Which is the better time for a walk: while finding options, or while checking the one right answer?",
+   "a": "While finding options.",
+   "edition": "2026-12-20-am",
+   "order": 6,
+   "id": "2026-12-20-am-006"
+  },
+  {
+   "topic": "computing",
+   "kind": "fact",
+   "title": "A computer in the living room",
+   "body": "In the late 1930s, a young engineer named Konrad Zuse built a mechanical computer in his parents' Berlin living room. Friends helped cut thousands of thin metal parts by hand. The Z1 worked in binary and read its program from punched film. It jammed often, because all those sliding plates had to move together. The design was ahead of the hardware: binary numbers, a separate memory and floating-point arithmetic were already there.",
+   "hook": "Which of your ideas is only waiting for better parts?",
+   "edition": "2026-12-20-am",
+   "order": 5,
+   "id": "2026-12-20-am-005"
+  },
+  {
+   "topic": "chess",
+   "kind": "news",
+   "title": "Niemann and Tabatabaei share the lead in Shusha",
+   "body": "After the first five rapid rounds of the Gashimov Memorial, Hans Niemann and Amin Tabatabaei were level on 3.5 out of 5, both unbeaten. Raunak Sadhwani, Yagiz Kaan Erdogmus and Aydin Suleymanli were a point behind. Sadhwani won his first game after giving up his queen. The rapid continues today from 4:30 pm IST, with ten rounds of blitz on Monday.",
+   "source": {
+    "name": "ChessBase India",
+    "url": "https://chessbase.in/news/12th-vugar-gashimov-memorial-2026-day-1-report"
+   },
+   "hook": "What would you need to see on the board before letting your queen go?",
+   "edition": "2026-12-20-am",
+   "order": 4,
+   "id": "2026-12-20-am-004"
+  },
+  {
+   "topic": "adhd",
+   "kind": "tip",
+   "title": "Own two of the thing that travels",
+   "body": "If a charger, pair of glasses or notebook is always in the other room, the trouble may not be your memory. One object is doing two jobs. Where it's cheap, keep a second one in the second place and let each stay put. That removes a thing to remember, which is easier than remembering better.",
+   "hook": "Which object do you carry between rooms most often?",
+   "edition": "2026-12-20-am",
+   "order": 3,
+   "id": "2026-12-20-am-003"
+  },
+  {
+   "topic": "craft",
+   "kind": "idea",
+   "title": "The outbox: one write instead of two",
+   "body": "You save an order, then publish an \"order placed\" message. If the app stops between the two, the order exists but nobody hears about it. The outbox pattern writes both the order and the message to the same database, in one transaction. A separate process reads the outbox table and sends what it finds. A message might go out twice, so receivers should cope with repeats. It won't be silently forgotten.",
+   "q": "What makes the outbox pattern safe?",
+   "a": "The data and the message are saved in the same transaction, so you get both or neither.",
+   "edition": "2026-12-20-am",
+   "order": 2,
+   "id": "2026-12-20-am-002"
+  },
+  {
+   "topic": "space",
+   "kind": "news",
+   "title": "A very old star with a puzzling recipe",
+   "body": "Stars that formed early contain very little iron, because iron had to be made inside earlier stars first. DESI 1917, about 14,000 light years away, holds at most a few millionths of the Sun's share. Its lead researcher says it may be more than 13 billion years old, though its birth can't be dated yet. The odd part is its strontium and barium, which are higher than early supernovae alone would explain. One promising idea is that a companion star passed some along.",
+   "source": {
+    "name": "Universe Today",
+    "url": "https://www.universetoday.com/articles/an-ancient-star-with-puzzling-chemical-fingerprints"
+   },
+   "q": "Why does very little iron suggest a star is old?",
+   "a": "Iron is made by stars, so the earliest generations formed before much of it existed.",
+   "edition": "2026-12-20-am",
+   "order": 1,
+   "id": "2026-12-20-am-001"
+  },
+  {
+   "topic": "writing",
+   "kind": "poem",
+   "title": "Sunday, the tiffin box",
+   "body": "The steel box has the day off.\nIts three tiers sit apart on the rack,\nlid, bowl, bowl,\nlike a family reading\nin separate rooms\nwith the doors open.",
+   "who": "Original",
+   "edition": "2026-12-20-am",
+   "order": 0,
+   "id": "2026-12-20-am-000"
+  },
   {
    "topic": "mind",
    "kind": "recall",
@@ -9780,362 +10127,6 @@
    "edition": "2026-12-05-pm",
    "order": 13,
    "id": "2026-12-05-pm-013"
-  },
-  {
-   "topic": "space",
-   "kind": "fact",
-   "title": "Saturn pauses on 11 December",
-   "body": "Saturn has been drifting westward against the stars in its yearly retrograde loop. On 11 December it appears to stand still, then turns back to its usual eastward motion. Nothing is actually stopping: Earth, on its faster inside track, is simply changing the angle we see Saturn from. Jupiter reaches its own stationary point two days later, on 13 December.",
-   "q": "Why do planets seem to stop and reverse?",
-   "a": "Earth's own motion changes our viewing angle as we overtake or round the orbit.",
-   "source": {
-    "name": "Astronomy magazine, December 2026 sky",
-    "url": "https://www.astronomy.com/observing/sky-this-month-december-2026/"
-   },
-   "edition": "2026-12-05-pm",
-   "order": 12,
-   "id": "2026-12-05-pm-012"
-  },
-  {
-   "topic": "wisdom",
-   "kind": "quote",
-   "title": "The sand-well",
-   "body": "Dig a well in the sand, and the deeper you dig, the more water rises. Learn, and the more you learn, the more understanding flows.",
-   "who": "Thirukkural 396 (own rendering)",
-   "edition": "2026-12-05-pm",
-   "order": 11,
-   "id": "2026-12-05-pm-011"
-  },
-  {
-   "topic": "ai",
-   "kind": "news",
-   "title": "Old Linux tools that box in an agent",
-   "body": "A developer's write-up shows that you don't need special AI defences to stop an agent's tool calls from running wild on a machine. Ordinary Linux features do the job: run the tools in a container with no network, a read-only root filesystem, and a seccomp filter that blocks risky system calls. Even if the agent is tricked into running bad code, there's very little it can reach.",
-   "hook": "Wonder: what's the smallest box your own agent tools could live in?",
-   "source": {
-    "name": "Daily AI Report, 5 Dec 2026",
-    "url": "https://dailyai.report/archive/2026-12-05"
-   },
-   "edition": "2026-12-05-pm",
-   "order": 10,
-   "id": "2026-12-05-pm-010"
-  },
-  {
-   "topic": "computing",
-   "kind": "fact",
-   "title": "Fortran, 1957",
-   "body": "In 1957 a team at IBM led by John Backus delivered the first Fortran compiler, for the IBM 704. The name comes from FORmula TRANslation. Many programmers doubted that a machine could turn formulas into code as fast as hand-written assembly, so the team put great effort into optimisation, and the results were good enough to win them over. Fortran is still used for scientific computing today.",
-   "q": "What does the name Fortran stand for?",
-   "a": "FORmula TRANslation.",
-   "edition": "2026-12-05-pm",
-   "order": 9,
-   "id": "2026-12-05-pm-009"
-  },
-  {
-   "topic": "mind",
-   "kind": "idea",
-   "title": "Desirable difficulties",
-   "body": "Robert Bjork coined the phrase 'desirable difficulties' in 1994 for practice that feels harder in the moment but sticks better later: spacing sessions out, mixing problem types, testing yourself instead of rereading. The smooth, easy feeling of rereading is a poor guide to what you'll remember. A little struggle while recalling is often the sign that learning is happening.",
-   "q": "Who coined 'desirable difficulties'?",
-   "a": "Robert Bjork, in 1994.",
-   "edition": "2026-12-05-pm",
-   "order": 8,
-   "id": "2026-12-05-pm-008"
-  },
-  {
-   "topic": "facts",
-   "kind": "fact",
-   "title": "Scotland's national animal is the unicorn",
-   "body": "Scotland's official national animal is the unicorn. It has appeared on Scottish royal arms since the Middle Ages, and today one of the two supporters on the royal coat of arms used in Scotland is a chained unicorn.",
-   "hook": "Wonder: what imaginary creature would you pick to stand for your town?",
-   "edition": "2026-12-05-pm",
-   "order": 7,
-   "id": "2026-12-05-pm-007"
-  },
-  {
-   "topic": "history",
-   "kind": "fact",
-   "title": "The iron pillar that won't rust",
-   "body": "In the Qutb complex in Delhi stands an iron pillar about 7 metres tall, made around 1,600 years ago; its inscription names a king Chandra, usually taken to be the Gupta ruler Chandragupta II. It has barely rusted in all that time. Metallurgists, notably R. Balasubramaniam at IIT Kanpur, traced this to its high phosphorus content, which helps a thin, tight protective film form on the surface.",
-   "hook": "Wonder: how did smiths 1,600 years ago forge six tonnes of iron in one piece?",
-   "edition": "2026-12-05-pm",
-   "order": 6,
-   "id": "2026-12-05-pm-006"
-  },
-  {
-   "topic": "craft",
-   "kind": "idea",
-   "title": "Cache stampedes and request coalescing",
-   "body": "When a popular cache entry expires, hundreds of requests can miss at once and all rush to the database for the same value. That's a cache stampede. The fix is request coalescing: the first miss fetches the value, and everyone else who asks for that key in the meantime waits for that one result instead of starting their own. Go calls its helper singleflight; in Java, a ConcurrentHashMap of CompletableFutures does the same job.",
-   "q": "What does request coalescing do on a cache miss?",
-   "a": "Lets one request fetch the value while others for the same key wait and share the result.",
-   "edition": "2026-12-05-pm",
-   "order": 5,
-   "id": "2026-12-05-pm-005"
-  },
-  {
-   "topic": "adhd",
-   "kind": "tip",
-   "title": "Write it as 'when…, then…'",
-   "body": "A plain goal ('do the expense form') waits for a moment of willpower. An if-then plan borrows a cue that already happens: 'When I put my coffee mug down after lunch, then I open the expense form.' Psychologist Peter Gollwitzer called these implementation intentions, and many studies find they help people follow through. Pick a cue you're sure to meet, and keep the 'then' tiny.",
-   "q": "What's the name for 'when X, then I'll do Y' plans?",
-   "a": "Implementation intentions.",
-   "edition": "2026-12-05-pm",
-   "order": 4,
-   "id": "2026-12-05-pm-004"
-  },
-  {
-   "topic": "space",
-   "kind": "news",
-   "title": "A Webb nebula hiding behind Carina",
-   "body": "In this month's ESA/Webb Picture of the Month, released 3 December, astronomers point out a small red planetary nebula that probably lies behind the Carina Nebula. Its tidy bowtie shape, two pointed ridges of gas with a small star at the centre, gives it away as the shed outer layers of an ageing star rather than part of Carina's star-forming clouds, which sit about 7,500 light-years away.",
-   "q": "What gave the small nebula away as a planetary nebula?",
-   "a": "Its symmetric, bowtie (bipolar) shape around a single central star.",
-   "source": {
-    "name": "ESA/Webb Picture of the Month",
-    "url": "https://esawebb.org/images/potm/archive/year/2026/"
-   },
-   "edition": "2026-12-05-pm",
-   "order": 3,
-   "id": "2026-12-05-pm-003"
-  },
-  {
-   "topic": "writing",
-   "kind": "poem",
-   "title": "Rest day",
-   "body": "No clocks are pressed today.\nThe pieces sleep in their box,\nkings lying down beside pawns,\nall of them equal in the dark.\nTomorrow they will stand and argue.\nTonight the board is only wood.",
-   "edition": "2026-12-05-pm",
-   "order": 2,
-   "id": "2026-12-05-pm-002"
-  },
-  {
-   "topic": "ai",
-   "kind": "news",
-   "title": "IBM's continued-fraction layers",
-   "body": "IBM Research has open-sourced CoFrNets, a PyTorch library that replaces some feed-forward or attention layers with layers built from continued fractions, the old mathematical form a + 1/(b + 1/(c + …)). IBM reports 30–50% fewer parameters with matching performance on GPT-2, Llama 3 and Mamba-2 setups. A trick with continuant polynomials keeps it to one division per layer, which helps training stay stable.",
-   "hook": "Wonder: which other old corner of mathematics is waiting for its turn inside a neural network?",
-   "source": {
-    "name": "Daily AI Report, 5 Dec 2026",
-    "url": "https://dailyai.report/archive/2026-12-05"
-   },
-   "edition": "2026-12-05-pm",
-   "order": 1,
-   "id": "2026-12-05-pm-001"
-  },
-  {
-   "topic": "chess",
-   "kind": "news",
-   "title": "Geneva: Game 10 tomorrow, Gukesh with White",
-   "body": "Saturday is a rest day in the world championship match. Play resumes on Sunday 6 December with Game 10 at 15:00 Geneva time, which is 19:30 in India, and Gukesh has the white pieces. Sindarov leads 5.5–3.5 after nine games. The match is scheduled for 14 classical games, and the first player to 7.5 points wins.",
-   "q": "How many points does a player need to win the 14-game match outright?",
-   "a": "7.5.",
-   "source": {
-    "name": "Gukesh vs Sindarov schedule",
-    "url": "https://gukeshvssindarov.com/en/games/"
-   },
-   "edition": "2026-12-05-pm",
-   "order": 0,
-   "id": "2026-12-05-pm-000"
-  },
-  {
-   "topic": "mind",
-   "kind": "recall",
-   "title": "Quick retrieval: this edition",
-   "body": "Try answering before you peek:\n1. Who proposed dual coding?\n2. What does Kuruntokai mean?\n3. Which pawn push drives the minority attack?\n4. Which keyword lists a sealed class's subclasses?\n5. About how fast do most of Tycho's outer filaments move?",
-   "a": "1. Allan Paivio. 2. 'Collection of short poems'. 3. b4–b5. 4. permits. 5. About 8 million km/h.",
-   "q": "Can you answer all five from memory?",
-   "edition": "2026-12-05-am",
-   "order": 30,
-   "id": "2026-12-05-am-030"
-  },
-  {
-   "topic": "ai",
-   "kind": "idea",
-   "title": "Give the agent the 'why'",
-   "body": "'Add a retry to this call' gets you a retry. 'This call fails when the network blips; users shouldn't notice' gets you a retry plus backoff, a sensible limit, and maybe a question about idempotency. When an agent knows the goal behind a task, it can make better small choices and tell you when your suggested fix isn't the best route.",
-   "q": "Why tell an agent the reason behind a task?",
-   "a": "So it can make better small decisions and flag a better route.",
-   "edition": "2026-12-05-am",
-   "order": 29,
-   "id": "2026-12-05-am-029"
-  },
-  {
-   "topic": "writing",
-   "kind": "poem",
-   "title": "Night, the moth at the window",
-   "body": "It knocks, soft as a question,\nagainst the lit glass.\nI switch the lamp off.\nOutside, the moon\nhas been waiting all along\nto be the brighter thing.",
-   "edition": "2026-12-05-am",
-   "order": 28,
-   "id": "2026-12-05-am-028"
-  },
-  {
-   "topic": "facts",
-   "kind": "fact",
-   "title": "The Eiffel Tower grows in summer",
-   "body": "The Eiffel Tower is made of wrought iron, and iron expands as it warms. On a hot summer day the tower can stand several centimetres taller than in winter, and the side facing the sun expands more, so the top leans very slightly away from it.",
-   "hook": "Wonder: what else around you is quietly changing size with the seasons?",
-   "edition": "2026-12-05-am",
-   "order": 27,
-   "id": "2026-12-05-am-027"
-  },
-  {
-   "topic": "craft",
-   "kind": "tip",
-   "title": "Java 17: sealed classes",
-   "body": "A sealed class or interface lists exactly who may extend it: sealed interface Shape permits Circle, Square {}. Each permitted subclass must be final, sealed or non-sealed. You get a closed set of types the compiler knows about, which is handy for modelling things like payment states, where an unexpected new subtype would be a bug.",
-   "q": "Which keyword names the allowed subclasses of a sealed type?",
-   "a": "permits.",
-   "edition": "2026-12-05-am",
-   "order": 26,
-   "id": "2026-12-05-am-026"
-  },
-  {
-   "topic": "wisdom",
-   "kind": "quote",
-   "title": "Ripe fruit",
-   "body": "To speak harsh words when sweet ones are at hand is like picking unripe fruit when ripe fruit is there for the taking.",
-   "who": "Thirukkural 100 (own rendering)",
-   "edition": "2026-12-05-am",
-   "order": 25,
-   "id": "2026-12-05-am-025"
-  },
-  {
-   "topic": "space",
-   "kind": "news",
-   "title": "A telescope Galileo may have made",
-   "body": "Historian José María Moreno Madrid of the University of Limerick studied a 1666 Latin manuscript by the Dominican friar Ignacio Muñoz. It describes and draws a four-lens telescope that Muñoz said was made by Galileo. Four-lens designs are otherwise known from about 1643, so if the label is right, Galileo was experimenting with them by 1630. No surviving telescope can yet be tied to this one.",
-   "q": "Roughly when are four-lens telescopes otherwise first known?",
-   "a": "Around 1643–1645; the manuscript suggests by 1630.",
-   "source": {
-    "name": "ScienceDaily (University of Limerick)",
-    "url": "https://www.sciencedaily.com/releases/2026/11/261129061051.htm"
-   },
-   "edition": "2026-12-05-am",
-   "order": 24,
-   "id": "2026-12-05-am-024"
-  },
-  {
-   "topic": "computing",
-   "kind": "fact",
-   "title": "'Just a hobby': Linux, 1991",
-   "body": "On 25 August 1991, a Finnish student named Linus Torvalds posted to a Usenet group that he was making a free operating system for 386 PCs, adding that it was just a hobby and wouldn't be big and professional. Version 0.01 was released a few weeks later. That hobby now runs most of the world's servers, and Android phones too.",
-   "hook": "Wonder: which of your small projects might outgrow its description?",
-   "edition": "2026-12-05-am",
-   "order": 23,
-   "id": "2026-12-05-am-023"
-  },
-  {
-   "topic": "chess",
-   "kind": "idea",
-   "title": "The minority attack",
-   "body": "In some structures, like the Queen's Gambit Exchange, White has two queenside pawns against Black's three. It sounds backwards, but White can advance the smaller group (b4–b5) to trade pawns and leave Black with a weak, isolated or backward pawn to aim at. Fewer pawns, used as a battering ram, create a lasting target.",
-   "q": "In the classic minority attack, which pawn push does White aim for?",
-   "a": "b4–b5, to break up Black's queenside pawns.",
-   "edition": "2026-12-05-am",
-   "order": 22,
-   "id": "2026-12-05-am-022"
-  },
-  {
-   "topic": "mind",
-   "kind": "fact",
-   "title": "Sleep sorts the day's learning",
-   "body": "In 1924 John Jenkins and Karl Dallenbach had people learn nonsense syllables, then either sleep or stay awake. After the same number of hours, those who had slept remembered more. Later research suggests sleep helps settle new memories. A gentle takeaway: a review in the evening, then rest, is a good pairing.",
-   "hook": "Wonder: what will your sleep be sorting tonight?",
-   "edition": "2026-12-05-am",
-   "order": 21,
-   "id": "2026-12-05-am-021"
-  },
-  {
-   "topic": "writing",
-   "kind": "idea",
-   "title": "Let what's unsaid carry the scene",
-   "body": "People rarely say the thing that matters most. A couple arguing about whose turn it is to buy milk may really be arguing about being noticed. Write the surface talk, the milk, and let one small detail, a pause, a door closed a little too gently, hint at what's underneath. The reader feels clever for catching it.",
-   "q": "In a subtext scene, what does the dialogue talk about?",
-   "a": "The surface topic; small details hint at the real one.",
-   "edition": "2026-12-05-am",
-   "order": 20,
-   "id": "2026-12-05-am-020"
-  },
-  {
-   "topic": "facts",
-   "kind": "fact",
-   "title": "Hummingbirds can fly backwards",
-   "body": "Hummingbirds can hover in place and even fly backwards. Their wings swivel at the shoulder and trace a sideways figure-eight, so they make lift on both the forward and the back stroke, more like an insect than a typical bird.",
-   "q": "Why can a hummingbird make lift on both wing strokes?",
-   "a": "Its wings swivel at the shoulder and trace a figure-eight.",
-   "edition": "2026-12-05-am",
-   "order": 19,
-   "id": "2026-12-05-am-019"
-  },
-  {
-   "topic": "ai",
-   "kind": "news",
-   "title": "Pillowfort: games from a sentence",
-   "body": "Google Labs launched Pillowfort, a browser canvas where you describe a game in words and it builds a playable 2D or 3D version using the Gemini 4 family. It is a free preview in seven countries, India among them.",
-   "hook": "Wonder: what's the smallest game you'd describe, just to see what it makes?",
-   "source": {
-    "name": "SiliconANGLE",
-    "url": "https://siliconangle.com/2026/12/03/google-launches-pillowfort-a-browser-based-ai-canvas-for-building-2d-and-3d-games/"
-   },
-   "edition": "2026-12-05-am",
-   "order": 18,
-   "id": "2026-12-05-am-018"
-  },
-  {
-   "topic": "history",
-   "kind": "fact",
-   "title": "Kuruntokai, a book of very short poems",
-   "body": "Kuruntokai is one of the eight anthologies of Sangam Tamil poetry. Its name means 'collection of short poems': about four hundred love poems, most just four to eight lines long. Each one catches a single moment, a voice speaking to a friend, a mother, or a lover, with the landscape quietly carrying the mood.",
-   "q": "What does the name Kuruntokai mean?",
-   "a": "'Collection of short poems'.",
-   "edition": "2026-12-05-am",
-   "order": 17,
-   "id": "2026-12-05-am-017"
-  },
-  {
-   "topic": "adhd",
-   "kind": "tip",
-   "title": "Keep a 'for our next chat' list",
-   "body": "When a thought pops up for someone you'll see later, a colleague, a friend, your manager, add it to a running note under their name. You stop holding it in your head, you don't have to interrupt them right now, and the next conversation starts with your questions ready.",
-   "hook": "Wonder: how many thoughts are you currently holding just so you don't forget them?",
-   "edition": "2026-12-05-am",
-   "order": 16,
-   "id": "2026-12-05-am-016"
-  },
-  {
-   "topic": "craft",
-   "kind": "tip",
-   "title": "Java 12: String.indent and transform",
-   "body": "Java 12 added two small String helpers. indent(n) adds n spaces to the start of every line (or removes them if n is negative) and normalises line endings. transform(f) passes the string to any function and returns the result, so you can keep a chain reading left to right: text.strip().transform(this::wrap).indent(4).",
-   "q": "What does String.indent(-2) do?",
-   "a": "Removes up to two leading spaces from each line.",
-   "edition": "2026-12-05-am",
-   "order": 15,
-   "id": "2026-12-05-am-015"
-  },
-  {
-   "topic": "space",
-   "kind": "fact",
-   "title": "Mars slips past Jupiter on 16 December",
-   "body": "Mars and Jupiter have been sharing the morning sky. Around 16 December, Mars passes Jupiter, the two drawing close in the sky before Mars moves on. Jupiter is the brighter, creamy-white one; Mars is smaller and orange. They are not really near each other: they only line up from where we stand.",
-   "hook": "Wonder: if you stood on Mars that morning, where would Jupiter be?",
-   "source": {
-    "name": "The Orkney News: The Sky Above You, December 2026",
-    "url": "https://theorkneynews.scot/2026/12/02/the-sky-above-you-december-2026/"
-   },
-   "edition": "2026-12-05-am",
-   "order": 14,
-   "id": "2026-12-05-am-014"
-  },
-  {
-   "topic": "wisdom",
-   "kind": "quote",
-   "title": "Not yet what we may be",
-   "body": "We know what we are, but know not what we may be.",
-   "who": "William Shakespeare, Hamlet (Ophelia)",
-   "edition": "2026-12-05-am",
-   "order": 13,
-   "id": "2026-12-05-am-013"
   }
  ]
 }
