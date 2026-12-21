@@ -1,6 +1,349 @@
 {
- "updated": "2026-12-21T02:20:04+00:00",
+ "updated": "2026-12-21T17:19:59+00:00",
  "items": [
+  {
+   "topic": "writing",
+   "kind": "poem",
+   "title": "Solstice, small hours",
+   "body": "The year's longest night\nisn't in a hurry.\nIt sits by the window\nlike an old uncle\nwho has one more story.\n\nLet it talk.\nFrom tomorrow, a minute at a time,\nthe light will start\nwalking home.",
+   "edition": "2026-12-21-pm",
+   "order": 30,
+   "id": "2026-12-21-pm-030"
+  },
+  {
+   "topic": "ai",
+   "kind": "idea",
+   "title": "Prefer the step you can take back",
+   "body": "From first principles, an agent's risk isn't the number of steps but how many can't be undone. Reading a file costs nothing to reverse. Editing it can be undone with version control. Sending an email or deleting a backup can't. A good habit for agents, and for people: do the reversible work freely, and pause at the one-way doors. Ask the agent to list which of its planned steps are one-way before it starts.",
+   "hook": "Wonder: which one-way doors are in your plans for this week?",
+   "edition": "2026-12-21-pm",
+   "order": 29,
+   "id": "2026-12-21-pm-029"
+  },
+  {
+   "topic": "craft",
+   "kind": "idea",
+   "title": "Sagas: undo instead of rollback",
+   "body": "A booking might touch flights, hotels and payments, each with its own database. One big transaction across all three is slow and fragile. A saga, an idea from a 1987 paper by Hector Garcia-Molina and Kenneth Salem, splits the work into local steps, each with a matching compensating step. Book the flight, book the hotel, charge the card. If the card fails, run the compensations: cancel the hotel, cancel the flight. The system ends consistent, just not instantly.",
+   "q": "In a saga, what happens when a later step fails?",
+   "a": "Compensating steps undo the earlier ones, in reverse order.",
+   "edition": "2026-12-21-pm",
+   "order": 28,
+   "id": "2026-12-21-pm-028"
+  },
+  {
+   "topic": "chess",
+   "kind": "news",
+   "title": "Sargsyan unbeaten in Yerevan",
+   "body": "Shant Sargsyan won the 16th Karen Asrian Memorial, a ten-player rapid event in Yerevan on 17–18 December. He finished undefeated on 7 out of 9, a full point ahead of Zaven Andriasian, with Aram Hakobyan third. The memorial honours Karen Asrian, a three-time Armenian champion.",
+   "hook": "Wonder: in rapid chess, is it harder to win games or to avoid losing any?",
+   "source": {
+    "name": "ChessBase",
+    "url": "https://en.chessbase.com/post/karen-asrian-memorial-2026-report"
+   },
+   "edition": "2026-12-21-pm",
+   "order": 27,
+   "id": "2026-12-21-pm-027"
+  },
+  {
+   "topic": "wisdom",
+   "kind": "quote",
+   "body": "Numbers and letters, the wise say, are the two eyes of all who live.",
+   "who": "Thirukkural 392 (own rendering)",
+   "hook": "Wonder: which of the two eyes would you like to open a little wider this year?",
+   "edition": "2026-12-21-pm",
+   "order": 26,
+   "id": "2026-12-21-pm-026"
+  },
+  {
+   "topic": "facts",
+   "kind": "fact",
+   "title": "The Eiffel Tower grows in summer",
+   "body": "Iron expands when it warms. On a hot summer day, the Eiffel Tower can be up to about 15 centimetres taller than on a cold winter one. The sunny side warms more than the shady side, so the top also leans very slightly away from the Sun and swings back as the day goes on. The tower is simply breathing with the seasons.",
+   "q": "About how much taller can the Eiffel Tower get on a hot day?",
+   "a": "Up to about 15 centimetres.",
+   "edition": "2026-12-21-pm",
+   "order": 25,
+   "id": "2026-12-21-pm-025"
+  },
+  {
+   "topic": "computing",
+   "kind": "fact",
+   "title": "UTF-8 began on a diner placemat",
+   "body": "In September 1992, Ken Thompson and Rob Pike sketched the design of UTF-8 on a placemat in a New Jersey diner. Their trick: plain ASCII stays exactly as it was, one byte each, while other characters use two to four bytes whose first bits announce how long they are. Old English text didn't change at all. Within days it was running in their Plan 9 system, and today almost every web page uses it.",
+   "hook": "Wonder: why does it matter that a byte can tell you whether it starts a character?",
+   "edition": "2026-12-21-pm",
+   "order": 24,
+   "id": "2026-12-21-pm-024"
+  },
+  {
+   "topic": "mind",
+   "kind": "idea",
+   "title": "Two codes are better than one",
+   "body": "In 1971 the psychologist Allan Paivio proposed dual coding theory: the mind keeps words and images in two linked systems. A word like 'elephant' can be stored as a word and as a picture, so there are two ways back to it. Abstract words like 'justice' get only one. That helps explain why concrete words are easier to remember, and why a quick sketch beside your notes can help them stick.",
+   "q": "According to dual coding theory, why is 'elephant' easier to remember than 'justice'?",
+   "a": "It's stored as both a word and an image, giving two routes back.",
+   "edition": "2026-12-21-pm",
+   "order": 23,
+   "id": "2026-12-21-pm-023"
+  },
+  {
+   "topic": "space",
+   "kind": "news",
+   "title": "Two shadows on Jupiter, Christmas Eve",
+   "body": "Sky & Telescope notes that on the night of 23–24 December, the shadows of two moons, Ganymede and Io, will cross Jupiter's face together, from 1:43 to 3:49 a.m. EST, seen from eastern and central North America. In India that falls around midday, so it's one for friends in the Americas. Any small telescope shows a moon's shadow as a crisp black dot on the cloud bands.",
+   "hook": "Wonder: what would the sky look like to someone standing in that shadow on Jupiter?",
+   "source": {
+    "name": "Sky & Telescope",
+    "url": "https://skyandtelescope.org/astronomy-news/observing-news/this-weeks-sky-at-a-glance-december-18-27-2/"
+   },
+   "edition": "2026-12-21-pm",
+   "order": 22,
+   "id": "2026-12-21-pm-022"
+  },
+  {
+   "topic": "history",
+   "kind": "fact",
+   "title": "1,330 couplets, neatly shelved",
+   "body": "The Thirukkural, by Thiruvalluvar, has 1,330 couplets arranged in 133 chapters of exactly ten. They sit in three books: aram (virtue), porul (wealth and public life) and inbam (love). Each kural is a two-line venba with seven metrical feet, four in the first line and three in the second. That tidy shape made it easy to learn by heart, which is how many Tamil children still meet it.",
+   "q": "How many chapters does the Thirukkural have, and how many couplets in each?",
+   "a": "133 chapters of ten couplets each.",
+   "edition": "2026-12-21-pm",
+   "order": 21,
+   "id": "2026-12-21-pm-021"
+  },
+  {
+   "topic": "adhd",
+   "kind": "tip",
+   "title": "Put the phone in another room",
+   "body": "A phone face-down on the desk still asks for attention: part of you keeps checking whether to check it. In a 2017 study by Adrian Ward and colleagues, people did slightly better on attention and memory tasks when their phone was in another room rather than on the desk. Later studies haven't always found the same effect, but the cost of trying is tiny. Twenty minutes, phone in the next room, and see how it feels.",
+   "edition": "2026-12-21-pm",
+   "order": 20,
+   "id": "2026-12-21-pm-020"
+  },
+  {
+   "topic": "chess",
+   "kind": "idea",
+   "title": "The bishop pair",
+   "body": "Keeping both bishops, when your opponent has given up one, is called having the bishop pair. One bishop sees only half the board, the squares of one colour. Two bishops together cover both colours and can sweep long diagonals side by side. In open positions they are usually worth a little more than a bishop and knight, roughly half a pawn by many estimates. Players often trade pawns on purpose to open lines for them.",
+   "q": "Why are two bishops stronger together than apart?",
+   "a": "Each covers one colour; together they cover both.",
+   "edition": "2026-12-21-pm",
+   "order": 19,
+   "id": "2026-12-21-pm-019"
+  },
+  {
+   "topic": "ai",
+   "kind": "news",
+   "title": "A bank lets agents test its own locks",
+   "body": "The UK bank Monzo has described using AI agents for its own security testing, the kind of probing that finds weak spots before anyone else does. The agents run penetration-test style checks, and a safety system keeps every action inside an approved scope. It's a good example of a careful pattern: give agents a real job, but draw the fence first.",
+   "hook": "Wonder: how would you write the rules for a helper that's allowed to try every door?",
+   "source": {
+    "name": "RC Labs Daily (via Hacker News)",
+    "url": "https://daily.rclabs.in/week/2026-W52"
+   },
+   "edition": "2026-12-21-pm",
+   "order": 18,
+   "id": "2026-12-21-pm-018"
+  },
+  {
+   "topic": "writing",
+   "kind": "tip",
+   "title": "Give the reader one smell",
+   "body": "Most drafts are full of sight and a little sound. Smell is the sense writers forget, and it's the one most tied to memory. You don't need many: one smell per scene is plenty. Wet earth after the first rain, a hot iron on cotton, jasmine in a bus. Pick the one that tells us where we are and what time of day it is, and let the reader's own memory do the rest.",
+   "hook": "Wonder: what smell would tell a stranger exactly where you grew up?",
+   "edition": "2026-12-21-pm",
+   "order": 17,
+   "id": "2026-12-21-pm-017"
+  },
+  {
+   "topic": "facts",
+   "kind": "fact",
+   "title": "A banana is a berry; a strawberry isn't",
+   "body": "Botanists call a fruit a berry when it grows from a single flower's ovary and has its seeds inside the flesh. By that rule, bananas, tomatoes, grapes and even aubergines are berries. Strawberries are not: their 'seeds' on the outside are actually tiny fruits, and the red flesh grows from the swollen base of the flower. Raspberries aren't berries either; they're clusters of little fruits.",
+   "q": "Botanically, is a strawberry a berry?",
+   "a": "No. Its true fruits are the tiny 'seeds' on the outside.",
+   "edition": "2026-12-21-pm",
+   "order": 16,
+   "id": "2026-12-21-pm-016"
+  },
+  {
+   "topic": "craft",
+   "kind": "idea",
+   "title": "Cache-aside: the app fetches, the cache remembers",
+   "body": "In the cache-aside pattern, the cache doesn't talk to the database at all. To read, the app checks the cache. On a miss, it reads the database and puts the result in the cache for next time. To write, it updates the database and then deletes the cached copy, so the next read fetches the fresh value. Deleting is safer than updating the cache, because two racing writers can leave a stale value behind if both try to set it.",
+   "hook": "Wonder: why is 'forget it' often safer than 'here's the new value'?",
+   "edition": "2026-12-21-pm",
+   "order": 15,
+   "id": "2026-12-21-pm-015"
+  },
+  {
+   "topic": "space",
+   "kind": "fact",
+   "title": "The pole star takes turns",
+   "body": "Polaris sits almost exactly above Earth's north pole, which is why it seems to stay still while the sky turns. It isn't especially bright: dozens of stars outshine it. And it won't keep the job. Earth's axis wobbles slowly, like a spinning top, tracing a circle about every 26,000 years. Around 2700 BCE, when the first pyramids were built, the pole star was Thuban in Draco. In about 12,000 years, bright Vega will be close to the pole.",
+   "q": "Which star was near the north celestial pole when the early pyramids were built?",
+   "a": "Thuban, in the constellation Draco.",
+   "edition": "2026-12-21-pm",
+   "order": 14,
+   "id": "2026-12-21-pm-014"
+  },
+  {
+   "topic": "wisdom",
+   "kind": "quote",
+   "body": "Very little indeed is necessary for living a happy life.",
+   "who": "Marcus Aurelius, Meditations 7.67 (tr. George Long)",
+   "hook": "Wonder: what are the few things on your own short list?",
+   "edition": "2026-12-21-pm",
+   "order": 13,
+   "id": "2026-12-21-pm-013"
+  },
+  {
+   "topic": "computing",
+   "kind": "fact",
+   "title": "'Just a hobby', 1991",
+   "body": "On 25 August 1991, a Finnish student named Linus Torvalds posted to a newsgroup that he was writing a free operating system, 'just a hobby, won't be big and professional like gnu'. The first version, 0.01, followed in September. Today Linux runs most of the world's servers, every Android phone and all of the world's top supercomputers. Few hobbies have travelled so far.",
+   "q": "In what year did Linus Torvalds announce his 'hobby' operating system?",
+   "a": "1991.",
+   "edition": "2026-12-21-pm",
+   "order": 12,
+   "id": "2026-12-21-pm-012"
+  },
+  {
+   "topic": "mind",
+   "kind": "idea",
+   "title": "Sleep files the day away",
+   "body": "In 1924, John Jenkins and Karl Dallenbach had two people learn lists of nonsense syllables, then tested them after one to eight hours, either awake or asleep. After sleep, they remembered clearly more. The researchers thought sleep simply spared the memories from the day's interference. Later work suggests the sleeping brain also replays and strengthens what was learned. Either way, a review just before bed tends to keep well.",
+   "hook": "Wonder: what would you like tonight's sleep to file away?",
+   "edition": "2026-12-21-pm",
+   "order": 11,
+   "id": "2026-12-21-pm-011"
+  },
+  {
+   "topic": "ai",
+   "kind": "idea",
+   "title": "Greedy is not always best",
+   "body": "A language model gives a probability for every possible next token. Greedy decoding simply takes the top one each time. It's predictable, but it can paint itself into a corner: a likely first word may lead to a dull or repetitive sentence. Sampling picks according to the probabilities, often only among the top few, which adds variety. Neither is 'right'. For code or facts, you usually want the steady choice. For a story, a little chance helps.",
+   "q": "What does greedy decoding do at each step?",
+   "a": "Picks the single most likely next token.",
+   "edition": "2026-12-21-pm",
+   "order": 10,
+   "id": "2026-12-21-pm-010"
+  },
+  {
+   "topic": "writing",
+   "kind": "story",
+   "title": "The tailor's chalk",
+   "body": "Mr. Ilango marked every cloth with the same flat piece of blue chalk. It had worn down to the size of a coin.\n\n'Why not a new one?' his apprentice asked. There was a whole box in the drawer.\n\n'The new ones have corners,' he said. 'Corners argue with the cloth.'\n\nWhen he retired, he left the shop to her, and the coin of chalk on the cutting table.\n\nShe used it until it was gone. Then she opened the box, took out a new piece, and for a week, every evening, rubbed its corners gently against the edge of the table.",
+   "edition": "2026-12-21-pm",
+   "order": 9,
+   "id": "2026-12-21-pm-009"
+  },
+  {
+   "topic": "history",
+   "kind": "fact",
+   "title": "A statue carved from the hill itself",
+   "body": "At Shravanabelagola in Karnataka, the statue of Gommateshwara (Bahubali) is about 17 metres tall and carved from a single block of granite on the top of Vindhyagiri hill. It was made around 983 CE, commissioned by Chavundaraya, a minister of the Western Ganga kings. Roughly every twelve years, at the Mahamastakabhisheka, the statue is bathed from scaffolding with milk, turmeric and flowers.",
+   "q": "Roughly how often is the Mahamastakabhisheka held?",
+   "a": "About every twelve years.",
+   "edition": "2026-12-21-pm",
+   "order": 8,
+   "id": "2026-12-21-pm-008"
+  },
+  {
+   "topic": "chess",
+   "kind": "news",
+   "title": "A 16-year-old closes the Prague series",
+   "body": "Vaclav Finek, 16, beat David Navara 3½–2½ in a six-game rapid match in Prague. It was the last match in a series of the Prague Chess Society that began in 2003, when Navara himself played Viktor Korchnoi. So a story that started with Navara as the young challenger ended with him passing the role to someone new.",
+   "hook": "Wonder: what does a strong player learn from losing to someone half their age?",
+   "source": {
+    "name": "ChessBase",
+    "url": "https://en.chessbase.com/post/match-navara-finek-2026-report"
+   },
+   "edition": "2026-12-21-pm",
+   "order": 7,
+   "id": "2026-12-21-pm-007"
+  },
+  {
+   "topic": "adhd",
+   "kind": "tip",
+   "title": "Bundle the dull thing with a treat",
+   "body": "Pick something you enjoy, like a podcast, a favourite album or a particular tea, and allow it only during a task you tend to avoid. In a 2014 study by Katherine Milkman and colleagues, people who could hear a gripping audiobook only at the gym went noticeably more often, at least for the first weeks. The task gets a little pull of its own, and the treat stays special because it's rationed.",
+   "hook": "Wonder: which small pleasure could you save for your least favourite chore?",
+   "edition": "2026-12-21-pm",
+   "order": 6,
+   "id": "2026-12-21-pm-006"
+  },
+  {
+   "topic": "space",
+   "kind": "news",
+   "title": "Four small satellites timed a solar storm to half an hour",
+   "body": "NASA's PUNCH mission is four small satellites that together watch a wide circle of sky around the Sun. Craig DeForest at the Southwest Research Institute and colleagues used its images of a May 2025 eruption with a playfully named 'ludicrous ice-cream cone' model, a cone with a ball on top. About eight hours ahead, it pinned the arrival at Earth to within roughly 30 minutes. Other forecast models for the same event were off by about five hours on average.",
+   "hook": "Wonder: why might a very simple shape beat a much more detailed model?",
+   "source": {
+    "name": "Universe Today",
+    "url": "https://www.universetoday.com/articles/nasas-new-sun-watching-quartet-just-nailed-a-solar-storm-arrival-time-to-within-30-minutes"
+   },
+   "edition": "2026-12-21-pm",
+   "order": 5,
+   "id": "2026-12-21-pm-005"
+  },
+  {
+   "topic": "craft",
+   "kind": "idea",
+   "title": "Java: orElse always does the work",
+   "body": "Optional.orElse(x) takes a value, so Java works out x before the call, every time:\n\nuser.orElse(loadDefaultUser())   // loads even if user is present\nuser.orElseGet(() -> loadDefaultUser())   // loads only if empty\n\nFor a constant, orElse is fine. For anything that costs something, like a database call or building a big object, orElseGet waits until it's really needed.",
+   "q": "Which Optional method runs its fallback only when the Optional is empty?",
+   "a": "orElseGet, which takes a Supplier.",
+   "edition": "2026-12-21-pm",
+   "order": 4,
+   "id": "2026-12-21-pm-004"
+  },
+  {
+   "topic": "facts",
+   "kind": "fact",
+   "title": "A koala's fingerprints look like ours",
+   "body": "Koalas have fingerprints, with loops and whorls, and they look remarkably like human ones. A 1996 paper in Nature by Maciej Henneberg and colleagues noted that even under a microscope they can be hard to tell apart. Koalas and people are not close relatives, so this is a case of two lineages arriving at a similar answer, probably for the same job: a sure grip and a fine sense of touch.",
+   "q": "Why are koala fingerprints a puzzle for evolution?",
+   "a": "Koalas aren't close relatives of humans, so the likeness evolved separately.",
+   "edition": "2026-12-21-pm",
+   "order": 3,
+   "id": "2026-12-21-pm-003"
+  },
+  {
+   "topic": "ai",
+   "kind": "news",
+   "title": "Answers that arrive as little programs",
+   "body": "OpenAI has written up how it built 'Intelligent UI' in ChatGPT. Instead of plain formatted text, the model writes a small structured answer that a compiler on the server checks and a runtime on your device draws, with a renderer for each platform. The post says sensible defaults cut down how many choices the model has to get right, so training can focus on the reasoning instead of the layout.",
+   "hook": "Wonder: when an answer becomes something you can click, is it still an answer, or a tiny app?",
+   "source": {
+    "name": "Weekly AI digest, DEV Community",
+    "url": "https://dev.to/gksu_demirci_56f752953e7/weekly-ai-digest-21-december-2026-39li"
+   },
+   "edition": "2026-12-21-pm",
+   "order": 2,
+   "id": "2026-12-21-pm-002"
+  },
+  {
+   "topic": "writing",
+   "kind": "poem",
+   "title": "Haiku: longest night",
+   "body": "longest night —\nthe streetlight and I\nboth staying up",
+   "edition": "2026-12-21-pm",
+   "order": 1,
+   "id": "2026-12-21-pm-001"
+  },
+  {
+   "topic": "mind",
+   "kind": "recall",
+   "title": "Quick retrieval: this edition",
+   "body": "Try these from memory:\n1. In Jenkins and Dallenbach's 1924 study, who remembered more: sleepers or wakers?\n2. Which star was the pole star when the pyramids were young?\n3. How many couplets are in the Thirukkural?\n4. What does a saga use instead of rolling back?\n5. Who beat David Navara in Prague?",
+   "q": "Why can Optional.orElse(compute()) waste work?",
+   "a": "compute() runs every time, even when the Optional has a value.",
+   "edition": "2026-12-21-pm",
+   "order": 0,
+   "id": "2026-12-21-pm-000"
+  },
   {
    "topic": "mind",
    "kind": "recall",
@@ -9787,340 +10130,6 @@
    "edition": "2026-12-07-am",
    "order": 14,
    "id": "2026-12-07-am-014"
-  },
-  {
-   "topic": "writing",
-   "kind": "tip",
-   "title": "Try cutting your first paragraph",
-   "body": "Many drafts warm up before they begin: a paragraph of weather, background or throat-clearing. Try deleting the first paragraph and reading from the second. If nothing important is lost, the story now starts where it really starts, and any needed detail can be slipped in later.",
-   "edition": "2026-12-07-am",
-   "order": 13,
-   "id": "2026-12-07-am-013"
-  },
-  {
-   "topic": "space",
-   "kind": "fact",
-   "title": "Sunlight's slow start",
-   "body": "Light leaving the Sun's surface reaches us in about eight minutes, but the energy behind it had a much longer trip. Deep inside the Sun it is absorbed and re-emitted countless times, wandering outward in a zig-zag. Estimates for that journey from the core range from tens of thousands to over a hundred thousand years.",
-   "hook": "Wonder: what was happening on Earth when the energy in today's sunshine set off from the Sun's core?",
-   "edition": "2026-12-07-am",
-   "order": 12,
-   "id": "2026-12-07-am-012"
-  },
-  {
-   "topic": "computing",
-   "kind": "fact",
-   "title": "The Harvard Mark I, 1944",
-   "body": "The Harvard Mark I, designed by Howard Aiken and built by IBM, started work in 1944. It was about 15 metres long, read its instructions from punched paper tape and could do roughly three additions a second. Grace Hopper was one of its first programmers, and the machine kept running until 1959.",
-   "hook": "Wonder: how would your day feel if your computer added three numbers a second?",
-   "edition": "2026-12-07-am",
-   "order": 11,
-   "id": "2026-12-07-am-011"
-  },
-  {
-   "topic": "mind",
-   "kind": "idea",
-   "title": "Mental contrasting",
-   "body": "Psychologist Gabriele Oettingen found that simply picturing a happy outcome can leave people feeling as if they've already arrived. What helps more is mental contrasting: picture the wish, then name the main obstacle inside you, then plan what you'll do when it shows up. Her short version is WOOP: Wish, Outcome, Obstacle, Plan.",
-   "q": "What do the letters in WOOP stand for?",
-   "a": "Wish, Outcome, Obstacle, Plan.",
-   "edition": "2026-12-07-am",
-   "order": 10,
-   "id": "2026-12-07-am-010"
-  },
-  {
-   "topic": "facts",
-   "kind": "fact",
-   "title": "Crows remember faces",
-   "body": "In studies at the University of Washington, researchers wore a particular mask while briefly catching and banding crows. For years afterwards, crows scolded anyone wearing that mask, including birds that had never been caught themselves, while ignoring people in other masks. They seem to learn faces from each other.",
-   "hook": "Wonder: what else might crows be quietly teaching their neighbours?",
-   "edition": "2026-12-07-am",
-   "order": 9,
-   "id": "2026-12-07-am-009"
-  },
-  {
-   "topic": "ai",
-   "kind": "news",
-   "title": "Thinking Machines releases Inkling 2 Mini",
-   "body": "Thinking Machines has released Inkling 2 Mini, an open-weight model that handles more than just text. It has about 26.4 billion parameters and comes under the Apache 2.0 licence, so people can download it, run it on their own hardware and build on it.",
-   "q": "Under which licence was Inkling 2 Mini released?",
-   "a": "Apache 2.0.",
-   "source": {
-    "name": "MarketingProfs AI Update",
-    "url": "https://www.marketingprofs.com/opinions/2026/56500/ai-update-december-4-2026-ai-news-and-views-from-the-past-two-weeks"
-   },
-   "edition": "2026-12-07-am",
-   "order": 8,
-   "id": "2026-12-07-am-008"
-  },
-  {
-   "topic": "history",
-   "kind": "fact",
-   "title": "Gangaikonda Cholapuram",
-   "body": "Around 1035 CE, Rajendra Chola I built a new capital called Gangaikonda Cholapuram, 'the town of the Chola who took the Ganga', after his northern campaign. Its great Shiva temple echoes his father's Big Temple at Thanjavur, with a slightly shorter tower whose gentler curves many visitors find more graceful. The temple is part of the UNESCO 'Great Living Chola Temples' site.",
-   "q": "Which Chola king built Gangaikonda Cholapuram?",
-   "a": "Rajendra Chola I, son of Rajaraja I.",
-   "edition": "2026-12-07-am",
-   "order": 7,
-   "id": "2026-12-07-am-007"
-  },
-  {
-   "topic": "adhd",
-   "kind": "tip",
-   "title": "A five-minute start with permission to stop",
-   "body": "When a task feels heavy, set a timer for five minutes and tell yourself it's genuinely fine to stop when it rings. Often you'll keep going because the hardest part, beginning, is already done. If you do stop, you still made progress and the task is no longer untouched.",
-   "hook": "Wonder: is it the task that feels heavy, or only the first minute of it?",
-   "edition": "2026-12-07-am",
-   "order": 6,
-   "id": "2026-12-07-am-006"
-  },
-  {
-   "topic": "craft",
-   "kind": "idea",
-   "title": "Quorums: R + W > N",
-   "body": "In a store that keeps N copies of each value, a write can wait for W copies to confirm and a read can ask R copies. If R + W > N, every read set overlaps every write set by at least one copy, so a read always touches someone who saw the latest write. With N = 3, picking W = 2 and R = 2 is the classic balance; W = 3, R = 1 makes reads fast and writes slow.",
-   "q": "With 3 replicas and writes confirmed by 2, how many replicas must a read ask to be sure of overlapping?",
-   "a": "2, because 2 + 2 > 3.",
-   "edition": "2026-12-07-am",
-   "order": 5,
-   "id": "2026-12-07-am-005"
-  },
-  {
-   "topic": "writing",
-   "kind": "poem",
-   "title": "Monday, the gate latch",
-   "body": "The latch lifts with its small iron cough,\nthe same note it has made for years.\nSomeone is leaving for the week;\nsomeone else will hear it close\nand know the day has properly begun.",
-   "edition": "2026-12-07-am",
-   "order": 4,
-   "id": "2026-12-07-am-004"
-  },
-  {
-   "topic": "chess",
-   "kind": "news",
-   "title": "Geneva: Game 10 drawn, Game 11 today",
-   "body": "Game 10 in Geneva ended in a draw after 43 moves on Sunday. Gukesh, with White, offered material early and had what commentators called his best winning chances of the match, but Sindarov found his way out and the game finished with a perpetual check. Sindarov leads 6–4 with four games left, and Game 11 is today with Sindarov holding White.",
-   "q": "What's the score in Geneva after ten games?",
-   "a": "Sindarov 6, Gukesh 4.",
-   "source": {
-    "name": "World Chess",
-    "url": "https://worldchess.com/news/gukesh-misses-win-sindarov-world-championship-game-10"
-   },
-   "edition": "2026-12-07-am",
-   "order": 3,
-   "id": "2026-12-07-am-003"
-  },
-  {
-   "topic": "ai",
-   "kind": "news",
-   "title": "Agents lend a hand with a 1984 maths puzzle",
-   "body": "A daily agents digest reports that Google DeepMind's Gemini 4 agents helped work out a case of the Cohen–Lenstra heuristics, a 1984 conjecture about how certain number-theory structures are distributed. The formal proof in the Lean proof assistant hasn't been released yet, so mathematicians are waiting to check it line by line before calling it settled.",
-   "q": "Which proof assistant would let mathematicians check the agents' result step by step?",
-   "a": "Lean.",
-   "source": {
-    "name": "AI Agents Directory",
-    "url": "https://aiagentsdirectory.com/news/ai-agents-see-widespread-adoption-significant-investment-and-evolving-security-needs"
-   },
-   "edition": "2026-12-07-am",
-   "order": 2,
-   "id": "2026-12-07-am-002"
-  },
-  {
-   "topic": "wisdom",
-   "kind": "quote",
-   "title": "Joy lives in the doing",
-   "body": "Things won are done; joy's soul lies in the doing.",
-   "who": "William Shakespeare, Troilus and Cressida",
-   "edition": "2026-12-07-am",
-   "order": 1,
-   "id": "2026-12-07-am-001"
-  },
-  {
-   "topic": "space",
-   "kind": "news",
-   "title": "Roman's first pictures arrive today",
-   "body": "NASA plans to show the first images from the Nancy Grace Roman Space Telescope on Monday 7 December at 3:30 p.m. US Eastern time (about 2:00 a.m. Tuesday in India), live from a science meeting in San Francisco. Roman launched on 30 August on a Falcon Heavy. Its main camera has a 300-megapixel focal plane and was built to survey the sky far faster than Hubble. NASA has only said to expect deep, wide views linked to dark energy, dark matter and planets around other stars.",
-   "hook": "Wonder: what will a 300-megapixel snapshot of the deep sky look like when you zoom all the way in?",
-   "source": {
-    "name": "Telescope Advisor",
-    "url": "https://telescopeadvisor.com/roman-space-telescope-first-images"
-   },
-   "edition": "2026-12-07-am",
-   "order": 0,
-   "id": "2026-12-07-am-000"
-  },
-  {
-   "topic": "mind",
-   "kind": "recall",
-   "title": "Quick retrieval: this edition",
-   "body": "Try to answer from memory before scrolling back: What is Welopōʻai? Where should a rook stand relative to a passed pawn? Who built the Shore Temple? What did the kingfisher change?",
-   "q": "In range sharding, what's the main risk?",
-   "a": "Hot spots, when one range gets most of the traffic.",
-   "edition": "2026-12-06-pm",
-   "order": 30,
-   "id": "2026-12-06-pm-030"
-  },
-  {
-   "topic": "facts",
-   "kind": "fact",
-   "title": "Days on Earth are slowly getting longer",
-   "body": "The Moon's tides act like a gentle brake on Earth's spin. Over the long run, the day grows by roughly two milliseconds per century. Coral growth rings suggest that hundreds of millions of years ago a year held over 400 shorter days.",
-   "q": "What slowly lengthens Earth's day?",
-   "a": "Tidal friction from the Moon.",
-   "edition": "2026-12-06-pm",
-   "order": 29,
-   "id": "2026-12-06-pm-029"
-  },
-  {
-   "topic": "writing",
-   "kind": "poem",
-   "title": "Sunday, the week folded",
-   "body": "I fold the week like a letter\nnot yet sent.\nThe good lines face inward,\nthe smudges too.\nTomorrow I'll open it again\nand find it has a little more room.",
-   "edition": "2026-12-06-pm",
-   "order": 28,
-   "id": "2026-12-06-pm-028"
-  },
-  {
-   "topic": "wisdom",
-   "kind": "quote",
-   "title": "Craving more",
-   "body": "'Tis not the man who has too little, but the man who craves more, that is poor.",
-   "who": "Seneca, Letters to Lucilius, Letter 2 (tr. Gummere)",
-   "edition": "2026-12-06-pm",
-   "order": 27,
-   "id": "2026-12-06-pm-027"
-  },
-  {
-   "topic": "computing",
-   "kind": "fact",
-   "title": "Ctrl-Alt-Delete, an engineer's shortcut",
-   "body": "IBM engineer David Bradley chose Ctrl-Alt-Delete for the original IBM PC around 1981, as a quick restart for developers. He picked keys far apart on purpose, so nobody would press all three by accident.",
-   "q": "Why were Ctrl, Alt and Delete chosen?",
-   "a": "They're hard to press together by accident.",
-   "edition": "2026-12-06-pm",
-   "order": 26,
-   "id": "2026-12-06-pm-026"
-  },
-  {
-   "topic": "ai",
-   "kind": "idea",
-   "title": "Ask for a shape you can check with code",
-   "body": "When an answer will feed another step, ask for named fields, like JSON with 'title', 'date' and 'source'. A small script can then check every field is present before you trust it, instead of eyeballing a paragraph.",
-   "edition": "2026-12-06-pm",
-   "order": 25,
-   "id": "2026-12-06-pm-025"
-  },
-  {
-   "topic": "craft",
-   "kind": "idea",
-   "title": "Java 11: toArray with a constructor",
-   "body": "Since Java 11, list.toArray(String[]::new) creates a correctly sized array in one tidy call. It reads better than toArray(new String[0]), and does the same job.",
-   "q": "What's the Java 11 way to turn a List<String> into a String[]?",
-   "a": "list.toArray(String[]::new)",
-   "edition": "2026-12-06-pm",
-   "order": 24,
-   "id": "2026-12-06-pm-024"
-  },
-  {
-   "topic": "facts",
-   "kind": "fact",
-   "title": "An apron was once a napron",
-   "body": "In Middle English the word was 'napron', related to 'napkin'. People heard 'a napron' as 'an apron', and the n slid over to the article. The same thing happened to 'a nadder', which became 'an adder'.",
-   "hook": "Wonder: which other words lost a letter to their neighbour?",
-   "edition": "2026-12-06-pm",
-   "order": 23,
-   "id": "2026-12-06-pm-023"
-  },
-  {
-   "topic": "chess",
-   "kind": "idea",
-   "title": "Rooks belong behind passed pawns",
-   "body": "Tarrasch's rule: put rooks behind passed pawns, your own or your opponent's. Behind your pawn, the rook gains scope with every step the pawn takes. Behind the enemy pawn, it keeps watch while the pawn's advance only frees it further.",
-   "q": "Where should a rook stand relative to a passed pawn?",
-   "a": "Behind it, for either side's passed pawn.",
-   "edition": "2026-12-06-pm",
-   "order": 22,
-   "id": "2026-12-06-pm-022"
-  },
-  {
-   "topic": "writing",
-   "kind": "idea",
-   "title": "Three in a row, then a twist",
-   "body": "Readers hear a pattern after two items and expect the third to match. Give them two ordinary things and a surprising third: 'She packed a toothbrush, a sweater, and her grandmother's chess set.' The third item carries the character.",
-   "edition": "2026-12-06-pm",
-   "order": 21,
-   "id": "2026-12-06-pm-021"
-  },
-  {
-   "topic": "space",
-   "kind": "fact",
-   "title": "Castor is six stars",
-   "body": "Castor, one of the twin stars of Gemini, looks like a single point. A small telescope splits it into two, and each of those, plus a faint companion, turns out to be a close pair. That makes six stars dancing together, about 51 light-years away.",
-   "q": "How many stars make up Castor?",
-   "a": "Six: three pairs.",
-   "edition": "2026-12-06-pm",
-   "order": 20,
-   "id": "2026-12-06-pm-020"
-  },
-  {
-   "topic": "adhd",
-   "kind": "tip",
-   "title": "Plan in one sitting, do in another",
-   "body": "Deciding and doing compete for the same energy. Plan tomorrow's steps when you're calm, even just three lines. Then, when it's time to work, there's nothing to decide: you only follow the list.",
-   "edition": "2026-12-06-pm",
-   "order": 19,
-   "id": "2026-12-06-pm-019"
-  },
-  {
-   "topic": "mind",
-   "kind": "tip",
-   "title": "Gesture while you explain",
-   "body": "Studies of learners, especially children solving maths problems, find that people who move their hands while explaining often learn and remember better. Gestures seem to carry part of the thinking, easing the load on working memory. When you explain an idea to yourself, let your hands join in.",
-   "hook": "Wonder: do your hands ever know the answer before your words do?",
-   "edition": "2026-12-06-pm",
-   "order": 18,
-   "id": "2026-12-06-pm-018"
-  },
-  {
-   "topic": "history",
-   "kind": "fact",
-   "title": "Sangam poetry's five landscapes",
-   "body": "Classical Tamil love poems are set in five landscapes, each with its own mood: kurinji (mountains, lovers meeting), mullai (forest and pasture, patient waiting), marutam (farmland, lovers' quarrels), neytal (seashore, pining) and palai (dry wasteland, separation). A single flower or bird could hint at the whole mood.",
-   "q": "Which Sangam landscape goes with patient waiting?",
-   "a": "Mullai, the forest and pasture.",
-   "edition": "2026-12-06-pm",
-   "order": 17,
-   "id": "2026-12-06-pm-017"
-  },
-  {
-   "topic": "ai",
-   "kind": "idea",
-   "title": "Give exploring a step budget",
-   "body": "Agents can read files forever. Say up front: 'Look at no more than ten files, then show me a plan before changing anything.' A budget turns open-ended wandering into a checkpoint where you can steer.",
-   "hook": "Wonder: what's the smallest look-around that would still give a good plan?",
-   "edition": "2026-12-06-pm",
-   "order": 16,
-   "id": "2026-12-06-pm-016"
-  },
-  {
-   "topic": "computing",
-   "kind": "fact",
-   "title": "EDSAC, 1949",
-   "body": "EDSAC at Cambridge, led by Maurice Wilkes, ran its first program on 6 May 1949. It was one of the first stored-program computers used for regular work by scientists, and its team built an early library of reusable subroutines, so programmers didn't have to rewrite common steps each time.",
-   "q": "What did the EDSAC team build to save programmers repeating work?",
-   "a": "A library of reusable subroutines.",
-   "edition": "2026-12-06-pm",
-   "order": 15,
-   "id": "2026-12-06-pm-015"
-  },
-  {
-   "topic": "wisdom",
-   "kind": "quote",
-   "title": "A millet seed, a palm tree",
-   "body": "Even a help as small as a millet seed, those who know its worth hold as large as a palm tree.",
-   "who": "Thirukkural 104 (own rendering)",
-   "edition": "2026-12-06-pm",
-   "order": 14,
-   "id": "2026-12-06-pm-014"
   }
  ]
 }
