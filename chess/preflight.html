@@ -1,127 +1,36 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Preflight · middlegame checklist trainer</title>
-  <meta name="description" content="Ten middlegame positions from real Lichess games. Prove each checklist item on the board, shortlist your candidate moves, then commit and see how you did.">
-  <script>(function(){var t=null;try{t=localStorage.getItem("dml-theme");}catch(e){}if(t!=="light"&&t!=="dark")t="light";document.documentElement.setAttribute("data-theme",t);})();</script>
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,wght@0,400;0,500;0,700;1,400&family=Fraunces:ital,opsz,wght@0,9..144,600;0,9..144,700;1,9..144,600&family=JetBrains+Mono:wght@400;600;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="chess.css">
-  <style>
-    a.pill { text-decoration: none; }
-    [hidden] { display: none !important; }
-    .intro { padding: 26px 0 0; }
-    .intro h1 { font-size: clamp(30px, 6vw, 50px); margin: 0 0 6px; }
-    .intro p { color: var(--soft); margin: 0 0 10px; max-width: 640px; }
-    .viewer { margin-top: 6px; grid-template-columns: minmax(280px, 500px) 1fr; grid-template-areas: "b t" "b p"; grid-template-rows: auto 1fr; gap: 6px 24px; }
-    .top-l { grid-area: t; min-width: 0; } #board { grid-area: b; } #panel { grid-area: p; min-width: 0; }
-    #play { scroll-margin-top: 58px; }
-    .dots { display: flex; gap: 5px; margin: 6px 0 0; }
-    .dots button { flex: 1; height: 24px; border: 0; padding: 0; background: none; cursor: pointer; }
-    .dots i { display: block; height: 8px; border-radius: 4px; background: var(--line2); }
-    .dots .p3 i, .dots .p2 i { background: var(--teal); } .dots .p1 i { background: var(--gold); } .dots .p0 i { background: var(--orange); }
-    .dots .now i { box-shadow: 0 0 0 2px var(--bg), 0 0 0 4px var(--ink); }
-    .meta { display: flex; justify-content: space-between; gap: 8px; align-items: baseline; font-size: 14px; color: var(--soft); margin: 0 0 8px; }
-    .meta b { font: 700 17px var(--font-display); }
-
-    .strip { display: flex; gap: 4px; margin: 0 0 10px; }
-    .strip span { flex: 1 1 0; min-width: 0; text-align: center; font: 700 11.5px/1.2 var(--font-body); color: var(--soft); border-top: 4px solid var(--line2); padding-top: 4px; }
-    .strip .cur { border-color: var(--ink); color: var(--ink); }
-    .strip .ok { border-color: var(--teal); color: var(--teal); }
-    .strip .part { border-color: var(--gold); color: var(--gold); }
-    .strip .miss { border-color: var(--orange); color: var(--orange); }
-
-    .ask h2 { font-size: 23px; margin: 0 0 4px; }
-    .ask p { margin: 0 0 8px; font-size: 16px; line-height: 1.5; }
-    .ask .sub { color: var(--soft); font-size: 15px; }
-    .fb { min-height: 48px; font-size: 15px; line-height: 1.5; margin: 0 0 8px; }
-    .fb.g b:first-child { color: var(--teal); } .fb.r b:first-child { color: var(--red); }
-    .row { display: flex; flex-wrap: wrap; gap: 8px; margin: 6px 0; }
-    .row button, .row a.b { min-height: 44px; padding: 9px 15px; border-radius: 11px; border: 1px solid var(--line2); background: var(--card2); color: var(--ink); font: 700 15px var(--font-body); cursor: pointer; text-decoration: none; }
-    .row button.main { background: var(--teal); border-color: transparent; color: #fff; }
-    :root[data-theme="dark"] .row button.main { color: #06201d; }
-    .row button:disabled { opacity: .4; cursor: default; }
-    .cand { display: flex; align-items: center; gap: 8px; padding: 5px 0; border-bottom: 1px solid var(--line); }
-    .cand b { font: 700 18px var(--font-mono); flex: 1; }
-    .cand button { min-height: 44px; min-width: 44px; border-radius: 10px; border: 1px solid var(--line2); background: var(--card2); color: var(--ink); font: 700 15px var(--font-body); cursor: pointer; padding: 0 14px; }
-    .cand button.main { background: var(--teal); color: #fff; border-color: transparent; }
-    :root[data-theme="dark"] .cand button.main { color: #06201d; }
-    .scores { display: flex; gap: 26px; margin: 4px 0 10px; }
-    .scores div { font-size: 14px; color: var(--soft); }
-    .scores b { display: block; font: 700 27px/1.1 var(--font-display); color: var(--ink); }
-    table.top { width: 100%; border-collapse: collapse; font-size: 15px; margin: 4px 0 10px; }
-    table.top td { padding: 6px 6px 6px 0; border-bottom: 1px solid var(--line); vertical-align: top; }
-    table.top td:nth-child(2) { font: 700 15px var(--font-mono); white-space: nowrap; }
-    table.top td:nth-child(3) { font: 500 13px/1.5 var(--font-mono); color: var(--soft); }
-    table.top td:last-child { text-align: right; font: 600 14px var(--font-mono); white-space: nowrap; }
-    .habit { font: 600 18px/1.4 var(--font-display); margin: 10px 0; }
-    details.how { margin: 14px 0 0; color: var(--soft); font-size: 15px; } details.how summary { cursor: pointer; font-weight: 700; color: var(--ink); min-height: 32px; }
-    .opts { display: flex; flex-wrap: wrap; gap: 6px 18px; font-size: 15px; margin: 8px 0; } .opts label { display: flex; gap: 8px; align-items: center; min-height: 36px; cursor: pointer; }
-    .opts input { width: 20px; height: 20px; accent-color: var(--teal); }
-    .cb.tapping { cursor: pointer; }
-    @media (max-width: 820px) {
-      .intro { padding-top: 14px; } .intro h1 { font-size: 28px; } .intro p { font-size: 15.5px; line-height: 1.5; margin-bottom: 4px; }
-      .bar { position: static; } #play { scroll-margin-top: 0; } .hide-sm { display: none; }
-      .viewer { padding: 8px 8px 12px; gap: 8px; border-radius: 14px; grid-template-columns: minmax(0, 1fr); grid-template-areas: "t" "b" "p"; }
-      .meta { margin-bottom: 4px; } .strip { margin-bottom: 6px; } .strip span { font-size: 11px; }
-      .ask h2 { font-size: 19px; margin: 0 0 1px; } .ask p { font-size: 15.5px; line-height: 1.4; margin-bottom: 6px; } #q p { margin: 0; } .ask .sub { font-size: 14px; }
-      .fb { min-height: 42px; margin-bottom: 4px; }
-      .wide.play { padding: 0 8px; }
-    }
-  </style>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Preflight</title>
+<meta name="description" content="A middlegame trainer. Prove each check on the board, shortlist your moves, then commit.">
+<meta name="theme-color" content="#a9cff5">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="Preflight">
+<link rel="preload" as="font" type="font/woff2" href="fonts/b612-latin-700-normal.woff2" crossorigin>
+<link rel="stylesheet" href="preflight.css?v=2">
 </head>
 <body>
-<header class="bar">
-  <div class="bar-in">
-    <a class="home" href="../">← <span>Field Notes</span></a>
-    <span class="logo">Preflight</span>
-    <span class="grow"></span>
-    <a class="pill" href="coach.html">🧑‍🏫 Coach</a>
-    <button class="pill" id="themebtn" type="button" aria-label="Toggle light or dark mode">☀️ Light</button>
-  </div>
-</header>
-
-<section class="intro">
-  <div class="wide">
-    <h1>Look first. Then move.</h1>
-    <p>Ten real middlegames. Prove each check on the board, shortlist your moves, then commit.</p>
-  </div>
-</section>
-
-<section id="play">
-  <div class="wide play">
-    <div class="dots" id="dots" aria-label="Positions"></div>
-    <div class="viewer">
-      <div class="top-l">
-        <div class="meta"><b id="who"></b><span id="lastmv"></span></div>
-        <div class="strip" id="strip"></div>
-        <div class="ask" id="q"></div>
-      </div>
-      <div class="vb" id="board"></div>
-      <div class="ask" id="panel" aria-live="polite"></div>
-    </div>
-    <details class="how">
-      <summary>How the checklist works</summary>
-      <p>You start with four checks: checks, captures, loose pieces and threats. King safety joins after 3 positions, pawn structure after 5, and your worst piece after 7.</p>
-      <p>Get a check fully right three times running and it leaves your list (two at most can be off it). It comes back now and then as a surprise test, and it returns for good if you miss it or make a big mistake.</p>
-      <p>King safety and worst piece are judgement calls, so they give you feedback and never cost you points.</p>
-      <div class="opts">
-        <label><input type="checkbox" id="optAll"> Give me all 7 checks now</label>
-      </div>
-      <div class="row"><button type="button" id="wipe">Start over</button></div>
-    </details>
-  </div>
-</section>
-
-<footer>
-  Positions come from rated Lichess rapid and blitz games played near your level. Stockfish 18 analysed every legal move in advance, so answers are instant. Evaluations are in pawns, from your side. Move rules: chess.js (BSD). Pieces: "cburnett" by Colin M.L. Burnett, CC BY-SA 3.0, via lichess.org.
-</footer>
-
-<script src="board.js"></script>
-<script src="preflight-data.js"></script>
-<script type="module" src="preflight.js"></script>
+<canvas id="sky" aria-hidden="true"></canvas>
+<main id="app" class="cover">
+  <header class="top">
+    <a class="ib" href="../" aria-label="Back to Field Notes"><svg viewBox="0 0 24 24"><path d="M15 5l-7 7 7 7"/></svg></a>
+    <button type="button" id="route" aria-label="Open your flight log"><svg id="path" viewBox="0 0 240 44"></svg></button>
+    <button type="button" class="ib" id="menuBtn" aria-label="Menu"><svg viewBox="0 0 24 24"><path d="M5 8h14M5 16h14"/></svg></button>
+  </header>
+  <div class="lights" id="lights"></div>
+  <div class="prompt"><div id="prompt" aria-live="polite"></div></div>
+  <div class="bay"><div class="board" id="board"></div></div>
+  <div class="dock" id="dock"></div>
+  <section class="hero" id="hero"></section>
+  <section class="sheet" id="sheet" aria-live="polite"><button type="button" class="grab" id="grab" aria-label="Expand or shrink"></button><div class="in" id="sheetIn"></div><div class="foot" id="foot"></div></section>
+  <div class="scrim" id="scrim"></div>
+  <section class="menu" id="menu" aria-label="Menu"></section>
+</main>
+<script src="preflight-data.js?v=2"></script>
+<script type="module" src="preflight.js?v=2"></script>
 </body>
 </html>
