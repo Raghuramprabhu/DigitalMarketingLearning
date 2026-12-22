@@ -1,0 +1,89 @@
+/* Music Room. Light only. Each instrument family brings its own accent; everything else stays quiet. */
+:root {
+  --bg: #faf6ef; --bg2: #f2ebdf; --card: #fff; --line: #e6dccb; --line2: #d5c6ae;
+  --ink: #1f1a16; --soft: #5c524a; --dim: #766a5d; --red: #c92a4b; --acc: #0b6b82;
+  --gold: var(--acc); --teal: var(--acc); /* names the clipper looks for */
+  --font-display: "Fraunces", Georgia, serif; --font-body: "DM Sans", system-ui, -apple-system, sans-serif; --font-mono: "JetBrains Mono", ui-monospace, Menlo, monospace;
+  color-scheme: light;
+}
+[data-fam="strings"] { --acc: #a3324a; }
+[data-fam="reeds"] { --acc: #a4570a; }
+[data-fam="more"] { --acc: #5546ad; }
+* { box-sizing: border-box; -webkit-tap-highlight-color: transparent; }
+[hidden] { display: none !important; }
+html, body { margin: 0; height: 100%; overflow: hidden; overscroll-behavior: none; background: var(--bg); color: var(--ink); font: 500 15px/1.4 var(--font-body); -webkit-text-size-adjust: 100%; }
+button, select, input { font: inherit; color: inherit; }
+button, select { cursor: pointer; touch-action: manipulation; }
+:focus-visible { outline: 2px solid var(--acc); outline-offset: 2px; }
+svg { width: 22px; height: 22px; fill: none; stroke: currentColor; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; display: block; }
+
+.app { height: 100vh; height: 100dvh; display: grid; gap: 8px; user-select: none; -webkit-user-select: none; -webkit-touch-callout: none;
+  padding: max(8px, env(safe-area-inset-top)) max(10px, env(safe-area-inset-right)) max(6px, env(safe-area-inset-bottom)) max(10px, env(safe-area-inset-left));
+  grid-template-columns: auto minmax(0, 1fr) auto; grid-template-rows: auto auto auto auto minmax(0, 1fr);
+  grid-template-areas: "back title rec" "tabs tabs tabs" "chips chips chips" "tools tools tools" "stage stage stage"; align-items: center; }
+.back { grid-area: back; } .title { grid-area: title; } .tabs { grid-area: tabs; } .chips { grid-area: chips; } .tools { grid-area: tools; } .recgroup { grid-area: rec; } .stage { grid-area: stage; }
+
+.icon, .takesbtn { width: 40px; height: 40px; display: grid; place-items: center; border: 0; background: none; color: var(--soft); border-radius: 10px; position: relative; padding: 0; }
+.takesbtn b { position: absolute; top: 1px; right: 0; min-width: 18px; height: 18px; padding: 0 4px; border-radius: 9px; background: var(--acc); color: #fff; font: 700 11px/18px var(--font-body); text-align: center; }
+.title { margin: 0; font: 600 21px/1 var(--font-display); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+
+.recgroup { justify-self: end; display: flex; gap: 6px; align-items: center; }
+.rec { display: flex; align-items: center; gap: 8px; height: 40px; padding: 0 16px 0 13px; border-radius: 20px; border: 1px solid var(--red); background: var(--card); color: var(--red); font-weight: 700; white-space: nowrap; font-variant-numeric: tabular-nums; }
+.rec i { width: 12px; height: 12px; border-radius: 50%; background: var(--red); }
+.rec.live { background: var(--red); color: #fff; } .rec.live i { background: #fff; border-radius: 2px; }
+.rec:disabled { opacity: .45; cursor: default; }
+.recgroup select { height: 40px; border: 1px solid var(--line2); border-radius: 10px; background: var(--card); padding: 0 8px; }
+
+.tabs { display: grid; grid-template-columns: repeat(4, auto); background: var(--bg2); border-radius: 12px; padding: 3px; }
+.tabs button { height: 36px; border: 0; background: none; border-radius: 9px; color: var(--soft); padding: 0 10px; white-space: nowrap; }
+.tabs button[aria-pressed="true"] { background: var(--card); color: var(--ink); font-weight: 700; box-shadow: 0 1px 3px rgba(60, 40, 10, .16); }
+.chips { display: flex; gap: 6px; overflow-x: auto; scrollbar-width: none; margin: 0 -10px; padding: 2px 10px; }
+.chips::-webkit-scrollbar { display: none; }
+.chips button { flex: none; height: 38px; padding: 0 14px; border-radius: 19px; border: 1px solid var(--line2); background: var(--card); white-space: nowrap; }
+.chips button[aria-pressed="true"] { background: var(--acc); border-color: var(--acc); color: #fff; font-weight: 700; }
+.tools { display: flex; gap: 6px; }
+.tool, .seg { height: 38px; border: 1px solid var(--line2); border-radius: 10px; background: var(--card); white-space: nowrap; font-size: 14px; }
+.tool { padding: 0 10px; flex: 1 1 auto; }
+.tool[aria-pressed="true"] { border-color: var(--acc); color: var(--acc); font-weight: 700; box-shadow: inset 0 0 0 1px var(--acc); }
+.seg { display: flex; align-items: center; overflow: hidden; flex: none; color: var(--soft); }
+.seg button { width: 38px; height: 100%; border: 0; background: none; font-size: 21px; color: var(--ink); }
+.seg button:disabled { opacity: .3; }
+
+.stage { position: relative; align-self: stretch; border: 1px solid var(--line2); border-radius: 14px; overflow: hidden; background: #fffdf9; min-height: 0; }
+.stage canvas { position: absolute; inset: 0; width: 100%; height: 100%; touch-action: none; display: block; }
+.slider { position: absolute; left: 0; right: 0; top: 0; touch-action: none; cursor: grab; border-radius: 12px; }
+.slider:active { cursor: grabbing; } .slider:focus-visible { outline-offset: -3px; }
+.toast { position: absolute; left: 50%; top: 40%; transform: translate(-50%, -50%); margin: 0; width: max-content; max-width: 86%; padding: 10px 16px; border-radius: 12px; background: var(--ink); color: #fff; text-align: center; pointer-events: none; }
+
+@media (max-width: 360px) { .title { font-size: 17px; } .seg .w { display: none; } .tool { padding: 0 6px; font-size: 13px; } .rec { padding: 0 11px 0 9px; } }
+
+/* sideways phone, tablet, computer: controls share one line, the keys get the rest */
+@media (min-width: 700px) {
+  .app { grid-template-columns: auto auto auto minmax(0, 1fr) auto; grid-template-rows: auto auto minmax(0, 1fr);
+    grid-template-areas: "back title tabs . rec" "chips chips chips chips tools" "stage stage stage stage stage"; }
+  .title { margin-right: 14px; }
+  .tool { flex: none; padding: 0 14px; }
+  .chips { margin: 0; padding: 2px; }
+}
+@media (min-width: 700px) and (max-height: 480px) { /* sideways phone */
+  .app { gap: 5px; padding-top: 5px; }
+  .tool, .seg, .chips button, .tabs button { height: 34px; } .rec, .icon, .takesbtn { height: 36px; } .tool { padding: 0 9px; }
+}
+@media (min-width: 1100px) { .app { padding: 14px 20px 18px; gap: 12px; } }
+
+dialog { border: 0; padding: 0; margin: auto auto 0; width: min(100%, 760px); max-width: none; max-height: 90dvh; border-radius: 20px 20px 0 0; background: var(--bg); color: var(--ink); overflow-y: auto; overscroll-behavior: contain; box-shadow: 0 -10px 50px rgba(50, 35, 10, .25); padding: 0 16px max(18px, env(safe-area-inset-bottom)); }
+dialog::backdrop { background: rgba(40, 30, 20, .35); }
+@media (min-width: 700px) { dialog { margin: auto; border-radius: 20px; } }
+dialog header { position: sticky; top: 0; z-index: 5; background: var(--bg); display: flex; justify-content: space-between; align-items: center; padding: 12px 0 8px; }
+dialog h2 { margin: 0; font: 600 23px/1.2 var(--font-display); }
+.empty, .fine { color: var(--soft); max-width: 60ch; } .fine { font-size: 13.5px; color: var(--dim); margin: 16px 0 0; }
+.takes { display: grid; gap: 14px; }
+.take { background: var(--card); border: 1px solid var(--line2); border-radius: 14px; overflow: hidden; }
+.take video { width: 100%; display: block; background: var(--bg2); max-height: 44dvh; }
+.take .meta { padding: 10px 12px 4px; }
+.take .meta input { font-weight: 700; font-size: 16px; background: none; border: 0; border-bottom: 1px dashed var(--line2); border-radius: 0; padding: 2px 0; width: 100%; }
+.take .meta small { font-size: 13px; color: var(--dim); }
+.take.saved .meta small::after { content: " · saved"; color: #2b7a3e; font-weight: 700; }
+.take .acts { display: flex; gap: 8px; padding: 8px 12px 12px; flex-wrap: wrap; }
+.btn { display: inline-flex; align-items: center; justify-content: center; gap: 6px; min-height: 40px; border: 1px solid var(--acc); text-decoration: none; font: 700 14px var(--font-body); border-radius: 10px; padding: 8px 14px; background: var(--acc); color: #fff; }
+.btn.ghost, .btn.danger { background: none; border-color: var(--line2); color: var(--ink); } .btn.danger { color: var(--red); }
