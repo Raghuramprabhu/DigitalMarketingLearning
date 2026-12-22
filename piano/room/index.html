@@ -10,6 +10,7 @@
   <meta name="apple-mobile-web-app-capable" content="yes">
   <meta name="apple-mobile-web-app-title" content="Music Room">
   <meta name="format-detection" content="telephone=no">
+  <link rel="manifest" href="manifest.webmanifest">
   <link rel="icon" type="image/png" sizes="32x32" href="../mobile/icons/favicon-32.png">
   <link rel="apple-touch-icon" href="../mobile/icons/apple-touch-icon.png">
   <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -21,6 +22,8 @@
 <div class="app">
   <a class="back icon" href="../" aria-label="Back to Piano Studio"><svg viewBox="0 0 24 24"><path d="M15 5l-7 7 7 7"/></svg></a>
   <h1 class="title">Music Room</h1>
+
+  <button type="button" class="pick" id="pick" aria-haspopup="dialog"><span id="pickName">Grand</span><svg viewBox="0 0 24 24"><path d="M7 10l5 5 5-5"/></svg></button>
 
   <div class="tabs" id="tabs" role="group" aria-label="Instrument family">
     <button type="button" data-fam="piano">Piano</button>
@@ -36,12 +39,14 @@
       <span class="w">Keys</span>
       <button type="button" id="wide" aria-label="Fewer keys, wider">+</button>
     </span>
+    <button type="button" class="tool" id="rows" aria-pressed="false">2 rows</button>
     <button type="button" class="tool" id="sustain" aria-pressed="false">Sustain</button>
     <button type="button" class="tool" id="names" aria-label="Key names">C D E</button>
     <button type="button" class="tool" id="hall" aria-pressed="true">Reverb</button>
   </div>
 
   <span class="recgroup">
+  <button type="button" class="icon" id="turn" aria-label="Turn sideways"><svg viewBox="0 0 24 24"><rect x="3" y="11" width="12" height="9" rx="2"/><path d="M10 4h5a5 5 0 0 1 5 5v3M17.5 9.500L20 12l2.500-2.500"/></svg></button>
     <button type="button" class="takesbtn" id="openTakes" aria-label="Your recordings"><svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M8 5v14M16 5v14M3 12h5M16 12h5"/></svg><b id="takeCount" hidden>0</b></button>
     <button type="button" class="rec" id="rec"><i></i><span id="recText">Record</span></button>
     <select id="recWhat" aria-label="What to record" hidden>
@@ -56,6 +61,11 @@
     <p class="toast" id="toast" role="status" hidden></p>
   </main>
 </div>
+
+<dialog id="pickDlg" aria-labelledby="pickTitle">
+  <header><h2 id="pickTitle">Instruments</h2><button type="button" class="icon" id="closePick" aria-label="Close"><svg viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18"/></svg></button></header>
+  <div id="pickList"></div>
+</dialog>
 
 <dialog id="takesDlg" aria-labelledby="takesTitle">
   <header><h2 id="takesTitle">Recordings</h2><button type="button" class="icon" id="closeTakes" aria-label="Close"><svg viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18"/></svg></button></header>
