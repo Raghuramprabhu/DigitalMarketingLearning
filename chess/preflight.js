@@ -5,7 +5,7 @@
    nothing needs a server. preflight-stage.js draws sky, board and sound.
    ===================================================================== */
 import { Chess } from './vendor/chess.js';
-import { Sky, Sound, Board, wait, CALM } from './preflight-stage.js?v=2';
+import { Sky, Sound, Board, wait, CALM } from './preflight-stage.js?v=3';
 
 const P = window.PREFLIGHT, $ = s => document.querySelector(s), app = $('#app'), dock = $('#dock');
 const NAME = { P: 'pawn', N: 'knight', B: 'bishop', R: 'rook', Q: 'queen', K: 'king' };
@@ -26,7 +26,8 @@ const ITEMS = [
   { k: 'checks', s: 'Checks', from: 0 }, { k: 'caps', s: 'Captures', from: 0 }, { k: 'loose', s: 'Loose pieces', from: 0 }, { k: 'threat', s: 'Their threat', from: 0 },
   { k: 'king', s: 'King safety', from: 3, soft: true }, { k: 'pawns', s: 'Weak pawns', from: 5 }, { k: 'worst', s: 'Worst piece', from: 7, soft: true }];
 const st = k => M.item[k] || (M.item[k] = { run: 0, faded: false, wait: 0 });
-const planItems = () => ITEMS.filter(i => (M.all || M.done >= i.from) && (!st(i.k).faded || st(i.k).wait >= 2));
+const EVAL = { k: 'eval', s: 'Evaluation', soft: true };   // always asked, scored on its own
+const planItems = () => ITEMS.filter(i => (M.all || M.done >= i.from) && (!st(i.k).faded || st(i.k).wait >= 2)).concat(EVAL);
 
 /* ---------- stage helpers ---------- */
 let S = null;
@@ -85,15 +86,16 @@ async function start(i, { fly = true } = {}) {
 /* ---------- step 1: SCAN ---------- */
 function ask() {
   const it = S.plan[S.step]; board.idle(); board.clear(); lights(it ? S.step : S.step); if (!it) return commit();
-  ({ checks: askChecks, caps: askCaps, loose: askLoose, threat: askThreat, king: askKing, pawns: askPawns, worst: askWorst })[it.k]();
+  ({ checks: askChecks, caps: askCaps, loose: askLoose, threat: askThreat, king: askKing, pawns: askPawns, worst: askWorst, eval: askEval })[it.k]();
 }
-const q = (text, sub) => { const it = S.plan[S.step]; prompt(`<p>${it && st(it.k).faded ? '<b>Surprise test.</b> ' : ''}${text}</p><small>${sub}</small>`); };
-function settle(k, score, soft, html) {
-  const me = S; S.scan[k] = { score, soft: !!soft, cls: soft || score === 1 ? 'ok' : score >= .5 ? 'part' : 'miss' };
+const q = (text, sub) => { const it = S.plan[S.step]; prompt(`<p>${it && it !== EVAL && st(it.k).faded ? '<b>Surprise test.</b> ' : ''}${text}</p><small>${sub}</small>`); };
+function settle(k, score, soft, html, keep) {
+  const me = S; S.scan[k] = { score, soft: !!soft, cls: score === 1 ? 'ok' : score >= .5 ? 'part' : 'miss' };
   board.onTap = null; board.legal = null; board.sel = null; board.paint(); lights(S.step);
   prompt(`<p class="${html.replace(/<[^>]+>/g, '').length > 125 ? 'long' : ''}">${html}</p>`);
   if (score === 1) Sound.clear(); else Sound.no();
   setDock(`<button type="button" class="btn" id="go">${S.step + 1 < S.plan.length ? 'Next: ' + S.plan[S.step + 1].s.toLowerCase() : 'Choose my move'}</button>`);
+  if (keep) dock.prepend(keep);
   $('#go').onclick = () => { if (S !== me) return; S.step++; if (board.changed) { board.to(S.x.fen, lastOf(S.x)); board.changed = false; } ask(); };
 }
 
@@ -139,10 +141,10 @@ function askCaps() {
   });
 }
 function askLoose() {
-  const x = S.x, skip = sq => 'PK'.includes(at(sq)[1]);
+  const x = S.x, skip = sq => at(sq)[1] === 'K';
   tapAll('loose', {
-    text: 'Tap every piece with <b>no defender</b>, yours and theirs.', sub: "Pawns and kings don't count.", answer: x.loose, none: 'Everything is protected.',
-    right: sq => `Nothing protects ${pc(sq)}.`, why: sq => skip(sq) ? "Pawns and kings don't count here." : `The ${NAME[at(x.def_[sq][0])[1]]} on ${x.def_[sq][0]} protects it.`,
+    text: 'Tap every piece <b>and pawn</b> with <b>no defender</b>, yours and theirs.', sub: "Kings don't count.", answer: x.loose, none: 'Everything is protected.',
+    right: sq => { const h = x.hit[sq]; if (h.length) board.arrows(h.map(a => ({ u: a + sq, k: at(a)[0] === x.side ? 'me' : 'op' }))); return `Nothing protects ${pc(sq)}${h.length ? `, and ${whose(h[0])} ${NAME[at(h[0])[1]]} hits it` : ''}.`; }, why: sq => skip(sq) ? "Kings don't count here." : `The ${NAME[at(x.def_[sq][0])[1]]} on ${x.def_[sq][0]} protects it.`,
     onWrong: sq => { if (!skip(sq)) board.arrows([{ u: x.def_[sq][0] + sq, k: 'guard' }]); }
   });
 }
@@ -188,8 +190,37 @@ function askWorst() {
   };
 }
 
+/* ---------- the eval bar: drag your judgement, lock it, see the engine's ---------- */
+const toW = cp => 1 / (1 + Math.exp(-.00368 * cp)), LIM = 600;        // pawns ⇄ share of the bar
+const say = cp => { const a = Math.abs(cp); return a < 50 ? 'about even' : `${cp > 0 ? 'you are' : 'they are'} ${a < 120 ? 'slightly better' : a < 250 ? 'clearly better' : 'winning'}`; };
+function gradeEval(me, real) {
+  const d = Math.abs(toW(me) - toW(Math.max(-LIM, Math.min(LIM, real)))), wrong = me * real < 0 && Math.abs(me) >= 50 && Math.abs(real) >= 30;
+  return wrong ? { s: 0, t: 'Wrong side' } : d <= .05 ? { s: 1, t: 'Spot on' } : d <= .12 ? { s: .75, t: 'Close' } : d <= .22 ? { s: .5, t: 'Some way off' } : { s: 0, t: 'Far off' };
+}
+function askEval() {
+  const x = S.x, me = S, E = x.ev, bd = $('#board'); let cp = 0, held = false;
+  q('<b>Who stands better</b>, and by how much?', 'Drag the bar. One point is worth about a pawn.');
+  setDock(`<div class="eb me-${x.side}" id="eb" role="slider" tabindex="0" aria-label="Your evaluation in pawns" aria-valuemin="-6" aria-valuemax="6"><i class="fill"></i><span class="l">You</span><span class="r">Them</span><i class="mid"></i><i class="real"></i><i class="knob"></i></div><button type="button" class="btn" id="lock"></button>`);
+  const eb = $('#eb'), lock = $('#lock'), put = (n, v) => { eb.style.setProperty(n, toW(v) * 100 + '%'); };
+  const set = v => { v = Math.round(Math.max(-LIM, Math.min(LIM, v)) / 10) * 10; if (v !== cp && !(v % 50)) Sound.tone(380 + v / 3, .03, 'sine', .05); cp = v; put('--v', cp); put('--f', cp); lock.textContent = `Lock in ${fmt(cp)}: ${say(cp)}`; eb.setAttribute('aria-valuenow', cp / 100); eb.setAttribute('aria-valuetext', `${fmt(cp)}, ${say(cp)}`); };
+  const from = e => { const r = eb.getBoundingClientRect(), w = Math.max(.05, Math.min(.95, (e.clientX - r.left) / r.width)); set(Math.log(w / (1 - w)) / .00368); if (!CALM) bd.style.transform = `rotateZ(${(w - .5) * -5}deg)`; };
+  const free = () => { held = false; eb.classList.remove('held'); bd.style.transform = ''; };
+  eb.onpointerdown = e => { held = true; eb.classList.add('held'); try { eb.setPointerCapture(e.pointerId); } catch (z) { } from(e); };
+  eb.onpointermove = e => { if (held) from(e); }; eb.onpointerup = eb.onpointercancel = free;
+  eb.onkeydown = e => { const d = { ArrowRight: 10, ArrowUp: 10, ArrowLeft: -10, ArrowDown: -10, PageUp: 100, PageDown: -100 }[e.key]; if (d) { e.preventDefault(); set(cp + d); } };
+  set(0);
+  lock.onclick = async () => {
+    free(); lock.disabled = true; eb.onpointerdown = eb.onpointermove = eb.onkeydown = null; const real = E.cp, g = gradeEval(cp, real), shown = Math.max(-LIM, Math.min(LIM, real));
+    S.ev = { g: cp, a: real, s: g.s, t: g.t }; eb.classList.add('done'); put('--e', cp); void eb.offsetWidth; put('--e', shown); put('--f', shown);
+    const t0 = performance.now(), tick = n => { if (S !== me || !lock.isConnected) return; const k = CALM ? 1 : Math.min(1, (n - t0) / 1000), z = 1 - Math.pow(1 - k, 3); lock.textContent = `Engine: ${fmt(Math.round((cp + (real - cp) * z) / 10) * 10)}`; if (k < 1) requestAnimationFrame(tick); }; requestAnimationFrame(tick);
+    await wait(1250); if (S !== me) return;
+    E.sq.forEach((s, i) => setTimeout(() => { if (S !== me || S.plan[S.step] !== EVAL) return; board.marks[s] = 'miss'; board.paint(); if (at(s)) board.hop(s); }, i * 160));
+    settle('eval', g.s, true, `<b class="${g.s >= .75 ? 'good' : 'bad'}">${g.t}.</b> You ${fmt(cp)}, engine ${fmt(real)}. ${E.why}`, eb);
+  };
+}
+
 /* ---------- step 2: COMMIT ---------- */
-const mvOf = u => ({ from: u.slice(0, 2), to: u.slice(2, 4) });
+const mvOf = u => ({ from: u.slice(0, 2), to: u.slice(2, 4), promotion: u[4] || undefined });
 function fenAfter(fen, u) { const c = new Chess(fen); c.move(mvOf(u)); return c.fen(); }
 function flip(fen) { const p = fen.split(' '); p[1] = p[1] === 'w' ? 'b' : 'w'; p[3] = '-'; return p.join(' '); }
 function commit() {
@@ -248,7 +279,7 @@ function record(d) {
   });
   if (!M.res[x.id]) M.done++;
   if (!M.all) ITEMS.forEach(it => { if (it.from && before < it.from && M.done >= it.from) msgs.push(`<b>New check: ${it.s.toLowerCase()}.</b>`); });
-  M.res[x.id] = { ch: S.first.g, see: seeing(), k: d.k }; save(); S.msgs = msgs;
+  M.res[x.id] = { ch: S.first.g, see: seeing(), k: d.k, ev: S.ev ? { g: S.ev.g, a: S.ev.a, s: S.ev.s } : null }; save(); S.msgs = msgs;
 }
 const arc = 151;
 function gauge(v, name, val, col) { const a = (v * 300 - 60) * Math.PI / 180; return `<div class="gauge"><svg viewBox="0 0 58 58"><circle cx="29" cy="29" r="24"/><circle class="v" cx="29" cy="29" r="24" stroke-dasharray="${arc}" stroke-dashoffset="${arc}" data-o="${arc * (1 - v)}" style="stroke:${col}"/></svg><div><b>${val}</b>${name}</div></div>`; }
@@ -258,9 +289,10 @@ function verdict(u, r) {
   const see = seeing(), W = ['Missed', 'Playable', 'Good', 'Excellent'], C = ['var(--stop)', '#f2a71b', 'var(--go)', 'var(--go)'], f = S.first, left = P.some(z => !M.res[z.id]), gm = x.all[x.gm];
   const best = () => board.arrows(x.top.slice(0, 3).filter(t => x.top[0].cp - t.cp <= 150).map((t, i) => ({ u: t.u, k: i ? 'two' : 'me' })).reverse()); setTimeout(() => { if (S === me && !S.line) best(); }, 700);
   $('#sheetIn').innerHTML = `<h2>${x.title}</h2><p style="margin:0">${x.all[u].s} is ${r.rank ? `Stockfish's #${r.rank}` : 'outside the top 6'}.${S.tries > 1 ? ` Your first try, ${x.all[f.u].s}, is the one that scores.` : ''}</p>
-    <div class="gauges">${see == null ? '' : gauge(see, 'Seeing', Math.round(see * 100) + '%', see === 1 ? 'var(--go)' : see >= .5 ? '#f2a71b' : 'var(--stop)')}${gauge([.12, .45, .8, 1][f.g], 'Choosing', W[f.g], C[f.g])}</div>
+    <div class="gauges">${see == null ? '' : gauge(see, 'Seeing', Math.round(see * 100) + '%', see === 1 ? 'var(--go)' : see >= .5 ? '#f2a71b' : 'var(--stop)')}${S.ev ? gauge(Math.max(.06, S.ev.s), 'Judging', S.ev.t, S.ev.s >= .75 ? 'var(--go)' : S.ev.s ? '#f2a71b' : 'var(--stop)') : ''}${gauge([.12, .45, .8, 1][f.g], 'Choosing', W[f.g], C[f.g])}</div>
     ${S.msgs.length ? `<div class="news">${S.msgs.join('<br>')}</div>` : ''}<p>${d.t}</p><p>${x.les}</p>
     <div class="lines">${x.top.slice(0, 3).map((t, i) => `<button type="button" class="ln" data-l="${i}" aria-label="Play the line ${t.s}"><span class="pl"></span><span><b>${t.s}</b><small>${lineText(x.fen, t.pv.slice(0, 5))}</small></span><b>${fmt(t.cp)}</b></button>`).join('')}</div>
+    <h3>Why it's ${fmt(x.ev.cp)}${S.ev ? ` <small>You said ${fmt(S.ev.g)}</small>` : ''}</h3><ul class="why">${x.ev.full.map(w => `<li class="${w[0] > 0 ? 'p' : 'm'}"><span class="vh">${w[0] > 0 ? 'For you: ' : 'Against you: '}</span>${w[1]}</li>`).join('')}</ul>
     <p class="note">${x.real} (${gm.s}: ${fmt(gm.cp)}${grade(x.gm).top3 ? ', top 3' : ''})</p><p class="habit">${x.hab}</p><a target="_blank" rel="noopener" href="https://lichess.org/${x.id}${x.side === 'b' ? '/black' : ''}#${x.ply}">See the real game on Lichess</a>`;
   $('#foot').innerHTML = `<button type="button" class="btn" id="next">${left ? 'Next position' : 'See my debrief'}</button>`;
   $('#sheet').classList.remove('full'); app.classList.add('verdict'); openSheet();
@@ -288,9 +320,11 @@ function debrief() {
   const R = P.map(x => M.res[x.id]), done = R.filter(Boolean), sees = done.filter(r => r.see != null), good = done.filter(r => r.ch >= 2).length;
   const see = sees.length ? sees.reduce((a, r) => a + r.see, 0) / sees.length : null, ns = done.filter(r => r.k === 'saw').length, nc = done.filter(r => r.k === 'chose').length;
   const read = !ns && !nc ? 'No misses to explain. You are ready for harder positions.' : ns > nc ? 'Most of your misses were things you <b>did not see</b>. Slow scans will help you more than studying plans.' : nc > ns ? 'Most of your misses were things you <b>saw, then dismissed</b>. Your eyes are fine. Work on asking what they reply to each candidate.' : 'Your misses split evenly between not seeing and choosing wrong.';
+  const evs = done.map(r => r.ev).filter(Boolean), clip = v => Math.max(-LIM, Math.min(LIM, v)), avg = evs.length ? evs.reduce((a, e) => a + e.g - clip(e.a), 0) / evs.length : 0, off = evs.length ? evs.reduce((a, e) => a + Math.abs(e.g - clip(e.a)), 0) / evs.length : 0;
+  const bias = evs.length < 5 ? '' : `Your evaluations were off by ${(off / 100).toFixed(1)} on average. ${avg > 50 ? `You <b>overrate your side</b> by about ${(avg / 100).toFixed(1)}. Look harder for what they have.` : avg < -50 ? `You <b>underrate your side</b> by about ${(-avg / 100).toFixed(1)}. You are often better than you feel.` : 'You lean neither way, which is a good sign.'}`;
   const heads = ITEMS.filter(i => st(i.k).faded).map(i => i.s.toLowerCase()), pt = R.map((r, i) => [14 + i * 36, r ? [120, 84, 44, 16][r.ch] : 120]), col = ['#cf2f36', '#f2a71b', '#087a50', '#087a50'];
   $('#sheetIn').innerHTML = `<h2>Your flight</h2><svg id="profile" viewBox="0 0 352 150" role="img" aria-label="Move quality for each of the ten positions"><path pathLength="1" d="M${pt.map(p => p.join(' ')).join(' L')}"/>${pt.map((p, i) => `<circle cx="${p[0]}" cy="${p[1]}" r="7.5" fill="${R[i] ? col[R[i].ch] : '#c9d9e8'}"/><text x="${p[0]}" y="147" text-anchor="middle">${i + 1}</text>`).join('')}</svg>
-    <div class="gauges">${see == null ? '' : gauge(see, 'Seeing', Math.round(see * 100) + '%', 'var(--go)')}${gauge(good / done.length, 'Good first moves', `${good} of ${done.length}`, 'var(--go)')}</div><p>${read}</p>${heads.length ? `<p>In your head now: ${list(heads)}.</p>` : ''}<p class="note">Tap the route at the top to replay any position.</p>`;
+    <div class="gauges">${see == null ? '' : gauge(see, 'Seeing', Math.round(see * 100) + '%', 'var(--go)')}${gauge(good / done.length, 'Good first moves', `${good} of ${done.length}`, 'var(--go)')}</div><p>${read}</p>${bias ? `<p>${bias}</p>` : ''}${heads.length ? `<p>In your head now: ${list(heads)}.</p>` : ''}<p class="note">Tap the route at the top to replay any position.</p>`;
   $('#foot').innerHTML = '<button type="button" class="btn" id="re">Fly all ten again</button>'; app.classList.remove('verdict', 'cover', 'menuon'); app.classList.add('debrief'); Sky.climb(1); Sky.rush(.8); openSheet();
   $('#re').onclick = () => { M.res = {}; save(); start(0); };
 }
@@ -299,7 +333,7 @@ function debrief() {
 function menu() {
   const m = $('#menu'), sw = (id, t, on) => `<button type="button" class="sw" role="switch" aria-checked="${on}" id="${id}"><span>${t}</span><i></i></button>`;
   m.innerHTML = `<h2>Flight log</h2><div class="legs">${P.map((x, i) => `<button type="button" data-i="${i}" class="${M.res[x.id] ? 'g' + M.res[x.id].ch : ''} ${S && S.i === i ? 'now' : ''}" aria-label="Position ${i + 1}">${i + 1}</button>`).join('')}</div>${sw('mSnd', 'Sound', M.snd)}${sw('mAll', 'All 7 checks from the start', M.all)}
-    <p>You start with four checks. King safety joins after 3 positions, weak pawns after 5, worst piece after 7. Get one fully right three times running and it leaves your list, then returns as a surprise test.</p><p>Add this page to your Home Screen to use the whole display.</p><button type="button" class="btn alt" id="wipe">Erase progress and start over</button><p>Positions: rated Lichess games near your level, analysed with Stockfish 18. Evaluations are in pawns, from your side. Rules: chess.js (BSD). Pieces: cburnett by Colin M.L. Burnett, CC BY-SA 3.0. <a href="coach.html">Coach's Corner</a></p>`;
+    <p>You start with four checks, then judge the position on the eval bar before you move. King safety joins after 3 positions, weak pawns after 5, worst piece after 7. Get one fully right three times running and it leaves your list, then returns as a surprise test.</p><p>Add this page to your Home Screen to use the whole display.</p><button type="button" class="btn alt" id="wipe">Erase progress and start over</button><p>Positions: rated Lichess games near your level, analysed with Stockfish 18. Evaluations are in pawns, from your side. Rules: chess.js (BSD). Pieces: cburnett by Colin M.L. Burnett, CC BY-SA 3.0. <a href="coach.html">Coach's Corner</a></p>`;
   m.inert = false; app.classList.add('menuon');
   m.querySelector('.legs').onclick = e => { const b = e.target.closest('button'); if (b) { app.classList.remove('cover'); start(+b.dataset.i); } };
   $('#mSnd').onclick = e => { setSound(!M.snd); e.currentTarget.setAttribute('aria-checked', M.snd); };
