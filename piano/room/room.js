@@ -30,6 +30,11 @@
   /* ---------- sound ---------- */
   var ac = null, V = null, lastNote = 0, filming = false;
   PS.settings.reverb = reverb; PS.settings.volume = .9;
+  // iPhone: "ambient" shares the speaker with other apps but obeys silent mode; "playback" ignores silent mode but pauses other apps.
+  // Either way the recording is wired straight to the instruments, so another app can never get into it.
+  var session = navigator.audioSession, along = store.get('along', '1') === '1';
+  function setSession() { PS.settings.session = along ? 'ambient' : 'playback'; try { if (session) session.type = PS.settings.session; } catch (e) { } }
+  setSession();
   function wake() {
     ac = PS.init(); if (!ac) return false;
     if (ac.state !== 'running' && ac.resume) ac.resume();
@@ -49,6 +54,7 @@
     cut(m);
     var v = V.play(inst.id, m, vel) || PS.INSTR.piano(m, PS.freq(m), vel, ac.currentTime); // second half: only before the first note is calculated
     lastNote = performance.now();
+    if (session && along && !store.get('told', '')) { store.set('told', '1'); toast('No sound? Turn off silent mode on your iPhone.', 5000); }
     var rec = { m: m, v: v, held: true }; voices.push(rec); down[m] = rec;
     if (voices.length > 28) { var old = voices.shift(); old.v.kill(ac.currentTime); if (ringing[old.m] === old) delete ringing[old.m]; }
     ribbons.push({ m: m, t0: now(), t1: 0, c: accent, off: off || 0 }); if (ribbons.length > 240) ribbons.shift();
@@ -328,6 +334,8 @@
   $('#pick').addEventListener('click', function () { allOff(); document.querySelectorAll('#pickList button').forEach(function (b) { b.setAttribute('aria-pressed', b.dataset.id === inst.id); }); pickDlg.showModal(); });
   $('#closePick').addEventListener('click', function () { pickDlg.close(); });
   pickDlg.addEventListener('click', function (e) { if (e.target === pickDlg) { var r = pickDlg.getBoundingClientRect(); if (e.clientY < r.top) pickDlg.close(); } });
+  $('#alongRow').hidden = !session; $('#along').checked = along;
+  $('#along').addEventListener('change', function () { along = this.checked; store.set('along', along ? '1' : '0'); setSession(); wake(); });
   function paintRows() { $('#rows').setAttribute('aria-pressed', rows === 2); }
   $('#rows').addEventListener('click', function () { allOff(); rows = rows === 2 ? 1 : 2; store.set('rows', rows); paintRows(); layout(); }); paintRows();
   $('#turn').addEventListener('click', function () { allOff(); rot = !rot; layout(); });
