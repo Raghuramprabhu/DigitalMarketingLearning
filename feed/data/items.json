@@ -1,6 +1,343 @@
 {
- "updated": "2026-12-22T02:13:49+00:00",
+ "updated": "2026-12-22T17:17:43+00:00",
  "items": [
+  {
+   "topic": "mind",
+   "kind": "recall",
+   "title": "Quick retrieval: this edition",
+   "body": "Before you scroll on, try to recall without looking back.",
+   "q": "Name three things from this edition: the imagined substance in a network's name, the four letters of a goal-setting method, and the year a Madras clerk wrote to Cambridge.",
+   "a": "The luminiferous ether (Ethernet); WOOP — Wish, Outcome, Obstacle, Plan; 1913 (Ramanujan to Hardy).",
+   "edition": "2026-12-22-pm",
+   "order": 29,
+   "id": "2026-12-22-pm-029"
+  },
+  {
+   "topic": "chess",
+   "kind": "idea",
+   "title": "Counting a pawn race",
+   "body": "When both sides have a passed pawn running for promotion, don't guess — count. Number the moves each pawn needs to queen, then check who moves first. If you're a move behind, look for a trick: will your new queen arrive with check, or can your king step into the other pawn's path (the 'square of the pawn')? A few seconds of counting beat a minute of hoping.",
+   "q": "In a pawn race, what two things should you count first?",
+   "a": "How many moves each pawn needs to promote, and whose turn it is.",
+   "edition": "2026-12-22-pm",
+   "order": 28,
+   "id": "2026-12-22-pm-028"
+  },
+  {
+   "topic": "ai",
+   "kind": "idea",
+   "title": "Fewer tools, better choices",
+   "body": "Every tool you give an agent is one more option it has to weigh at each step. Twenty overlapping tools with vague names make wrong picks more likely; five sharp ones with clear descriptions make the right pick obvious. Treat tool descriptions like signs in a building: short, specific, and saying when not to use them, too.",
+   "hook": "Wonder: what would a tool description that says 'don't use me for…' save?",
+   "edition": "2026-12-22-pm",
+   "order": 27,
+   "id": "2026-12-22-pm-027"
+  },
+  {
+   "topic": "writing",
+   "kind": "poem",
+   "title": "The slate",
+   "body": "He worked on a slate, they say,\nand rubbed out sums with his elbow —\nchalk dust on the sleeve,\nthe answer kept in the head.\n\nSome nights I think of that arm,\nwhite to the bone with numbers,\nwiping the board clean\nso the next idea had room.",
+   "who": "Original",
+   "edition": "2026-12-22-pm",
+   "order": 26,
+   "id": "2026-12-22-pm-026"
+  },
+  {
+   "topic": "facts",
+   "kind": "fact",
+   "title": "Why an owl turns its whole head",
+   "body": "An owl's eyes are tube-shaped rather than round, and they're fixed in their sockets, so it can't roll them to glance sideways. Instead it turns its head, up to about 270 degrees. Extra vertebrae in its neck and special arrangements of blood vessels let it do this without cutting off blood to the brain.",
+   "q": "Why can't an owl simply move its eyes?",
+   "a": "Its tube-shaped eyes are fixed in their sockets, so it turns its head instead.",
+   "edition": "2026-12-22-pm",
+   "order": 25,
+   "id": "2026-12-22-pm-025"
+  },
+  {
+   "topic": "wisdom",
+   "kind": "quote",
+   "title": "It is your judgement",
+   "body": "If thou art pained by any external thing, it is not this thing that disturbs thee, but thy own judgement about it. And it is in thy power to wipe out this judgement now.",
+   "who": "Marcus Aurelius, Meditations 8.47 (tr. George Long)",
+   "edition": "2026-12-22-pm",
+   "order": 24,
+   "id": "2026-12-22-pm-024"
+  },
+  {
+   "topic": "space",
+   "kind": "news",
+   "title": "A young star that looks like our early Solar System",
+   "body": "The young star PDS 70, about 370 light-years away in Centaurus and roughly 5.4 million years old, has two known giant planets, each a few times the size of Jupiter. A study led by Rogerio Deienno of SwRI argues the system resembles a scaled-up early Solar System, and simulations suggest that rocky planets forming inside the giants' orbits could explain a dust ring seen there. No rocky planets have been confirmed yet.",
+   "q": "About how old is PDS 70?",
+   "a": "Roughly 5.4 million years — a cosmic toddler.",
+   "source": {
+    "name": "SciTechDaily (from SwRI), 19 Dec 2026",
+    "url": "https://scitechdaily.com/mysterious-dust-ring-may-reveal-how-earth-like-planets-are-born/"
+   },
+   "edition": "2026-12-22-pm",
+   "order": 23,
+   "id": "2026-12-22-pm-023"
+  },
+  {
+   "topic": "computing",
+   "kind": "fact",
+   "title": "Grace Hopper's nanoseconds",
+   "body": "Computer pioneer Grace Hopper liked to hand out pieces of wire about 30 centimetres (just under a foot) long. Each one, she explained, was a nanosecond: the distance light travels in a billionth of a second. Holding one made it obvious why signals take time to cross a big machine, and why making computers smaller makes them faster.",
+   "q": "How long was one of Grace Hopper's 'nanosecond' wires, and why?",
+   "a": "About 30 cm — the distance light travels in a billionth of a second.",
+   "edition": "2026-12-22-pm",
+   "order": 22,
+   "id": "2026-12-22-pm-022"
+  },
+  {
+   "topic": "craft",
+   "kind": "idea",
+   "title": "Java 11: strip() knows more spaces than trim()",
+   "body": "String.trim() is from Java's early days: it removes characters up to U+0020, the plain space and control characters. String.strip(), added in Java 11, uses Character.isWhitespace, so it also removes Unicode spaces like the em space U+2003. So \"\\u2003hi\\u2003\".trim() leaves the em spaces, while .strip() returns \"hi\". Java 11 also added stripLeading(), stripTrailing() and isBlank().",
+   "q": "Why might trim() leave whitespace that strip() removes?",
+   "a": "trim() only removes characters up to U+0020; strip() uses Unicode whitespace rules.",
+   "edition": "2026-12-22-pm",
+   "order": 21,
+   "id": "2026-12-22-pm-021"
+  },
+  {
+   "topic": "adhd",
+   "kind": "tip",
+   "title": "Say your start time out loud",
+   "body": "A plan that lives only in your head is easy to slide past. Tell one person when you'll begin: 'I'm starting the report at three.' You don't need them to check on you; just knowing someone heard it gives the start time a little weight. A message to a friend, a note to a colleague, or saying it to whoever's in the room all work.",
+   "edition": "2026-12-22-pm",
+   "order": 20,
+   "id": "2026-12-22-pm-020"
+  },
+  {
+   "topic": "writing",
+   "kind": "idea",
+   "title": "Let a question go unanswered",
+   "body": "In dialogue, the most revealing reply is sometimes no reply. She asks, 'Did you call your brother?' He picks up the tea, blows on it, and asks whether it's going to rain. The reader now knows more than any answer could have told them. Silence makes the reader lean in and do the work — and readers love what they work out themselves.",
+   "hook": "Wonder: what question in your story could a character simply not answer?",
+   "edition": "2026-12-22-pm",
+   "order": 19,
+   "id": "2026-12-22-pm-019"
+  },
+  {
+   "topic": "ai",
+   "kind": "news",
+   "title": "Robot skills as plain instruction files",
+   "body": "Unitree has released RobotSkills, an open-source set of 13 skills that let coding agents such as Claude Code and Codex drive some of its robots. Each skill is a SKILL.md instruction file plus Python tools. The language model looks at camera images and picks the next step, while ordinary code handles the precise parts: joint maths, collision checks and motion. Unitree notes its demo videos are sped up, and some routines are still being validated on hardware.",
+   "q": "In RobotSkills, what does the language model decide, and what does ordinary code handle?",
+   "a": "The model chooses the next step from camera images; code handles kinematics, collision checks and motion.",
+   "source": {
+    "name": "Humanoids Daily, 19 Dec 2026",
+    "url": "https://www.humanoidsdaily.com/news/unitree-robotskills-open-source-agent-skills-claude-gpt"
+   },
+   "edition": "2026-12-22-pm",
+   "order": 18,
+   "id": "2026-12-22-pm-018"
+  },
+  {
+   "topic": "history",
+   "kind": "fact",
+   "title": "Saraswathi Mahal, a library of palm leaves",
+   "body": "Inside the palace complex at Thanjavur sits the Saraswathi Mahal Library, one of the oldest libraries in Asia. It began as a royal collection under the Nayak rulers and grew greatly under the Maratha king Serfoji II, who reigned from 1798 to 1832 and collected books and manuscripts in many languages. Today it holds tens of thousands of manuscripts, many written on palm leaves, in Tamil, Sanskrit, Marathi and more.",
+   "hook": "Wonder: how long can writing on a leaf last, and what keeps it alive?",
+   "edition": "2026-12-22-pm",
+   "order": 17,
+   "id": "2026-12-22-pm-017"
+  },
+  {
+   "topic": "facts",
+   "kind": "fact",
+   "title": "Bamboo you could almost watch grow",
+   "body": "Some bamboo species can grow up to about 90 centimetres in a single day, putting them among the fastest-growing plants on Earth. Bamboo is a grass, not a tree; a new shoot comes up already as wide as it will ever be and simply stretches, by lengthening the sections between its joints.",
+   "q": "Is bamboo a tree?",
+   "a": "No, it's a grass.",
+   "edition": "2026-12-22-pm",
+   "order": 16,
+   "id": "2026-12-22-pm-016"
+  },
+  {
+   "topic": "chess",
+   "kind": "idea",
+   "title": "Zugzwang: when moving is the problem",
+   "body": "In chess you can't pass. Usually that's fine, because a move is a gift. But sometimes every legal move makes your position worse; that's zugzwang, German for 'compulsion to move'. It shows up most in endgames, where few pieces remain and a king that must step aside lets the enemy pawn through. Strong players sometimes 'waste' a move on purpose just to hand the obligation to the other side.",
+   "hook": "Wonder: where in everyday life is having to act the real disadvantage?",
+   "edition": "2026-12-22-pm",
+   "order": 15,
+   "id": "2026-12-22-pm-015"
+  },
+  {
+   "topic": "craft",
+   "kind": "idea",
+   "title": "Java 17: sealed classes close the list",
+   "body": "A sealed type says exactly who may extend it:\n\nsealed interface Shape permits Circle, Square {}\nrecord Circle(double r) implements Shape {}\nrecord Square(double side) implements Shape {}\n\nNow the compiler knows the full list. A switch over a Shape with a case for Circle and a case for Square needs no default, and if someone later adds Triangle to the permits list, every switch that forgot it stops compiling. The type system becomes your to-do list.",
+   "q": "Why can a switch over a sealed interface skip the default branch?",
+   "a": "The compiler knows every permitted subtype, so it can check that all cases are covered.",
+   "edition": "2026-12-22-pm",
+   "order": 14,
+   "id": "2026-12-22-pm-014"
+  },
+  {
+   "topic": "wisdom",
+   "kind": "quote",
+   "title": "The wealth that cannot be lost",
+   "body": "Learning is the true wealth that never decays. Everything else is not really wealth.",
+   "who": "Thirukkural 400 (own rendering)",
+   "edition": "2026-12-22-pm",
+   "order": 13,
+   "id": "2026-12-22-pm-013"
+  },
+  {
+   "topic": "computing",
+   "kind": "fact",
+   "title": "Ethernet is named after an imaginary substance",
+   "body": "In 1973 at Xerox PARC, Bob Metcalfe wrote a memo describing a way to link office computers over a shared cable. He called it Ethernet, after the 'luminiferous ether', the invisible medium 19th-century physicists believed carried light. The Michelson–Morley experiment of 1887 found no sign of it, and physics let the idea go. The name lived on in the cable.",
+   "q": "What is the 'ether' in Ethernet?",
+   "a": "The luminiferous ether, the imagined medium once thought to carry light.",
+   "edition": "2026-12-22-pm",
+   "order": 12,
+   "id": "2026-12-22-pm-012"
+  },
+  {
+   "topic": "space",
+   "kind": "news",
+   "title": "A magnetic S-bend, traced back to the Sun",
+   "body": "ESA's Solar Orbiter flew through a 'switchback', a place where the Sun's magnetic field sharply folds back on itself, about halfway between Earth and the Sun. Its instruments caught charged oxygen and carbon that can only form in hot magnetic loops at the Sun's surface, which lets scientists trace the fold to its birthplace. The team argues switchbacks are made when magnetic loops reconnect with open field lines near the Sun.",
+   "hook": "Wonder: how can a few atoms carry a 'made in' label from their birthplace?",
+   "source": {
+    "name": "SciTechDaily (from ESA), 20 Dec 2026",
+    "url": "https://scitechdaily.com/solar-orbiter-flies-through-a-strange-magnetic-twist-and-uncovers-a-solar-mystery/"
+   },
+   "edition": "2026-12-22-pm",
+   "order": 11,
+   "id": "2026-12-22-pm-011"
+  },
+  {
+   "topic": "writing",
+   "kind": "story",
+   "title": "The clockmaker's spare minute",
+   "body": "The clockmaker kept one minute in a drawer. He'd taken it, he said, from a clock that ran fast for forty years and never once complained. When his granddaughter came home late and breathless, sure she'd missed the last bus, he took the minute out, polished it on his sleeve, and handed it over. She laughed, and ran, and the bus was still there, idling, as if it too had been waiting for someone to be kind.",
+   "who": "Original",
+   "edition": "2026-12-22-pm",
+   "order": 10,
+   "id": "2026-12-22-pm-010"
+  },
+  {
+   "topic": "ai",
+   "kind": "idea",
+   "title": "Plan first, then build",
+   "body": "From first principles: a mistake costs less the earlier you catch it. A wrong line in a plan costs one sentence to fix; the same mistake in finished code costs a review, a rewrite and a retest. So for any agent task bigger than a few steps, ask for a short plan first, read it, correct it, and only then say 'go'. You're moving your attention to where it's cheapest.",
+   "q": "Why is reviewing an agent's plan cheaper than reviewing its finished work?",
+   "a": "Mistakes caught in a plan cost a sentence to fix; caught in finished work they cost a rewrite and retest.",
+   "edition": "2026-12-22-pm",
+   "order": 9,
+   "id": "2026-12-22-pm-009"
+  },
+  {
+   "topic": "adhd",
+   "kind": "tip",
+   "title": "Put a clock where your eyes already go",
+   "body": "Time can feel invisible with ADHD: 'five minutes' quietly becomes forty. One gentle fix is to make time visible. Put a clock — ideally one with hands, or a timer that shows time left as a shrinking coloured disc — right where you work, not in your pocket. Seeing time pass beats having to remember to check it.",
+   "edition": "2026-12-22-pm",
+   "order": 8,
+   "id": "2026-12-22-pm-008"
+  },
+  {
+   "topic": "facts",
+   "kind": "fact",
+   "title": "Cheetahs purr instead of roar",
+   "body": "Cheetahs can't roar. Instead they purr, a lot like a house cat, and they make high, bird-like chirps to call to one another. Lions, tigers, leopards and jaguars roar but can't purr in the same continuous way; the difference lies in the structure of the voice box.",
+   "hook": "Wonder: why would a big, fast cat speak in chirps?",
+   "edition": "2026-12-22-pm",
+   "order": 7,
+   "id": "2026-12-22-pm-007"
+  },
+  {
+   "topic": "mind",
+   "kind": "tip",
+   "title": "WOOP: wish, then picture the snag",
+   "body": "Psychologist Gabriele Oettingen found that only imagining a happy outcome can quietly sap the energy to chase it. What works better in her studies is mental contrasting with an if-then plan, shortened to WOOP: Wish (what you want), Outcome (the best result, vividly), Obstacle (the inner thing most likely to stop you), Plan ('If that obstacle shows up, then I'll…'). The obstacle step is the clever bit: it turns a daydream into a route.",
+   "q": "What do the letters in WOOP stand for?",
+   "a": "Wish, Outcome, Obstacle, Plan.",
+   "edition": "2026-12-22-pm",
+   "order": 6,
+   "id": "2026-12-22-pm-006"
+  },
+  {
+   "topic": "chess",
+   "kind": "news",
+   "title": "Nihal and Sindarov book their tickets to London",
+   "body": "The Speed Chess Championship quarterfinals finished with two upsets. Nihal Sarin beat Hikaru Nakamura 11.5–9.5, and world champion Javokhir Sindarov beat Alireza Firouzja 14–8. They join Magnus Carlsen and Denis Lazavik at the live finals in London in February: the semifinals will be Carlsen vs Nihal and Sindarov vs Lazavik.",
+   "q": "Who are the four Speed Chess Championship semifinalists?",
+   "a": "Carlsen, Nihal Sarin, Sindarov and Lazavik.",
+   "source": {
+    "name": "Chess.com News",
+    "url": "https://www.chess.com/news/view/2026-speed-chess-championship-qf-nakamura-nihal-firouzja-sindarov"
+   },
+   "edition": "2026-12-22-pm",
+   "order": 5,
+   "id": "2026-12-22-pm-005"
+  },
+  {
+   "topic": "history",
+   "kind": "fact",
+   "title": "Ramanujan's letter to Cambridge, 1913",
+   "body": "In January 1913, a clerk at the Madras Port Trust posted a letter to the Cambridge mathematician G. H. Hardy, with pages of formulas and no proofs. Hardy first suspected a crank, then sat down with J. E. Littlewood and decided the writer had to be a genius: some results were known, some were new, and some, Hardy said, he could hardly believe. The clerk was Srinivasa Ramanujan, born on this day, 22 December, in 1887. He sailed to England in 1914. India marks his birthday as National Mathematics Day.",
+   "hook": "Wonder: what would it take for you to recognise brilliance that doesn't look like the usual kind?",
+   "edition": "2026-12-22-pm",
+   "order": 4,
+   "id": "2026-12-22-pm-004"
+  },
+  {
+   "topic": "craft",
+   "kind": "idea",
+   "title": "Backoff with jitter: don't all knock at once",
+   "body": "When a service hiccups, every client retries. If they all wait exactly 1s, then 2s, then 4s, they still arrive together, in waves that knock the service over again. Exponential backoff spreads retries out over time; jitter adds randomness so clients also spread out from each other. A common recipe ('full jitter'): sleep a random time between 0 and min(cap, base × 2^attempt). Marc Brooker's 2015 AWS Architecture Blog post showed jitter cutting total work dramatically under contention.",
+   "q": "Backoff spreads retries out in time. What extra problem does jitter solve?",
+   "a": "It stops clients retrying in sync, so they don't arrive in synchronised waves.",
+   "edition": "2026-12-22-pm",
+   "order": 3,
+   "id": "2026-12-22-pm-003"
+  },
+  {
+   "topic": "space",
+   "kind": "news",
+   "title": "The solar wind, seen in 3D",
+   "body": "NASA's PUNCH mission has turned its pictures of the solar wind into three-dimensional movies. The trick is polarisation: sunlight scattered by the wind is polarised differently depending on where along the line of sight it bounced, and that adds depth. The movies cover 40 days from September 2025 and show jets and clouds of material leaving the Sun in every direction. The team says the depth information is helping improve space-weather forecasts.",
+   "q": "What property of scattered sunlight lets PUNCH add depth to its images?",
+   "a": "Its polarisation, which depends on where along the line of sight the light was scattered.",
+   "source": {
+    "name": "SciTechDaily (from SwRI), 18 Dec 2026",
+    "url": "https://scitechdaily.com/nasas-punch-mission-reveals-the-first-3d-images-of-the-suns-invisible-wind/"
+   },
+   "edition": "2026-12-22-pm",
+   "order": 2,
+   "id": "2026-12-22-pm-002"
+  },
+  {
+   "topic": "writing",
+   "kind": "poem",
+   "title": "Haiku: Tuesday, late",
+   "body": "The gate's last creak —\nthe streetlight holds the whole lane\nin one patient hand",
+   "who": "Original",
+   "edition": "2026-12-22-pm",
+   "order": 1,
+   "id": "2026-12-22-pm-001"
+  },
+  {
+   "topic": "ai",
+   "kind": "news",
+   "title": "NOCA: the guardrails live outside the agent",
+   "body": "NVIDIA has open-sourced NOCA, a research harness for agents that operate desktops, browsers and terminals. Instead of trusting the model to behave, it enforces rules from outside: actions must match what the agent actually observed, risky calls need exact approval, and a task only counts as finished when there's evidence. The agent runs in a sandbox that never sees the host's passwords. With Claude Opus 5.5 driving, the reported score on the OSWorld benchmark is about 88% in a single attempt.",
+   "hook": "Wonder: why might a fence around an agent be easier to trust than a promise inside it?",
+   "source": {
+    "name": "AlphaSignal, 19 Dec 2026",
+    "url": "https://alphasignal.ai/news/nvidia-s-open-source-noca-locks-down-ai-agents-hitting-88-on-osworld"
+   },
+   "edition": "2026-12-22-pm",
+   "order": 0,
+   "id": "2026-12-22-pm-000"
+  },
   {
    "topic": "mind",
    "kind": "recall",
@@ -9817,328 +10154,6 @@
    "edition": "2026-12-08-am",
    "order": 13,
    "id": "2026-12-08-am-013"
-  },
-  {
-   "topic": "computing",
-   "kind": "fact",
-   "title": "Unicode 1.0, October 1991",
-   "body": "Before Unicode, every region and vendor had its own way of turning letters into numbers, so text often arrived as gibberish. Unicode set out to give every character in every writing system one number. Version 1.0 was published in October 1991; today it covers well over 150 scripts, from Tamil to ancient Egyptian hieroglyphs.",
-   "hook": "Wonder: what was it like to email someone before computers agreed on what the letters were?",
-   "edition": "2026-12-08-am",
-   "order": 12,
-   "id": "2026-12-08-am-012"
-  },
-  {
-   "topic": "ai",
-   "kind": "news",
-   "title": "Black Forest Labs tries a language model that writes in blocks",
-   "body": "Black Forest Labs, known for its FLUX image models, released FLUNG 8B, its first language model — 7.9 billion parameters with open weights under a non-commercial licence. Instead of writing strictly one token at a time, it works on 128-token blocks in parallel, producing up to about 6.5 tokens per forward pass.",
-   "hook": "Wonder: does a model that drafts whole blocks at once 'think' differently from one that writes word by word?",
-   "source": {
-    "name": "AF.NET AI model releases, December 2026",
-    "url": "https://af.net/realtime/ai-model-releases-december-2026/"
-   },
-   "edition": "2026-12-08-am",
-   "order": 11,
-   "id": "2026-12-08-am-011"
-  },
-  {
-   "topic": "mind",
-   "kind": "idea",
-   "title": "The curse of knowledge",
-   "body": "In a 1990 Stanford study, Elizabeth Newton asked people to tap out well-known songs on a table. Tappers guessed listeners would name about half the songs; listeners got roughly 3 out of 120. The tappers could hear the melody in their heads and couldn't un-hear it. Once we know something, it's hard to imagine not knowing it — which is why explaining to a beginner is a skill.",
-   "q": "In Newton's tapping study, what share of songs did tappers expect listeners to guess?",
-   "a": "About 50% — listeners actually got about 2.5%.",
-   "edition": "2026-12-08-am",
-   "order": 10,
-   "id": "2026-12-08-am-010"
-  },
-  {
-   "topic": "wisdom",
-   "kind": "quote",
-   "title": "A tranquil flow",
-   "body": "Seek not that the things which happen should happen as you wish; but wish the things which happen to be as they are, and you will have a tranquil flow of life.",
-   "who": "Epictetus, Enchiridion 8 (tr. George Long)",
-   "edition": "2026-12-08-am",
-   "order": 9,
-   "id": "2026-12-08-am-009"
-  },
-  {
-   "topic": "writing",
-   "kind": "tip",
-   "title": "Show the feeling through the body",
-   "body": "Instead of 'she was nervous', give the reader what nervousness does: she straightens a pen that is already straight. One physical detail lets the reader name the feeling themselves — and a feeling the reader names lands harder than one you announce.",
-   "edition": "2026-12-08-am",
-   "order": 8,
-   "id": "2026-12-08-am-008"
-  },
-  {
-   "topic": "history",
-   "kind": "fact",
-   "title": "Ramanujan and the number 1729",
-   "body": "Srinivasa Ramanujan was born in Erode on 22 December 1887 and grew up in Kumbakonam. In a famous story, G. H. Hardy mentioned that his taxi number, 1729, seemed dull. Ramanujan replied that it was very interesting: the smallest number that can be written as the sum of two cubes in two different ways. India marks his birthday as National Mathematics Day.",
-   "q": "What are the two ways to write 1729 as a sum of two cubes?",
-   "a": "1³ + 12³ and 9³ + 10³.",
-   "edition": "2026-12-08-am",
-   "order": 7,
-   "id": "2026-12-08-am-007"
-  },
-  {
-   "topic": "adhd",
-   "kind": "tip",
-   "title": "Keep a parking-lot page",
-   "body": "While you focus, stray thoughts arrive: reply to Anu, buy batteries, look up that song. Keep one page beside you and park each one there in a few words, then go straight back. The thought is safe, so your mind can let go of it. Clear the page when the focus block ends.",
-   "edition": "2026-12-08-am",
-   "order": 6,
-   "id": "2026-12-08-am-006"
-  },
-  {
-   "topic": "craft",
-   "kind": "idea",
-   "title": "Java 21: record patterns",
-   "body": "Java 21 lets you take a record apart right inside a pattern: `if (obj instanceof Point(int x, int y)) { ... }` checks the type and pulls out x and y in one step. They nest too — `Line(Point(var x1, var y1), Point p2)` — and work in switch. Records describe data; record patterns let you read it back just as plainly.",
-   "q": "What does `obj instanceof Point(int x, int y)` do in Java 21?",
-   "a": "Checks that obj is a Point and binds its components to x and y in one step.",
-   "edition": "2026-12-08-am",
-   "order": 5,
-   "id": "2026-12-08-am-005"
-  },
-  {
-   "topic": "space",
-   "kind": "news",
-   "title": "Roman's first picture: the Carina Nebula",
-   "body": "NASA unveiled the first science images from the Nancy Grace Roman Space Telescope on 7 December. The opener was the Carina Nebula complex: more than a billion pixels at full resolution, showing stars at nearly every stage of life in one frame. Others in the set include the Orion Nebula, the galaxy Fornax A and the heart of the Large Magellanic Cloud.",
-   "hook": "Wonder: how long would it take to look at every star in a billion-pixel picture?",
-   "source": {
-    "name": "Orbital Wire",
-    "url": "https://orbital-wire.com/astronomy-astrophysics/nasa-releases-first-roman-space-telescope-images/"
-   },
-   "edition": "2026-12-08-am",
-   "order": 4,
-   "id": "2026-12-08-am-004"
-  },
-  {
-   "topic": "facts",
-   "kind": "fact",
-   "title": "Tardigrades have been to space",
-   "body": "Tardigrades — 'water bears' about half a millimetre long — can dry themselves out into a curled-up state called a tun. In 2007, dried tardigrades rode outside a satellite in open space for about ten days; back on Earth, some rehydrated and went on to have young.",
-   "q": "What is a tardigrade's dried-out survival state called?",
-   "a": "A tun.",
-   "edition": "2026-12-08-am",
-   "order": 3,
-   "id": "2026-12-08-am-003"
-  },
-  {
-   "topic": "ai",
-   "kind": "news",
-   "title": "Gnani AI's Evon v3.5 speaks 30 Indian languages",
-   "body": "Bengaluru's Gnani AI released Evon v3.5, a voice model built for live customer calls in 30 Indian languages. It has 31.6 billion parameters but wakes only about 3.6 billion for each token, and the company reports a first-token latency of around 148 milliseconds — quick enough to feel like conversation.",
-   "q": "Roughly how many of Evon v3.5's 31.6B parameters are active per token?",
-   "a": "About 3.6 billion.",
-   "source": {
-    "name": "AF.NET AI model releases, December 2026",
-    "url": "https://af.net/realtime/ai-model-releases-december-2026/"
-   },
-   "edition": "2026-12-08-am",
-   "order": 2,
-   "id": "2026-12-08-am-002"
-  },
-  {
-   "topic": "chess",
-   "kind": "news",
-   "title": "Geneva: Gukesh wins Game 11, Sindarov leads 6–5",
-   "body": "Gukesh won Game 11 with the black pieces — his first win of the match and Sindarov's first loss. Sindarov played quickly and gave up a pawn in the middlegame; Gukesh stayed patient and converted the rook endgame. The match is first to 7.5 points over up to 14 games. Game 12 is today, 8 December, at 7:30 PM India time, with Gukesh as White.",
-   "hook": "Wonder: how does a player reset their mind after a first loss in a long match?",
-   "source": {
-    "name": "ChessBase India",
-    "url": "https://chessbase.in/news/world-championship-2026-game-11-report"
-   },
-   "edition": "2026-12-08-am",
-   "order": 1,
-   "id": "2026-12-08-am-001"
-  },
-  {
-   "topic": "writing",
-   "kind": "poem",
-   "title": "Tuesday, the kolam at the gate",
-   "body": "Rice-flour dots, set out in rows\nbefore the street is properly awake.\nOne unbroken line loops round them all\nand comes back to where it started.\nThe ants will have it by noon.\nThat was always part of the plan.",
-   "who": "Original",
-   "edition": "2026-12-08-am",
-   "order": 0,
-   "id": "2026-12-08-am-000"
-  },
-  {
-   "topic": "mind",
-   "kind": "recall",
-   "title": "Quick retrieval: this edition",
-   "body": "Try answering before you peek:\n1. What makes snow look white?\n2. Which move did Sindarov open Game 11 with?\n3. What does a phi accrual detector output?\n4. Who made 'hello, world' famous?",
-   "q": "Answers?",
-   "a": "1. Tiny crystal faces scattering all colours. 2. 1.Nf3 (a Réti). 3. A suspicion level, phi. 4. Brian Kernighan (with Ritchie's C book, 1978).",
-   "edition": "2026-12-07-pm",
-   "order": 30,
-   "id": "2026-12-07-pm-030"
-  },
-  {
-   "topic": "writing",
-   "kind": "poem",
-   "title": "Monday evening, the temple bell",
-   "body": "One bell, three streets away,\ncarried on the cooler air.\nThe week has only just begun;\nit asks for nothing yet.\nI let the sound finish\nbefore I start the next thing.",
-   "edition": "2026-12-07-pm",
-   "order": 29,
-   "id": "2026-12-07-pm-029"
-  },
-  {
-   "topic": "ai",
-   "kind": "news",
-   "title": "Google's Antigravity agents come to Eclipse",
-   "body": "Google Antigravity is now on the Eclipse Marketplace, bringing its Gemini-powered coding agents into the Eclipse IDE. It works with Eclipse's Compare editor and terminal, and supports Java, C/C++ and cloud projects — handy for teams who live in Eclipse.",
-   "source": {
-    "name": "AI eNews digest, 6 Dec 2026",
-    "url": "https://aienews.org/digest/2026-12-06/"
-   },
-   "edition": "2026-12-07-pm",
-   "order": 28,
-   "id": "2026-12-07-pm-028"
-  },
-  {
-   "topic": "space",
-   "kind": "fact",
-   "title": "A teaspoon of neutron star",
-   "body": "A neutron star packs more mass than our Sun into a ball about the size of a city. The matter is so dense that a single teaspoonful would weigh on the order of a billion tonnes on Earth.",
-   "q": "Roughly how big is a neutron star?",
-   "a": "About the size of a city — around 20 km across — yet heavier than the Sun.",
-   "edition": "2026-12-07-pm",
-   "order": 27,
-   "id": "2026-12-07-pm-027"
-  },
-  {
-   "topic": "chess",
-   "kind": "fact",
-   "title": "The Staunton pieces, 1849",
-   "body": "The chess pieces most of us picture — the horse-head knight, the crowned king — are the Staunton pattern. Nathaniel Cooke registered the design in 1849, John Jaques of London made the sets, and they were named after the leading English player Howard Staunton. They were designed to be easy to tell apart and steady on the board.",
-   "hook": "Wonder: how many different-looking chess sets did players use before 1849?",
-   "edition": "2026-12-07-pm",
-   "order": 26,
-   "id": "2026-12-07-pm-026"
-  },
-  {
-   "topic": "craft",
-   "kind": "idea",
-   "title": "Cursor pagination beats offsets",
-   "body": "'Page 500' with OFFSET 10000 makes the database count past ten thousand rows each time, and items shift if new rows arrive. Cursor pagination says 'give me 20 items after id 98765' instead. It stays fast at any depth and doesn't skip or repeat items when data changes.",
-   "hook": "Wonder: why do infinite-scroll feeds almost never show page numbers?",
-   "edition": "2026-12-07-pm",
-   "order": 25,
-   "id": "2026-12-07-pm-025"
-  },
-  {
-   "topic": "facts",
-   "kind": "fact",
-   "title": "Snow is white, but ice is clear",
-   "body": "A single ice crystal is nearly transparent. Snow looks white because each flake has many tiny faces that scatter all colours of light back toward you. Pack snow down into thick glacial ice and it can glow blue.",
-   "q": "Why does snow look white if ice is clear?",
-   "a": "Countless tiny crystal surfaces scatter all colours of light, which together look white.",
-   "edition": "2026-12-07-pm",
-   "order": 24,
-   "id": "2026-12-07-pm-024"
-  },
-  {
-   "topic": "wisdom",
-   "kind": "quote",
-   "title": "Then leave it with them",
-   "body": "Having weighed it — this person, by these means, can finish this work — then leave the work with them.",
-   "who": "Thirukkural 517 (own rendering)",
-   "edition": "2026-12-07-pm",
-   "order": 23,
-   "id": "2026-12-07-pm-023"
-  },
-  {
-   "topic": "computing",
-   "kind": "fact",
-   "title": "The first mouse was made of wood",
-   "body": "Douglas Engelbart's team at SRI built the first computer mouse in 1964; Bill English made the prototype. It was a carved wooden block with two metal wheels at right angles and a single button. It was called a mouse because the cord trailing out the back looked like a tail.",
-   "hook": "Wonder: what would a wooden mouse feel like in your hand today?",
-   "edition": "2026-12-07-pm",
-   "order": 22,
-   "id": "2026-12-07-pm-022"
-  },
-  {
-   "topic": "mind",
-   "kind": "tip",
-   "title": "Remembering to remember",
-   "body": "Prospective memory — remembering to do something later — works best with a cue you'll bump into at the right moment. 'Post the letter' fades; 'when I pick up my keys, I pick up the letter' sticks. Better still, put the letter on the keys.",
-   "edition": "2026-12-07-pm",
-   "order": 21,
-   "id": "2026-12-07-pm-021"
-  },
-  {
-   "topic": "history",
-   "kind": "fact",
-   "title": "The Kural in English, 1886",
-   "body": "G. U. Pope, a missionary and scholar who spent decades in South India, published a full English translation of the Thirukkural in 1886, with notes and a lexicon. He had studied Tamil for most of his life and asked that his tombstone describe him as a student of Tamil.",
-   "q": "Who published a complete English Thirukkural in 1886?",
-   "a": "G. U. Pope.",
-   "edition": "2026-12-07-pm",
-   "order": 20,
-   "id": "2026-12-07-pm-020"
-  },
-  {
-   "topic": "adhd",
-   "kind": "tip",
-   "title": "Pick a natural stopping point in advance",
-   "body": "'Just a bit longer' has no end. Before you start a show, a game or a scroll, choose a stop that the activity itself provides: the end of this episode, this level, these three articles. A clear edge is far easier to stop at than a vague 'later'.",
-   "edition": "2026-12-07-pm",
-   "order": 19,
-   "id": "2026-12-07-pm-019"
-  },
-  {
-   "topic": "writing",
-   "kind": "story",
-   "title": "The key-cutter's spare blank",
-   "body": "The key-cutter by the bus stand kept one uncut blank on a nail above his machine. People asked what it was for. 'For the door nobody has made yet,' he said. When his granddaughter opened her own little shop, he cut it for her, slowly, with the radio on, and hung the finished key back on the nail.",
-   "edition": "2026-12-07-pm",
-   "order": 18,
-   "id": "2026-12-07-pm-018"
-  },
-  {
-   "topic": "ai",
-   "kind": "tip",
-   "title": "Ask for the failing test first",
-   "body": "Before an agent fixes a bug, ask it to write a test that reproduces the bug and show you that it fails. Then let it fix the code and show the same test passing. You get proof the fix addresses the real problem, and a guard against it coming back.",
-   "edition": "2026-12-07-pm",
-   "order": 17,
-   "id": "2026-12-07-pm-017"
-  },
-  {
-   "topic": "space",
-   "kind": "fact",
-   "title": "Nancy Grace Roman, the 'mother of Hubble'",
-   "body": "Nancy Grace Roman was NASA's first chief of astronomy. From the early 1960s she championed space telescopes and helped shape the plans that became Hubble — which is why she's often called the 'mother of Hubble'. The new telescope revealing its first images this week carries her name.",
-   "hook": "Wonder: what did it take to argue for a telescope above the sky before anyone had flown one?",
-   "edition": "2026-12-07-pm",
-   "order": 16,
-   "id": "2026-12-07-pm-016"
-  },
-  {
-   "topic": "craft",
-   "kind": "idea",
-   "title": "Phi accrual: suspicion on a sliding scale",
-   "body": "A simple failure detector says 'no heartbeat for 5 seconds, node is dead'. A phi accrual detector (Hayashibara et al., 2004) instead watches how heartbeat gaps normally vary and outputs a suspicion level, phi. Each application picks its own threshold. Cassandra and Akka use this idea, so a briefly slow network doesn't cause panic.",
-   "q": "What does a phi accrual detector output instead of alive/dead?",
-   "a": "A continuous suspicion level (phi), based on how late the heartbeat is compared with normal.",
-   "edition": "2026-12-07-pm",
-   "order": 15,
-   "id": "2026-12-07-pm-015"
-  },
-  {
-   "topic": "facts",
-   "kind": "fact",
-   "title": "An Olympic gold medal is mostly silver",
-   "body": "Olympic rules say gold medals must be at least 92.5% silver, plated with at least six grams of gold. Solid gold medals were last awarded in 1912.",
-   "hook": "Wonder: would a solid gold medal be too heavy to wear comfortably?",
-   "edition": "2026-12-07-pm",
-   "order": 14,
-   "id": "2026-12-07-pm-014"
   }
  ]
 }
