@@ -28,7 +28,7 @@
   var rows = store.get('rows', '2') === '2' ? 2 : 1, down = {}, ringing = {}, voices = [], ribbons = [], ptrs = {}, dirty = true;
 
   /* ---------- sound ---------- */
-  var ac = null, V = null;
+  var ac = null, V = null, lastNote = 0, filming = false;
   PS.settings.reverb = reverb; PS.settings.volume = .9;
   function wake() {
     ac = PS.init(); if (!ac) return false;
@@ -48,6 +48,7 @@
     wake();
     cut(m);
     var v = V.play(inst.id, m, vel) || PS.INSTR.piano(m, PS.freq(m), vel, ac.currentTime); // second half: only before the first note is calculated
+    lastNote = performance.now();
     var rec = { m: m, v: v, held: true }; voices.push(rec); down[m] = rec;
     if (voices.length > 28) { var old = voices.shift(); old.v.kill(ac.currentTime); if (ringing[old.m] === old) delete ringing[old.m]; }
     ribbons.push({ m: m, t0: now(), t1: 0, c: accent, off: off || 0 }); if (ribbons.length > 240) ribbons.shift();
@@ -83,7 +84,7 @@
   function layout() {
     shape();
     var centre = pos + vis / 2, first = !L.W;
-    L.W = box.clientWidth; L.H = box.clientHeight; L.dpr = Math.min(3, window.devicePixelRatio || 1);
+    L.W = box.clientWidth; L.H = box.clientHeight; L.dpr = Math.min(filming ? 2 : 3, window.devicePixelRatio || 1);
     cv.width = Math.round(L.W * L.dpr); cv.height = Math.round(L.H * L.dpr);
     L.stripY = L.H < 300 ? 7 : 10; L.stripX = 12; L.stripW = L.W - 24; L.stripH = L.H < 300 ? 30 : 40; L.top = L.stripY + L.stripH + (L.H < 300 ? 8 : 10);
     slider.style.height = L.top + 'px';
@@ -224,8 +225,8 @@
   function loop() {
     var t = now(), dt = Math.min(.05, t - lastT); lastT = t;
     if (glideTo !== null) { var d = glideTo - pos; if (Math.abs(d) < .01) { moveTo(glideTo); glideTo = null; } else moveTo(pos + d * (1 - Math.exp(-dt * 14))); }
-    if (dirty || recorder.live) { dirty = false; if (draw(t)) dirty = true; }
-    recorder.tick();
+    var changed = dirty; if (dirty) { dirty = false; if (draw(t)) dirty = true; }
+    recorder.tick(changed);
     requestAnimationFrame(loop);
   }
 
@@ -347,7 +348,7 @@
   var MIMES = ['video/mp4;codecs=avc1.4D402A,mp4a.40.2', 'video/mp4;codecs=avc1.42E01E,mp4a.40.2', 'video/mp4;codecs=avc1,mp4a.40.2', 'video/webm;codecs=vp9,opus', 'video/webm;codecs=vp8,opus', 'video/webm', 'video/mp4'];
   function clock(s) { s = Math.floor(s); return Math.floor(s / 60) + ':' + String(s % 60).padStart(2, '0'); }
   var recorder = (function () {
-    var btn = $('#rec'), text = $('#recText'), what = $('#recWhat'), R = { live: false }, mr, chunks, vs, t0, secs = 0, film = null, fg, takeNo = 0, busy = false;
+    var btn = $('#rec'), text = $('#recText'), what = $('#recWhat'), R = { live: false }, mr, chunks, vs, t0, secs = 0, film = null, fg, gap = 33, slow = 16, lastCopy = 0, lastTick = 0, takeNo = 0, busy = false;
     var ok = !!(window.MediaRecorder && cv.captureStream), canScreen = !!(navigator.mediaDevices && navigator.mediaDevices.getDisplayMedia) && !matchMedia('(pointer: coarse) and (hover: none)').matches;
     what.hidden = !(ok && canScreen); if (!ok) { btn.disabled = true; text.textContent = 'Can’t record here'; }
     $('#fine').textContent = canScreen
@@ -356,9 +357,10 @@
     function mime() { return MIMES.filter(function (m) { return MediaRecorder.isTypeSupported && MediaRecorder.isTypeSupported(m); })[0] || ''; }
 
     function startFilm() {
-      var k = Math.min(1, 1920 / Math.max(cv.width, cv.height), 1080 / Math.min(cv.width, cv.height));
+      filming = true; layout(); draw(now()); // a slightly lighter picture while filming; the video is no sharper than this anyway
+      var k = Math.min(1, 1280 / Math.max(cv.width, cv.height), 720 / Math.min(cv.width, cv.height));
       film = document.createElement('canvas'); film.width = Math.round(cv.width * k / 2) * 2; film.height = Math.round(cv.height * k / 2) * 2;
-      fg = film.getContext('2d', { alpha: false }); copy(); return film.captureStream(30);
+      fg = film.getContext('2d', { alpha: false }); copy(); gap = 33; slow = 16; lastCopy = lastTick = performance.now(); return film.captureStream();
     }
     function copy() {
       var k = Math.min(film.width / cv.width, film.height / cv.height), w = cv.width * k, h = cv.height * k;
@@ -375,20 +377,31 @@
       } else go(startFilm());
     }
     function go(stream) {
-      vs = stream; var type = mime(), o = { videoBitsPerSecond: 7e6, audioBitsPerSecond: 192e3 }; if (type) o.mimeType = type;
+      vs = stream; var type = mime(), o = { videoBitsPerSecond: 3.5e6, audioBitsPerSecond: 192e3 }; if (type) o.mimeType = type;
       var all = new MediaStream(vs.getVideoTracks().concat(PS.recDest.stream.getAudioTracks()));
       try { mr = new MediaRecorder(all, o); } catch (e) { try { mr = new MediaRecorder(all); } catch (e2) { tidy(); toast('Could not start recording: ' + e2.message); return; } }
       chunks = []; mr.ondataavailable = function (e) { if (e.data && e.data.size) chunks.push(e.data); };
       mr.onstop = function () { tidy(); R.live = false; paint(); if (chunks.length) addTake(new Blob(chunks, { type: mr.mimeType || type || 'video/webm' }), secs); else toast('That recording came out empty. Try again.'); };
       mr.start(1000); t0 = now(); secs = 0; R.live = true; dirty = true; paint();
     }
-    function tidy() { if (vs) vs.getTracks().forEach(function (t) { t.stop(); }); vs = film = null; dirty = true; }
+    function tidy() { if (vs) vs.getTracks().forEach(function (t) { t.stop(); }); vs = film = null; if (filming) { filming = false; layout(); } dirty = true; }
     function stop() { if (mr && mr.state !== 'inactive') mr.stop(); }
     function stopWord() { return body.classList.contains('phone') ? '' : 'Stop '; } // on a phone the square and the clock are enough
     function paint() { btn.setAttribute('aria-label', R.live ? 'Stop recording' : 'Record'); btn.classList.toggle('live', R.live); text.textContent = R.live ? stopWord() + '0:00' : 'Record'; what.disabled = R.live; }
     btn.addEventListener('click', function () { if (R.live) stop(); else if (!busy) start(); });
     document.addEventListener('visibilitychange', function () { if (document.hidden && R.live && film) { stop(); toast('Recording stopped when you left the page. It’s saved in Recordings.', 7000); } });
-    R.tick = function () { if (!R.live) return; if (film) copy(); secs = now() - t0; var s = stopWord() + clock(secs); if (text.textContent !== s) text.textContent = s; };
+    // Playing comes first, filming second. Every filmed frame has to be copied and compressed, and your touches wait in the
+    // same queue. So: film at most 30 pictures a second, a few when nothing moves, none in the instant a note starts,
+    // and fewer still if the phone falls behind. The sound is recorded separately and never thins out.
+    function film1(changed) {
+      var t = performance.now(), d = t - lastTick; lastTick = t; if (d < 500) slow += (d - slow) * .06; // running average of the time between screen refreshes
+      gap = slow > 34 ? Math.min(100, gap + 2) : slow < 24 ? Math.max(33, gap - .5) : gap;
+      stale = stale || changed;
+      if (t - lastCopy < (stale ? gap - 4 : 250) || (t - lastNote < 25 && t - lastCopy < 150)) return;
+      lastCopy = t; stale = false; copy();
+    }
+    var stale = false;
+    R.tick = function (changed) { if (!R.live) return; if (film) film1(changed); secs = now() - t0; var s = stopWord() + clock(secs); if (text.textContent !== s) text.textContent = s; };
 
     function addTake(blob, len) {
       var ext = blob.type.indexOf('mp4') >= 0 ? 'mp4' : 'webm', url = URL.createObjectURL(blob), card = document.createElement('div'), d = new Date(); card.className = 'take';
