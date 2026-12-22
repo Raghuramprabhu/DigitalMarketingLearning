@@ -1,6 +1,352 @@
 {
- "updated": "2026-12-21T17:19:59+00:00",
+ "updated": "2026-12-22T02:13:49+00:00",
  "items": [
+  {
+   "topic": "mind",
+   "kind": "recall",
+   "title": "Quick retrieval: this edition",
+   "body": "Before you scroll on, try to recall without looking back.",
+   "q": "Name three things from this edition: a Chola king, a 1962 game, and a Latin number hiding in a month.",
+   "a": "Rajendra Chola I; Spacewar!; decem (ten) in December.",
+   "edition": "2026-12-22-am",
+   "order": 30,
+   "id": "2026-12-22-am-030"
+  },
+  {
+   "topic": "wisdom",
+   "kind": "quote",
+   "title": "A millet seed, a palm tree",
+   "body": "A kindness as small as a millet seed, the wise receive as large as a palm tree.",
+   "who": "Thirukkural 104 (own rendering)",
+   "edition": "2026-12-22-am",
+   "order": 29,
+   "id": "2026-12-22-am-029"
+  },
+  {
+   "topic": "chess",
+   "kind": "idea",
+   "title": "The minority attack",
+   "body": "In some pawn structures (classically the Queen's Gambit Exchange), White has two queenside pawns against Black's three. White advances the smaller group, b-pawn first, to swap pawns and leave Black with a weak, lonely pawn on c6 or a backward one. It sounds backwards to attack with fewer pawns, but the goal isn't to win the race; it's to create a target.",
+   "hook": "Wonder: when is having fewer of something an advantage?",
+   "edition": "2026-12-22-am",
+   "order": 28,
+   "id": "2026-12-22-am-028"
+  },
+  {
+   "topic": "facts",
+   "kind": "fact",
+   "title": "Hummingbirds can fly backwards",
+   "body": "Hummingbirds can hover and fly backwards, which very few birds can manage. Their shoulder joint lets the wing swivel so it pushes air on both the forward and the back stroke, a figure-of-eight motion closer to an insect's than to a pigeon's.",
+   "q": "What lets a hummingbird hover and fly backwards?",
+   "a": "A swivelling shoulder joint, so the wing makes lift on both the forward and back stroke.",
+   "edition": "2026-12-22-am",
+   "order": 27,
+   "id": "2026-12-22-am-027"
+  },
+  {
+   "topic": "mind",
+   "kind": "idea",
+   "title": "The mere exposure effect",
+   "body": "In the 1960s psychologist Robert Zajonc found that people tend to like things more simply because they've seen them before: made-up words, unfamiliar shapes, faces. Familiarity reads to the brain as 'safe'. It's worth knowing in both directions: it's why a new habit gets easier to like, and why a familiar option can feel better than it is.",
+   "edition": "2026-12-22-am",
+   "order": 26,
+   "id": "2026-12-22-am-026"
+  },
+  {
+   "topic": "ai",
+   "kind": "news",
+   "title": "A 763-billion-parameter model on one desk machine",
+   "body": "AMD says DeepSeek's V4.1 Flash, a mixture-of-experts model with about 763 billion parameters, can run locally on a single workstation built around its Ryzen AI Max PRO chip with 192 GB of memory. The trick combines 2-bit compression with streaming parts of the model from an SSD, reaching up to about 32 tokens a second on Linux, by AMD's own measurements.",
+   "hook": "Wonder: why does a mixture-of-experts model tolerate being read from a disk better than a dense one?",
+   "source": {
+    "name": "Rio Rundown, AI News Dec 21 2026",
+    "url": "https://riorundown.substack.com/p/ai-news-dec-21-2026-ai-agents-safety"
+   },
+   "edition": "2026-12-22-am",
+   "order": 25,
+   "id": "2026-12-22-am-025"
+  },
+  {
+   "topic": "craft",
+   "kind": "tip",
+   "title": "Java 11: Predicate.not",
+   "body": "Filtering out blank strings used to need a lambda: .filter(s -> !s.isBlank()). Java 11 added Predicate.not, so you can keep the method reference: .filter(Predicate.not(String::isBlank)). With a static import it reads almost like English: filter(not(String::isBlank)).",
+   "q": "How do you negate a method reference in a stream filter since Java 11?",
+   "a": "Predicate.not(String::isBlank), or not(...) with a static import.",
+   "edition": "2026-12-22-am",
+   "order": 24,
+   "id": "2026-12-22-am-024"
+  },
+  {
+   "topic": "writing",
+   "kind": "poem",
+   "title": "Tuesday morning, after the solstice",
+   "body": "The milkman is a little early,\nor the sun is a little late,\nor I am finally on time\nfor something small:\nthe kolam drying,\nthe steel tumbler warm,\nthe day, a minute longer,\nnot asking anything.",
+   "edition": "2026-12-22-am",
+   "order": 23,
+   "id": "2026-12-22-am-023"
+  },
+  {
+   "topic": "history",
+   "kind": "fact",
+   "title": "The temple that faces the sea",
+   "body": "The Shore Temple at Mamallapuram was built of dressed granite blocks in the early 8th century, under the Pallava king Narasimhavarman II, also called Rajasimha. Earlier Pallava monuments nearby were cut from living rock; this one was assembled, and it is among the earliest structural stone temples in South India. It has stood by the Bay of Bengal for some 1,300 years.",
+   "hook": "Wonder: what changes when you build a temple from blocks instead of carving it from a rock?",
+   "edition": "2026-12-22-am",
+   "order": 22,
+   "id": "2026-12-22-am-022"
+  },
+  {
+   "topic": "facts",
+   "kind": "fact",
+   "title": "A peanut is not a nut",
+   "body": "Botanically, peanuts are legumes, cousins of peas and beans. The plant flowers above ground, then the stalk bends down and pushes the developing pod into the soil, where it ripens. That's why groundnut is such an honest name.",
+   "edition": "2026-12-22-am",
+   "order": 21,
+   "id": "2026-12-22-am-021"
+  },
+  {
+   "topic": "computing",
+   "kind": "fact",
+   "title": "The first computer passwords, MIT, early 1960s",
+   "body": "MIT's Compatible Time-Sharing System, CTSS, let many people share one computer at once, each with private files. To keep those files apart, Fernando Corbató's team gave users passwords, one of the first uses of passwords on a computer. Corbató later received the Turing Award for his work on time-sharing.",
+   "q": "Why did time-sharing systems like CTSS need passwords?",
+   "a": "Many users shared one machine, so each needed a way to keep their own files private.",
+   "edition": "2026-12-22-am",
+   "order": 20,
+   "id": "2026-12-22-am-020"
+  },
+  {
+   "topic": "writing",
+   "kind": "idea",
+   "title": "Three beats, then a turn",
+   "body": "Readers feel a pattern after two examples and expect it after three. Use that: set up a rhythm of three similar beats, then let the fourth go somewhere else. 'He fixed the tap, the gate, the clock, and, finally, his sister's opinion of him.' The pattern does the work; the turn gets the smile.",
+   "edition": "2026-12-22-am",
+   "order": 19,
+   "id": "2026-12-22-am-019"
+  },
+  {
+   "topic": "space",
+   "kind": "tip",
+   "title": "The Moon visits Jupiter and Mars, 27–28 December",
+   "body": "Late on 27 December, the waning gibbous Moon passes near bright Jupiter, with reddish Mars in the same part of the sky, toward the constellation Leo. The next night the Moon sits closer to Mars. Look east late in the evening or high in the sky before dawn. No telescope needed; binoculars make Jupiter's little moons possible.",
+   "hook": "Wonder: of the three, which one shines by light it didn't make itself? (Trick question.)",
+   "source": {
+    "name": "AstroBackyard, December 2026 Night Sky",
+    "url": "https://astrobackyard.com/december-2026-astronomy/"
+   },
+   "edition": "2026-12-22-am",
+   "order": 18,
+   "id": "2026-12-22-am-018"
+  },
+  {
+   "topic": "adhd",
+   "kind": "tip",
+   "title": "Let the timer count up",
+   "body": "A countdown can feel like pressure. A stopwatch that counts up feels like a record of effort. For tasks you've been avoiding, start a count-up timer and just notice how long you stayed. Two minutes is a win. Seeing '00:11:40' when you look up is a kind, honest nudge to keep going or stop with something done.",
+   "edition": "2026-12-22-am",
+   "order": 17,
+   "id": "2026-12-22-am-017"
+  },
+  {
+   "topic": "craft",
+   "kind": "idea",
+   "title": "Rendezvous hashing: everyone scores every server",
+   "body": "Rendezvous (highest-random-weight) hashing picks a server for a key by hashing the key together with each server's name and choosing the highest score. Everyone computing it gets the same answer with no shared ring. When a server leaves, only its keys move, each to its next-highest scorer. It's simpler than a consistent-hashing ring, at the cost of scoring every server per lookup.",
+   "q": "In rendezvous hashing, which server gets a key?",
+   "a": "The one whose hash(key, server) score is highest.",
+   "edition": "2026-12-22-am",
+   "order": 16,
+   "id": "2026-12-22-am-016"
+  },
+  {
+   "topic": "ai",
+   "kind": "idea",
+   "title": "Give the agent a step budget",
+   "body": "An agent with no limit can keep trying 'one more thing' long after it should have asked for help. Tell it up front: 'Try at most three approaches; if none works, stop and tell me what you learned.' A budget turns a wandering search into a report, and the report is often more useful than a fourth attempt.",
+   "q": "What should an agent produce when it runs out of its step budget?",
+   "a": "A short report of what it tried and learned, instead of more attempts.",
+   "edition": "2026-12-22-am",
+   "order": 15,
+   "id": "2026-12-22-am-015"
+  },
+  {
+   "topic": "chess",
+   "kind": "news",
+   "title": "GothamChess reaches 10 million subscribers",
+   "body": "International Master Levy Rozman's GothamChess channel has passed 10 million YouTube subscribers, the first chess channel to get there. His videos, many of them recaps of famous and funny games, have been a front door to the game for a great many new players since the online chess boom.",
+   "source": {
+    "name": "Chess.com News",
+    "url": "https://www.chess.com/news/view/gothamchess-10-million-subscribers-youtube"
+   },
+   "edition": "2026-12-22-am",
+   "order": 14,
+   "id": "2026-12-22-am-014"
+  },
+  {
+   "topic": "writing",
+   "kind": "story",
+   "title": "The spare key under the pot",
+   "body": "Every winter, Meenakshi left a key under the tulsi pot for her son, who never came early. This year the key was gone. On the step sat a paper bag of oranges and a note in a careful hand: 'Watered your plant. Key in your letterbox. — Flat 4.' She stood there a while, holding the bag, and decided the key could stay where it was.",
+   "edition": "2026-12-22-am",
+   "order": 13,
+   "id": "2026-12-22-am-013"
+  },
+  {
+   "topic": "space",
+   "kind": "news",
+   "title": "The clearest map yet of what we can't see",
+   "body": "The South Pole Telescope team has made what they call the clearest map so far of invisible matter across the sky. They built it from the oldest light there is, the cosmic microwave background, whose paths are bent slightly by the mass it passes on its way to us. Reading those tiny bends lets astronomers trace matter that gives off no light of its own.",
+   "hook": "Wonder: how can you weigh something by watching how light bends around it?",
+   "source": {
+    "name": "ScienceDaily",
+    "url": "https://www.sciencedaily.com/releases/2026/12/261215010432.htm"
+   },
+   "edition": "2026-12-22-am",
+   "order": 12,
+   "id": "2026-12-22-am-012"
+  },
+  {
+   "topic": "wisdom",
+   "kind": "quote",
+   "title": "The one who craves more",
+   "body": "It is not the man who has too little, but the man who craves more, that is poor.",
+   "who": "Seneca, Letters to Lucilius, Letter 2 (tr. R. M. Gummere)",
+   "edition": "2026-12-22-am",
+   "order": 11,
+   "id": "2026-12-22-am-011"
+  },
+  {
+   "topic": "facts",
+   "kind": "fact",
+   "title": "December means 'tenth'",
+   "body": "December comes from the Latin decem, ten. The early Roman calendar started in March, so December really was the tenth month. When January and February settled in at the front of the year, the names stayed put. September, October and November carry the same small fossil: seven, eight, nine.",
+   "q": "Why is December, the twelfth month, named for ten?",
+   "a": "The early Roman year began in March, making December the tenth month.",
+   "edition": "2026-12-22-am",
+   "order": 10,
+   "id": "2026-12-22-am-010"
+  },
+  {
+   "topic": "computing",
+   "kind": "fact",
+   "title": "Spacewar!, 1962",
+   "body": "In 1962 a group of young programmers at MIT, led by Steve Russell, wrote Spacewar! for the new PDP-1 computer: two little spaceships circling a star, its gravity tugging at them. Friends added a real star map for the background and the star's pull. Copies spread to other labs on paper tape, making it one of the first computer games played in many places.",
+   "hook": "Wonder: why might a game be the first thing people write for a new machine?",
+   "edition": "2026-12-22-am",
+   "order": 9,
+   "id": "2026-12-22-am-009"
+  },
+  {
+   "topic": "history",
+   "kind": "fact",
+   "title": "The second great Chola temple",
+   "body": "About two decades after his father Rajaraja built the Big Temple at Thanjavur, Rajendra Chola I founded a new capital, Gangaikonda Cholapuram, around 1035 CE, and gave it its own great Shiva temple. Its tower is a little lower than Thanjavur's and its lines are gentler, which many visitors find graceful. Since 2004 it has been part of UNESCO's 'Great Living Chola Temples'.",
+   "q": "Which Chola king built Gangaikonda Cholapuram?",
+   "a": "Rajendra Chola I, son of Rajaraja I.",
+   "edition": "2026-12-22-am",
+   "order": 8,
+   "id": "2026-12-22-am-008"
+  },
+  {
+   "topic": "ai",
+   "kind": "news",
+   "title": "Antigravity's cloud agents open to free users",
+   "body": "Google has made Antigravity Remote Agents available on its free plan, as well as to Google AI Plus and Pro-trial users. These are coding agents that run in the cloud, so a session can keep working after you close your laptop. Weekly usage limits apply, and the free sessions run on the Gemini Helium and Hydrogen models.",
+   "q": "What's the main convenience of a remote (cloud) coding agent?",
+   "a": "It keeps working after you close your laptop, because the session runs in the cloud.",
+   "source": {
+    "name": "AI Agent Store, December 2026 news",
+    "url": "https://aiagentstore.ai/ai-agent-news/2026-december"
+   },
+   "edition": "2026-12-22-am",
+   "order": 7,
+   "id": "2026-12-22-am-007"
+  },
+  {
+   "topic": "mind",
+   "kind": "idea",
+   "title": "Ask 'why would that be true?'",
+   "body": "Elaborative interrogation is a plain study habit: as you read a fact, ask yourself why it would be so, and try to answer. 'Why would a cat not taste sweetness?' leads you into genes and diet, and the fact gets hooked to things you already know. Studies find it helps most when you have some background in the topic, because the 'why' needs something to connect to.",
+   "hook": "Wonder: pick any fact you learned today. Why would it be true?",
+   "edition": "2026-12-22-am",
+   "order": 6,
+   "id": "2026-12-22-am-006"
+  },
+  {
+   "topic": "craft",
+   "kind": "tip",
+   "title": "Java 9: Objects.requireNonNullElse",
+   "body": "Instead of writing name != null ? name : \"guest\", Java 9 lets you write Objects.requireNonNullElse(name, \"guest\"). There's also requireNonNullElseGet(name, () -> lookupDefault()), which only builds the fallback when it's needed. Both throw if the fallback itself is null, so a null can't sneak through twice.",
+   "q": "What's the difference between requireNonNullElse and requireNonNullElseGet?",
+   "a": "The Get version takes a Supplier, so the default is only computed when the value is null.",
+   "edition": "2026-12-22-am",
+   "order": 5,
+   "id": "2026-12-22-am-005"
+  },
+  {
+   "topic": "adhd",
+   "kind": "tip",
+   "title": "Write the task as a verb you can see",
+   "body": "'Taxes' is a cloud. 'Find last year's Form 16 in the blue folder' is a step your hands can take. ADHD brains often stall on vague nouns because the starting point is hidden. When a task won't move, rewrite it to begin with a visible verb: open, find, write, call, put. If you can picture someone doing it, you can start it.",
+   "edition": "2026-12-22-am",
+   "order": 4,
+   "id": "2026-12-22-am-004"
+  },
+  {
+   "topic": "writing",
+   "kind": "poem",
+   "title": "Haiku: the first longer day",
+   "body": "one minute more light —\nthe neem tree doesn't notice,\nbut the sparrows do",
+   "hook": "Wonder: which small change in your day would only a sparrow notice?",
+   "edition": "2026-12-22-am",
+   "order": 3,
+   "id": "2026-12-22-am-003"
+  },
+  {
+   "topic": "chess",
+   "kind": "news",
+   "title": "Niemann takes the Shusha rapid, unbeaten",
+   "body": "Hans Niemann won the rapid section of the 12th Vugar Gashimov Memorial in Shusha, Azerbaijan, with 7.5 out of 10: five wins, five draws, no losses, and two clear points ahead of the field. Aydin Suleymanli, Yagiz Kaan Erdogmus and Amin Tabatabaei shared second on 5.5. A ten-round blitz section followed.",
+   "q": "How many games did Niemann lose in the Gashimov Memorial rapid?",
+   "a": "None: 5 wins and 5 draws for 7.5/10.",
+   "source": {
+    "name": "ChessBase India",
+    "url": "https://chessbase.in/news/12th-vugar-gashimov-memorial-2026-day-2-report"
+   },
+   "edition": "2026-12-22-am",
+   "order": 2,
+   "id": "2026-12-22-am-002"
+  },
+  {
+   "topic": "space",
+   "kind": "news",
+   "title": "Webb's 'little red dots' may be star clusters being born",
+   "body": "Since 2022, the James Webb Space Telescope has kept finding tiny, very red specks in the early universe, nicknamed 'little red dots'. A new proposal suggests some of them may be young globular clusters, the dense balls of stars we still see around our galaxy today, caught while forming and lit up by a few extremely massive stars. It is one idea among several, and astronomers will keep testing it.",
+   "q": "What kind of object does the new proposal say some 'little red dots' could be?",
+   "a": "Globular clusters in the act of forming, powered by very massive stars.",
+   "source": {
+    "name": "ScienceDaily",
+    "url": "https://www.sciencedaily.com/releases/2026/12/261219225145.htm"
+   },
+   "edition": "2026-12-22-am",
+   "order": 1,
+   "id": "2026-12-22-am-001"
+  },
+  {
+   "topic": "ai",
+   "kind": "news",
+   "title": "INTELLECT-4: an open agent model, trained in the open",
+   "body": "Prime Intellect has released INTELLECT-4, an open-weight model tuned for agent work. It is a mixture-of-experts model with about 284 billion parameters, of which only around 13 billion wake up for each token. It was post-trained from DeepSeek's V4 Flash base, and the weights come under the permissive MIT licence. The reinforcement-learning phase ran for about nine and a half days on 456 GPUs. Its benchmark scores are the team's own, so treat them as a starting point.",
+   "hook": "Wonder: if only 13 of 284 billion parameters work at a time, what are the other 271 billion doing?",
+   "source": {
+    "name": "Rio Rundown, AI News Dec 21 2026",
+    "url": "https://riorundown.substack.com/p/ai-news-dec-21-2026-ai-agents-safety"
+   },
+   "edition": "2026-12-22-am",
+   "order": 0,
+   "id": "2026-12-22-am-000"
+  },
   {
    "topic": "writing",
    "kind": "poem",
@@ -9793,343 +10139,6 @@
    "edition": "2026-12-07-pm",
    "order": 14,
    "id": "2026-12-07-pm-014"
-  },
-  {
-   "topic": "chess",
-   "kind": "idea",
-   "title": "Shouldering: the king as a wall",
-   "body": "In king-and-pawn endings, your king can block the enemy king just by standing in its way — this is called shouldering. Instead of racing straight for a pawn, step your king sideways so the other king must walk the long way round. One tempo of detour often decides the game.",
-   "q": "What is 'shouldering' in a king endgame?",
-   "a": "Using your king's body to block the enemy king's path, forcing it to take a longer route.",
-   "edition": "2026-12-07-pm",
-   "order": 13,
-   "id": "2026-12-07-pm-013"
-  },
-  {
-   "topic": "writing",
-   "kind": "tip",
-   "title": "Let sentence length set the pace",
-   "body": "Long sentences slow the reader down and let a scene breathe, gathering detail after detail the way an afternoon gathers light. Short ones land. Use them for change. Read a paragraph aloud: if every sentence is the same length, the rhythm goes flat.",
-   "edition": "2026-12-07-pm",
-   "order": 12,
-   "id": "2026-12-07-pm-012"
-  },
-  {
-   "topic": "computing",
-   "kind": "fact",
-   "title": "'Hello, world', 1972",
-   "body": "The famous first program comes from Brian Kernighan. It appeared in his 1972 tutorial for the B language at Bell Labs, and became world-famous through 'The C Programming Language' (Kernighan and Ritchie, 1978), whose first example prints 'hello, world'.",
-   "q": "Which book made 'hello, world' the classic first program?",
-   "a": "'The C Programming Language' by Kernighan and Ritchie, 1978.",
-   "edition": "2026-12-07-pm",
-   "order": 11,
-   "id": "2026-12-07-pm-011"
-  },
-  {
-   "topic": "ai",
-   "kind": "news",
-   "title": "CellGemma: a cell model that fits one workstation",
-   "body": "Google DeepMind shared CellGemma, an open model trained on more than 564 million cell states. It predicts how a cell's gene activity shifts after a drug, an immune signal or a genetic change, and it runs on a single workstation GPU. With academic partners, its suggestions pointed to drugs that, in lab tests, helped make resistant tumour cells respond to CAR T therapy.",
-   "hook": "Wonder: what changes when a lab can ask 'what if?' a thousand times before touching a pipette?",
-   "source": {
-    "name": "Mind & Machine Weekly, 6 Dec 2026",
-    "url": "https://mindandmachineweekly.substack.com/p/mind-and-machine-weekly-6-december"
-   },
-   "edition": "2026-12-07-pm",
-   "order": 10,
-   "id": "2026-12-07-pm-010"
-  },
-  {
-   "topic": "wisdom",
-   "kind": "quote",
-   "title": "Our doubts are traitors",
-   "body": "Our doubts are traitors,\nAnd make us lose the good we oft might win\nBy fearing to attempt.",
-   "who": "William Shakespeare, Measure for Measure",
-   "edition": "2026-12-07-pm",
-   "order": 9,
-   "id": "2026-12-07-pm-009"
-  },
-  {
-   "topic": "mind",
-   "kind": "idea",
-   "title": "The reminiscence bump",
-   "body": "Ask older adults to recall memories from across their lives and a pattern appears: they remember a disproportionate number from roughly their teens to their late twenties. One idea is that this is when many 'firsts' happen and when we're forming a sense of who we are. New experiences, it seems, leave deeper footprints.",
-   "q": "Which stretch of life do people tend to remember most, looking back?",
-   "a": "Roughly the teens through the twenties — the 'reminiscence bump'.",
-   "edition": "2026-12-07-pm",
-   "order": 8,
-   "id": "2026-12-07-pm-008"
-  },
-  {
-   "topic": "history",
-   "kind": "fact",
-   "title": "The Saraswathi Mahal Library, Thanjavur",
-   "body": "In Thanjavur's palace sits the Saraswathi Mahal Library, begun under the Nayak kings and greatly enriched by the Maratha ruler Serfoji II in the early 1800s. It holds thousands of palm-leaf and paper manuscripts in Tamil, Sanskrit, Marathi and other languages, on music, medicine, astronomy and literature.",
-   "hook": "Wonder: what might a 200-year-old reader's notes in the margins tell us?",
-   "edition": "2026-12-07-pm",
-   "order": 7,
-   "id": "2026-12-07-pm-007"
-  },
-  {
-   "topic": "adhd",
-   "kind": "tip",
-   "title": "Double your first estimate",
-   "body": "When you guess how long something will take, write the number down — then double it and plan with that. Most people underestimate tasks, and time can feel especially slippery with ADHD. If you finish early, the spare time is a gift, not a mistake.",
-   "q": "What's the quick fix for a too-hopeful time estimate?",
-   "a": "Write your guess down, then double it and plan with the doubled number.",
-   "edition": "2026-12-07-pm",
-   "order": 6,
-   "id": "2026-12-07-pm-006"
-  },
-  {
-   "topic": "space",
-   "kind": "news",
-   "title": "Roman's first pictures: a wide new window",
-   "body": "NASA is revealing the first science images from the Nancy Grace Roman Space Telescope at the AGU meeting, at 20:30 UTC on 7 December (02:00 on the 8th in India). Roman's mirror is 2.4 metres across, the same as Hubble's, but its camera sees a field of view roughly a hundred times larger. NASA is also inviting people to 'adopt a pixel' in one of the new images.",
-   "hook": "Wonder: which pixel of the sky would you pick?",
-   "source": {
-    "name": "ScienceAlert",
-    "url": "https://www.sciencealert.com/nasa-is-about-to-reveal-the-first-ever-images-from-its-powerful-new-space-telescope-watch-live"
-   },
-   "edition": "2026-12-07-pm",
-   "order": 5,
-   "id": "2026-12-07-pm-005"
-  },
-  {
-   "topic": "craft",
-   "kind": "idea",
-   "title": "Java 10: var for local variables",
-   "body": "Since Java 10 you can write `var list = new ArrayList<String>();` and the compiler infers the type. It works only for local variables with an initialiser — not fields, parameters or return types. A good rule: use var when the type is obvious from the right-hand side, and spell it out when it helps the reader.",
-   "q": "Can you use var for a method parameter in Java 10?",
-   "a": "No — only for local variables that have an initialiser (and loop variables).",
-   "edition": "2026-12-07-pm",
-   "order": 4,
-   "id": "2026-12-07-pm-004"
-  },
-  {
-   "topic": "facts",
-   "kind": "fact",
-   "title": "Cheetahs purr, but can't roar",
-   "body": "Cheetahs chirp, purr and yelp, but they cannot roar. Roaring belongs to lions, tigers, leopards and jaguars, whose voice boxes are built differently. A cheetah's purr sounds a lot like a very large house cat.",
-   "hook": "Wonder: what would a cheetah's purr feel like if you were sitting next to it?",
-   "edition": "2026-12-07-pm",
-   "order": 3,
-   "id": "2026-12-07-pm-003"
-  },
-  {
-   "topic": "ai",
-   "kind": "news",
-   "title": "Amazon's Chronos-3 forecasts with plain-text hints",
-   "body": "Amazon released Chronos-3, an open (Apache 2.0) family of time-series models from 25 million to 1.5 billion parameters. It forecasts without task-specific training, looks back over a 32K-step context, and can be nudged with short text notes such as 'holiday next week' or 'product launch on Friday'.",
-   "q": "What extra input can you give Chronos-3 besides the numbers?",
-   "a": "Short plain-text notes about events, like holidays or launches.",
-   "source": {
-    "name": "AI eNews digest, 6 Dec 2026",
-    "url": "https://aienews.org/digest/2026-12-06/"
-   },
-   "edition": "2026-12-07-pm",
-   "order": 2,
-   "id": "2026-12-07-pm-002"
-  },
-  {
-   "topic": "chess",
-   "kind": "news",
-   "title": "Geneva: Game 11 opens with a Réti",
-   "body": "Sindarov had White in Game 11 and began 1.Nf3. After 1...d5 2.g3 Nf6 3.Bg2 Gukesh chose 3...c6 — a move ChessBase India says he had never played before. Sindarov thought for about nine minutes before 4.d3, and Gukesh answered 4...Bf5. Sindarov led 6–4 going into the game; Game 12 is scheduled for 8 December with Gukesh as White.",
-   "hook": "Wonder: why might a player save a brand-new move for the eleventh game of a match?",
-   "source": {
-    "name": "ChessBase India",
-    "url": "https://chessbase.in/news-bites/game-11-starts-sindarov-goes-for-the-reti"
-   },
-   "edition": "2026-12-07-pm",
-   "order": 1,
-   "id": "2026-12-07-pm-001"
-  },
-  {
-   "topic": "writing",
-   "kind": "poem",
-   "title": "Night, the rice for tomorrow",
-   "body": "A steel vessel on the counter,\nrice under water, soaking quietly.\nNothing needs to be decided now —\nby morning it will be soft enough\nto become something.",
-   "edition": "2026-12-07-pm",
-   "order": 0,
-   "id": "2026-12-07-pm-000"
-  },
-  {
-   "topic": "facts",
-   "kind": "fact",
-   "title": "Lightning outshines the Sun's surface",
-   "body": "A lightning channel can briefly heat the air to around 30,000 °C, several times hotter than the Sun's visible surface at about 5,500 °C. The heating is so sudden that the air expands explosively, and that shock is the thunder we hear.",
-   "q": "What causes thunder?",
-   "a": "Air heated suddenly by lightning expanding explosively.",
-   "edition": "2026-12-07-am",
-   "order": 30,
-   "id": "2026-12-07-am-030"
-  },
-  {
-   "topic": "ai",
-   "kind": "idea",
-   "title": "Ask the agent to name the files first",
-   "body": "Before a coding agent edits anything, ask it to list the files it plans to change and one line on why for each. It's a cheap check: if a file surprises you, you can redirect before any work is done, and the list doubles as a map for your review afterwards.",
-   "edition": "2026-12-07-am",
-   "order": 29,
-   "id": "2026-12-07-am-029"
-  },
-  {
-   "topic": "mind",
-   "kind": "idea",
-   "title": "Successive relearning",
-   "body": "Researchers Katherine Rawson and John Dunlosky combine two strong habits: practise recalling each item until you get it right once, then come back on later days and do it again. Each return takes less time, and memory lasts far longer than with a single session. Spacing plus retrieval, repeated, is the whole method.",
-   "q": "What two habits does successive relearning combine?",
-   "a": "Retrieval practice to a correct answer, and spaced return sessions.",
-   "edition": "2026-12-07-am",
-   "order": 28,
-   "id": "2026-12-07-am-028"
-  },
-  {
-   "topic": "writing",
-   "kind": "poem",
-   "title": "Morning, the curd setting",
-   "body": "Last night's milk, a spoon of yesterday,\nleft covered by the stove.\nNo one watched it change.\nBy morning it holds its shape,\nquietly finished with its work.",
-   "edition": "2026-12-07-am",
-   "order": 27,
-   "id": "2026-12-07-am-027"
-  },
-  {
-   "topic": "craft",
-   "kind": "idea",
-   "title": "Java 12: compact number formatting",
-   "body": "Java 12 added NumberFormat.getCompactNumberInstance, which turns numbers into short, human-friendly forms. With Locale.US and NumberFormat.Style.SHORT, 1_200 becomes \"1K\"; call setMaximumFractionDigits(1) and it becomes \"1.2K\". It respects locales too, which is handy for dashboards.",
-   "edition": "2026-12-07-am",
-   "order": 26,
-   "id": "2026-12-07-am-026"
-  },
-  {
-   "topic": "chess",
-   "kind": "fact",
-   "title": "The Immortal Game, 1851",
-   "body": "In London in 1851, Adolf Anderssen played a casual game against Lionel Kieseritzky in which he gave away both rooks, a bishop and finally his queen, then checkmated with his three remaining minor pieces. Admirers soon named it 'the Immortal Game', and it's still a favourite for showing how activity can outweigh material.",
-   "hook": "Wonder: in your own games, when did a piece count for more than its points?",
-   "edition": "2026-12-07-am",
-   "order": 25,
-   "id": "2026-12-07-am-025"
-  },
-  {
-   "topic": "facts",
-   "kind": "fact",
-   "title": "A clue was once a ball of thread",
-   "body": "'Clue' comes from 'clew', an old word for a ball of yarn. In the Greek myth, Theseus unwound a clew of thread to find his way back out of the labyrinth, so a clew came to mean anything that guides you through a puzzle.",
-   "hook": "Wonder: what thread are you following through today's labyrinth?",
-   "edition": "2026-12-07-am",
-   "order": 24,
-   "id": "2026-12-07-am-024"
-  },
-  {
-   "topic": "computing",
-   "kind": "fact",
-   "title": "Codd's relational model, 1970",
-   "body": "In 1970, IBM researcher Edgar F. Codd published 'A Relational Model of Data for Large Shared Data Banks'. Instead of following pointers through stored records, you'd ask for data by describing it as tables and relations. The idea led to SQL and to the relational databases still running most of the world's records.",
-   "q": "Who proposed the relational model of data in 1970?",
-   "a": "Edgar F. Codd, at IBM.",
-   "edition": "2026-12-07-am",
-   "order": 23,
-   "id": "2026-12-07-am-023"
-  },
-  {
-   "topic": "space",
-   "kind": "fact",
-   "title": "Olympus Mons, the gentle giant",
-   "body": "Olympus Mons on Mars stands roughly 22 kilometres above its surroundings, about two and a half times the height of Everest above sea level. Yet its slopes are so gentle and its base so wide, about the size of Poland, that someone standing on it might not realise they were on a mountain at all.",
-   "q": "About how tall is Olympus Mons compared with Everest?",
-   "a": "Roughly two and a half times as tall.",
-   "edition": "2026-12-07-am",
-   "order": 22,
-   "id": "2026-12-07-am-022"
-  },
-  {
-   "topic": "mind",
-   "kind": "idea",
-   "title": "The jam study, re-read",
-   "body": "A famous 2000 study found shoppers offered 6 jams were far more likely to buy than those offered 24, and 'too much choice' became a popular idea. Later reviews pooling many studies found the effect varies a lot and often vanishes. Choice overload seems to bite mainly when options are hard to compare or you don't yet know what you want.",
-   "hook": "Wonder: when do extra options feel like freedom, and when do they feel like homework?",
-   "edition": "2026-12-07-am",
-   "order": 21,
-   "id": "2026-12-07-am-021"
-  },
-  {
-   "topic": "history",
-   "kind": "fact",
-   "title": "Athangudi tiles",
-   "body": "In the village of Athangudi in Chettinad, Tamil Nadu, floor tiles are still made by hand. Craftspeople pour coloured cement into patterned moulds on a sheet of glass, back it with sand and cement, and let it cure in water. The glass gives the tiles their natural shine, so they need no firing in a kiln.",
-   "q": "What gives Athangudi tiles their shine without a kiln?",
-   "a": "They're cast on a sheet of glass.",
-   "edition": "2026-12-07-am",
-   "order": 20,
-   "id": "2026-12-07-am-020"
-  },
-  {
-   "topic": "writing",
-   "kind": "story",
-   "title": "The bookstall lamp",
-   "body": "The bookstall by the bus stand closed at nine, but the old man always left one bulb burning over the poetry shelf. 'For whoever misses the last bus,' he said. Most nights nobody came. On the night the rain came sideways, a schoolteacher stood under that bulb for an hour and read a whole slim book of Bharathi. In the morning there was a coin on the shelf, and the book was back in its place, its corner gently turned.",
-   "edition": "2026-12-07-am",
-   "order": 19,
-   "id": "2026-12-07-am-019"
-  },
-  {
-   "topic": "adhd",
-   "kind": "tip",
-   "title": "Give the phone its own room",
-   "body": "For your first focus block of the day, leave the phone charging in another room rather than face-down on the desk. Out of reach means each urge to check costs a short walk, which is often enough to let the urge pass. Bring it back for the break, as a small reward.",
-   "hook": "Wonder: how many times does your hand reach for the phone before your mind decides to?",
-   "edition": "2026-12-07-am",
-   "order": 18,
-   "id": "2026-12-07-am-018"
-  },
-  {
-   "topic": "ai",
-   "kind": "news",
-   "title": "Google previews Antigravity Computer Use",
-   "body": "Google has previewed a computer-use feature for Antigravity in which AI sub-agents can operate several Mac apps at once, clicking and typing across them to carry a task from one app to the next. It's an early preview, so expect rough edges while it's tested.",
-   "hook": "Wonder: which three-app chore of yours would you hand over first, and which would you keep?",
-   "source": {
-    "name": "AI Agents Directory",
-    "url": "https://aiagentsdirectory.com/news/ai-agents-see-widespread-adoption-significant-investment-and-evolving-security-needs"
-   },
-   "edition": "2026-12-07-am",
-   "order": 17,
-   "id": "2026-12-07-am-017"
-  },
-  {
-   "topic": "wisdom",
-   "kind": "quote",
-   "title": "Have more than thou showest",
-   "body": "Have more than thou showest,\nSpeak less than thou knowest.",
-   "who": "William Shakespeare, King Lear (the Fool)",
-   "edition": "2026-12-07-am",
-   "order": 16,
-   "id": "2026-12-07-am-016"
-  },
-  {
-   "topic": "craft",
-   "kind": "idea",
-   "title": "Retries need jitter",
-   "body": "When a service hiccups, many clients retry. With plain exponential backoff they all wait 1s, 2s, 4s… and so arrive together in waves, knocking it over again. Adding jitter, a random wait between zero and the backoff limit, spreads retries out so the service can recover. AWS's 'full jitter' approach is a common default.",
-   "q": "Why add randomness to retry backoff?",
-   "a": "So clients don't retry in synchronised waves that overload the recovering service.",
-   "edition": "2026-12-07-am",
-   "order": 15,
-   "id": "2026-12-07-am-015"
-  },
-  {
-   "topic": "chess",
-   "kind": "idea",
-   "title": "Cut the king off",
-   "body": "In rook endgames, one of the strongest quiet moves is to use your rook to cut the enemy king off along a file or rank. A king that is kept two or three files away from a passed pawn often can't get back in time to stop it. Before chasing checks, ask: which line can my rook hold to keep their king out?",
-   "q": "In a rook endgame, what is the rook doing when it 'cuts off' the king?",
-   "a": "Controlling a whole file or rank so the enemy king can't cross it.",
-   "edition": "2026-12-07-am",
-   "order": 14,
-   "id": "2026-12-07-am-014"
   }
  ]
 }
