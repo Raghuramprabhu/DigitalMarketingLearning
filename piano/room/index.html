@@ -16,7 +16,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@500;700&family=Fraunces:opsz,wght@9..144,600&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="room.css?v=20261223c">
+  <link rel="stylesheet" href="room.css?v=20261223d">
 </head>
 <body data-fam="piano">
 <div class="app">
@@ -124,6 +124,7 @@
   </div>
   <div class="level" id="tLevelBox" hidden><i id="tLevel"></i></div>
   <p class="heard"><b id="tSay" role="status">Hum, whistle or sing up to a minute, or choose a short clip. The keyboard will play it back.</b> <button type="button" class="link" id="tCancel" hidden>Stop</button></p>
+  <p class="samp" id="tSampleRow"><button type="button" class="link" id="tSample">Try a sample: Jingle Bells</button> <a class="link" href="samples/jingle-bells.mp3" download="Jingle Bells solo test.mp3">Download it</a></p>
   <div class="fld" id="tKindBox" hidden><span>What should I listen for?</span>
     <div class="tabs" id="tKind" role="group"><button type="button" data-v="voice">One voice</button><button type="button" data-v="melody">Song: tune only</button><button type="button" data-v="all">Song: all notes</button></div></div>
   <label class="fld" id="tFromBox" hidden><span id="tFromLab"></span><input type="range" id="tFrom" min="0" max="10" value="0"></label>
@@ -148,12 +149,12 @@
   <p class="fine" id="fine"></p>
 </dialog>
 
-<script src="../engine.js?v=20261223c"></script>
-<script src="voices.js?v=20261223c"></script>
-<script src="band.js?v=20261223c"></script>
-<script src="bandui.js?v=20261223c"></script>
-<script src="tune.js?v=20261223c"></script>
-<script src="room.js?v=20261223c"></script>
-<script src="../clip.js?v=20261223c"></script>
+<script src="../engine.js?v=20261223d"></script>
+<script src="voices.js?v=20261223d"></script>
+<script src="band.js?v=20261223d"></script>
+<script src="bandui.js?v=20261223d"></script>
+<script src="tune.js?v=20261223d"></script>
+<script src="room.js?v=20261223d"></script>
+<script src="../clip.js?v=20261223d"></script>
 </body>
 </html>

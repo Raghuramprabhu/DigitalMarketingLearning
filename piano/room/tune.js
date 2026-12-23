@@ -2,8 +2,8 @@
 (function () {
   'use strict';
   window.RoomTune = function (api) {
-    var $ = function (s) { return document.querySelector(s); }, dlg = $('#tuneDlg'), ac = api.ac, VER = '?v=20261223c';
-    var MAXHUM = 60, CLIP = 30, CROWD = .7;
+    var $ = function (s) { return document.querySelector(s); }, dlg = $('#tuneDlg'), ac = api.ac, VER = '?v=20261223d';
+    var MAXHUM = 60, CLIP = 30, CROWD = .65;
     var clip = null, kind = 'voice', notes = [], off = 0, worker = null, ask = 0, busy = false, cancel = false, job = 0;
     var saved = []; try { saved = JSON.parse(api.store.get('tunes', '[]')); } catch (e) { }
 
@@ -98,7 +98,7 @@
     /* ---------- the sheet ---------- */
     function paint() {
       $('#tHum').classList.toggle('on', !!mic); if (!mic) $('#tHum span').textContent = 'Hum'; $('#tHum').disabled = busy; $('#tFile').disabled = busy || !!mic; $('#tPickLab').classList.toggle('dis', busy || !!mic);
-      $('#tLevelBox').hidden = !mic; $('#tCancel').hidden = !(busy && kind !== 'voice' && clip);
+      $('#tLevelBox').hidden = !mic; $('#tSampleRow').hidden = busy || !!mic; $('#tCancel').hidden = !(busy && kind !== 'voice' && clip);
       $('#tKindBox').hidden = !clip || !!mic; document.querySelectorAll('#tKind button').forEach(function (b) { b.setAttribute('aria-pressed', b.dataset.v === kind); b.disabled = busy; });
       $('#tFromBox').hidden = !clip || !!mic || clip.hummed || clip.a.duration <= CLIP + 1; if (clip) { var f = +$('#tFrom').value; $('#tFromLab').textContent = 'Which ' + CLIP + ' seconds: from ' + Math.floor(f / 60) + ':' + String(f % 60).padStart(2, '0'); } $('#tFrom').disabled = busy;
       $('#tResult').hidden = !notes.length || busy || !!mic; $('#tTidyBox').hidden = kind !== 'voice'; $('#tOrig').hidden = !clip; if (!$('#tResult').hidden) roll(); list();
@@ -120,6 +120,10 @@
     $('#tFile').addEventListener('change', function () {
       var f = this.files[0]; this.value = ''; if (!f) return; if (f.size > 30e6) { say('That file is over 30 MB. Please use a shorter one.'); return; } api.wake(); api.bandStop(); stop(); clip = null; notes = [];
       f.arrayBuffer().then(function (b) { return load(b, 'voice', 0, false); });
+    });
+    $('#tSample').addEventListener('click', function () {
+      if (busy || mic) return; api.wake(); api.bandStop(); stop(); clip = null; notes = []; busy = true; paint(); say('Fetching Jingle Bells…');
+      fetch('samples/jingle-bells.mp3').then(function (r) { if (!r.ok) throw 0; return r.arrayBuffer(); }).then(function (b) { return load(b, 'voice', 0, false); }).catch(function () { busy = false; paint(); say('Could not fetch the sample. Check your connection.'); });
     });
     $('#tCancel').addEventListener('click', function () { cancel = true; });
     $('#tKind').addEventListener('click', function (e) { var v = e.target.dataset.v; if (!v || v === kind || busy) return; var both = v !== 'voice' && kind !== 'voice'; kind = v; clip.judge = false; if (both && notes.length) { send(); paint(); } else analyse(); });

@@ -29,7 +29,7 @@
     }
     var sorted = Array.from(en).sort(function (a, b) { return a - b; }), loud = sorted[Math.floor(n * .95)] || -60, quiet = sorted[Math.floor(n * .08)] || -90, gate = Math.max(loud - 32, Math.min(quiet + 9, loud - 14), -58);
     // one voice or a crowd? A single sound repeats itself almost perfectly; a mixture cannot.
-    var loudN = 0, clearN = 0; for (f = 0; f < n; f++) if (en[f] > loud - 18) { loudN++; if (cand[f][0] && cand[f][0].k < .1) clearN++; }
+    var loudN = 0, clearN = 0; for (f = 0; f < n; f++) if (en[f] > loud - 18) { loudN++; if (cand[f][0] && cand[f][0].k < .16) clearN++; }
     // smoothest road (state 0 = silence)
     var cost = [0], back = [], states = [[null]];
     for (f = 0; f < n; f++) {
@@ -74,6 +74,13 @@
       var cutHere = f === n || path[f] !== path[st];
       if (!cutHere && path[f] && f - st > 9 && f < n - 4) { var lo = 99; for (k = 1; k <= 7; k++) lo = Math.min(lo, e[f - k]); if (e[f + 1] - lo > 6 - detail * 2.5 && e[f + 1] > e[f - 1] && e[f] === Math.max.apply(null, [e[f], lo])) { var before = -99; for (k = 6; k <= 16; k++) if (f - k > st) before = Math.max(before, e[f - k]); if (before - lo > 4.5 - detail * 2) cutHere = true; } }
       if (cutHere) { if (path[st]) out.push({ m: LO + path[st] - 1, a: st, b: f }); st = f; }
+    }
+    // singers slide into notes: a very short key, joined to a neighbour one or two keys away, is the road and not a stop
+    var brief = Math.round(21 - detail * 17);
+    for (var pass = 0; pass < 3; pass++) for (i = 0; i < out.length; i++) {
+      var o1 = out[i], pv = out[i - 1], nx = out[i + 1]; if (o1.b - o1.a >= brief) continue;
+      var jn = nx && nx.a - o1.b < 3 && Math.abs(nx.m - o1.m) <= 2 && nx.m !== o1.m && nx.b - nx.a > o1.b - o1.a, jp = pv && o1.a - pv.b < 3 && Math.abs(pv.m - o1.m) <= 2 && pv.m !== o1.m && pv.b - pv.a > o1.b - o1.a;
+      if (jn && (!jp || Math.abs(nx.m - o1.m) <= Math.abs(pv.m - o1.m))) { nx.a = o1.a; out.splice(i--, 1); } else if (jp) { pv.b = o1.b; out.splice(i--, 1); }
     }
     var min = Math.round(11 - detail * 6), peak = -99; out = out.filter(function (o) { var h = 0; for (k = o.a; k < o.b; k++) if (P[k]) h++; return o.b - o.a >= min && h > (o.b - o.a) * .4; });
     out.forEach(function (o) { o.l = -99; for (k = o.a; k < o.b; k++) o.l = Math.max(o.l, e[k]); peak = Math.max(peak, o.l); });
