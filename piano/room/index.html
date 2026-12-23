@@ -16,7 +16,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@500;700&family=Fraunces:opsz,wght@9..144,600&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="room.css?v=20261223b">
+  <link rel="stylesheet" href="room.css?v=20261223c">
 </head>
 <body data-fam="piano">
 <div class="app">
@@ -45,7 +45,7 @@
       <span class="w">Keys</span>
       <button type="button" id="wide" aria-label="Fewer keys, wider">+</button>
     </span>
-    <button type="button" class="tool" id="rows" aria-pressed="false">2 rows</button>
+    <button type="button" class="tool" id="hum" aria-pressed="false">Hum</button>
     <button type="button" class="tool" id="beat" aria-pressed="false" aria-haspopup="dialog">Beat</button>
     <button type="button" class="tool" id="pitch" aria-expanded="false" aria-controls="pitchBar">Pitch</button>
     <button type="button" class="tool" id="sustain" aria-pressed="false">Sustain</button>
@@ -73,6 +73,7 @@
 <dialog id="pickDlg" aria-labelledby="pickTitle">
   <header><h2 id="pickTitle">Instruments</h2><button type="button" class="icon" id="closePick" aria-label="Close"><svg viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18"/></svg></button></header>
   <div id="pickList"></div>
+  <div class="along rowsrow"><b>Two keyboards, one above the other</b><button type="button" class="tool" id="rows" aria-pressed="false">2 rows</button></div>
   <div class="along namesrow"><b>Key names</b><button type="button" class="tool" id="names2">C D E</button></div>
   <label class="along"><input type="checkbox" id="hall2"><span><b>Reverb</b><small>The sound of a room around the instrument.</small></span></label>
   <label class="along" id="alongRow" hidden><input type="checkbox" id="along"><span><b>Play along with other apps</b><small>YouTube or Spotify keeps playing underneath. Recordings never include it. Silent mode must be off to hear the keys.</small></span></label>
@@ -115,6 +116,31 @@
   <label class="along"><input type="checkbox" id="bRec"><span><b>Include in recordings</b><small>Turn off to hear the beat while the video keeps only your instrument.</small></span></label>
 </dialog>
 
+<dialog id="tuneDlg" aria-labelledby="tuneTitle">
+  <header><h2 id="tuneTitle">Hum a tune</h2><button type="button" class="icon" id="closeTune" aria-label="Close"><svg viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18"/></svg></button></header>
+  <div class="f2 src">
+    <button type="button" class="btn" id="tHum"><svg viewBox="0 0 24 24"><rect x="9" y="3" width="6" height="11" rx="3"/><path d="M5 11a7 7 0 0 0 14 0M12 18v3"/></svg><span>Hum</span></button>
+    <label class="btn ghost" id="tPickLab"><input type="file" id="tFile" accept="audio/*,.mp3,.m4a,.wav,.aac,.ogg,video/mp4"><span>Choose a file</span></label>
+  </div>
+  <div class="level" id="tLevelBox" hidden><i id="tLevel"></i></div>
+  <p class="heard"><b id="tSay" role="status">Hum, whistle or sing up to a minute, or choose a short clip. The keyboard will play it back.</b> <button type="button" class="link" id="tCancel" hidden>Stop</button></p>
+  <div class="fld" id="tKindBox" hidden><span>What should I listen for?</span>
+    <div class="tabs" id="tKind" role="group"><button type="button" data-v="voice">One voice</button><button type="button" data-v="melody">Song: tune only</button><button type="button" data-v="all">Song: all notes</button></div></div>
+  <label class="fld" id="tFromBox" hidden><span id="tFromLab"></span><input type="range" id="tFrom" min="0" max="10" value="0"></label>
+  <div id="tResult" hidden>
+    <canvas id="tRoll" aria-label="The notes found, low to high and left to right"></canvas>
+    <div class="acts2"><button type="button" class="btn" id="tPlay">Play it on the keyboard</button><button type="button" class="tool" id="tOrig">Hear the original</button><button type="button" class="tool" id="tSave">Save</button></div>
+    <div class="f2">
+      <label class="fld"><span>Fewer notes … more detail</span><input type="range" id="tDetail" min="0" max="100" value="50"></label>
+      <label class="fld"><span id="tSpeedLab">Speed 100%</span><input type="range" id="tSpeed" min="40" max="160" value="100" step="5"></label>
+    </div>
+    <div class="along octrow"><b>Octave</b><span class="seg"><button type="button" id="tDown" aria-label="One octave lower">−</button><button type="button" id="tUp" aria-label="One octave higher">+</button></span></div>
+    <label class="along" id="tTidyBox"><input type="checkbox" id="tTidy"><span><b>Tidy to one scale</b><small>Pulls doubtful notes towards the scale I hear in your tune.</small></span></label>
+  </div>
+  <div class="sep" id="tSavedBox" hidden><b>Saved tunes</b><ul id="tList"></ul></div>
+  <p class="fine">Your sound stays on this device. A full song is a crowd of sounds, so expect a rough sketch; a single voice comes out much cleaner. Songs are heard with <a href="https://github.com/spotify/basic-pitch-ts" target="_blank" rel="noopener">Basic Pitch</a>, open source from Spotify.</p>
+</dialog>
+
 <dialog id="takesDlg" aria-labelledby="takesTitle">
   <header><h2 id="takesTitle">Recordings</h2><button type="button" class="icon" id="closeTakes" aria-label="Close"><svg viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18"/></svg></button></header>
   <p class="empty" id="takesEmpty">Nothing yet. Press Record, play something, press Stop. It lands here, ready to clip and download.</p>
@@ -122,11 +148,12 @@
   <p class="fine" id="fine"></p>
 </dialog>
 
-<script src="../engine.js?v=20261223b"></script>
-<script src="voices.js?v=20261223b"></script>
-<script src="band.js?v=20261223b"></script>
-<script src="bandui.js?v=20261223b"></script>
-<script src="room.js?v=20261223b"></script>
-<script src="../clip.js?v=20261223b"></script>
+<script src="../engine.js?v=20261223c"></script>
+<script src="voices.js?v=20261223c"></script>
+<script src="band.js?v=20261223c"></script>
+<script src="bandui.js?v=20261223c"></script>
+<script src="tune.js?v=20261223c"></script>
+<script src="room.js?v=20261223c"></script>
+<script src="../clip.js?v=20261223c"></script>
 </body>
 </html>

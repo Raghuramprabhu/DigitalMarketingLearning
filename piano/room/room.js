@@ -28,7 +28,7 @@
   var rows = store.get('rows', '2') === '2' ? 2 : 1, down = {}, ringing = {}, voices = [], ribbons = [], ptrs = {}, dirty = true;
 
   /* ---------- sound ---------- */
-  var band = null, ac = null, V = null, lastNote = 0, filming = false;
+  var band = null, tune = null, ac = null, V = null, lastNote = 0, filming = false;
   PS.settings.reverb = reverb; PS.settings.volume = .9;
   // iPhone: "ambient" shares the speaker with other apps but obeys silent mode; "playback" ignores silent mode but pauses other apps.
   // Either way the recording is wired straight to the instruments, so another app can never get into it.
@@ -45,6 +45,20 @@
     PS.setReverb(reverb);
     V = RV.create(ac, PS.master); V.prepare(inst.id, midiAtCentre());
     band = window.RoomBandUI({ ac: ac, out: PS.master, store: store, shift: shift, toast: toast, wake: wake, quiet: allOff, dirty: function () { dirty = true; } });
+    tune = window.RoomTune({
+      ac: ac, store: store, wake: wake, quiet: allOff, bandStop: function () { band.stop(); }, accent: function () { return accent; },
+      session: function (t) { if (!t) setSession(); else try { if (session) session.type = t; } catch (e) { } },
+      on: function (m, v) { noteOn(m, v, stacked() && AT[m] >= pos + vis ? 7 : 0); }, off: noteOff,
+      show: function (m, r) { // slide the keyboard only when the coming notes would fall outside it
+        var p = glideTo === null ? pos : glideTo, a = AT[r[0]], b = AT[r[1]] + 1; if (a >= p && b <= p + span()) return;
+        glide(b - a <= span() ? (a + b) / 2 - span() / 2 : AT[m] - span() / 2);
+      },
+      scaleOf: function (ns) { // twelve flags for the scale these notes suggest
+        if (ns.length < 5) return null; var ear = window.RoomBand.createEar(), f = null, e = ns[ns.length - 1];
+        ns.forEach(function (n) { ear.on(n.m, n.t); ear.off(n.m, n.t + n.d); f = ear.listen(n.t + n.d, -1, '') || f; }); for (var q = 0; q < 25; q++) f = ear.listen(e.t + e.d + q * .06, -1, '') || f;
+        if (!f) return null; var fl = new Array(12).fill(0); window.RoomBand.SCALE[f.scale].set.forEach(function (k) { fl[(f.sa + k) % 12] = 1; }); return fl;
+      }
+    });
   }
   ['pointerup', 'touchend', 'click', 'keydown'].forEach(function (t) { window.addEventListener(t, wake, { passive: true }); }); // iPhone only unlocks sound when a finger lifts
   document.addEventListener('visibilitychange', function () { if (document.hidden) allOff(); else if (ac) wake(); });
@@ -361,10 +375,10 @@
   paintPitch();
   function setHall(on) { reverb = on; PS.setReverb(on); store.set('hall', on ? '1' : '0'); $('#hall').setAttribute('aria-pressed', on); $('#hall2').checked = on; }
   $('#hall2').checked = reverb; $('#hall2').addEventListener('change', function () { setHall(this.checked); });
-  function paintRows() { $('#rows').setAttribute('aria-pressed', rows === 2); }
+  function paintRows() { $('#rows').setAttribute('aria-pressed', rows === 2); $('#rows').textContent = rows === 2 ? 'On' : 'Off'; }
   $('#rows').addEventListener('click', function () { allOff(); rows = rows === 2 ? 1 : 2; store.set('rows', rows); paintRows(); layout(); }); paintRows();
   $('#turn').addEventListener('click', function () { allOff(); rot = !rot; layout(); });
-  window.addEventListener('resize', function () { allOff(); layout(); });
+  window.addEventListener('resize', function () { if (!tune.playing) allOff(); layout(); });
 
   $('#wide').addEventListener('click', function () { resize(-1); }); $('#narrow').addEventListener('click', function () { resize(1); });
   $('#sustain').addEventListener('click', function () { setSustain(!sustain); });
@@ -458,7 +472,7 @@
   })();
 
   var dlg = $('#takesDlg');
-  function openTakes() { allOff(); band.stop(); if (rot) { rot = false; layout(); } // videos and the clipper are easier upright
+  function openTakes() { tune.stop(); allOff(); band.stop(); if (rot) { rot = false; layout(); } // videos and the clipper are easier upright
     if (!dlg.open) dlg.showModal(); }
   $('#openTakes').addEventListener('click', openTakes);
   $('#closeTakes').addEventListener('click', function () { dlg.close(); });
@@ -472,5 +486,5 @@
   if (window.ResizeObserver) new ResizeObserver(function () { if (box.clientWidth !== L.W || box.clientHeight !== L.H) layout(); }).observe(box);
   if (document.fonts && document.fonts.ready) document.fonts.ready.then(function () { fontsIn = 1; dirty = true; });
   requestAnimationFrame(loop);
-  window.__room = { get pos() { return pos; }, get vis() { return vis; }, get L() { return L; }, get span() { return span(); }, draw: draw, get down() { return Object.keys(down).map(Number); }, get V() { return V; }, get voices() { return voices.length; }, get band() { return band; } }; // for tests
+  window.__room = { get pos() { return pos; }, get vis() { return vis; }, get L() { return L; }, get span() { return span(); }, draw: draw, get down() { return Object.keys(down).map(Number); }, get V() { return V; }, get voices() { return voices.length; }, get band() { return band; }, get tune() { return tune; } }; // for tests
 })();

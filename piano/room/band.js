@@ -195,7 +195,7 @@
     }
 
     // Tanpura: Pa, Sa, Sa, low Sa, round and round. Strings are calculated in a worker at your exact Sa.
-    try { worker = new Worker('render.js?v=20261223b'); worker.onmessage = function (e) { var b = ac.createBuffer(1, e.data.data.length, 32000); b.getChannelData(0).set(e.data.data); tan[e.data.midi] = b; }; } catch (e) { }
+    try { worker = new Worker('render.js?v=20261223c'); worker.onmessage = function (e) { var b = ac.createBuffer(1, e.data.data.length, 32000); b.getChannelData(0).set(e.data.data); tan[e.data.midi] = b; }; } catch (e) { }
     var asked = '';
     function strings() { var sa = saNear(48), hasPa = !B.found || SCALE[B.found.scale].set.indexOf(7) >= 0; return [sa - 12 + (hasPa ? 7 : 5), sa, sa, sa - 12]; } // no Pa in Hindolam: use Ma
     function askStrings() {
