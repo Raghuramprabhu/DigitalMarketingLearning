@@ -42,7 +42,7 @@
 
     /* ---------- calculated notes ---------- */
     try {
-      worker = new Worker('render.js?v=20261223d');
+      worker = new Worker('render.js?v=20261223e');
       worker.onmessage = function (e) {
         var b = bank[e.data.id]; if (!b) return;
         b[e.data.midi] = e.data.data; b.n++;

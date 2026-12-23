@@ -2,7 +2,7 @@
 (function () {
   'use strict';
   window.RoomTune = function (api) {
-    var $ = function (s) { return document.querySelector(s); }, dlg = $('#tuneDlg'), ac = api.ac, VER = '?v=20261223d';
+    var $ = function (s) { return document.querySelector(s); }, dlg = $('#tuneDlg'), ac = api.ac, VER = '?v=20261223e';
     var MAXHUM = 60, CLIP = 30, CROWD = .65;
     var clip = null, kind = 'voice', notes = [], off = 0, worker = null, ask = 0, busy = false, cancel = false, job = 0;
     var saved = []; try { saved = JSON.parse(api.store.get('tunes', '[]')); } catch (e) { }

@@ -83,6 +83,10 @@
       if (jn && (!jp || Math.abs(nx.m - o1.m) <= Math.abs(pv.m - o1.m))) { nx.a = o1.a; out.splice(i--, 1); } else if (jp) { pv.b = o1.b; out.splice(i--, 1); }
     }
     var min = Math.round(11 - detail * 6), peak = -99; out = out.filter(function (o) { var h = 0; for (k = o.a; k < o.b; k++) if (P[k]) h++; return o.b - o.a >= min && h > (o.b - o.a) * .4; });
+    // one lone note an octave away from both its neighbours is a mishearing (a wave also fits itself at half speed)
+    for (i = 1; i < out.length - 1; i++) [12, -12].forEach(function (oc) {
+      var p0 = out[i - 1].m, n0 = out[i + 1].m, m0 = out[i].m; if (out[i].b - out[i].a < 45 && Math.min(Math.abs(m0 - p0), Math.abs(m0 - n0)) >= 8 && Math.max(Math.abs(m0 + oc - p0), Math.abs(m0 + oc - n0)) <= 5) out[i].m += oc;
+    });
     out.forEach(function (o) { o.l = -99; for (k = o.a; k < o.b; k++) o.l = Math.max(o.l, e[k]); peak = Math.max(peak, o.l); });
     return { off: off, notes: out.map(function (o) { return { m: o.m, t: o.a / 100, d: (o.b - o.a) / 100, v: Math.max(.35, Math.min(.95, .85 + (o.l - peak) / 40)) }; }) };
   }
