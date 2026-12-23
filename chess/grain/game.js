@@ -4,7 +4,8 @@
    come straight from Lichess or Chess.com, progress stays on this device.
    ===================================================================== */
 import { Chess } from '../vendor/chess.js';
-import { createStage, CALM } from './stage.js?v=1';
+import { createStage, CALM } from './stage.js?v=2';
+import { TALES, ORDER } from './tales.js?v=2';
 
 const Q = window.GRAIN, $ = s => document.querySelector(s), top = $('#top'), sky = $('#say'), tray = $('#tray'), stage = createStage($('#scene'));
 const wait = ms => new Promise(r => setTimeout(r, CALM ? Math.min(ms, 80) : ms)), pick = a => a[Math.floor(Math.random() * a.length)], shuffle = a => { a = a.slice(); for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; } return a; };
@@ -17,7 +18,7 @@ const fmt = n => { if (n < 1e6) return Math.round(n).toLocaleString('en-US'); co
 const word = n => n === 1 ? 'grain' : 'grains', lvl = r => r < 2 ? 0 : (r - 1) / 14, safeOf = r => SAFE.filter(s => s <= r).pop() || 0;
 
 /* ---------- memory ---------- */
-const KEY = 'dml-onegrain-v1'; let M = { v: 1, lvl: 0, via: '', mode: 'mid', snd: false, seen: [], best: 0, total: 0, games: 0, day: '', today: 0, met: false };
+const KEY = 'dml-onegrain-v1'; let M = { v: 1, lvl: 0, via: '', mode: 'mid', snd: false, seen: [], best: 0, total: 0, games: 0, day: '', today: 0, met: false, tales: {} };
 try { const x = JSON.parse(localStorage.getItem(KEY)); if (x && x.v === 1) Object.assign(M, x); } catch (e) { } const save = () => { try { localStorage.setItem(KEY, JSON.stringify(M)); } catch (e) { } };
 
 /* ---------- sound, off until asked for ---------- */
@@ -48,15 +49,45 @@ function draw(r, pool, used) {
 const after = (fen, u) => { const c = new Chess(fen); c.move({ from: u.slice(0, 2), to: u.slice(2, 4), promotion: u[4] || 'q' }); return c.fen(); }, legal = fen => new Chess(fen).moves({ verbose: true }).map(m => m.from + m.to), san = (fen, u) => new Chess(fen).move({ from: u.slice(0, 2), to: u.slice(2, 4), promotion: u[4] || 'q' }).san;
 const side = q => q.fen.split(' ')[1], NAME = { P: 'pawn', N: 'knight', B: 'bishop', R: 'rook', Q: 'queen', K: 'king' };
 const right = (q, u) => { if (u.slice(0, 4) === q.sol[0].slice(0, 4)) return true; const c = new Chess(q.fen); c.move({ from: u.slice(0, 2), to: u.slice(2, 4), promotion: 'q' }); return c.isCheckmate(); };
-const WHY = { mateIn1: "It's checkmate.", fork: 'One piece attacks two things at once.', pin: "The piece in front can't move without losing the one behind.", skewer: 'The big piece must step aside, and the one behind it falls.', discoveredAttack: 'Moving one piece opens the line for another.', hangingPiece: 'It was simply undefended.', deflection: 'It drags a defender off its job.', attraction: 'It pulls a piece onto a bad square.', sacrifice: 'You give something up and get back more.', trappedPiece: 'Their piece has nowhere safe to go.', backRankMate: "Their king is stuck behind its own pawns.", quietMove: 'No check, no capture. Just a threat they cannot meet.', defensiveMove: 'It is the one move that holds.', removingTheDefender: 'It removes the guard, and the rest falls.', promotion: 'The pawn gets through.', mateIn2: 'It forces checkmate.', mateIn3: 'It forces checkmate.', mate: 'It forces checkmate.', exposedKing: 'Their king has no shelter.', kingsideAttack: 'Every piece joins the attack on their king.', advancedPawn: 'The pawn is too far gone to stop.' };
-function why(q) { if (q.th) { const k = Object.keys(WHY).find(k => q.th.includes(k)); return k ? WHY[k] : 'It wins by force.'; } if (q.free) return 'It takes something nobody was guarding.'; if (/#/.test(q.bs)) return "It's checkmate."; const g = Math.min(...q.w.map(w => w.c)); const quiet = !q.q && !q.bs.includes('+'); return `${quiet ? 'A quiet move, but it is' : 'It is'} about ${Math.max(1, Math.round(g / 100))} pawn${g >= 150 ? 's' : ''} better than the other choices.`; }
+
+/* ---------- why a move fails, and what the board says about it ---------- */
+let MORE = null; const more = () => MORE || (MORE = fetch('more.json?v=2').then(r => r.json()).catch(() => { MORE = null; return {}; })); // every other legal move, only needed on the free rungs
+async function fail(q, u) { const w = q.w.find(z => z.u.slice(0, 4) === u.slice(0, 4)); if (w) return { y: w.y, l: w.l }; const m = ((await more())[q.id] || {})[u.slice(0, 4)]; return m ? { y: m[0], l: m[1] ? m[1].split(' ') : [] } : { y: 'It lets the moment pass.', l: [] }; }
+let reel = 0; async function replay(q, moves, first = 'pick') { const me = ++reel; stage.setPosition(q.fen, side(q), false); stage.arrow([{ u: moves[0], k: first }]); await wait(520); let f = q.fen; for (let i = 0; i < moves.length; i++) { if (me !== reel) return; const nf = after(f, moves[i]); stage.arrow(); await stage.move(moves[i], nf, { ms: 620, slam: i === 1 && first !== 'you' }); if (me !== reel) return; Snd.wood(); f = nf; await wait(560); } }
+/* All four moves, each with its own small story. Tap one and the board acts it out. */
+async function others(q, on, done) {
+  const best = q.sol[0], ws = q.w.map(w => ({ u: w.u, s: w.s })); if (on && !right(q, on) && !ws.some(w => w.u.slice(0, 4) === on.slice(0, 4))) { ws.pop(); ws.push({ u: on, s: san(q.fen, on) }); } const L = [{ u: best, s: q.bs }, ...ws]; let cur = L[0]; G.ask = true; if (stage.view() !== 'think') { stage.setPosition(q.fen, side(q), false); show('<p class="ask">Look again.</p>'); await stage.go('think', 1300); }
+  for (; ;) { const ok = cur.u === best, x = ok ? { y: q.y } : await fail(q, cur.u); show(`<p class="lab">Tap a move to hear what happens</p><div class="four" style="margin-top:0">${L.map((o, i) => `<button type="button" class="tile ${o.u === best ? 'yes' : 'no'}${o === cur ? ' on' : ''}" style="animation:none" data-k="m${i}" aria-pressed="${o === cur}">${o.s}</button>`).join('')}</div><p class="tale short">${x.y}</p><div class="act"><button type="button" class="slab" data-k="n">${done}</button></div>`); replay(q, ok ? q.sol.slice(0, 5) : [cur.u, ...x.l], ok ? 'you' : 'pick'); const k = await press(); if (k === 'n') { reel++; return; } cur = L[+k[1]]; }
+}
+
+/* ---------- tales: each land opens one and holds the ending back ---------- */
+async function travel(id) { const set = TALES[id].set || id; if (stage.land() === set) return; const f = $('#fold'); f.classList.add('on'); await wait(330); stage.setLand(set); await wait(120); f.classList.remove('on'); }
+async function tell(id, part, last) {
+  const t = TALES[id], B = part === 'end' ? t.end.concat(`<i>${t.note}</i>`) : t.open; G && (G.ask = false); hide(); top.classList.remove('on'); hush(); stage.king.lean(0); await travel(id); stage.go('tale', part === 'end' ? 1300 : 1700); await wait(500);
+  for (let i = 0; i < B.length; i++) {
+    if (!i) { say(part === 'end' ? `<h2 class="sm">How it ended</h2><p class="sub">${t.title}</p>` : `<h2>${t.land}</h2><p class="sub"><b>${t.title}</b><br>${t.at}</p>`); Snd.drum(0, .35); Snd.drum(.22, .2); } if (i === B.length - 1) stage.king.nod(); else stage.king.lean(i ? .5 : 0, 900);
+    show(`<p class="tale" style="--i:${i}">${B[i]}</p><div class="beats" aria-hidden="true">${B.map((_, k) => `<i class="${k <= i ? 'on' : ''}"></i>`).join('')}</div><button type="button" class="slab" style="${i ? 'animation:none' : ''}" data-k="n">${i < B.length - 1 ? 'Go on' : last}</button>${i < B.length - 1 ? '<button type="button" class="plain" data-k="s">Skip the story</button>' : ''}`); if (await press() === 's') break;
+  }
+  M.tales[id] = Math.max(M.tales[id] || 0, part === 'end' ? 2 : 1); save(); stage.king.lean(0); hush(); hide();
+}
+async function chapter(n) {
+  if (n in G.told) return; G.told[n] = 1; const id = G.path[n]; if (M.tales[id] === 2) { hide(); hush(); await travel(id); stage.go('tale', 1400); say(`<h2>${TALES[id].land}</h2><p class="sub"><b>${TALES[id].title}</b><br>You know how this one ends.</p>`); Snd.drum(0, .35); await wait(2300); return; }
+  await tell(id, 'open', 'Play for the ending');
+}
+async function shelf() {
+  for (; ;) {
+    const n = ORDER.filter(k => M.tales[k] === 2).length; hush(); stage.go('tale', 1400); say(`<h2 class="sm">Tales</h2><p class="sub">${n} of ${ORDER.length} endings heard</p>`);
+    show(`<div class="shelf">${ORDER.map(k => { const t = TALES[k], v = M.tales[k] || 0; return `<button type="button" data-k="${k}"${v ? '' : ' disabled'}><b>${t.land}</b><span>${v ? t.title : 'Not told yet'}</span><small>${v === 2 ? 'Read' : v ? 'Ending locked' : ''}</small></button>`; }).join('')}</div><button type="button" class="slab" data-k="x">Back</button>`); tray.querySelector('.shelf').scrollTop = 0;
+    const k = await press(); if (k === 'x') return; const v = M.tales[k]; await tell(k, 'open', v === 2 ? 'And then?' : 'Win it to hear the ending'); if (v === 2) await tell(k, 'end', 'Back to the shelf');
+  }
+}
 
 /* ---------- arriving ---------- */
 async function home() {
-  G = null; top.classList.remove('on'); stage.rain(false); stage.setLevel(0); stage.king.lean(0); const d = pick(Q.mid.filter(q => side(q) === 'w')); stage.setPosition(d.fen, 'w', false); stage.go('far', 1600);
+  G = null; reel++; top.classList.remove('on'); stage.setLand('india'); stage.rain(false); stage.setLevel(0); stage.king.lean(0); const d = pick(Q.mid.filter(q => side(q) === 'w')); stage.setPosition(d.fen, 'w', false); stage.go('far', 1600);
   say('<h1><span>One</span><span>Grain</span></h1>');
-  show(`<p class="ask" style="margin-bottom:12px">Sit across from a king. Find the move, and he <b>doubles your rice</b>.</p><button type="button" class="slab" data-k="sit">Take your seat</button><button type="button" class="plain" data-k="snd">${M.snd ? 'Sound is on' : 'Turn the sound on'}</button>`);
-  for (; ;) { const k = await press(); if (k === 'snd') { M.snd = !M.snd; save(); Snd.wake(); Snd.drum(); Snd.drum(.2); tray.querySelector('.plain').textContent = M.snd ? 'Sound is on' : 'Turn the sound on'; continue; } return seat(); }
+  show(`<p class="ask" style="margin-bottom:12px">Sit across from a king. Find the move, and he <b>doubles your rice</b>. Win three squares, and he <b>tells you how the story ends</b>.</p><button type="button" class="slab" data-k="sit">Take your seat</button><div class="links"><button type="button" class="plain" data-k="tales">Tales</button><button type="button" class="plain" data-k="snd">${M.snd ? 'Sound is on' : 'Turn the sound on'}</button></div>`);
+  for (; ;) { const k = await press(); if (k === 'snd') { M.snd = !M.snd; save(); Snd.wake(); Snd.drum(); Snd.drum(.2); tray.querySelector('[data-k=snd]').textContent = M.snd ? 'Sound is on' : 'Turn the sound on'; continue; } if (k === 'tales') { await shelf(); return home(); } return seat(); }
 }
 async function seat(note) {
   hush(); hide(); Snd.wood(); stage.go('seat', 2100); await wait(1500); const known = M.lvl > 0;
@@ -93,9 +124,10 @@ const LIFE = { ghost: ['Ghost', 'See what the real player did here. Trust them?'
 const QUIP = ['Hmm. Again.', 'Lucky.', 'Pour it.', 'You were counting.', 'My poor storehouse.', 'Who taught you?', 'One more. Surely not.', 'The cook will be upset.'];
 async function play() {
   Snd.wake(); const now = new Date().toDateString(); if (M.day !== now) { M.day = now; M.today = 0; } M.today++; M.games++; save();
-  G = { r: 1, used: new Set(), life: { ghost: 1, swap: 1, whisper: 1, halve: 1 }, over: false, ask: false }; shown = 0; stage.setLevel(0); hide(); stage.go('seat', 900);
-  if (!M.met) { M.met = true; save(); for (const [a, b] of [['One grain.', 'On the first square. That is all you asked for.'], ['Then double.', 'Every square you win, I double your rice.'], ['One mistake,', 'and it pours away. Unless you leave in time.']]) { say(`<h2>${a}</h2><p class="sub">${b}</p>`); stage.king.nod(); Snd.drum(0, .3); await wait(2300); } }
-  for (; G.r <= LAST; G.r++) { const res = await rung(); if (res !== 'won') return; if (G.r === LAST) return finish('all'); if (SAFE.includes(G.r)) await sideBet(); }
+  const rest = ORDER.slice(1), fresh = shuffle(rest.filter(k => M.tales[k] !== 2)), old = shuffle(rest.filter(k => M.tales[k] === 2)), four = fresh.concat(old).slice(0, 4).sort((a, b) => ORDER.indexOf(a) - ORDER.indexOf(b));
+  G = { r: 1, used: new Set(), life: { ghost: 1, swap: 1, whisper: 1, halve: 1 }, over: false, ask: false, path: ['india', ...four], told: {}, ended: {} }; shown = 0; reel++; stage.setLevel(0); hide(); await chapter(0); stage.go('seat', 900);
+  if (!M.met) { M.met = true; save(); for (const [a, b] of [['Your turn.', 'Every square you win, I double your rice.'], ['One mistake,', 'and it pours away. Unless you leave in time.']]) { say(`<h2>${a}</h2><p class="sub">${b}</p>`); stage.king.nod(); Snd.drum(0, .3); await wait(2300); } }
+  for (; G.r <= LAST; G.r++) { const c = Math.floor((G.r - 1) / 3); await chapter(c); if (G.r >= 9) more(); const res = await rung(); if (res !== 'won') return; const e = Math.floor((G.r - 1) / 3); if (G.r % 3 === 0 && !G.ended[e]) { G.ended[e] = 1; if (M.tales[G.path[e]] !== 2) await tell(G.path[e], 'end', G.r === LAST ? 'Count my rice' : 'Travel on'); } if (G.r === LAST) return finish('all'); if (SAFE.includes(G.r)) await sideBet(); }
 }
 async function rung() {
   const r = G.r, q = G.q = draw(r, M.mode === 'mid' ? Q.mid : Q.puz, G.used); M.seen = [q.id].concat(M.seen.filter(z => z !== q.id)).slice(0, 220); save(); G.ask = false; hide(); top.classList.remove('on'); stage.king.lean(0);
@@ -115,7 +147,7 @@ async function see(q) {
     if (k === 'thr') { stage.arrow([{ u: q.thr.u, k: 'them' }]); text = `He wants ${q.thr.s}.`; } else if (k === 'ck') { stage.arrow(q.ck.slice(0, 4).map(u => ({ u, k: 'you' }))); text = ok ? 'A check is always worth a look.' : 'These could give check.'; } else text = ok ? 'Nobody guards it.' : 'These had no defender.';
   }
   if (ok) { Snd.t(660, .12, 'triangle', .14); Snd.t(990, .2, 'triangle', .12, .09); } else Snd.t(150, .2, 'triangle', .25); buzz(ok ? 12 : 30);
-  let gift = ''; if (ok) { G.sharp = (G.sharp || 0) + 1; if (G.free) gift = ' Three pieces will glow. One of them moves.'; else { const w = G.opts.filter(o => o.w); G.struck.add(pick(w).u); gift = ' One wrong move is gone.'; } }
+  let gift = ''; if (ok) { G.sharp = (G.sharp || 0) + 1; if (G.free) gift = ' Three pieces will glow. One of them moves.'; else { const w = pick(G.opts.filter(o => o.w)); G.struck.add(w.u); gift = `</p><p class="tale short">Cross out <b>${w.s}</b>. ${w.w.y}`; } }
   show(`<p class="ask"><b>${ok ? 'Good eyes.' : 'Not this time.'}</b> ${text}${gift}</p><div class="act" style="margin-top:12px"><button type="button" class="slab" data-k="n">Now the move</button></div>`); await press(); ['good', 'bad'].forEach(z => stage.mark(z)); stage.arrow(); if (ok && G.free) glow(q);
 }
 function glow(q) { const f = [...new Set([q.sol[0], ...q.w.map(w => w.u), ...legal(q.fen)].map(u => u.slice(0, 2)))].slice(0, 3); stage.mark('hint', f); }
@@ -145,7 +177,8 @@ async function useLife(k, q) {
   if (k === 'ghost') { if (!q.gm) return 'The game ended here. <b>The ghost has nothing to say.</b>'; stage.arrow([{ u: q.gm, k: 'pick' }]); return `In the real game, they played <b>${q.gs}</b>. Trust them?`; }
   if (k === 'whisper') { const t = q.sol[0].slice(2, 4), f = q.sol[0].slice(0, 2), s = stage.code(t) && Math.random() < .5 ? t : f; stage.mark('hint', [s]); stage.hop(s); return `<b>This ${NAME[stage.code(s)[1]]}</b> matters. It may move, or it may fall.`; }
   if (k === 'swap') { hide(); say(''); await stage.go('swap', 1700); if (q.thr) { stage.arrow([{ u: q.thr.u, k: 'them' }]); show(`<p class="ask">From his chair. If you pass, he plays <b>${q.thr.s}</b>.</p><div style="margin-top:12px"><button type="button" class="slab" data-k="b">Back to my seat</button></div>`); } else show('<p class="ask">You are in <b>check</b>. That is all he sees.</p><div style="margin-top:12px"><button type="button" class="slab" data-k="b">Back to my seat</button></div>'); const kp = tray.onclick; await press(); tray.onclick = kp; stage.arrow(); stage.go('think', 1500); return q.thr ? `He wants <b>${q.thr.s}</b>. What do you play?` : undefined; }
-  G.r--; money(grains(G.r - 1)); stage.riceTo(lvl(G.r - 1), 900); drawTop(); if (G.free) { G.free = false; G.dealt = false; return 'One square down. <b>The four moves are back.</b>'; } const w = shuffle(G.opts.filter(o => o.w && !G.struck.has(o.u))); w.slice(0, Math.max(1, w.length - 1)).forEach(o => G.struck.add(o.u)); return 'One square down. <b>What do you play?</b>';
+  G.r--; money(grains(G.r - 1)); stage.riceTo(lvl(G.r - 1), 900); drawTop(); if (G.free) { G.free = false; G.dealt = false; return 'One square down. <b>The four moves are back.</b>'; } const w = shuffle(G.opts.filter(o => o.w && !G.struck.has(o.u))); const cut = w.slice(0, Math.max(1, w.length - 1)); cut.forEach(o => G.struck.add(o.u));
+  show(`<p class="ask">${cut.length > 1 ? 'Two wrong moves are' : 'One wrong move is'} gone.</p>${cut.map(o => `<p class="tale short"><b>${o.s}</b> ${o.w.y}</p>`).join('')}<div class="act"><button type="button" class="slab" data-k="b">Back to the board</button></div>`); const kq = tray.onclick; await press(); tray.onclick = kq; return 'One square down. <b>What do you play?</b>';
 }
 
 /* The wait is the best part, so it grows with the stakes. */
@@ -158,24 +191,24 @@ async function won(q, u) {
   const r = G.r, n = grains(r); stage.king.look(0, 0); stage.king.lean(-.7, 500); stage.king.nod(); say(`<h2>${r === LAST ? 'Everything.' : pick(['Yes.', 'Yes!', 'Correct.'])}</h2>`); Snd.win(r); await wait(650);
   stage.go('rice', 1500); stage.pour([1, 8, 70, 170, 300, 400, 480, 540][r - 1] || 620, r < 3 ? .5 : 1.5); Snd.rice(r < 3 ? .5 : 2.2); stage.riceTo(lvl(r), 2100); await wait(500); shown = grains(r - 1);
   say(`<h2 id="cnt"></h2><p class="sub">${LIKE[r - 1]}</p>`); const el = $('#cnt'), a = Math.max(.5, grains(r - 1)); await stage.tw(1700, k => { el.innerHTML = fmt(k >= 1 ? n : Math.exp(Math.log(a) + (Math.log(n) - Math.log(a)) * k)); }); shown = n; if (r > M.best) { M.best = r; save(); } if (r === LAST) return 'won'; await wait(250); const safe = SAFE.includes(r);
-  show(`<p class="ask">${safe ? '<b>This rice is safe now.</b> Nobody can pour it away.' : `<b>${q.bs}.</b> ${why(q)}`}</p><div class="act" style="margin-top:12px"><button type="button" class="slab" data-k="n">Double it</button></div>${!safe && r % 3 === 0 ? `<p class="lab" style="margin:12px 0 0">“${pick(QUIP)}”</p>` : ''}`); await press(); return 'won';
+  show(`<p class="ask"><b>${q.bs}</b></p><p class="tale short">${q.y}</p><div class="act"><button type="button" class="slab" data-k="n">Double it</button></div><button type="button" class="plain" data-k="o">Why not the others?</button>${safe ? '<p class="lab" style="margin:8px 0 0"><b>This rice is safe now.</b> Nobody can pour it away.</p>' : r % 3 === 2 ? `<p class="lab" style="margin:8px 0 0">“${pick(QUIP)}”</p>` : ''}`); if (await press() === 'o') { hush(); await others(q, null, 'Double it'); G.ask = false; } return 'won';
 }
 async function lost(q, u) {
   const r = G.r, keep = safeOf(r - 1), had = grains(r - 1); G.over = true; stage.king.look(0, 0); stage.king.lean(.4); Snd.lose(); say(`<h2>No.</h2>`); await wait(800); stage.go('rice', 1100); await wait(600);
   if (r - 1 > keep) { stage.burst(460); Snd.rice(1.6, .22); stage.riceTo(lvl(keep), 1300); say('<h2 id="cnt"></h2>'); const el = $('#cnt'), n = grains(keep); await stage.tw(1500, k => { el.innerHTML = fmt(k >= 1 ? n : Math.exp(Math.log(had) * (1 - k) + Math.log(Math.max(1, n)) * k)); }); } await wait(500);
-  const w = q.w.find(z => z.u.slice(0, 4) === u.slice(0, 4)); await explain(q, u, w && w.r ? `${san(q.fen, u)} runs into <b>${san(after(q.fen, u), w.r)}</b>.` : `${san(q.fen, u)} lets it slip.`, w && w.r); finish('lost', keep); return 'lost';
+  await explain(q, u); finish('lost', keep); return 'lost';
 }
-async function explain(q, u, text, rep) {
-  hush(); stage.setPosition(q.fen, side(q), false); G.ask = true; show('<p class="ask">Look again.</p>'); stage.go('think', 1300); await wait(1400); if (rep) { const f = after(q.fen, u); await stage.move(u, f); stage.arrow([{ u: rep, k: 'them' }]); show(`<p class="ask">${text}</p><div class="act" style="margin-top:12px"><button type="button" class="slab" data-k="n">Show me the move</button></div>`); await press(); stage.setPosition(q.fen, side(q), false); await wait(250); }
-  stage.arrow([{ u: q.sol[0], k: 'you' }]); await wait(300); stage.arrow(); let f = q.fen; show(`<p class="ask"><b>${q.bs}.</b> ${why(q)}</p><div class="act" style="margin-top:12px"><button type="button" class="slab" data-k="n">Count my rice</button></div>`); const go = press(); let stop = false; go.then(() => { stop = true; }); for (const m of q.sol.slice(0, 5)) { if (stop) break; const nf = after(f, m); await stage.move(m, nf, { ms: 650 }); Snd.wood(); f = nf; await wait(650); } await go;
+/* First what your move ran into, acted out. Then the four moves to compare. */
+async function explain(q, u) {
+  hush(); const x = await fail(q, u); stage.setPosition(q.fen, side(q), false); G.ask = true; show('<p class="ask">Look again.</p>'); await stage.go('think', 1300); show(`<p class="ask"><b>${san(q.fen, u)}</b></p><p class="tale short">${x.y}</p><div class="act"><button type="button" class="slab" data-k="n">Show me the move</button></div>`); replay(q, [u, ...x.l]); await press(); reel++; await wait(120); await others(q, u, 'Count my rice');
 }
 async function walk(q) {
-  G.over = true; const n = G.r - 1; drawTop(); G.free = false; stage.arrow(); const u = await choose(q, true); let msg = ''; if (u) { const ok = right(q, u); await stage.move(u, after(q.fen, u), { ms: 700, slam: true }); Snd.drum(); msg = ok ? 'You had it. The king is smiling.' : 'Good call. That was wrong, and you kept your rice.'; show(`<p class="ask"><b>${ok ? 'Yes.' : 'No.'}</b> ${msg}</p><div class="act" style="margin-top:12px"><button type="button" class="slab" data-k="n">${ok ? 'Count my rice' : 'Show me the move'}</button></div>`); await press(); if (!ok) await explain(q, u, '', null); } finish('walk', n);
+  G.over = true; const n = G.r - 1; drawTop(); G.free = false; stage.arrow(); const u = await choose(q, true); let msg = ''; if (u) { const ok = right(q, u); await stage.move(u, after(q.fen, u), { ms: 700, slam: true }); Snd.drum(); msg = ok ? `You had it. ${q.y}` : 'Good call. That was wrong, and you kept your rice.'; show(`<p class="ask"><b>${ok ? 'Yes.' : 'No.'}</b> ${msg}</p><div class="act" style="margin-top:12px"><button type="button" class="slab" data-k="n">${ok ? 'Count my rice' : 'Show me the move'}</button></div>`); await press(); if (!ok) await explain(q, u); } finish('walk', n);
 }
 async function finish(how, keep = LAST) {
-  G.over = true; G.ask = false; const n = grains(keep); M.total += n; save(); hide(); top.classList.remove('on'); stage.king.lean(0); if (how === 'all') { stage.rain(true); Snd.win(4); } stage.go(keep >= 6 ? 'land' : 'far', 2400); stage.riceTo(lvl(keep), 1200); await wait(900);
+  G.over = true; G.ask = false; const n = grains(keep), cut = Object.keys(G.told).map(c => G.path[c]).filter(k => M.tales[k] === 1).pop(); reel++; M.total += n; save(); hide(); top.classList.remove('on'); stage.king.lean(0); if (how === 'all') { stage.rain(true); Snd.win(4); } stage.go(keep >= 6 ? 'land' : 'tale', 2400); stage.riceTo(lvl(keep), 1200); await wait(900);
   say(`<h2>${n ? fmt(n) : 'Nothing.'}</h2><p class="sub">${n ? `${word(n)}. ${LIKE[keep - 1]}` : 'Not even the first grain. The king is very pleased.'}</p>`); if (how === 'all') { await wait(2200); stage.tw(4000, () => { }).then(() => stage.rain(false)); }
-  const tired = M.today >= 3; show(`${how === 'all' ? '<p class="ask" style="margin-bottom:10px"><b>All 64 squares.</b> The king has no rice left on Earth.</p>' : ''}<div class="tot" style="border:0"><span>Your storehouse</span><b>${fmt(M.total)}</b></div><div class="tot"><span>Furthest square</span><b>${M.best ? SQ[M.best - 1] : 0} of 64</b></div>${tired ? '<p class="why" style="margin:8px 0 12px">That\'s three games today. Your rice will keep until tomorrow.</p>' : ''}<div class="pair" style="margin-top:8px"><button type="button" class="slab${tired ? ' ink' : ''}" data-k="a">Play again</button><button type="button" class="slab ${tired ? '' : 'ink'}" data-k="h">Leave the table</button></div>`);
+  const tired = M.today >= 3; show(`${how === 'all' ? '<p class="ask" style="margin-bottom:10px"><b>All 64 squares.</b> The king has no rice left on Earth.</p>' : ''}<div class="tot" style="border:0"><span>Your storehouse</span><b>${fmt(M.total)}</b></div><div class="tot"><span>Furthest square</span><b>${M.best ? SQ[M.best - 1] : 0} of 64</b></div>${cut ? `<p class="tale short">${TALES[cut].land}'s story stops here, before the ending. Win its third square to hear it.</p>` : ''}${tired ? '<p class="why" style="margin:8px 0 12px">That\'s three games today. Your rice will keep until tomorrow.</p>' : ''}<div class="pair" style="margin-top:8px"><button type="button" class="slab${tired ? ' ink' : ''}" data-k="a">Play again</button><button type="button" class="slab ${tired ? '' : 'ink'}" data-k="h">Leave the table</button></div>`);
   const k = await press(); stage.rain(false); if (k === 'h') return home(); hush(); stage.setLevel(0); return play();
 }
 
@@ -183,9 +216,9 @@ async function finish(how, keep = LAST) {
 async function sideBet() {
   const have = Object.values(G.life).reduce((a, b) => a + b, 0); if (!have) return; const pool = Q.mid.filter(q => !G.used.has(q.id) && (q.cp >= 220 || q.cp <= -110 || Math.abs(q.cp) <= 45)); if (!pool.length) return; hide(); stage.king.lean(.8); await stage.go('seat', 1200); say('<h2 class="sm">A side bet?</h2><p class="sub">Judge one position. Right, and you gain a lifeline. Wrong, and I take one.</p>'); show('<div class="pair"><button type="button" class="slab" data-k="y">I\'ll bet</button><button type="button" class="slab ink" data-k="n">No, thank you</button></div>'); if (await press() === 'n') { stage.king.lean(0); return; }
   const band = pick([1, 0, -1]), cls = q => q.cp >= 220 ? 1 : q.cp <= -110 ? -1 : 0, q = pick(pool.filter(z => cls(z) === band).length ? pool.filter(z => cls(z) === band) : pool); G.used.add(q.id); hush(); stage.setPosition(q.fen, side(q)); G.ask = true; show(`<p class="ask">You're <b>${side(q) === 'w' ? 'White' : 'Black'}</b>, and it's your move. <b>Who is better?</b></p><div class="four three"><button type="button" class="tile" data-k="1" style="--i:0">Me</button><button type="button" class="tile" data-k="0" style="--i:1">Even</button><button type="button" class="tile" data-k="-1" style="--i:2">Him</button></div>`); stage.go('think', 1400);
-  const a = +await press(), t = cls(q), ok = a === t, ks = Object.keys(LIFE), k = ok ? pick(ks) : pick(ks.filter(z => G.life[z])); G.life[k] += ok ? 1 : -1; if (ok) Snd.win(1); else Snd.lose(); stage.arrow([{ u: q.sol[0], k: 'you' }]); show(`<p class="ask"><b>${ok ? 'Right.' : 'No.'}</b> ${t === 1 ? `You are, because of ${q.bs}.` : t === 0 ? `Level, if you find ${q.bs}.` : `He is, even after ${q.bs}.`} ${ok ? `You gain <b>${LIFE[k][0]}</b>.` : `I'll take <b>${LIFE[k][0]}</b>.`}</p><div class="act" style="margin-top:12px"><button type="button" class="slab" data-k="n">Back to the ladder</button></div>`); await press(); stage.arrow(); G.ask = false;
+  const a = +await press(), t = cls(q), ok = a === t, ks = Object.keys(LIFE), k = ok ? pick(ks) : pick(ks.filter(z => G.life[z])); G.life[k] += ok ? 1 : -1; if (ok) Snd.win(1); else Snd.lose(); stage.arrow([{ u: q.sol[0], k: 'you' }]); show(`<p class="ask"><b>${ok ? 'Right.' : 'No.'}</b> ${t === 1 ? `You are, because of ${q.bs}.` : t === 0 ? `Level, if you find ${q.bs}.` : `He is, even after ${q.bs}.`} ${q.y}</p><p class="ask" style="margin-top:8px">${ok ? `You gain <b>${LIFE[k][0]}</b>.` : `I'll take <b>${LIFE[k][0]}</b>.`}</p><div class="act" style="margin-top:12px"><button type="button" class="slab" data-k="n">Back to the ladder</button></div>`); await press(); stage.arrow(); G.ask = false;
 }
 
 addEventListener('resize', fit); addEventListener('pointerdown', () => Snd.wake(), { passive: true }); document.addEventListener('gesturestart', e => e.preventDefault());
-window.__grain = { stage, get G() { return G; }, M };
+window.__grain = { stage, tell, others, Q, get G() { return G; }, M };
 (async () => { const b = await back(); if (b === null) return home(); stage.setPosition(Q.mid[0].fen, side(Q.mid[0]), false); return seat(b); })();
