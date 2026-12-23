@@ -2,7 +2,7 @@
 (function () {
   'use strict';
   window.RoomTune = function (api) {
-    var $ = function (s) { return document.querySelector(s); }, dlg = $('#tuneDlg'), ac = api.ac, VER = '?v=20261223e';
+    var $ = function (s) { return document.querySelector(s); }, dlg = $('#tuneDlg'), ac = api.ac, VER = '?v=20261223f';
     var MAXHUM = 60, CLIP = 30, CROWD = .65;
     var clip = null, kind = 'voice', notes = [], off = 0, worker = null, ask = 0, busy = false, cancel = false, job = 0;
     var saved = []; try { saved = JSON.parse(api.store.get('tunes', '[]')); } catch (e) { }
@@ -18,22 +18,30 @@
         var type = ['audio/mp4', 'audio/webm;codecs=opus', 'audio/webm'].filter(function (t) { return MediaRecorder.isTypeSupported(t); })[0], mr = new MediaRecorder(st, type ? { mimeType: type } : {}), parts = [];
         var src = ac.createMediaStreamSource(st), an = ac.createAnalyser(); an.fftSize = 1024; src.connect(an);
         mr.ondataavailable = function (e) { if (e.data.size) parts.push(e.data); };
-        mr.onstop = function () { src.disconnect(); st.getTracks().forEach(function (t) { t.stop(); }); api.session(); mic = null; paint(); if (!dlg.open) { busy = false; paint(); return; } new Blob(parts, { type: mr.mimeType }).arrayBuffer().then(function (b) { load(b, 'voice', 0, true); }); };
-        mic = { mr: mr, an: an, buf: new Float32Array(1024), t0: performance.now() }; mr.start(); busy = false; say('Listening. “Da da da” works better than one long “mmm”.'); paint(); meter();
+        mr.onstop = function () { src.disconnect(); st.getTracks().forEach(function (t) { t.stop(); }); api.session(); var wall = mic ? ((mic.t1 || performance.now()) - mic.t0) / 1000 : 0; mic = null; paint();
+          if (ac.suspend) ac.suspend().then(function () { return ac.resume(); }).catch(function () { }); // iPhone: make the sound clock settle again after the microphone
+          if (!dlg.open) { busy = false; paint(); return; } new Blob(parts, { type: mr.mimeType }).arrayBuffer().then(function (b) { load(b, 'voice', wall, true); }); };
+        mic = { mr: mr, an: an, buf: new Float32Array(1024), t0: performance.now() }; mr.onstart = function () { if (mic) mic.t0 = performance.now(); }; mr.start(); busy = false; say('Listening. “Da da da” works better than one long “mmm”.'); paint(); meter();
       }).catch(function (e) { api.session(); busy = false; mic = null; paint(); say(e && e.name === 'NotAllowedError' ? 'The microphone is blocked for this site. Allow it in your browser’s site settings, or choose a file.' : 'Could not open the microphone. You can choose a file instead.'); });
     }
-    function endMic() { if (mic && mic.mr.state !== 'inactive') mic.mr.stop(); }
+    function endMic() { if (mic && mic.mr.state !== 'inactive') { mic.t1 = performance.now(); mic.mr.stop(); } }
 
-    function load(buf, k, from, hummed) {
+    // A phone sometimes labels a recording with the wrong sample rate: 20 seconds of song come back as 40, an octave low.
+    // We know how long you really recorded, so any stretch can be measured and undone.
+    function stretch(got, wall) {
+      if (!(wall > 3)) return 1; var r = got / wall; if (r > .93 && r < 1.07) return 1;
+      [2, .5, 3, 1 / 3, 1.5, 2 / 3, 48 / 44.1, 44.1 / 48, 44.1 / 24, 44.1 / 16, 44.1 / 32].forEach(function (x) { if (Math.abs(r / x - 1) < .035) r = x; }); return r;
+    }
+    function load(buf, k, wall, hummed) {
       busy = true; cancel = false; paint(); say('Opening the sound…');
       return new Promise(function (ok, no) { var p = ac.decodeAudioData(buf, ok, no); if (p && p.catch) p.catch(no); }).then(function (a) {
-        clip = { a: a, from: 0, hummed: !!hummed, judge: !hummed }; $('#tFrom').max = Math.max(0, Math.floor(a.duration - 5)); $('#tFrom').value = 0; kind = k; return analyse();
+        clip = { a: a, from: 0, hummed: !!hummed, judge: true, rate: hummed ? stretch(a.duration, wall) : 1 }; $('#tFrom').max = Math.max(0, Math.floor(a.duration - 5)); $('#tFrom').value = 0; kind = k; return analyse();
       }).catch(function (e) { busy = false; paint(); say('I couldn’t open that file. MP3, M4A and WAV work best.'); });
     }
     // one channel, one loudness, the sample rate the listener wants
     function prepare(sr) {
-      var a = clip.a, from = clip.from, len = Math.min(clip.hummed ? MAXHUM + 1 : CLIP, a.duration - from), oc = new OfflineAudioContext(1, Math.max(1, Math.ceil(len * sr)), sr), s = oc.createBufferSource();
-      s.buffer = a; s.connect(oc.destination); s.start(0, from, len);
+      var a = clip.a, from = clip.from, len = Math.min(clip.hummed ? MAXHUM + 1 : CLIP, a.duration / clip.rate - from), oc = new OfflineAudioContext(1, Math.max(1, Math.ceil(len * sr)), sr), s = oc.createBufferSource();
+      s.buffer = a; s.playbackRate.value = clip.rate; s.connect(oc.destination); s.start(0, from * clip.rate, len * clip.rate);
       return oc.startRendering().then(function (r) { var x = r.getChannelData(0).slice(), pk = 0, i; for (i = 0; i < x.length; i++) pk = Math.max(pk, Math.abs(x[i])); if (pk > .001) for (i = 0; i < x.length; i++) x[i] *= .7 / pk; return pk > .001 ? x : null; });
     }
     function script(src) { return new Promise(function (ok, no) { var s = document.createElement('script'); s.src = src; s.onload = ok; s.onerror = no; document.head.appendChild(s); }); }
@@ -48,12 +56,12 @@
     }
     function flags() { if (!$('#tTidy').checked) return null; var f = api.scaleOf(notes); return f; }
     function send(extra) { ask++; worker.postMessage(Object.assign({ id: ask, detail: $('#tDetail').value / 100, melody: kind === 'melody', scale: kind === 'voice' ? flags() : null }, extra || {})); }
-    var shiftOct = 0;
+    var shiftOct = 0, lead = 0;
     function got(r) {
       if (clip && clip.judge && kind === 'voice') { clip.judge = false; if (r.clear < CROWD) { kind = 'melody'; analyse(); return; } } // sounds like a full song: hand it to the bigger ear
       busy = false; notes = r.notes; off = r.off; shiftOct = 0;
       if ($('#tTidy').checked && kind === 'voice' && !r.tidied && notes.length && !got.again) { got.again = true; send(); return; } got.again = false; // first hear it plainly, then again knowing its scale
-      if (notes.length) { var t0 = notes[0].t; notes.forEach(function (n) { n.t -= t0; }); }
+      if (notes.length) { var t0 = lead = notes[0].t; notes.forEach(function (n) { n.t -= t0; }); }
       var octs = notes.map(function (n) { return n.m; }).sort(function (a, b) { return a - b; }), mid = octs[octs.length >> 1]; if (mid < 52) oct(1); // low hums sit better one octave up
       paint(); say(!notes.length ? 'I couldn’t find clear notes. Try “da da da”, a little louder, away from noise.' : notes.length + ' notes found. Tap one below to remove it.');
     }
@@ -77,13 +85,15 @@
 
     /* ---------- playing: through the real keyboard, so the keys move and a recording can film them ---------- */
     var play = null, tick;
-    function start(list, speed) {
+    function clock() { return performance.now() / 1000; } // the real clock, not the sound card's: that one can run slow after the microphone
+    function start(list, speed, under) {
       stop(); api.quiet(); api.wake(); var q = list.filter(function (n) { return !n.x; }).slice().sort(function (a, b) { return a.t - b.t; }); if (!q.length) return;
-      if (dlg.open) dlg.close(); play = { q: q, i: 0, on: [], t0: ac.currentTime + .5, s: speed }; api.show(q[0].m, range(q, 0)); tick = setInterval(step, 12); face();
+      if (dlg.open) dlg.close(); play = { q: q, i: 0, on: [], t0: clock() + .5, s: speed };
+      if (under) { var s = ac.createBufferSource(), g = ac.createGain(); s.buffer = clip.a; s.playbackRate.value = clip.rate; g.gain.value = .4; s.connect(g); g.connect(ac.destination); s.start(ac.currentTime + .5, (clip.from + lead) * clip.rate); play.under = s; } api.show(q[0].m, range(q, 0)); tick = setInterval(step, 12); face();
     }
     function range(q, t) { var a = 200, b = 0; q.forEach(function (n) { if (n.t >= t && n.t < t + 3.5) { a = Math.min(a, n.m); b = Math.max(b, n.m); } }); return [a, b]; }
     function step() {
-      if (!play) return; var t = (ac.currentTime - play.t0) * play.s, i;
+      if (!play) return; var t = (clock() - play.t0) * play.s, i;
       for (i = play.on.length - 1; i >= 0; i--) if (t >= play.on[i].e) { api.off(play.on[i].m); play.on.splice(i, 1); }
       while (play.i < play.q.length && play.q[play.i].t <= t) {
         var n = play.q[play.i++]; if (t - n.t > .5) continue;
@@ -92,7 +102,7 @@
       }
       if (play.i >= play.q.length && !play.on.length) stop();
     }
-    function stop() { if (!play) return; clearInterval(tick); play.on.forEach(function (o) { api.off(o.m); }); play = null; face(); }
+    function stop() { if (!play) return; clearInterval(tick); play.on.forEach(function (o) { api.off(o.m); }); if (play.under) try { play.under.stop(); } catch (e) { } play = null; face(); }
     function face() { $('#hum').textContent = play ? 'Stop' : 'Hum'; $('#hum').setAttribute('aria-pressed', !!play); }
 
     /* ---------- the sheet ---------- */
@@ -131,9 +141,9 @@
     $('#tDetail').addEventListener('change', function () { send(); }); $('#tTidy').addEventListener('change', function () { got.again = false; send(); });
     $('#tUp').addEventListener('click', function () { oct(1); roll(); }); $('#tDown').addEventListener('click', function () { oct(-1); roll(); });
     $('#tSpeed').addEventListener('input', function () { $('#tSpeedLab').textContent = 'Speed ' + this.value + '%'; });
-    $('#tPlay').addEventListener('click', function () { start(notes, $('#tSpeed').value / 100); });
+    $('#tPlay').addEventListener('click', function () { var sp = $('#tSpeed').value / 100; start(notes, sp, sp === 1 && clip && $('#tUnder').checked); });
     var orig = null; function quietOrig() { var o = orig; orig = null; if (o) try { o.stop(); } catch (e) { } $('#tOrig').textContent = 'Hear the original'; }
-    $('#tOrig').addEventListener('click', function () { if (orig) { quietOrig(); return; } api.wake(); var s = ac.createBufferSource(); s.buffer = clip.a; s.connect(ac.destination); s.start(0, clip.from, clip.hummed ? MAXHUM : CLIP); orig = s; s.onended = function () { if (orig === s) quietOrig(); }; this.textContent = 'Stop the original'; });
+    $('#tOrig').addEventListener('click', function () { if (orig) { quietOrig(); return; } api.wake(); var s = ac.createBufferSource(); s.buffer = clip.a; s.playbackRate.value = clip.rate; s.connect(ac.destination); s.start(0, clip.from * clip.rate, (clip.hummed ? MAXHUM : CLIP) * clip.rate); orig = s; s.onended = function () { if (orig === s) quietOrig(); }; this.textContent = 'Stop the original'; });
     $('#tSave').addEventListener('click', function () {
       var d = new Date(), r2 = function (x) { return Math.round(x * 100) / 100; }, sp = $('#tSpeed').value / 100, name = prompt('Name this tune', 'Tune ' + (saved.length + 1) + ', ' + d.getDate() + ' ' + d.toLocaleString('en', { month: 'short' })); if (name === null) return;
       saved.unshift({ name: name.trim() || 'Tune', n: notes.filter(function (n) { return !n.x; }).map(function (n) { return [n.m, r2(n.t / sp), r2(n.d / sp), r2(n.v)]; }) }); if (saved.length > 30) saved.pop(); keep(); list(); say('Saved.');

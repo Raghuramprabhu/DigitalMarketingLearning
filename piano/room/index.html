@@ -16,7 +16,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@500;700&family=Fraunces:opsz,wght@9..144,600&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="room.css?v=20261223e">
+  <link rel="stylesheet" href="room.css?v=20261223f">
 </head>
 <body data-fam="piano">
 <div class="app">
@@ -133,9 +133,10 @@
     <div class="acts2"><button type="button" class="btn" id="tPlay">Play it on the keyboard</button><button type="button" class="tool" id="tOrig">Hear the original</button><button type="button" class="tool" id="tSave">Save</button></div>
     <div class="f2">
       <label class="fld"><span>Fewer notes … more detail</span><input type="range" id="tDetail" min="0" max="100" value="50"></label>
-      <label class="fld"><span id="tSpeedLab">Speed 100%</span><input type="range" id="tSpeed" min="40" max="160" value="100" step="5"></label>
+      <label class="fld"><span id="tSpeedLab">Speed 100%</span><input type="range" id="tSpeed" min="40" max="200" value="100" step="5"></label>
     </div>
     <div class="along octrow"><b>Octave</b><span class="seg"><button type="button" id="tDown" aria-label="One octave lower">−</button><button type="button" id="tUp" aria-label="One octave higher">+</button></span></div>
+    <label class="along"><input type="checkbox" id="tUnder"><span><b>Play the original softly underneath</b><small>Hear whether the keyboard keeps pace. Works at 100% speed; not included in recordings.</small></span></label>
     <label class="along" id="tTidyBox"><input type="checkbox" id="tTidy"><span><b>Tidy to one scale</b><small>Pulls doubtful notes towards the scale I hear in your tune.</small></span></label>
   </div>
   <div class="sep" id="tSavedBox" hidden><b>Saved tunes</b><ul id="tList"></ul></div>
@@ -149,12 +150,12 @@
   <p class="fine" id="fine"></p>
 </dialog>
 
-<script src="../engine.js?v=20261223e"></script>
-<script src="voices.js?v=20261223e"></script>
-<script src="band.js?v=20261223e"></script>
-<script src="bandui.js?v=20261223e"></script>
-<script src="tune.js?v=20261223e"></script>
-<script src="room.js?v=20261223e"></script>
-<script src="../clip.js?v=20261223e"></script>
+<script src="../engine.js?v=20261223f"></script>
+<script src="voices.js?v=20261223f"></script>
+<script src="band.js?v=20261223f"></script>
+<script src="bandui.js?v=20261223f"></script>
+<script src="tune.js?v=20261223f"></script>
+<script src="room.js?v=20261223f"></script>
+<script src="../clip.js?v=20261223f"></script>
 </body>
 </html>
