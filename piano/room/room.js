@@ -48,11 +48,25 @@
   ['pointerup', 'touchend', 'click', 'keydown'].forEach(function (t) { window.addEventListener(t, wake, { passive: true }); }); // iPhone only unlocks sound when a finger lifts
   document.addEventListener('visibilitychange', function () { if (document.hidden) allOff(); else if (ac) wake(); });
 
+  /* ---------- pitch changer: the keys stay put, the sound moves ---------- */
+  var semi = clamp(parseInt(store.get('semi', '0'), 10) || 0, -12, 12), fineC = clamp(parseInt(store.get('fine', '0'), 10) || 0, -50, 50);
+  function shift() { return semi * 100 + fineC; }
+  function signed(n) { return n > 0 ? '+' + n : n < 0 ? '−' + -n : '0'; }
+  function pitchText() { return !shift() ? '' : (naming === 'sargam' ? 'Sa = ' : 'C sounds ') + LETTER[(semi % 12 + 12) % 12] + (fineC ? ' ' + signed(fineC) + '¢' : ''); }
+  function setPitch(s, f) {
+    semi = clamp(s, -12, 12); fineC = clamp(f, -50, 50); store.set('semi', semi); store.set('fine', fineC);
+    voices.forEach(function (r) { if (r.v.tune) r.v.tune(shift()); }); paintPitch(); dirty = true;
+  }
+  function paintPitch() {
+    $('#pVal').textContent = signed(semi); $('#pFine').value = fineC; $('#pDown').disabled = semi <= -12; $('#pUp').disabled = semi >= 12; $('#pReset').disabled = !shift();
+    $('#pitch').textContent = semi ? 'Pitch ' + signed(semi) : fineC ? 'Pitch ~' : 'Pitch'; $('#pitch').setAttribute('aria-pressed', !!shift());
+  }
+
   function noteOn(m, vel, off) {
     if (down[m] || m < LOW || m > HIGH || !V) return;
     wake();
     cut(m);
-    var v = V.play(inst.id, m, vel) || PS.INSTR.piano(m, PS.freq(m), vel, ac.currentTime); // second half: only before the first note is calculated
+    var v = V.play(inst.id, m, vel, undefined, shift()) || PS.INSTR.piano(m + semi, PS.freq(m + semi + fineC / 100), vel, ac.currentTime); // second half: only before the first note is calculated
     lastNote = performance.now();
     if (session && along && !store.get('told', '')) { store.set('told', '1'); toast('No sound? Turn off silent mode on your iPhone.', 5000); }
     var rec = { m: m, v: v, held: true }; voices.push(rec); down[m] = rec;
@@ -150,10 +164,11 @@
     var held = Object.keys(down).map(Number).sort(function (p, q) { return p - q; });
     var small = L.keyY - L.top < 90;
     g.textBaseline = 'alphabetic'; g.textAlign = 'left';
+    var title = inst.full + (small && shift() ? ' · ' + pitchText() : '');
     g.font = '700 14px "DM Sans", system-ui, sans-serif';
-    if (small) { g.fillStyle = 'rgba(255,253,249,.9)'; rr(8, L.top + 1, g.measureText(inst.full).width + 12, 21, 6); g.fill(); }
-    g.fillStyle = accent; g.fillText(inst.full, 14, L.top + 16);
-    if (!small) { g.fillStyle = '#766a5d'; g.font = '500 13px "DM Sans", system-ui, sans-serif'; g.fillText(inst.note, 14, L.top + 34); }
+    if (small) { g.fillStyle = 'rgba(255,253,249,.9)'; rr(8, L.top + 1, g.measureText(title).width + 12, 21, 6); g.fill(); }
+    g.fillStyle = accent; g.fillText(title, 14, L.top + 16);
+    if (!small) { g.fillStyle = '#766a5d'; g.font = '500 13px "DM Sans", system-ui, sans-serif'; g.fillText(pitchText() || inst.note, 14, L.top + 34); }
     if (held.length) {
       g.textAlign = 'right'; g.fillStyle = '#1f1a16'; g.font = '600 ' + (small ? 20 : 32) + 'px Fraunces, Georgia, serif'; g.fillText(chord(held), W - 14, L.top + (small ? 18 : 28));
     }
@@ -289,7 +304,7 @@
   /* ---------- computer keys ---------- */
   var ROW = ['KeyA', 'KeyW', 'KeyS', 'KeyE', 'KeyD', 'KeyF', 'KeyT', 'KeyG', 'KeyY', 'KeyH', 'KeyU', 'KeyJ', 'KeyK', 'KeyO', 'KeyL', 'KeyP', 'Semicolon'], keysHeld = {};
   window.addEventListener('keydown', function (e) {
-    if (e.metaKey || e.ctrlKey || e.altKey || document.querySelector('dialog[open]') || /INPUT|SELECT/.test(e.target.tagName)) return;
+    if (e.metaKey || e.ctrlKey || e.altKey || document.querySelector('dialog[open]') || /INPUT|SELECT/.test(e.target.tagName) && !(e.target.id === 'pFine' && ROW.indexOf(e.code) >= 0)) return;
     if (e.code === 'ArrowLeft' || e.code === 'ArrowRight') { e.preventDefault(); glide((glideTo === null ? pos : glideTo) + (e.code === 'ArrowLeft' ? -1 : 1) * (e.shiftKey ? 7 : 1)); return; }
     if (e.repeat) { if (e.code === 'Space') e.preventDefault(); return; }
     if (e.code === 'Space' && e.target.tagName !== 'BUTTON') { e.preventDefault(); setSustain(!sustain); return; }
@@ -336,6 +351,14 @@
   pickDlg.addEventListener('click', function (e) { if (e.target === pickDlg) { var r = pickDlg.getBoundingClientRect(); if (e.clientY < r.top) pickDlg.close(); } });
   $('#alongRow').hidden = !session; $('#along').checked = along;
   $('#along').addEventListener('change', function () { along = this.checked; store.set('along', along ? '1' : '0'); setSession(); wake(); });
+  function pitchBar(open) { $('#pitchBar').hidden = !open; $('#tools').hidden = open; body.classList.toggle('pitching', open); $('#pitch').setAttribute('aria-expanded', open); layout(); }
+  $('#pitch').addEventListener('click', function () { pitchBar(true); }); $('#pDone').addEventListener('click', function () { pitchBar(false); });
+  $('#pDown').addEventListener('click', function () { setPitch(semi - 1, fineC); }); $('#pUp').addEventListener('click', function () { setPitch(semi + 1, fineC); });
+  $('#pReset').addEventListener('click', function () { setPitch(0, 0); });
+  $('#pFine').addEventListener('input', function () { var v = +this.value; setPitch(semi, Math.abs(v) <= 2 ? 0 : v); }); // rests at 0
+  paintPitch();
+  function setHall(on) { reverb = on; PS.setReverb(on); store.set('hall', on ? '1' : '0'); $('#hall').setAttribute('aria-pressed', on); $('#hall2').checked = on; }
+  $('#hall2').checked = reverb; $('#hall2').addEventListener('change', function () { setHall(this.checked); });
   function paintRows() { $('#rows').setAttribute('aria-pressed', rows === 2); }
   $('#rows').addEventListener('click', function () { allOff(); rows = rows === 2 ? 1 : 2; store.set('rows', rows); paintRows(); layout(); }); paintRows();
   $('#turn').addEventListener('click', function () { allOff(); rot = !rot; layout(); });
@@ -343,7 +366,7 @@
 
   $('#wide').addEventListener('click', function () { resize(-1); }); $('#narrow').addEventListener('click', function () { resize(1); });
   $('#sustain').addEventListener('click', function () { setSustain(!sustain); });
-  $('#hall').addEventListener('click', function () { reverb = !reverb; PS.setReverb(reverb); store.set('hall', reverb ? '1' : '0'); this.setAttribute('aria-pressed', reverb); });
+  $('#hall').addEventListener('click', function () { setHall(!reverb); });
   $('#hall').setAttribute('aria-pressed', reverb);
   function paintNames() { $('#names').textContent = { letters: 'C D E', sargam: 'Sa Re Ga', off: 'No names' }[naming]; dirty = true; }
   $('#names').addEventListener('click', function () { naming = NAMING[(NAMING.indexOf(naming) + 1) % 3]; store.set('names', naming); paintNames(); });

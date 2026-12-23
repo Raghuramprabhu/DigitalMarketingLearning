@@ -85,7 +85,7 @@
       });
       inp.gain.value = gain; node.connect(dest); return (buses[id] = inp);
     }
-    function osc(w, f, t, det) { var o = ac.createOscillator(); if (typeof w === 'string') o.type = w; else o.setPeriodicWave(w); o.frequency.value = f; o.detune.value = det || 0; o.start(t); return o; }
+    function osc(w, f, t, det) { var o = ac.createOscillator(); if (typeof w === 'string') o.type = w; else { o.setPeriodicWave(w); o._tone = true; } o.frequency.value = f; o.detune.value = det || 0; o.start(t); return o; }
     function gain(v) { var g = ac.createGain(); g.gain.value = v; return g; }
     function filt(type, f, q) { var b = ac.createBiquadFilter(); b.type = type; b.frequency.value = Math.min(f, ac.sampleRate * .45); b.Q.value = q == null ? .5 : q; return b; }
     function air(t, f, q, level, to) { var n = ac.createBufferSource(), b = filt('bandpass', f, q), g = gain(level); n.buffer = noise; n.loop = true; n.connect(b); b.connect(g); g.connect(to); n.start(t, Math.random()); return n; }
@@ -99,10 +99,14 @@
       else { var v = param.value; param.cancelScheduledValues(t); param.setValueAtTime(v, t); }
       param.setTargetAtTime(0, t, tc);
     }
+    var cents = 0; // the pitch changer, set for the note being built
     function handle(env, nodes, rel) {
+      // One steady "voltage" per note, added to the pitch of everything that sings in it. Turn it and a held note glides.
+      var base = Math.round(cents / 100) * 100, bend = ac.createConstantSource ? ac.createConstantSource() : null;
+      if (bend) { bend.offset.value = cents - base; nodes.forEach(function (n) { if (n._tone && n.detune) bend.connect(n.detune); }); bend.start(); nodes = nodes.concat(bend); }
       function end(t, tc) { t = Math.max(t, ac.currentTime); off(env.gain, t, tc); nodes.forEach(function (n) { try { n.stop(t + tc * 8 + .02); } catch (e) { } }); }
       nodes[0].onended = function () { env.disconnect(); };
-      return { release: function (t) { end(t, rel); }, kill: function (t) { end(t, .012); } };
+      return { tune: function (c) { if (bend) bend.offset.setTargetAtTime(c - base, ac.currentTime, .012); }, release: function (t) { end(t, rel); }, kill: function (t) { end(t, .012); } };
     }
 
     /* ---------- live instruments ---------- */
@@ -169,12 +173,13 @@
       }
     };
 
-    function play(id, m, vel, t) {
+    function play(id, m, vel, t, shift) {
+      cents = shift || 0; m += Math.round(cents / 100); // whole steps use the true note, so a violin stays a violin; only the remainder is bent
       t = t == null ? ac.currentTime : t;
       if (LIVE[id]) return LIVE[id](m, vel, t);
       var n = nearest(id, m); if (!n) return null; // still calculating (first instant only)
       var s = ac.createBufferSource(), lp = filt('lowpass', 700 + hz(m) * 2 + 15000 * vel * vel, .2), g = gain(0);
-      s.buffer = n.buf; s.playbackRate.value = n.rate; s.connect(lp); lp.connect(g);
+      s.buffer = n.buf; s.playbackRate.value = n.rate; if (s.detune) s._tone = true; else s.playbackRate.value *= Math.pow(2, (cents - Math.round(cents / 100) * 100) / 1200); s.connect(lp); lp.connect(g);
       if (ac.createStereoPanner) { var p = ac.createStereoPanner(); p.pan.value = Math.max(-.35, Math.min(.35, (m - 62) / 80)); g.connect(p); p.connect(dest); } else g.connect(dest);
       g.gain.setValueAtTime(.54 * (.3 + .8 * vel), t); s.start(t);
       var undamped = BY[id].fam === 'piano' && id !== 'electric' && m >= 89; // a real piano has no dampers on its top strings
