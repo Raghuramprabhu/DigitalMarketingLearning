@@ -28,7 +28,7 @@
   var rows = store.get('rows', '2') === '2' ? 2 : 1, down = {}, ringing = {}, voices = [], ribbons = [], ptrs = {}, dirty = true;
 
   /* ---------- sound ---------- */
-  var ac = null, V = null, lastNote = 0, filming = false;
+  var band = null, ac = null, V = null, lastNote = 0, filming = false;
   PS.settings.reverb = reverb; PS.settings.volume = .9;
   // iPhone: "ambient" shares the speaker with other apps but obeys silent mode; "playback" ignores silent mode but pauses other apps.
   // Either way the recording is wired straight to the instruments, so another app can never get into it.
@@ -44,6 +44,7 @@
     ac = PS.init(); if (!ac) { toast('This browser has no Web Audio, so it can’t make sound.'); return; }
     PS.setReverb(reverb);
     V = RV.create(ac, PS.master); V.prepare(inst.id, midiAtCentre());
+    band = window.RoomBandUI({ ac: ac, out: PS.master, store: store, shift: shift, toast: toast, wake: wake, quiet: allOff, dirty: function () { dirty = true; } });
   }
   ['pointerup', 'touchend', 'click', 'keydown'].forEach(function (t) { window.addEventListener(t, wake, { passive: true }); }); // iPhone only unlocks sound when a finger lifts
   document.addEventListener('visibilitychange', function () { if (document.hidden) allOff(); else if (ac) wake(); });
@@ -55,7 +56,7 @@
   function pitchText() { return !shift() ? '' : (naming === 'sargam' ? 'Sa = ' : 'C sounds ') + LETTER[(semi % 12 + 12) % 12] + (fineC ? ' ' + signed(fineC) + '¢' : ''); }
   function setPitch(s, f) {
     semi = clamp(s, -12, 12); fineC = clamp(f, -50, 50); store.set('semi', semi); store.set('fine', fineC);
-    voices.forEach(function (r) { if (r.v.tune) r.v.tune(shift()); }); paintPitch(); dirty = true;
+    voices.forEach(function (r) { if (r.v.tune) r.v.tune(shift()); }); if (band) band.shift(shift()); paintPitch(); dirty = true;
   }
   function paintPitch() {
     $('#pVal').textContent = signed(semi); $('#pFine').value = fineC; $('#pDown').disabled = semi <= -12; $('#pUp').disabled = semi >= 12; $('#pReset').disabled = !shift();
@@ -69,7 +70,7 @@
     var v = V.play(inst.id, m, vel, undefined, shift()) || PS.INSTR.piano(m + semi, PS.freq(m + semi + fineC / 100), vel, ac.currentTime); // second half: only before the first note is calculated
     lastNote = performance.now();
     if (session && along && !store.get('told', '')) { store.set('told', '1'); toast('No sound? Turn off silent mode on your iPhone.', 5000); }
-    var rec = { m: m, v: v, held: true }; voices.push(rec); down[m] = rec;
+    var rec = { m: m, v: v, held: true }; voices.push(rec); down[m] = rec; band.hear(m);
     if (voices.length > 28) { var old = voices.shift(); old.v.kill(ac.currentTime); if (ringing[old.m] === old) delete ringing[old.m]; }
     ribbons.push({ m: m, t0: now(), t1: 0, c: accent, off: off || 0 }); if (ribbons.length > 240) ribbons.shift();
     dirty = true;
@@ -77,7 +78,7 @@
   function cut(m) { if (ringing[m]) { ringing[m].v.kill(ac.currentTime); drop(ringing[m]); delete ringing[m]; } }
   function drop(r) { var i = voices.indexOf(r); if (i >= 0) voices.splice(i, 1); }
   function noteOff(m) {
-    var r = down[m]; if (!r) return; delete down[m]; dirty = true;
+    var r = down[m]; if (!r) return; delete down[m]; band.unhear(m); dirty = true;
     for (var i = ribbons.length - 1; i >= 0; i--) if (ribbons[i].m === m && !ribbons[i].t1) { ribbons[i].t1 = now(); break; }
     if (sustain) ringing[m] = r; else { r.v.release(ac.currentTime); drop(r); }
   }
@@ -164,11 +165,11 @@
     var held = Object.keys(down).map(Number).sort(function (p, q) { return p - q; });
     var small = L.keyY - L.top < 90;
     g.textBaseline = 'alphabetic'; g.textAlign = 'left';
-    var title = inst.full + (small && shift() ? ' · ' + pitchText() : '');
+    var info = band && band.caption() || pitchText(), title = inst.full + (small && info ? ' · ' + info : '');
     g.font = '700 14px "DM Sans", system-ui, sans-serif';
     if (small) { g.fillStyle = 'rgba(255,253,249,.9)'; rr(8, L.top + 1, g.measureText(title).width + 12, 21, 6); g.fill(); }
     g.fillStyle = accent; g.fillText(title, 14, L.top + 16);
-    if (!small) { g.fillStyle = '#766a5d'; g.font = '500 13px "DM Sans", system-ui, sans-serif'; g.fillText(pitchText() || inst.note, 14, L.top + 34); }
+    if (!small) { g.fillStyle = '#766a5d'; g.font = '500 13px "DM Sans", system-ui, sans-serif'; g.fillText(info || inst.note, 14, L.top + 34); }
     if (held.length) {
       g.textAlign = 'right'; g.fillStyle = '#1f1a16'; g.font = '600 ' + (small ? 20 : 32) + 'px Fraunces, Georgia, serif'; g.fillText(chord(held), W - 14, L.top + (small ? 18 : 28));
     }
@@ -181,6 +182,7 @@
       L.rows.forEach(drawKeys); drawSlider(); g = main;
     }
     g.setTransform(1, 0, 0, 1, 0, 0); g.drawImage(layer, 0, 0);
+    if (band) { g.setTransform(L.dpr, 0, 0, L.dpr, 0, 0); band.strip(g, 0, L.keyY, W, accent); }
     return alive || held.length > 0;
   }
 
@@ -246,7 +248,7 @@
   function loop() {
     var t = now(), dt = Math.min(.05, t - lastT); lastT = t;
     if (glideTo !== null) { var d = glideTo - pos; if (Math.abs(d) < .01) { moveTo(glideTo); glideTo = null; } else moveTo(pos + d * (1 - Math.exp(-dt * 14))); }
-    var changed = dirty; if (dirty) { dirty = false; if (draw(t)) dirty = true; }
+    if (band && band.tick()) dirty = true; var changed = dirty; if (dirty) { dirty = false; if (draw(t)) dirty = true; }
     recorder.tick(changed);
     requestAnimationFrame(loop);
   }
@@ -368,7 +370,8 @@
   $('#sustain').addEventListener('click', function () { setSustain(!sustain); });
   $('#hall').addEventListener('click', function () { setHall(!reverb); });
   $('#hall').setAttribute('aria-pressed', reverb);
-  function paintNames() { $('#names').textContent = { letters: 'C D E', sargam: 'Sa Re Ga', off: 'No names' }[naming]; dirty = true; }
+  function paintNames() { $('#names').textContent = $('#names2').textContent = { letters: 'C D E', sargam: 'Sa Re Ga', off: 'No names' }[naming]; dirty = true; }
+  $('#names2').addEventListener('click', function () { $('#names').click(); });
   $('#names').addEventListener('click', function () { naming = NAMING[(NAMING.indexOf(naming) + 1) % 3]; store.set('names', naming); paintNames(); });
   var toastT; function toast(s, ms) { var el = $('#toast'); el.textContent = s; el.hidden = false; clearTimeout(toastT); toastT = setTimeout(function () { el.hidden = true; }, ms || 4200); }
 
@@ -455,7 +458,7 @@
   })();
 
   var dlg = $('#takesDlg');
-  function openTakes() { allOff(); if (rot) { rot = false; layout(); } // videos and the clipper are easier upright
+  function openTakes() { allOff(); band.stop(); if (rot) { rot = false; layout(); } // videos and the clipper are easier upright
     if (!dlg.open) dlg.showModal(); }
   $('#openTakes').addEventListener('click', openTakes);
   $('#closeTakes').addEventListener('click', function () { dlg.close(); });
@@ -469,5 +472,5 @@
   if (window.ResizeObserver) new ResizeObserver(function () { if (box.clientWidth !== L.W || box.clientHeight !== L.H) layout(); }).observe(box);
   if (document.fonts && document.fonts.ready) document.fonts.ready.then(function () { fontsIn = 1; dirty = true; });
   requestAnimationFrame(loop);
-  window.__room = { get pos() { return pos; }, get vis() { return vis; }, get L() { return L; }, get span() { return span(); }, draw: draw, get down() { return Object.keys(down).map(Number); }, get V() { return V; }, get voices() { return voices.length; } }; // for tests
+  window.__room = { get pos() { return pos; }, get vis() { return vis; }, get L() { return L; }, get span() { return span(); }, draw: draw, get down() { return Object.keys(down).map(Number); }, get V() { return V; }, get voices() { return voices.length; }, get band() { return band; } }; // for tests
 })();

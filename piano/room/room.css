@@ -74,11 +74,32 @@ svg { width: 22px; height: 22px; fill: none; stroke: currentColor; stroke-width:
 .fine-tune { flex: 1 1 auto; display: flex; align-items: center; gap: 8px; min-width: 0; font-size: 14px; color: var(--soft); }
 .fine-tune input { flex: 1 1 60px; min-width: 60px; width: 60px; height: 36px; margin: 0; accent-color: var(--acc); touch-action: none; }
 .pitchbar .tool { flex: none; padding: 0 10px; } .pitchbar .done { background: var(--acc); border-color: var(--acc); color: #fff; font-weight: 700; }
-.phone #hall { display: none; } .rot .w2 { display: none; }
+.phone #hall, .phone #names { display: none; } .rot .w2 { display: none; }
+
+/* ---------- the Beat sheet ---------- */
+.hr { display: flex; align-items: center; gap: 6px; } #bGo { min-width: 84px; border-radius: 20px; } #bGo.on { background: var(--red); border-color: var(--red); }
+.fld { display: block; margin-top: 14px; min-width: 0; } .fld > span:first-child { display: block; font-size: 13.5px; color: var(--soft); margin-bottom: 5px; }
+.fld select, .fld input[type="text"] { width: 100%; height: 44px; border: 1px solid var(--line2); border-radius: 10px; background: var(--card); padding: 0 10px; font-size: 16px; text-overflow: ellipsis; }
+.fld input[type="range"] { width: 100%; height: 36px; margin: 0; accent-color: var(--acc); }
+.f2 { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0 12px; }
+.speed { display: flex; align-items: center; gap: 10px; } .speed input { flex: 1; min-width: 60px; } .speed output { min-width: 40px; text-align: center; font-weight: 700; color: var(--ink); font-variant-numeric: tabular-nums; } .speed .tool { flex: none; padding: 0 16px; height: 44px; touch-action: none; } .speed .seg { height: 44px; }
+#bandDlg .tabs { grid-auto-flow: column; grid-auto-columns: 1fr; grid-template-columns: none; } #bandDlg .tabs button { height: 40px; padding: 0 4px; }
+.sep { border-top: 1px solid var(--line); padding-top: 14px; margin-top: 18px; }
+.heard { margin: 12px 0 0; min-height: 24px; color: var(--acc); } .link { border: 0; background: none; padding: 6px; color: var(--soft); text-decoration: underline; }
+#bEdit { margin-top: 14px; border: 1px solid var(--line2); border-radius: 12px; padding: 0 12px; background: var(--bg2); } #bEdit summary { padding: 12px 0; font-weight: 700; cursor: pointer; } #bEdit .fld { margin-top: 4px; }
+.hint { font-size: 13.5px; color: var(--soft); margin: 10px 0 8px; }
+.bgrid { overflow-x: auto; margin: 0 -12px; padding: 0 12px 6px 0; -webkit-overflow-scrolling: touch; }
+.gr { display: flex; gap: 3px; margin-bottom: 3px; width: max-content; } .gr .lab { position: sticky; left: 0; z-index: 1; width: 74px; flex: none; border: 0; background: var(--bg2); font-size: 13px; font-weight: 700; text-align: left; padding: 0 4px 0 12px; touch-action: manipulation; }
+.gr button.lab:active { color: var(--acc); }
+.hd { width: 32px; text-align: center; font: 500 12px/20px var(--font-body); color: var(--dim); border-radius: 6px; } .hd.b { font-weight: 700; color: var(--ink); } .hd.now { background: var(--acc); color: #fff; }
+.c { width: 32px; height: 36px; padding: 0; border: 1px solid var(--line2); border-radius: 7px; background: var(--card); } .c.b { border-color: #a8977c; } .c.s, .hd.s { margin-left: 9px; }
+.c[data-v="1"] { background: color-mix(in srgb, var(--acc) 45%, #fff); border-color: var(--acc); } .c[data-v="2"] { background: var(--acc); border-color: var(--acc); }
+.acts2 { display: flex; flex-wrap: wrap; gap: 8px; padding: 8px 0 14px; } .acts2 .tool { flex: none; padding: 0 12px; }
+.namesrow { align-items: center; justify-content: space-between; display: none; } .phone .namesrow { display: flex; } .namesrow .tool { flex: none; min-width: 96px; height: 44px; }
 
 /* ---------- phones: JS sets .phone plus .port or .land, because "turn sideways" must work with rotation lock on ---------- */
 .pick, #rows, #turn { display: none; }
-.phone .title, .phone .tabs, .phone .app > .chips { display: none; }
+.phone .title, .phone .app > .tabs, .phone .app > .chips { display: none; }
 .phone .pick { grid-area: pick; display: flex; align-items: center; justify-content: space-between; gap: 4px; min-width: 0; height: 40px; padding: 0 8px 0 14px; border: 0; border-radius: 20px; background: var(--acc); color: #fff; font-weight: 700; }
 .pick span { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; } .pick svg { width: 18px; height: 18px; flex: none; stroke-width: 2.4; }
 .phone #turn { display: grid; }
@@ -93,9 +114,9 @@ svg { width: 22px; height: 22px; fill: none; stroke: currentColor; stroke-width:
 .land .pick, .land .rec, .land .icon, .land .takesbtn, .land .tool, .land .seg { height: 36px; }
 .pitching.land .app { grid-template-columns: auto 104px minmax(0, 1fr) auto; }
 /* turned by hand: the page lies on its side inside an upright screen */
-.rot .app, .rot #pickDlg { position: fixed; left: 100vw; top: 0; width: 100vh; width: 100dvh; height: 100vw; transform-origin: 0 0; transform: rotate(90deg); }
+.rot .app, .rot #pickDlg, .rot #bandDlg { position: fixed; left: 100vw; top: 0; width: 100vh; width: 100dvh; height: 100vw; transform-origin: 0 0; transform: rotate(90deg); }
 .rot .app { padding: 4px max(8px, env(safe-area-inset-bottom)) 4px max(8px, env(safe-area-inset-top)); }
-.rot #pickDlg { margin: 0; max-height: none; border-radius: 0; }
+.rot #pickDlg, .rot #bandDlg { margin: 0; max-width: none; max-height: none; border-radius: 0; }
 .along { display: flex; gap: 12px; align-items: flex-start; margin-top: 18px; padding-top: 14px; border-top: 1px solid var(--line); }
 .along input { flex: none; width: 24px; height: 24px; margin: 0; accent-color: var(--acc); } .along b, .along small { display: block; } .along small { font-size: 13.5px; color: var(--soft); max-width: 60ch; }
 @media (max-width: 360px) { .port .tools { gap: 4px; } .port .tools .tool { font-size: 12.5px; padding: 0 3px; } .port .tools .seg button { width: 28px; } }

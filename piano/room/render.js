@@ -88,6 +88,7 @@
     guitar:      { parts: plucked({ pick: .19, tilt: 1.15, tau: 1.8, damp: .75, body: BODY.guitar }), atk: .0015, knock: .07, thump: .12, max: 5 },
     sitar:       { parts: plucked({ pick: .07, tilt: .55, tau: 2.0, damp: .1, body: BODY.gourd, jawari: 1, sympathetic: .5, max: 40 }), atk: .0008, knock: .10, thump: .03, max: 6, jaw: [18, 3, .8] },
     veena:       { parts: plucked({ pick: .12, tilt: .95, tau: 2.6, damp: .16, body: BODY.gourd, jawari: 1, max: 32 }), atk: .002, knock: .05, thump: .10, max: 6.5, jaw: [9, 2.5, .6] },
+    tanpura:     { parts: plucked({ pick: .11, tilt: .5, tau: 4.2, damp: .07, body: BODY.gourd, jawari: 1, max: 36 }), atk: .012, knock: .01, thump: .02, max: 8, jaw: [16, 4, 1.6] },
     santoor:     { parts: plucked({ pick: .17, tilt: .7, tau: 1.7, damp: .13, body: BODY.board, stiff: 9e-5, pair: 5 }), atk: .0008, knock: .15, thump: .05, max: 4.5 },
     pizzicato:   { parts: plucked({ pick: .22, tilt: 1.25, tau: .34, min: .07, damp: .5, body: BODY.violin }), atk: .002, knock: .05, thump: .18, max: 2 },
     musicbox:    { parts: bars([[1, 1, 1.5], [2.756, .28, .5], [5.404, .12, .2]]), atk: .0008, knock: .05, thump: 0, max: 4 }
