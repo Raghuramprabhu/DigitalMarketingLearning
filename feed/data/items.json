@@ -1,6 +1,332 @@
 {
- "updated": "2026-12-23T02:14:00+00:00",
+ "updated": "2026-12-23T17:20:30+00:00",
  "items": [
+  {
+   "topic": "mind",
+   "kind": "recall",
+   "title": "Quick retrieval: this edition",
+   "body": "Before you scroll on, try to recall three things from tonight without looking back: what moved around Haumea, what the first mouse was made of, and which three keys David Bradley chose.",
+   "q": "Haumea's moons? First mouse material? Bradley's keys?",
+   "a": "Hi'iaka and Namaka; wood; Ctrl+Alt+Del.",
+   "edition": "2026-12-23-pm",
+   "order": 28,
+   "id": "2026-12-23-pm-028"
+  },
+  {
+   "topic": "facts",
+   "kind": "fact",
+   "title": "Bananas glow blue under UV",
+   "body": "As bananas ripen, the chlorophyll in their peel breaks down into compounds that glow blue under ultraviolet light. Ripe bananas show a faint blue shimmer under a UV lamp, especially around the brown spots. We can't see it in daylight, but some animals with UV-sensitive eyes may notice it.",
+   "q": "Why do ripe banana peels glow blue under UV light?",
+   "a": "Chlorophyll breaking down during ripening leaves glowing compounds.",
+   "edition": "2026-12-23-pm",
+   "order": 27,
+   "id": "2026-12-23-pm-027"
+  },
+  {
+   "topic": "writing",
+   "kind": "poem",
+   "title": "Haiku: two nights before",
+   "body": "Two nights before Christmas,\na star sticker on the door\nholding its small light.",
+   "edition": "2026-12-23-pm",
+   "order": 26,
+   "id": "2026-12-23-pm-026"
+  },
+  {
+   "topic": "ai",
+   "kind": "news",
+   "title": "A long-standing USB slowdown fixed with an AI's help",
+   "body": "A patch headed for Linux 7.5 fixes an old problem where some cheap USB 3.0 flash drives formatted as FAT32 wrote at roughly half speed, with reports of up to three times faster writes after the fix. The contributor described themselves as not a C developer and worked through the kernel code with help from an AI assistant. A nice picture of agents widening who gets to fix things.",
+   "hook": "Wonder: what long-standing annoyance in your own tools could you fix if the code felt less scary?",
+   "source": {
+    "name": "AI E-News digest, 22 Dec 2026",
+    "url": "https://aienews.org/digest/2026-12-22/"
+   },
+   "edition": "2026-12-23-pm",
+   "order": 25,
+   "id": "2026-12-23-pm-025"
+  },
+  {
+   "topic": "craft",
+   "kind": "idea",
+   "title": "Java 10: var, still strongly typed",
+   "body": "Since Java 10, you can write var map = new HashMap<String, List<Order>>(); and the compiler works out the type. It's only for local variables that have an initialiser, not for fields or method parameters. Nothing becomes dynamic: the type is fixed at compile time. Use it where the right-hand side already makes the type obvious, and keep the explicit type where it helps the reader.",
+   "q": "Can you use var for a field in a Java class?",
+   "a": "No. var is only for local variables with an initialiser (and a few spots like for-loop variables).",
+   "edition": "2026-12-23-pm",
+   "order": 24,
+   "id": "2026-12-23-pm-024"
+  },
+  {
+   "topic": "wisdom",
+   "kind": "quote",
+   "title": "When to fight, and when not",
+   "body": "He will win who knows when to fight and when not to fight.",
+   "who": "Sun Tzu, The Art of War (tr. Lionel Giles, 1910)",
+   "edition": "2026-12-23-pm",
+   "order": 23,
+   "id": "2026-12-23-pm-023"
+  },
+  {
+   "topic": "space",
+   "kind": "fact",
+   "title": "Saturn's rings are very wide and very thin",
+   "body": "Saturn's main rings stretch across about 280,000 kilometres, more than twenty Earths side by side. Yet in most places they're only about ten metres thick, about the height of a three-storey building. If you shrank the rings down to the width of a football pitch, they'd be far thinner than a sheet of paper.",
+   "hook": "Wonder: how does something so wide stay so flat?",
+   "edition": "2026-12-23-pm",
+   "order": 22,
+   "id": "2026-12-23-pm-022"
+  },
+  {
+   "topic": "writing",
+   "kind": "tip",
+   "title": "Know your last line before you start",
+   "body": "For short pieces, try drafting the final line first. It works like a lighthouse: you can wander as you write and still know which way the shore is. The line will probably change by the end, and that's fine. Its job was to pull the draft forward, not to survive.",
+   "q": "In this tip, what's the main job of a first-drafted last line?",
+   "a": "To give the draft a direction to write toward, even if the line later changes.",
+   "edition": "2026-12-23-pm",
+   "order": 21,
+   "id": "2026-12-23-pm-021"
+  },
+  {
+   "topic": "adhd",
+   "kind": "tip",
+   "title": "Give the tiny chores one shared slot",
+   "body": "Small admin (a reply, a form, a payment) is easy to postpone one at a time and heavy all together. Pick one short, regular slot, say 20 minutes after lunch on Thursdays, and drop every tiny chore into a list for it. During the week you can say 'that's for Thursday' and let it go. On Thursday, the list is the whole plan.",
+   "hook": "Wonder: how much of your attention goes to remembering small tasks rather than doing them?",
+   "edition": "2026-12-23-pm",
+   "order": 20,
+   "id": "2026-12-23-pm-020"
+  },
+  {
+   "topic": "computing",
+   "kind": "fact",
+   "title": "Ctrl+Alt+Del was meant for developers",
+   "body": "David Bradley, an engineer on the original IBM PC in 1981, added Ctrl+Alt+Del as a quick way to restart the machine while testing, without switching it off. He chose three keys spread across the keyboard so nobody could press them by accident. It was meant for the people building the computer, and then millions of users found it too.",
+   "hook": "Wonder: which of your private shortcuts would surprise everyone if it went public?",
+   "edition": "2026-12-23-pm",
+   "order": 19,
+   "id": "2026-12-23-pm-019"
+  },
+  {
+   "topic": "history",
+   "kind": "fact",
+   "title": "The Grand Trunk Road",
+   "body": "One of Asia's oldest roads runs from Bengal across the north of the subcontinent toward Kabul. Its route is ancient, but in the 1540s Sher Shah Suri rebuilt it with rest houses (sarais), wells and shade trees along the way. The Mughals later marked distances with tall brick pillars called kos minars, and a few still stand beside fields in Punjab and Haryana.",
+   "q": "What were kos minars?",
+   "a": "Brick pillars the Mughals put up to mark distances along the road.",
+   "edition": "2026-12-23-pm",
+   "order": 18,
+   "id": "2026-12-23-pm-018"
+  },
+  {
+   "topic": "facts",
+   "kind": "fact",
+   "title": "Why honey keeps",
+   "body": "Honey is very low in water and quite acidic, and an enzyme bees add slowly releases a little hydrogen peroxide. Together that makes it a hard place for microbes to grow, so sealed honey keeps for a very long time. If it turns grainy, it hasn't gone bad; it has crystallised. Warm the jar gently in water and it goes clear again.",
+   "q": "Is crystallised honey spoiled?",
+   "a": "No. It has just crystallised; gentle warming makes it clear again.",
+   "edition": "2026-12-23-pm",
+   "order": 17,
+   "id": "2026-12-23-pm-017"
+  },
+  {
+   "topic": "ai",
+   "kind": "idea",
+   "title": "Ask for the smallest change that works",
+   "body": "Agents love to tidy. Ask for a bug fix and you may get a fix, a rename and a refactor. Try adding: 'make the smallest change that fixes this, and list anything else you'd like to change separately.' Small diffs are easier to read, easier to undo, and they keep the improvements as suggestions instead of surprises.",
+   "hook": "Wonder: what would your own work look like if every change had to be reviewable in a minute?",
+   "edition": "2026-12-23-pm",
+   "order": 16,
+   "id": "2026-12-23-pm-016"
+  },
+  {
+   "topic": "chess",
+   "kind": "idea",
+   "title": "The Greek gift: Bxh7+",
+   "body": "When the enemy king has castled short and a knight can reach g5, the bishop sacrifice on h7 can tear the shelter open: Bxh7+ Kxh7, Ng5+, then the queen swings to h5 or h7. It was already written down in the early 1600s by Gioachino Greco. Before you play it, check three things: can the knight land on g5 safely, can the queen get to the h-file, and can Black's defenders (a knight on f6, a bishop that covers g5) arrive in time?",
+   "hook": "Wonder: why is it called a 'gift' when it's really a trap?",
+   "edition": "2026-12-23-pm",
+   "order": 15,
+   "id": "2026-12-23-pm-015"
+  },
+  {
+   "topic": "craft",
+   "kind": "idea",
+   "title": "Head-of-line blocking: one slow car, one long queue",
+   "body": "If requests share a single ordered lane, one slow response holds up everything behind it, even the quick ones. That's head-of-line blocking. HTTP/2 ran many streams over one connection to fix it at the HTTP layer, but a single lost TCP packet could still stall every stream. HTTP/3 moved to QUIC, where each stream recovers on its own. The same shape turns up in message queues and thread pools: give slow work its own lane.",
+   "q": "Why did HTTP/2 still suffer head-of-line blocking?",
+   "a": "It runs over one TCP connection, so a lost packet stalls all streams until it's resent.",
+   "edition": "2026-12-23-pm",
+   "order": 14,
+   "id": "2026-12-23-pm-014"
+  },
+  {
+   "topic": "writing",
+   "kind": "story",
+   "title": "The man who sharpened pencils for the library",
+   "body": "Every Thursday he came with a cloth bag and a hand-cranked sharpener and did all the library's pencils, the stubby ones at the catalogue desk, the long ones by the maps. Nobody had asked him to. When the librarian finally did ask why, he said he'd once written his best letter with a borrowed library pencil, and it had been sharp. He held one up to the window, turned it, and set it back in the jar point-up, like a small lighthouse.",
+   "hook": "Wonder: what small thing went right for you once that you'd like to make go right for a stranger?",
+   "edition": "2026-12-23-pm",
+   "order": 13,
+   "id": "2026-12-23-pm-013"
+  },
+  {
+   "topic": "space",
+   "kind": "news",
+   "title": "The earliest 'little red dot' yet",
+   "body": "Using Webb's NIRSpec instrument, a team led by Takumi Tanaka of the University of Tokyo has found what may be the most distant 'little red dot' so far: CW-LRD-z10, at a redshift of 10.36. We see it as it was when the universe was under 500 million years old. Its V-shaped spectrum and compact size fit the pattern, and planned observations in Webb's fifth cycle should help weigh whatever black hole may sit inside.",
+   "q": "What is the redshift of CW-LRD-z10?",
+   "a": "10.36.",
+   "source": {
+    "name": "Sky & Telescope (AAS Nova)",
+    "url": "https://skyandtelescope.org/astronomy-news/have-we-found-the-earliest-little-red-dot/"
+   },
+   "edition": "2026-12-23-pm",
+   "order": 12,
+   "id": "2026-12-23-pm-012"
+  },
+  {
+   "topic": "wisdom",
+   "kind": "quote",
+   "title": "Thinking makes it so",
+   "body": "There is nothing either good or bad, but thinking makes it so.",
+   "who": "William Shakespeare, Hamlet (Act 2, Scene 2)",
+   "edition": "2026-12-23-pm",
+   "order": 11,
+   "id": "2026-12-23-pm-011"
+  },
+  {
+   "topic": "facts",
+   "kind": "fact",
+   "title": "A poinsettia's red 'petals' are leaves",
+   "body": "The red parts of a poinsettia aren't petals. They're bracts, specialised leaves that change colour as the nights lengthen. The actual flowers are the tiny yellow-green buds in the very centre. The plant is native to Mexico, and its English name honours Joel Poinsett, who brought it to the United States in the 1820s.",
+   "hook": "Wonder: why would a plant paint its leaves instead of its flowers?",
+   "edition": "2026-12-23-pm",
+   "order": 10,
+   "id": "2026-12-23-pm-010"
+  },
+  {
+   "topic": "computing",
+   "kind": "fact",
+   "title": "The first mouse was made of wood, 1964",
+   "body": "The first computer mouse was a small wooden block with one button and two metal wheels set at right angles underneath, one for left-right and one for up-down. Douglas Engelbart dreamed it up and engineer Bill English built it in 1964 at the Stanford Research Institute. The patent, granted in 1970, called it an 'X-Y position indicator for a display system'. The nickname came from the cord trailing out the back like a tail.",
+   "q": "What did the first mouse use to sense movement?",
+   "a": "Two perpendicular metal wheels, one for each direction.",
+   "edition": "2026-12-23-pm",
+   "order": 9,
+   "id": "2026-12-23-pm-009"
+  },
+  {
+   "topic": "ai",
+   "kind": "news",
+   "title": "Claude projects can now message each other",
+   "body": "In a new beta, Claude working in one of your projects can send a message to Claude in another of your projects, on Pro, Max and Ultra plans. The first time, it asks permission with 'Allow once' or 'Always allow', and you can switch messaging off for any project. Think of it as letting two desks in the same office pass notes, with you holding the key to the door.",
+   "hook": "Wonder: which two of your projects would have the most to say to each other?",
+   "source": {
+    "name": "AI E-News digest, 22 Dec 2026",
+    "url": "https://aienews.org/digest/2026-12-22/"
+   },
+   "edition": "2026-12-23-pm",
+   "order": 8,
+   "id": "2026-12-23-pm-008"
+  },
+  {
+   "topic": "mind",
+   "kind": "idea",
+   "title": "Write the worry down before the test",
+   "body": "In a 2011 study, Gerardo Ramirez and Sian Beilock asked students to spend about ten minutes writing freely about their worries just before an exam. Those students, especially the most anxious ones, did better than those who sat quietly. One idea is that putting the worry on paper frees working memory that would otherwise be busy holding it.",
+   "q": "In Ramirez and Beilock's study, what did students do for ten minutes before the exam?",
+   "a": "Wrote freely about their worries.",
+   "edition": "2026-12-23-pm",
+   "order": 7,
+   "id": "2026-12-23-pm-007"
+  },
+  {
+   "topic": "history",
+   "kind": "fact",
+   "title": "Athangudi tiles are never fired",
+   "body": "In the Chettinad mansions of Tamil Nadu, the bright patterned floors often come from Athangudi, a village near Karaikudi. The tiles are made by hand: coloured cement is poured into a metal stencil set on a sheet of glass, backed with sand and cement, then cured in water and dried in the air. No kiln at all. The glass is what gives the face its quiet shine, which deepens as feet walk on it over the years.",
+   "hook": "Wonder: why would a floor get more beautiful the more it's used?",
+   "edition": "2026-12-23-pm",
+   "order": 6,
+   "id": "2026-12-23-pm-006"
+  },
+  {
+   "topic": "craft",
+   "kind": "idea",
+   "title": "Java 21: lists that know their first and last",
+   "body": "Java 21 added SequencedCollection. List, Deque and LinkedHashSet now share getFirst(), getLast(), addFirst(), addLast(), removeFirst(), removeLast() and reversed(). So list.getLast() replaces list.get(list.size() - 1), and reversed() gives a live, reversed view rather than a copy.",
+   "q": "In Java 21, what does list.reversed() return: a copy or a view?",
+   "a": "A view: changes to the original show through it.",
+   "edition": "2026-12-23-pm",
+   "order": 5,
+   "id": "2026-12-23-pm-005"
+  },
+  {
+   "topic": "adhd",
+   "kind": "tip",
+   "title": "Write the stuck question in one line",
+   "body": "'I'm stuck' is a fog. 'Which of these two layouts do I pick?' is a door. When you notice yourself circling, write the exact question you're stuck on in a single line. Often the answer is obvious once the question has edges. If not, you now have something specific to ask a friend, a search box or tomorrow-you.",
+   "hook": "Wonder: how many 'stuck' moments are really a question nobody has written down yet?",
+   "edition": "2026-12-23-pm",
+   "order": 4,
+   "id": "2026-12-23-pm-004"
+  },
+  {
+   "topic": "chess",
+   "kind": "news",
+   "title": "Vachier-Lagrave takes Titled Tuesday on 10/11",
+   "body": "Maxime Vachier-Lagrave won the 22 December Titled Tuesday with 10 out of 11, half a point clear of Alireza Firouzja and Jan-Krzysztof Duda in a field of 587. He sealed it by beating Emin Ohanyan in the last round, his fourth Titled Tuesday win of the year. A small joy from round one: 12-year-old candidate master Vyom Malhotra held Hikaru Nakamura to a draw.",
+   "q": "Who did Vachier-Lagrave beat in the final round?",
+   "a": "Emin Ohanyan.",
+   "source": {
+    "name": "Chess.com",
+    "url": "https://www.chess.com/news/view/vachier-lagrave-wins-titled-tuesday-december-22-2026"
+   },
+   "edition": "2026-12-23-pm",
+   "order": 3,
+   "id": "2026-12-23-pm-003"
+  },
+  {
+   "topic": "writing",
+   "kind": "poem",
+   "title": "Wednesday night, the tea strainer",
+   "body": "The leaves stay behind,\nthe tea goes on into the cup.\nI rinse the little net\nand tap it twice on the sink,\nthe way my grandmother did,\nas if to say: enough for today,\nthe rest can wait in the drain.",
+   "hook": "Wonder: what small habit of someone older do you still carry without noticing?",
+   "edition": "2026-12-23-pm",
+   "order": 2,
+   "id": "2026-12-23-pm-002"
+  },
+  {
+   "topic": "space",
+   "kind": "news",
+   "title": "Haumea has a rocky heart",
+   "body": "Haumea, the egg-shaped dwarf planet beyond Neptune that spins once every 3.9 hours, turns out to have layers. Using two decades of Hubble images, including new ones from 2026, a team led by Benjamin Proudfoot tracked how its two moons, Hi'iaka and Namaka, move. The orbits point to a dense, rock-rich core (about 2,500 to 3,500 kg per cubic metre) under an icy mantle. It's the clearest evidence yet that a large world out there sorted itself into rock below and ice above.",
+   "q": "How did astronomers weigh the inside of Haumea without landing there?",
+   "a": "By tracking the orbits of its two moons, Hi'iaka and Namaka, with Hubble.",
+   "source": {
+    "name": "Sci.News",
+    "url": "https://www.sci.news/astronomy/hubble-dwarf-planet-haumea-dense-rocky-core-15282.html"
+   },
+   "edition": "2026-12-23-pm",
+   "order": 1,
+   "id": "2026-12-23-pm-001"
+  },
+  {
+   "topic": "ai",
+   "kind": "news",
+   "title": "Devin comes to iPhone and iPad",
+   "body": "Cognition has put its coding agent Devin on iPhone and iPad. From the phone you can hand it a coding task, look over the pull request it opens, and merge the result, without sitting down at a computer. The interesting shift: the phone becomes the place you review and approve, while the agent does the typing somewhere else.",
+   "hook": "Wonder: if the agent writes the code, is reviewing it now the real skill?",
+   "source": {
+    "name": "AI E-News digest, 22 Dec 2026",
+    "url": "https://aienews.org/digest/2026-12-22/"
+   },
+   "edition": "2026-12-23-pm",
+   "order": 0,
+   "id": "2026-12-23-pm-000"
+  },
   {
    "topic": "mind",
    "kind": "recall",
@@ -9837,323 +10163,6 @@
    "edition": "2026-12-09-am",
    "order": 11,
    "id": "2026-12-09-am-011"
-  },
-  {
-   "topic": "computing",
-   "kind": "fact",
-   "title": "Hedy Lamarr's hopping signal",
-   "body": "In 1942 the film actress Hedy Lamarr and composer George Antheil received a US patent for 'frequency hopping': a radio signal that jumps between frequencies in a pattern known to sender and receiver, making it hard to jam. Their design used a paper roll, like a player piano's, to keep both ends in step. The idea of spreading a signal across many frequencies later became part of the background to technologies like Bluetooth.",
-   "hook": "Wonder: what idea from your hobby might solve a problem in your work?",
-   "edition": "2026-12-09-am",
-   "order": 10,
-   "id": "2026-12-09-am-010"
-  },
-  {
-   "topic": "facts",
-   "kind": "fact",
-   "title": "Benford's law: why 1 leads so often",
-   "body": "In many real-world lists of numbers, such as river lengths, town populations and street addresses, about 30% start with the digit 1, and only about 5% start with 9. This is Benford's law, noticed by Simon Newcomb in 1881 and studied by Frank Benford in 1938. It shows up when numbers span several orders of magnitude: to grow from 1 to 2 takes doubling, but from 9 to 10 is just an 11% step.",
-   "q": "Roughly what share of numbers in such datasets start with 1?",
-   "a": "About 30%.",
-   "edition": "2026-12-09-am",
-   "order": 9,
-   "id": "2026-12-09-am-009"
-  },
-  {
-   "topic": "chess",
-   "kind": "idea",
-   "title": "A knight on the rim",
-   "body": "'A knight on the rim is dim' is an old coaching rhyme. In the centre a knight can reach up to eight squares; on the edge only four, and in a corner just two. Knights are slow travellers, so a misplaced one takes several moves to return. The exceptions are real: sometimes a rim knight is heading somewhere useful. But it's a good question to ask before every Na3 or Nh6: where does this knight go next?",
-   "edition": "2026-12-09-am",
-   "order": 8,
-   "id": "2026-12-09-am-008"
-  },
-  {
-   "topic": "mind",
-   "kind": "idea",
-   "title": "The pre-mortem",
-   "body": "Psychologist Gary Klein suggested a simple step before starting a project: imagine it's six months later and the project has failed, then everyone writes down why. Picturing the failure as already happened makes it easier to name problems that politeness or optimism would hide. You end up with a list of risks to fix while they're still cheap.",
-   "q": "What do you imagine in a pre-mortem?",
-   "a": "That the project has already failed, then you list the reasons.",
-   "edition": "2026-12-09-am",
-   "order": 7,
-   "id": "2026-12-09-am-007"
-  },
-  {
-   "topic": "history",
-   "kind": "fact",
-   "title": "Dholavira, a city that saved its rain",
-   "body": "On Khadir island in the Rann of Kutch, the Harappan city of Dholavira caught water from two seasonal streams and led it into a chain of large reservoirs, some cut into the rock. In a dry land, its people planned for the monsoon rather than waiting on it. A signboard of ten large Harappan signs was also found near its northern gate. UNESCO named Dholavira a World Heritage Site in 2021.",
-   "hook": "Wonder: what would your week look like if you built 'reservoirs' for the good days?",
-   "edition": "2026-12-09-am",
-   "order": 6,
-   "id": "2026-12-09-am-006"
-  },
-  {
-   "topic": "craft",
-   "kind": "idea",
-   "title": "Raft: agree by following one leader",
-   "body": "Raft (Ongaro and Ousterhout, 2014) was designed to be an understandable consensus algorithm. The servers elect one leader per numbered 'term'. Only the leader accepts writes; it appends them to its log and copies them to the followers. An entry counts as committed once a majority has stored it. If followers stop hearing heartbeats, one waits a random timeout, asks for votes, and becomes the next leader. The random timeouts are what keep elections from colliding forever.",
-   "q": "In Raft, when is a log entry considered committed?",
-   "a": "When a majority of servers have stored it.",
-   "edition": "2026-12-09-am",
-   "order": 5,
-   "id": "2026-12-09-am-005"
-  },
-  {
-   "topic": "adhd",
-   "kind": "tip",
-   "title": "Bend the tomato timer to fit you",
-   "body": "The Pomodoro method (Francesco Cirillo, late 1980s) uses 25 minutes of work and a 5-minute break. Twenty-five is a suggestion, not a law. If your attention fades at 12 minutes, use 12, and stop while it still feels doable. A short block you actually finish beats a long one you dread. Grow the length only when the short one starts to feel easy.",
-   "q": "How long is a classic Pomodoro work block?",
-   "a": "25 minutes, then a 5-minute break.",
-   "edition": "2026-12-09-am",
-   "order": 4,
-   "id": "2026-12-09-am-004"
-  },
-  {
-   "topic": "space",
-   "kind": "news",
-   "title": "Roman's nine-hour look at Fornax A",
-   "body": "One of the Roman Space Telescope's first images is a single nine-hour frame of Fornax A (NGC 1316), a big galaxy roughly 60–65 million light-years away, with the spiral NGC 1317 sitting just beside it. Around Fornax A you can see faint shells and a soft haze of stars. Those ripples are the leftovers of smaller galaxies it swallowed long ago, like rings that stay on a pond after stones fall in.",
-   "q": "What do the faint shells around Fornax A tell astronomers?",
-   "a": "That it has merged with smaller galaxies in the past.",
-   "source": {
-    "name": "NASA Science",
-    "url": "https://science.nasa.gov/asset/roman/fornax-a/"
-   },
-   "edition": "2026-12-09-am",
-   "order": 3,
-   "id": "2026-12-09-am-003"
-  },
-  {
-   "topic": "ai",
-   "kind": "news",
-   "title": "Truss: a language that expects AI to write the code",
-   "body": "Bret Taylor has put an open-source prototype language called Truss on GitHub under the Apache 2.0 licence. The idea: agents write the code, humans check the promises. You state a 'contract' (what a function must do), and any implementation must ship a proof that it keeps the contract. Checking a proof is much cheaper than making one, so libraries prove things once and everyone downstream reuses the result. Taylor calls it 'just a prototype': no production users, no stability promise yet.",
-   "hook": "Wonder: if machines write most code, should our languages be designed for the reader who verifies rather than the writer who types?",
-   "source": {
-    "name": "The Outpost",
-    "url": "https://theoutpost.ai/news-story/a-new-programming-language-assumes-ai-wrote-the-code-34511/"
-   },
-   "edition": "2026-12-09-am",
-   "order": 2,
-   "id": "2026-12-09-am-002"
-  },
-  {
-   "topic": "writing",
-   "kind": "poem",
-   "title": "Wednesday, the steel tumbler",
-   "who": "Original",
-   "body": "Filter coffee poured high,\nfrom tumbler to davara and back,\na brown ribbon in the air\nthat never quite spills.\nI am learning to do the day like this —\nlift, pour, cool a little,\nand trust the hand to find the cup.",
-   "edition": "2026-12-09-am",
-   "order": 1,
-   "id": "2026-12-09-am-001"
-  },
-  {
-   "topic": "chess",
-   "kind": "news",
-   "title": "Geneva: Sindarov wins Game 12 on his birthday, leads 7–5",
-   "body": "Game 12 began with a Petrov Defence and Gukesh, with White, tried a fresh idea early. Later the e-file slipped from his grip, Black's bishops grew strong, and Sindarov finished with a queen sacrifice on e2. Gukesh resigned after 33 moves. Sindarov played it on his birthday and called it the best day of his life. He now leads 7–5 and needs half a point more. Today, 9 December, is a rest day; Game 13 is on Thursday with Gukesh playing Black.",
-   "q": "After Game 12, how many more points does Sindarov need to win the match?",
-   "a": "Half a point (he leads 7–5; 7.5 wins).",
-   "source": {
-    "name": "FIDE",
-    "url": "https://www.fide.com/salesforce-fide-world-championship-match-2026-game-12-sindarov-scores-crucial-birthday-victory/"
-   },
-   "edition": "2026-12-09-am",
-   "order": 0,
-   "id": "2026-12-09-am-000"
-  },
-  {
-   "topic": "mind",
-   "kind": "recall",
-   "title": "Quick retrieval: this edition",
-   "body": "Three quick ones from today. Try before peeking.",
-   "q": "1) What does L = λW say? 2) What is the dot over an i called? 3) What does 'fianchetto' mean?",
-   "a": "1) Items in a system = arrival rate × time each spends inside (Little's Law). 2) A tittle. 3) 'Little flank' in Italian.",
-   "edition": "2026-12-08-pm",
-   "order": 30,
-   "id": "2026-12-08-pm-030"
-  },
-  {
-   "topic": "writing",
-   "kind": "poem",
-   "title": "Evening, the last bus home",
-   "body": "The bus is mostly windows now,\nmostly the city sliding past\nin squares of yellow light.\n\nSomeone's tiffin box, someone's sleep,\na conductor humming one tune twice.\n\nWe are strangers\ngoing the same way,\nwhich, for tonight, is enough.",
-   "edition": "2026-12-08-pm",
-   "order": 29,
-   "id": "2026-12-08-pm-029"
-  },
-  {
-   "topic": "facts",
-   "kind": "fact",
-   "title": "The ampersand was once a letter of the alphabet",
-   "body": "In 19th-century schoolrooms, children reciting the alphabet ended with '&' after Z. Single letters that were also words were said with 'per se', Latin for 'by itself', so the ending went: 'X, Y, Z, and per se and.' Said quickly, 'and per se and' blurred into 'ampersand'.",
-   "hook": "Wonder: what other words were born from people saying something quickly?",
-   "edition": "2026-12-08-pm",
-   "order": 28,
-   "id": "2026-12-08-pm-028"
-  },
-  {
-   "topic": "craft",
-   "kind": "idea",
-   "title": "Java 21: Character.isEmoji",
-   "body": "Java 21 added a set of emoji checks to java.lang.Character: isEmoji, isEmojiPresentation, isEmojiModifier, isEmojiModifierBase, isEmojiComponent and isExtendedPictographic. They take an int code point, not a char, because most emoji live outside the 16-bit range. So loop with text.codePoints(), not charAt(), or you'll be looking at half an emoji.",
-   "q": "Why do the Java 21 emoji methods take an int and not a char?",
-   "a": "Most emoji are outside the Basic Multilingual Plane, so they need a full code point; a char holds only half of a surrogate pair.",
-   "edition": "2026-12-08-pm",
-   "order": 27,
-   "id": "2026-12-08-pm-027"
-  },
-  {
-   "topic": "wisdom",
-   "kind": "quote",
-   "title": "Let it flower first",
-   "body": "No great thing is produced suddenly, since not even the grape or the fig is. If you say to me now that you want a fig, I will answer to you that it requires time: let it flower first, then put forth fruit, and then ripen.",
-   "who": "Epictetus, Discourses 1.15 (tr. George Long)",
-   "edition": "2026-12-08-pm",
-   "order": 26,
-   "id": "2026-12-08-pm-026"
-  },
-  {
-   "topic": "chess",
-   "kind": "idea",
-   "title": "Fianchetto: the little flank",
-   "body": "Fianchetto is Italian for 'little flank'. You push the knight's pawn one square (g3 or b3 for White) and tuck the bishop behind it on g2 or b2. From there it looks down the long diagonal across the whole board. It's a calm, patient setup: the bishop doesn't attack at once, it simply watches from far away.",
-   "q": "Where does a fianchettoed bishop usually aim?",
-   "a": "Along the long diagonal, for example from g2 towards a8.",
-   "edition": "2026-12-08-pm",
-   "order": 25,
-   "id": "2026-12-08-pm-025"
-  },
-  {
-   "topic": "ai",
-   "kind": "tip",
-   "title": "Ask the agent to stop at the first surprise",
-   "body": "Agents can be very good at pushing ahead. When something doesn't match the plan (a file isn't where expected, a test already fails, an API returns a different shape), carrying on usually stacks guesses on guesses. Add one line to your instructions: 'If anything surprises you, stop and tell me what you expected and what you found.' The pause is cheap; untangling a long chain of quiet guesses isn't.",
-   "hook": "Wonder: what would your own work look like with the same rule?",
-   "edition": "2026-12-08-pm",
-   "order": 24,
-   "id": "2026-12-08-pm-024"
-  },
-  {
-   "topic": "history",
-   "kind": "fact",
-   "title": "Madras began with a strip of sand, 1639",
-   "body": "On 22 August 1639, the English East India Company's Francis Day and Andrew Cogan received a narrow strip of coastal land from the local Nayak rulers. Building of Fort St George began the next year. It became the Company's first fortified settlement in India, and the town that grew around it became Madras, now Chennai. Since 2004, 22 August has been celebrated as Madras Day.",
-   "q": "Which date is celebrated as Madras Day, and why?",
-   "a": "22 August, the day in 1639 when the land grant that led to Fort St George was made.",
-   "edition": "2026-12-08-pm",
-   "order": 23,
-   "id": "2026-12-08-pm-023"
-  },
-  {
-   "topic": "writing",
-   "kind": "idea",
-   "title": "Trade an adjective for a better noun",
-   "body": "'A big old tree' asks the reader to do the work. 'A banyan' does it for them: size, age, roots dropping from branches, all in one word. When a sentence leans on adjectives, try finding the noun that already contains them. Specific nouns make pictures; adjectives only describe them.",
-   "hook": "Wonder: which noun in your last paragraph could carry three adjectives' worth of meaning?",
-   "edition": "2026-12-08-pm",
-   "order": 22,
-   "id": "2026-12-08-pm-022"
-  },
-  {
-   "topic": "space",
-   "kind": "fact",
-   "title": "Footprints that could outlast us",
-   "body": "The Moon has no wind, no rain and no flowing water to smooth its dust. The bootprints left by the Apollo astronauts could stay crisp for a very long time, perhaps millions of years. The main thing that will slowly soften them is a gentle, endless drizzle of tiny micrometeorites.",
-   "q": "What will slowly wear away the Apollo footprints on the Moon?",
-   "a": "A steady rain of tiny micrometeorites; there's no wind or water.",
-   "edition": "2026-12-08-pm",
-   "order": 21,
-   "id": "2026-12-08-pm-021"
-  },
-  {
-   "topic": "adhd",
-   "kind": "tip",
-   "title": "Put the note where the action happens",
-   "body": "A reminder in an app needs you to open the app. A reminder on the thing itself is waiting for you. Stick 'Check pockets' on the washing machine lid, or 'Plug me in' on the laptop lid. ADHD brains often respond to what's in front of them, so let the environment do the remembering.",
-   "hook": "Wonder: which object in your home could be holding a reminder for you right now?",
-   "edition": "2026-12-08-pm",
-   "order": 20,
-   "id": "2026-12-08-pm-020"
-  },
-  {
-   "topic": "computing",
-   "kind": "fact",
-   "title": "Why email uses @",
-   "body": "In 1971, Ray Tomlinson at BBN sent the first email between two separate computers on the ARPANET. They sat side by side in the same room. He needed a symbol to split a person's name from their machine's name, and picked @ because it read naturally ('user at host') and appeared in no one's name. He later said he couldn't remember what the first message said, probably something like QWERTYUIOP.",
-   "hook": "Wonder: which everyday symbol on your keyboard has the most surprising backstory?",
-   "edition": "2026-12-08-pm",
-   "order": 19,
-   "id": "2026-12-08-pm-019"
-  },
-  {
-   "topic": "facts",
-   "kind": "fact",
-   "title": "Water can boil and freeze at once",
-   "body": "At exactly 0.01 °C and a very low pressure (about 0.6% of normal air pressure), water reaches its triple point: ice, liquid water and vapour can all exist together in balance. In a lab flask at that point, you can watch water gently boil and freeze at the same time.",
-   "q": "What is special about water's triple point?",
-   "a": "At 0.01 °C and about 611 pascals, ice, liquid and vapour coexist together.",
-   "edition": "2026-12-08-pm",
-   "order": 18,
-   "id": "2026-12-08-pm-018"
-  },
-  {
-   "topic": "ai",
-   "kind": "news",
-   "title": "SealKV squeezes an AI model's short-term memory",
-   "body": "When a language model reads a long prompt, it keeps a 'KV cache': notes on every token so far. On long contexts this cache can outgrow the model itself. A new paper, SealKV (Yang, Dao and Netravali), stores it at 3 bits per number with effectively no loss in quality, cuts memory by up to 6.6× at 2 bits, and speeds up decoding in vLLM by as much as 3.44× at 64K tokens.",
-   "q": "What is a KV cache in a language model?",
-   "a": "Saved key and value vectors for every token already read, so the model doesn't recompute them for each new token.",
-   "source": {
-    "name": "Mind & Machine Weekly, 6 Dec 2026",
-    "url": "https://mindandmachineweekly.substack.com/p/mind-and-machine-weekly-6-december"
-   },
-   "edition": "2026-12-08-pm",
-   "order": 17,
-   "id": "2026-12-08-pm-017"
-  },
-  {
-   "topic": "mind",
-   "kind": "tip",
-   "title": "If–then plans",
-   "body": "Psychologist Peter Gollwitzer studied 'implementation intentions': plans written as 'If X happens, then I will do Y.' For example, 'If I sit down after dinner, then I open the notebook to page one.' A 2006 review of nearly 100 studies by Gollwitzer and Sheeran found these plans help people follow through noticeably more than a plain goal. The 'if' hands the decision to the moment, so you don't have to remember it.",
-   "hook": "Wonder: what is one 'if' in your evening that could carry a small 'then'?",
-   "edition": "2026-12-08-pm",
-   "order": 16,
-   "id": "2026-12-08-pm-016"
-  },
-  {
-   "topic": "craft",
-   "kind": "idea",
-   "title": "Little's Law: the queue in one line",
-   "body": "L = λW. The average number of items in a system (L) equals the arrival rate (λ) times the average time each item spends inside (W). It holds for almost any stable queue: a coffee shop, a thread pool, a Kafka consumer. If a service handles 200 requests a second and each takes 50 ms, about 10 are in flight at once. Want fewer in flight? Make each one faster, or let fewer in.",
-   "q": "A service gets 100 requests/s and each takes 0.2 s. How many are in flight on average?",
-   "a": "L = 100 × 0.2 = 20.",
-   "edition": "2026-12-08-pm",
-   "order": 15,
-   "id": "2026-12-08-pm-015"
-  },
-  {
-   "topic": "writing",
-   "kind": "story",
-   "title": "The umbrella at the bus stop",
-   "body": "Every morning that week, the same black umbrella hung on the bus-stop rail, dry and folded.\n\nOn Friday it rained. A schoolgirl took it, used it to the corner, and hung it back.\n\nOn Saturday there were two umbrellas on the rail.\n\nNobody ever said who started it. By the monsoon, the rail had a small sign in careful handwriting: 'Borrow. Return. Repeat.'",
-   "edition": "2026-12-08-pm",
-   "order": 14,
-   "id": "2026-12-08-pm-014"
-  },
-  {
-   "topic": "chess",
-   "kind": "fact",
-   "title": "Where 'checkmate' comes from",
-   "body": "'Checkmate' comes from the Persian shāh māt. Shāh means king; māt is usually read as 'helpless' or 'at a loss'. It's often translated as 'the king is dead', but the king is never actually captured in chess. The game simply stops when he has nowhere left to go. 'Check' itself comes from the same shāh.",
-   "hook": "Wonder: why might a game choose to leave its king standing, even at the very end?",
-   "edition": "2026-12-08-pm",
-   "order": 13,
-   "id": "2026-12-08-pm-013"
   }
  ]
 }
