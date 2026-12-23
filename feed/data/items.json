@@ -1,6 +1,350 @@
 {
- "updated": "2026-12-22T17:17:43+00:00",
+ "updated": "2026-12-23T02:14:00+00:00",
  "items": [
+  {
+   "topic": "mind",
+   "kind": "recall",
+   "title": "Quick retrieval: this edition",
+   "body": "Try to answer before you look back.",
+   "q": "What does R + W > N guarantee, and what did divers in the 1975 study show about memory?",
+   "a": "Every read overlaps the latest write; people remember best in the place where they learned.",
+   "edition": "2026-12-23-am",
+   "order": 30,
+   "id": "2026-12-23-am-030"
+  },
+  {
+   "topic": "writing",
+   "kind": "poem",
+   "title": "Wednesday morning, the middle of the bridge",
+   "body": "Halfway across the week\nthe river doesn't care which bank I left.\nIt keeps doing its one slow thing,\ncarrying light downstream\nand bringing more to replace it.\nI lean on the rail a minute.\nBoth shores can wait.",
+   "edition": "2026-12-23-am",
+   "order": 29,
+   "id": "2026-12-23-am-029"
+  },
+  {
+   "topic": "craft",
+   "kind": "idea",
+   "title": "Heartbeats: silence as a signal",
+   "body": "A distributed system can't ask a dead node whether it's dead. Instead, each node sends a small 'still here' message every second or so, and a monitor counts a node as suspect after it misses several in a row.\n\nThe tuning is a trade-off. A short timeout spots real failures quickly but mistakes a brief network hiccup for a crash. A long timeout is calm but slow. Many systems wait for a few missed beats rather than one, much as you'd wait a moment before deciding a friend has hung up.",
+   "hook": "Wonder: how long should silence last before you decide it means something?",
+   "edition": "2026-12-23-am",
+   "order": 28,
+   "id": "2026-12-23-am-028"
+  },
+  {
+   "topic": "facts",
+   "kind": "fact",
+   "title": "Pepper's name came from Sanskrit",
+   "body": "The English word 'pepper' comes from Latin piper, which came from Greek peperi, which came from the Sanskrit pippali, the name for long pepper. The spice travelled west from India's coasts along with its name, which still carries the sound of where it started.",
+   "q": "Which Sanskrit word is behind 'pepper'?",
+   "a": "Pippali (long pepper).",
+   "edition": "2026-12-23-am",
+   "order": 27,
+   "id": "2026-12-23-am-027"
+  },
+  {
+   "topic": "ai",
+   "kind": "tip",
+   "title": "End with plan versus done",
+   "body": "When an agent finishes a long task, ask for two columns: what the original plan said, and what actually happened. Skipped steps, quiet substitutions and 'I'll do that later' items show up straight away. It's a two-minute read that saves you from finding the gap a week later.",
+   "edition": "2026-12-23-am",
+   "order": 26,
+   "id": "2026-12-23-am-026"
+  },
+  {
+   "topic": "computing",
+   "kind": "fact",
+   "title": "Web cookies are named after 'magic cookies'",
+   "body": "In 1994, Lou Montulli at Netscape needed a way for a website to remember a visitor, for example what was in a shopping cart. He borrowed an old Unix programmer's term: a 'magic cookie' was a small token handed to a program and later handed back unchanged. A browser cookie works the same way.",
+   "q": "Who developed browser cookies, and where?",
+   "a": "Lou Montulli, at Netscape, in 1994.",
+   "edition": "2026-12-23-am",
+   "order": 25,
+   "id": "2026-12-23-am-025"
+  },
+  {
+   "topic": "wisdom",
+   "kind": "quote",
+   "title": "Your own friend",
+   "body": "Lift yourself up by your own self; do not let yourself sink. The self alone is your friend, and the self alone can turn against you.",
+   "who": "Bhagavad Gita 6.5 (own rendering)",
+   "edition": "2026-12-23-am",
+   "order": 24,
+   "id": "2026-12-23-am-024"
+  },
+  {
+   "topic": "chess",
+   "kind": "news",
+   "title": "Wijk aan Zee's Masters field is set",
+   "body": "The line-up for the 89th Tata Steel Chess Masters in January is complete. Wesley So, Arjun Erigaisi and Parham Maghsoodloo take the places left by Javokhir Sindarov and Alireza Firouzja. They join defending champion Nodirbek Abdusattorov, Vincent Keymer, Anish Giri and Levon Aronian at the seaside event in the Netherlands.",
+   "source": {
+    "name": "ChessBase",
+    "url": "https://en.chessbase.com/post/tata-steel-chess-2027-lineup"
+   },
+   "edition": "2026-12-23-am",
+   "order": 23,
+   "id": "2026-12-23-am-023"
+  },
+  {
+   "topic": "history",
+   "kind": "fact",
+   "title": "133 feet for 133 chapters",
+   "body": "The Thiruvalluvar statue on a rock off Kanyakumari is 133 feet tall in total, one foot for each of the 133 chapters of the Thirukkural. The 38-foot pedestal stands for the 38 chapters on virtue, and the 95-foot figure for the chapters on wealth and love. It was unveiled on 1 January 2000.",
+   "q": "What do the statue's 38-foot pedestal and 95-foot figure stand for?",
+   "a": "The Kural's 38 chapters on virtue, and its 95 chapters on wealth and love (133 in all).",
+   "edition": "2026-12-23-am",
+   "order": 22,
+   "id": "2026-12-23-am-022"
+  },
+  {
+   "topic": "adhd",
+   "kind": "tip",
+   "title": "Set out the pieces first",
+   "body": "Cooks call it mise en place: everything chopped and laid out before the stove goes on. Do the same for a dull task. For taxes, put the laptop, the folder, a pen and a glass of water on the table first. Setting things out is easy enough to start, and once the pieces are there, the next step is right in front of you.",
+   "edition": "2026-12-23-am",
+   "order": 21,
+   "id": "2026-12-23-am-021"
+  },
+  {
+   "topic": "space",
+   "kind": "news",
+   "title": "A galaxy that may barely have begun",
+   "body": "Astronomers think they may have found the most pristine galaxy yet: a cloud of gas almost untouched by heavy elements, sitting in the glare of a distant quasar. If it has any stars at all, they must have formed in unusual ways, which makes it a possible window onto the universe's very first generation of stars.",
+   "source": {
+    "name": "Sky & Telescope",
+    "url": "https://skyandtelescope.org/uncategorized/ashes-of-the-first-stars-hidden-in-plain-sight/"
+   },
+   "edition": "2026-12-23-am",
+   "order": 20,
+   "id": "2026-12-23-am-020"
+  },
+  {
+   "topic": "facts",
+   "kind": "fact",
+   "title": "Crows remember faces",
+   "body": "Researchers at the University of Washington wore a particular rubber mask while briefly catching and banding crows on campus. For years afterwards, crows scolded anyone wearing that mask, including crows that had never been caught, which suggests the birds were teaching each other. Masks the crows hadn't seen before got no reaction.",
+   "hook": "Wonder: what might the crows on your street already know about you?",
+   "edition": "2026-12-23-am",
+   "order": 19,
+   "id": "2026-12-23-am-019"
+  },
+  {
+   "topic": "writing",
+   "kind": "idea",
+   "title": "Give a minor character a small want",
+   "body": "A shopkeeper who only hands over change is part of the furniture. A shopkeeper who wants to close five minutes early and keeps glancing at the clock is a person, and the scene gets a little hum of pressure without you adding a single plot point.\n\nOne line is enough. The want doesn't need to be resolved; it just needs to exist.",
+   "edition": "2026-12-23-am",
+   "order": 18,
+   "id": "2026-12-23-am-018"
+  },
+  {
+   "topic": "mind",
+   "kind": "fact",
+   "title": "Memory likes to go home",
+   "body": "In a 1975 study, Godden and Baddeley had divers learn word lists either on a beach or about six metres underwater. Divers remembered more when they were tested in the same place they had learned. This is context-dependent memory.\n\nThe practical version is simple: if you'll be tested in a quiet room, practise in one some of the time, and when a memory won't come, picture the place where you learned it.",
+   "q": "In the diving study, when did people remember best?",
+   "a": "When they were tested in the same place where they had learned (beach to beach, underwater to underwater).",
+   "edition": "2026-12-23-am",
+   "order": 17,
+   "id": "2026-12-23-am-017"
+  },
+  {
+   "topic": "ai",
+   "kind": "news",
+   "title": "DexWLA: teaching robot hands from human video",
+   "body": "Sharpa Robotics and Shanghai Jiao Tong University have published DexWLA, a vision-language model for dexterous robot hands. It was pre-trained on 32,127 hours of manipulation data, 24,494 of them first-person video of people using their own hands. On a 22-joint robot hand it completed 65% of ten real-world tasks it had never practised.",
+   "hook": "Wonder: what does a robot learn from watching hands that it couldn't learn from a manual?",
+   "source": {
+    "name": "AI Daily Digest, DEV Community",
+    "url": "https://dev.to/hiroki-ii-ai/ai-daily-digest-december-23-2026-deepmind-guards-agents-in-real-time-openai-publishes-a-safety-2ini"
+   },
+   "edition": "2026-12-23-am",
+   "order": 16,
+   "id": "2026-12-23-am-016"
+  },
+  {
+   "topic": "craft",
+   "kind": "tip",
+   "title": "Java 9: Stream.iterate gets a stop condition",
+   "body": "Java 8's Stream.iterate(seed, next) runs forever unless you add limit(). Java 9 added a three-argument version that reads like a for loop:\n\nStream.iterate(1, n -> n <= 1000, n -> n * 2)\n      .forEach(System.out::println);\n\nThis prints 1, 2, 4 … 512 and stops. The test is checked before each element, just as in for (int n = 1; n <= 1000; n *= 2).",
+   "q": "What are the three arguments to Java 9's Stream.iterate?",
+   "a": "A seed, a hasNext predicate, and a next function.",
+   "edition": "2026-12-23-am",
+   "order": 15,
+   "id": "2026-12-23-am-015"
+  },
+  {
+   "topic": "chess",
+   "kind": "idea",
+   "title": "Outposts: a square no pawn can bother",
+   "body": "An outpost is a square in or near the enemy's half that no enemy pawn can ever attack, ideally with one of your own pawns protecting it. A knight on such a square, say d5 or e6, can only be removed by trading a piece for it.\n\nWhen you're stuck for a plan, look for holes in your opponent's pawn chain and ask which of your pieces could settle there.",
+   "q": "What makes a square an outpost?",
+   "a": "No enemy pawn can ever attack it (and ideally your own pawn protects it).",
+   "edition": "2026-12-23-am",
+   "order": 14,
+   "id": "2026-12-23-am-014"
+  },
+  {
+   "topic": "writing",
+   "kind": "story",
+   "title": "The late-returns box",
+   "body": "The library kept a wooden box for books returned after closing. Most mornings it held three or four. On the Wednesday before the holidays, Meena found forty-one.\n\nShe sorted them slowly. A cookbook with turmeric on page 88. A chess primer with one pencilled question mark beside a knight move. A child's atlas with Chennai circled twice.\n\nAt the bottom lay a book the library had never owned. Inside the cover someone had written: For the shelf, from a reader who borrowed more than he returned.\n\nShe gave it a call number, a stamp and a place by the window, where the light came in first.",
+   "edition": "2026-12-23-am",
+   "order": 13,
+   "id": "2026-12-23-am-013"
+  },
+  {
+   "topic": "computing",
+   "kind": "fact",
+   "title": "'hello, world' began in a B tutorial, 1972",
+   "body": "Brian Kernighan used a program that prints 'hello, world' in his 1972 tutorial for the B language at Bell Labs. The example became famous when it opened The C Programming Language in 1978. It's still the first program almost everyone writes: small enough to finish in a minute, but proof that the whole toolchain works.",
+   "hook": "Wonder: what's the 'hello, world' of something you're learning, the smallest thing that proves it all works?",
+   "edition": "2026-12-23-am",
+   "order": 12,
+   "id": "2026-12-23-am-012"
+  },
+  {
+   "topic": "facts",
+   "kind": "fact",
+   "title": "The X in Xmas is a Greek letter",
+   "body": "'Xmas' isn't a modern shortcut. X is the Greek letter chi, the first letter of Christos, and English writers have used X as an abbreviation for 'Christ' for around five hundred years. Monks copying manuscripts used similar abbreviations long before that.",
+   "q": "Which Greek letter is the X in 'Xmas'?",
+   "a": "Chi, the first letter of Christos.",
+   "edition": "2026-12-23-am",
+   "order": 11,
+   "id": "2026-12-23-am-011"
+  },
+  {
+   "topic": "space",
+   "kind": "news",
+   "title": "Apollo 17's sealed rocks share a sulfur secret",
+   "body": "Some Apollo 17 samples were sealed in 1972 and kept unopened for future scientists with better tools. Now that researchers have opened and analysed them, they report a sulfur signature unlike anything found on Earth. Fifty-four years of patience produced a new clue about where the Moon's material came from.",
+   "q": "In what year were these Apollo 17 samples collected and sealed?",
+   "a": "1972.",
+   "source": {
+    "name": "ScienceDaily",
+    "url": "https://www.sciencedaily.com/releases/2026/12/261222065140.htm"
+   },
+   "edition": "2026-12-23-am",
+   "order": 10,
+   "id": "2026-12-23-am-010"
+  },
+  {
+   "topic": "wisdom",
+   "kind": "quote",
+   "title": "While we wait",
+   "body": "While we put things off, life runs past.",
+   "who": "Seneca, Letters to Lucilius 1 (rendered from the Latin 'dum differtur vita transcurrit')",
+   "edition": "2026-12-23-am",
+   "order": 9,
+   "id": "2026-12-23-am-009"
+  },
+  {
+   "topic": "ai",
+   "kind": "news",
+   "title": "Mistral starts a science team",
+   "body": "Mistral AI has launched Mistral Discovery, an in-house team for scientific research, working with partners including CNRS, INRIA and CERN. Alongside it, Mistral released open-weight previews of two new models, Mistral 5 Flash and Mistral 5 Nano, with its own maths benchmark results that haven't yet been checked by anyone else.",
+   "source": {
+    "name": "AI Daily Digest, DEV Community",
+    "url": "https://dev.to/hiroki-ii-ai/ai-daily-digest-december-23-2026-deepmind-guards-agents-in-real-time-openai-publishes-a-safety-2ini"
+   },
+   "edition": "2026-12-23-am",
+   "order": 8,
+   "id": "2026-12-23-am-008"
+  },
+  {
+   "topic": "adhd",
+   "kind": "tip",
+   "title": "Keep a parking-lot page",
+   "body": "While you focus, stray thoughts arrive: buy batteries, reply to Arun, look up that word. Keep one page beside you and write each thought down in three or four words, then go back to work. The thought is safe, so your mind can let go of it. Go through the page when the focus block ends.",
+   "edition": "2026-12-23-am",
+   "order": 7,
+   "id": "2026-12-23-am-007"
+  },
+  {
+   "topic": "history",
+   "kind": "fact",
+   "title": "Kanchipuram's Kailasanathar temple",
+   "body": "Around 700 CE the Pallava king Narasimhavarman II, called Rajasimha, built the Kailasanathar temple in Kanchipuram from sandstone. It is among the earliest structural temples in Tamil Nadu: built up block by block rather than cut into a hillside like the rock-cut shrines that came before. Small cells line its inner walls, each a little shrine of its own, and traces of old painting still cling to some of them.",
+   "hook": "Wonder: what changes in a builder's thinking when you stop carving into a rock and start stacking stones?",
+   "edition": "2026-12-23-am",
+   "order": 6,
+   "id": "2026-12-23-am-006"
+  },
+  {
+   "topic": "craft",
+   "kind": "idea",
+   "title": "Quorums: R + W > N",
+   "body": "Store each value on N replicas. A write waits for W of them to confirm; a read asks R of them. If R + W > N, every read set overlaps every write set by at least one replica, so a read always meets the latest write.\n\nWith N = 3, choosing W = 2 and R = 2 tolerates one slow or missing node on both paths. W = 3, R = 1 gives fast reads but writes stall if any node is down. The formula turns 'consistency vs availability' into a dial you can actually set.",
+   "q": "With N = 3 replicas and W = 2, what is the smallest R that guarantees reads see the latest write?",
+   "a": "R = 2, because 2 + 2 > 3.",
+   "edition": "2026-12-23-am",
+   "order": 5,
+   "id": "2026-12-23-am-005"
+  },
+  {
+   "topic": "mind",
+   "kind": "idea",
+   "title": "The curse of knowledge",
+   "body": "In a 1990 Stanford study, Elizabeth Newton asked people to tap out a well-known tune on a table and guess how many listeners would name it. Tappers expected about half to succeed. In fact roughly 3 out of 120 did. The tappers could hear the melody in their heads; the listeners heard only knocks.\n\nOnce you know something, it is genuinely hard to imagine not knowing it. That's why experts skip steps, and why explaining to a real beginner (or a rubber duck) is so revealing.",
+   "hook": "Wonder: what's one thing you explain often that might sound like knocking to the listener?",
+   "edition": "2026-12-23-am",
+   "order": 4,
+   "id": "2026-12-23-am-004"
+  },
+  {
+   "topic": "chess",
+   "kind": "news",
+   "title": "Adar Tarhan wins his first Turkish title",
+   "body": "Adar Tarhan is the 2026 Turkish champion. In a 16-player knockout in Gaziantep he came through an Armageddon game against Atilla Kuru in the semifinal, then beat top seed and 2024 champion Vahap Şanal in the final with a classical win in the Ruy Lopez Exchange Variation. Kuru took bronze against Atakan Mert Biçer.",
+   "q": "Which opening did Tarhan win the final with?",
+   "a": "The Ruy Lopez Exchange Variation.",
+   "source": {
+    "name": "ChessBase",
+    "url": "https://en.chessbase.com/post/turkish-championship-2026-report"
+   },
+   "edition": "2026-12-23-am",
+   "order": 3,
+   "id": "2026-12-23-am-003"
+  },
+  {
+   "topic": "writing",
+   "kind": "poem",
+   "title": "Haiku: rice flour",
+   "body": "kolam half-finished\nthe rice flour waits in her palm\na crow tilts its head",
+   "edition": "2026-12-23-am",
+   "order": 2,
+   "id": "2026-12-23-am-002"
+  },
+  {
+   "topic": "ai",
+   "kind": "news",
+   "title": "SpannerCG: a code map for agents, open-sourced",
+   "body": "Google has open-sourced SpannerCG, a code-graph indexer that works as an MCP tool for coding agents such as Claude Code, Antigravity and Codex. Instead of opening file after file, the agent can ask the graph where something is defined and who calls it. In Google's internal tests it used up to 50% fewer tokens and 65% fewer tool calls, though results vary from one codebase to another.",
+   "q": "Roughly how many fewer tool calls did SpannerCG need in Google's internal tests?",
+   "a": "Up to 65% fewer (and up to 50% fewer tokens).",
+   "source": {
+    "name": "AI Agent Store, December 2026 news",
+    "url": "https://aiagentstore.ai/ai-agent-news/2026-december"
+   },
+   "edition": "2026-12-23-am",
+   "order": 1,
+   "id": "2026-12-23-am-001"
+  },
+  {
+   "topic": "space",
+   "kind": "news",
+   "title": "Bennu's dust holds the last piece of life's energy molecule",
+   "body": "Two new papers on the 121.6 grams of asteroid Bennu brought home by OSIRIS-REx in September 2023 report the final ingredient needed to build ATP, the molecule every living cell uses as its energy currency, along with a family of chemicals called phosphoesters. Nobody is saying Bennu had life. The point is quieter: the parts list for life's chemistry seems to have been drifting around the young Solar System, ready to be delivered.",
+   "hook": "Wonder: if the ingredients were everywhere, what made Earth the kitchen where they came together?",
+   "source": {
+    "name": "Universe Today",
+    "url": "https://www.universetoday.com/articles/asteroid-bennu-delivered-the-missing-pieces-of-lifes-energy-molecule"
+   },
+   "edition": "2026-12-23-am",
+   "order": 0,
+   "id": "2026-12-23-am-000"
+  },
   {
    "topic": "mind",
    "kind": "recall",
@@ -9810,350 +10154,6 @@
    "edition": "2026-12-08-pm",
    "order": 13,
    "id": "2026-12-08-pm-013"
-  },
-  {
-   "topic": "space",
-   "kind": "fact",
-   "title": "Pluto hasn't finished a lap since we found it",
-   "body": "Clyde Tombaugh discovered Pluto in February 1930. Pluto takes about 248 Earth years to go once around the Sun, so it has covered only around a third of a single orbit since then. It will complete its first full lap 'in our company' in the late 2170s.",
-   "q": "Roughly how long is one Pluto year?",
-   "a": "About 248 Earth years.",
-   "edition": "2026-12-08-pm",
-   "order": 12,
-   "id": "2026-12-08-pm-012"
-  },
-  {
-   "topic": "wisdom",
-   "kind": "quote",
-   "title": "Be one",
-   "body": "No longer talk at all about the kind of man that a good man ought to be, but be such.",
-   "who": "Marcus Aurelius, Meditations 10.16 (tr. George Long)",
-   "edition": "2026-12-08-pm",
-   "order": 11,
-   "id": "2026-12-08-pm-011"
-  },
-  {
-   "topic": "history",
-   "kind": "fact",
-   "title": "Grantha, a script for two languages",
-   "body": "Around the Pallava period, scribes in the Tamil country developed the Grantha script to write Sanskrit, which has sounds the Tamil script did not mark. Grantha later shaped the Malayalam script. A few Grantha letters still live inside everyday Tamil writing today, such as ஜ (ja), ஷ (sha), ஸ (sa) and ஹ (ha).",
-   "q": "Why was the Grantha script created in the Tamil region?",
-   "a": "To write Sanskrit, whose sounds the Tamil script didn't fully mark. Some Grantha letters (ஜ, ஷ, ஸ, ஹ) are still used in Tamil.",
-   "edition": "2026-12-08-pm",
-   "order": 10,
-   "id": "2026-12-08-pm-010"
-  },
-  {
-   "topic": "ai",
-   "kind": "news",
-   "title": "Freehand: give the model a shell and let it keep its own notes",
-   "body": "The Decoder reports on Freehand, an agent harness that hands a language model a plain Bash shell and lets it manage its own memory, instead of wrapping it in many custom tools. In tests with top models from OpenAI, Anthropic and Google, it beat each developer's own harness in all 11 comparisons, at about half the average cost per task. It echoes Rich Sutton's 'bitter lesson': simple, general methods tend to win as models grow.",
-   "hook": "Wonder: if fewer, simpler tools work better, what else are we over-building?",
-   "source": {
-    "name": "AI eNews digest (via The Decoder)",
-    "url": "https://aienews.org/digest/2026-12-06/"
-   },
-   "edition": "2026-12-08-pm",
-   "order": 9,
-   "id": "2026-12-08-pm-009"
-  },
-  {
-   "topic": "facts",
-   "kind": "fact",
-   "title": "The dot on an i has a name",
-   "body": "The little dot over a lowercase i or j is called a tittle. The word goes back to Latin titulus, a small mark. It survives in the old phrase 'to a T' (some say from 'to a tittle'), meaning exactly, down to the tiniest detail.",
-   "hook": "Wonder: what other tiny marks on a page have names you've never heard?",
-   "edition": "2026-12-08-pm",
-   "order": 8,
-   "id": "2026-12-08-pm-008"
-  },
-  {
-   "topic": "computing",
-   "kind": "fact",
-   "title": "Apollo's memory was woven by hand",
-   "body": "The Apollo Guidance Computer stored its programs in core rope memory. Wires were threaded either through or around tiny magnetic rings; through meant a 1, around meant a 0. Skilled workers, many of them women from the textile and watch industries, wove it by hand at Raytheon. Engineers nicknamed it 'LOL memory', for 'little old ladies'. Once woven, the software literally could not be changed, which made it very sturdy.",
-   "q": "In core rope memory, how was a 1 told apart from a 0?",
-   "a": "By whether a wire passed through a magnetic core (1) or went around it (0).",
-   "edition": "2026-12-08-pm",
-   "order": 7,
-   "id": "2026-12-08-pm-007"
-  },
-  {
-   "topic": "adhd",
-   "kind": "tip",
-   "title": "Make time visible",
-   "body": "Many people with ADHD describe time as 'now' and 'not now'. A clock with numbers asks you to do arithmetic to feel time passing. A visual timer, the kind where a coloured disc shrinks, shows the remaining time as a shape you can see from across the room. Set it for the chunk you're working on and let your eyes, not your memory, keep track.",
-   "hook": "Wonder: why does a shrinking red disc feel more real than '25:00'?",
-   "edition": "2026-12-08-pm",
-   "order": 6,
-   "id": "2026-12-08-pm-006"
-  },
-  {
-   "topic": "craft",
-   "kind": "idea",
-   "title": "Java 21: SequencedCollection",
-   "body": "Before Java 21, getting the last element meant list.get(list.size() - 1), deque.getLast(), or awkward iteration for a LinkedHashSet. JEP 431 added SequencedCollection, a shared interface for collections with a defined order. It brings getFirst(), getLast(), addFirst(), addLast(), removeFirst(), removeLast() and reversed(), which returns a reversed view, not a copy. List, Deque and LinkedHashSet all fit in, and SequencedMap does the same for LinkedHashMap.",
-   "q": "Does reversed() on a SequencedCollection copy the elements?",
-   "a": "No. It returns a view in reverse order; changes show through.",
-   "edition": "2026-12-08-pm",
-   "order": 5,
-   "id": "2026-12-08-pm-005"
-  },
-  {
-   "topic": "mind",
-   "kind": "idea",
-   "title": "Explain it to yourself",
-   "body": "In a classic 1989 study, Michelene Chi and colleagues watched students learn physics from worked examples. The ones who learned most kept pausing to explain each step to themselves: why this line follows from the last one. Later studies found that simply prompting people to self-explain helps too. It's quiet, free, and works best with a whisper rather than a highlighter.",
-   "q": "What is 'self-explanation' in learning?",
-   "a": "Pausing at each step of an example to explain, in your own words, why it follows. It beats re-reading.",
-   "edition": "2026-12-08-pm",
-   "order": 4,
-   "id": "2026-12-08-pm-004"
-  },
-  {
-   "topic": "space",
-   "kind": "news",
-   "title": "A baby galaxy hiding a warm, busy heart",
-   "body": "Astronomers led by Tom Bakx at Chalmers used ALMA's highest-frequency receiver to look at MACS0416_Y1, a galaxy we see as it was about 600 million years after the Big Bang. Its dust glows warm, around 90 kelvin, and that warmth suggests it is forming roughly 170 Suns' worth of stars a year. Most of that activity is hidden behind dust, which is why ultraviolet views had missed much of it. One galaxy can't say how common this is, but it is a lovely reminder that the early universe was busier than it looks.",
-   "hook": "Wonder: how can dust make a galaxy look quieter than it really is?",
-   "source": {
-    "name": "The Brighter Side of News",
-    "url": "https://www.thebrighterside.news/post/warm-dust-reveals-hidden-star-formation-in-ancient-galaxy-y1/"
-   },
-   "edition": "2026-12-08-pm",
-   "order": 3,
-   "id": "2026-12-08-pm-003"
-  },
-  {
-   "topic": "writing",
-   "kind": "poem",
-   "title": "Tuesday night, the filter coffee tin",
-   "body": "The tin is lighter than this morning.\nI shake it, listen:\nenough for one more dawn.\n\nSome evenings the whole plan\nis just that—\nsomething small saved for the morning,\nand the faith to sleep on it.",
-   "edition": "2026-12-08-pm",
-   "order": 2,
-   "id": "2026-12-08-pm-002"
-  },
-  {
-   "topic": "ai",
-   "kind": "news",
-   "title": "Baidu open-sources a model that turns pictures into SVG",
-   "body": "Baidu has open-sourced Unlimited SVG, a 3-billion-parameter model that takes an ordinary image and writes it out as SVG, the vector format made of shapes and paths. A vector version can be scaled to any size without going blurry, and edited line by line like text.",
-   "q": "Why does an SVG stay sharp when you zoom in, while a photo gets blocky?",
-   "a": "An SVG stores shapes as instructions (draw this curve, fill this path), so it is redrawn at any size. A photo stores a fixed grid of pixels.",
-   "source": {
-    "name": "AI eNews digest, 6 Dec 2026",
-    "url": "https://aienews.org/digest/2026-12-06/"
-   },
-   "edition": "2026-12-08-pm",
-   "order": 1,
-   "id": "2026-12-08-pm-001"
-  },
-  {
-   "topic": "chess",
-   "kind": "news",
-   "title": "Geneva: Game 12 opens with a Petrov",
-   "body": "Game 12 of the World Championship began this evening in Geneva with Gukesh on White. Sindarov answered 1.e4 with the Petrov Defence, and Gukesh stepped off the beaten path with 8.Qd5, a new move in this position. Both earlier Petrovs in the match were drawn. After tonight comes a rest day on Wednesday, then Game 13 on Thursday.",
-   "hook": "Wonder: why would a player choose to bring the queen out early, when every beginner is told not to?",
-   "source": {
-    "name": "ChessBase India",
-    "url": "https://chessbase.in/news-bites/game-12-starts-sindarov-goes-for-the-petrov-defence"
-   },
-   "edition": "2026-12-08-pm",
-   "order": 0,
-   "id": "2026-12-08-pm-000"
-  },
-  {
-   "topic": "mind",
-   "kind": "recall",
-   "title": "Quick retrieval: this edition",
-   "body": "Try answering before you peek:\n1. Who won Game 11 in Geneva, and the score?\n2. What makes 1729 special?\n3. How many bits are a Snowflake ID's timestamp?\n4. Why does infrared slip through dust?",
-   "q": "Answers?",
-   "a": "1. Gukesh, with Black; Sindarov leads 6–5. 2. Smallest number that's a sum of two cubes in two ways. 3. 41 bits. 4. Longer wavelengths scatter less off dust grains.",
-   "edition": "2026-12-08-am",
-   "order": 30,
-   "id": "2026-12-08-am-030"
-  },
-  {
-   "topic": "writing",
-   "kind": "poem",
-   "title": "Night, the charger's small green light",
-   "body": "Everything else is dark.\nOne green dot by the bed\nsays: full, nothing more to take.\nI could learn from it —\nto know when I'm enough\nand rest there.",
-   "who": "Original",
-   "edition": "2026-12-08-am",
-   "order": 29,
-   "id": "2026-12-08-am-029"
-  },
-  {
-   "topic": "facts",
-   "kind": "fact",
-   "title": "Why century years usually skip leap day",
-   "body": "A year is about 365.2422 days, not exactly 365.25. Adding a leap day every four years overshoots slightly, so the Gregorian calendar skips it in century years — unless the year divides by 400. That's why 1900 had no 29 February, but 2000 did.",
-   "q": "Will 2100 have a 29 February?",
-   "a": "No — it's a century year not divisible by 400.",
-   "edition": "2026-12-08-am",
-   "order": 28,
-   "id": "2026-12-08-am-028"
-  },
-  {
-   "topic": "ai",
-   "kind": "news",
-   "title": "Ai2 releases Molmo 3",
-   "body": "The Allen Institute for AI (Ai2) released Molmo 3, a new family of open vision-language models in 4-billion and 8-billion-parameter sizes — small enough for researchers to run and study on modest hardware.",
-   "source": {
-    "name": "NoCode.MBA AI release tracker, December 2026",
-    "url": "https://www.nocode.mba/ai-release-tracker/2026/12"
-   },
-   "edition": "2026-12-08-am",
-   "order": 27,
-   "id": "2026-12-08-am-027"
-  },
-  {
-   "topic": "chess",
-   "kind": "idea",
-   "title": "In rook endings, activity first",
-   "body": "A rook that attacks and cuts off the enemy king is often worth more than an extra pawn guarded by a passive rook. Strong players will happily give a pawn to free their rook. When choosing a move in a rook ending, first ask: which move makes my rook busier?",
-   "hook": "Wonder: is there a job in your week where an 'active rook' would beat an extra pawn?",
-   "edition": "2026-12-08-am",
-   "order": 26,
-   "id": "2026-12-08-am-026"
-  },
-  {
-   "topic": "wisdom",
-   "kind": "quote",
-   "title": "Effort pays its wages",
-   "body": "Even where fortune does not grant the goal, effort still pays the wages of the work it took.",
-   "who": "Thirukkural 619 (own rendering)",
-   "edition": "2026-12-08-am",
-   "order": 25,
-   "id": "2026-12-08-am-025"
-  },
-  {
-   "topic": "craft",
-   "kind": "idea",
-   "title": "Head-of-line blocking",
-   "body": "When things share one queue, a slow item at the front holds up everything behind it. HTTP/2 lets many requests share one connection, but over TCP a single lost packet still stalls them all. HTTP/3 runs over QUIC, where each stream is delivered on its own, so one loss only delays its own stream.",
-   "q": "Why does HTTP/3 suffer less from head-of-line blocking than HTTP/2?",
-   "a": "It runs over QUIC, which delivers each stream independently, so a lost packet only delays its own stream.",
-   "edition": "2026-12-08-am",
-   "order": 24,
-   "id": "2026-12-08-am-024"
-  },
-  {
-   "topic": "space",
-   "kind": "fact",
-   "title": "Why infrared sees through dust",
-   "body": "Cosmic dust grains scatter short, blue wavelengths much more than long ones. Infrared light, with its longer wavelengths, slips past more easily. That's why telescopes like Webb and Roman, which see in infrared, can peer into dusty star nurseries and toward the crowded centre of our galaxy.",
-   "hook": "Wonder: what would the night sky look like if your eyes saw in infrared?",
-   "edition": "2026-12-08-am",
-   "order": 23,
-   "id": "2026-12-08-am-023"
-  },
-  {
-   "topic": "computing",
-   "kind": "fact",
-   "title": "ALGOL 60 and Backus–Naur Form",
-   "body": "The 1960 ALGOL 60 report, edited by Peter Naur, described the language's grammar with a precise notation John Backus had introduced a year earlier. Donald Knuth later suggested calling it Backus–Naur Form. Grammars for many languages since — and plenty of protocol specs — are still written in BNF style.",
-   "q": "What notation for writing grammars came out of the ALGOL 60 work?",
-   "a": "Backus–Naur Form (BNF).",
-   "edition": "2026-12-08-am",
-   "order": 22,
-   "id": "2026-12-08-am-022"
-  },
-  {
-   "topic": "adhd",
-   "kind": "tip",
-   "title": "Turn instructions into a numbered list first",
-   "body": "A paragraph of instructions asks your working memory to hold everything at once. Before starting, rewrite it as numbered steps, one action per line. Then you only ever need to look at the next number, and a tick tells you exactly where to pick up after an interruption.",
-   "edition": "2026-12-08-am",
-   "order": 21,
-   "id": "2026-12-08-am-021"
-  },
-  {
-   "topic": "history",
-   "kind": "fact",
-   "title": "Aathichoodi, the alphabet of good conduct",
-   "body": "Aathichoodi, traditionally attributed to the poet Avvaiyar, is a set of very short Tamil maxims arranged in the order of the Tamil alphabet. It begins 'Aṟam seya virumbu' — 'desire to do good'. Generations of Tamil children have learned their letters and their manners from it at the same time.",
-   "hook": "Wonder: which single line would you put first in an alphabet of advice?",
-   "edition": "2026-12-08-am",
-   "order": 20,
-   "id": "2026-12-08-am-020"
-  },
-  {
-   "topic": "mind",
-   "kind": "idea",
-   "title": "Hick's law: more choices, slower choosing",
-   "body": "In the early 1950s William Hick and Ray Hyman found that the time to choose grows with the logarithm of the number of options. Doubling the choices doesn't double the time — it adds a roughly fixed step. That's why short menus feel fast, and why grouping options into a few categories helps.",
-   "q": "How does decision time grow as the number of options grows, per Hick's law?",
-   "a": "Logarithmically — each doubling adds about the same extra time.",
-   "edition": "2026-12-08-am",
-   "order": 19,
-   "id": "2026-12-08-am-019"
-  },
-  {
-   "topic": "ai",
-   "kind": "tip",
-   "title": "Ask the agent to quote what it relied on",
-   "body": "When an agent summarises a document or a codebase, ask it to quote the exact line or file behind each claim. Claims it can point to are easy to check; claims it can't point to are the ones worth a second look.",
-   "edition": "2026-12-08-am",
-   "order": 18,
-   "id": "2026-12-08-am-018"
-  },
-  {
-   "topic": "writing",
-   "kind": "story",
-   "title": "The borrowed pixel",
-   "body": "Meena's grandfather picked one pixel in the new telescope picture and said it was his. On the screen it was just a speck of grey-blue. 'There might be a thousand suns in there,' he said, satisfied. Every evening after that he asked her to zoom in, and every evening the speck was still his, and still faint, and still enough.",
-   "who": "Original",
-   "edition": "2026-12-08-am",
-   "order": 17,
-   "id": "2026-12-08-am-017"
-  },
-  {
-   "topic": "facts",
-   "kind": "fact",
-   "title": "A starfish has no brain and no blood",
-   "body": "Starfish (sea stars) have a ring of nerves instead of a brain, and instead of blood they move filtered seawater through a network of canals to power hundreds of tiny tube feet. Many can regrow a lost arm.",
-   "q": "What do sea stars use instead of blood?",
-   "a": "Seawater, pumped through a water vascular system.",
-   "edition": "2026-12-08-am",
-   "order": 16,
-   "id": "2026-12-08-am-016"
-  },
-  {
-   "topic": "craft",
-   "kind": "idea",
-   "title": "Snowflake IDs: unique and roughly in order",
-   "body": "Twitter's Snowflake (2010) generates 64-bit IDs without a central counter: 41 bits of milliseconds since an epoch, 10 bits of machine ID, and a 12-bit sequence for IDs made in the same millisecond. Each machine works alone, yet the IDs sort roughly by creation time — handy for database indexes.",
-   "hook": "Wonder: what happens if a machine's clock jumps backwards?",
-   "edition": "2026-12-08-am",
-   "order": 15,
-   "id": "2026-12-08-am-015"
-  },
-  {
-   "topic": "space",
-   "kind": "news",
-   "title": "300 million stars, and a starlight blocker",
-   "body": "Among Roman's first images is a mosaic of the Milky Way's core stitched from 28 fields of view and holding around 300 million stars. Roman also showed a short coronagraph movie of the star Beta Carinae, 113 light-years away: the instrument hides the star's glare so faint planets nearby could one day be seen. Full science operations are expected by early 2027.",
-   "q": "What is a coronagraph for?",
-   "a": "Blocking a star's glare so dim things beside it, like planets, can be seen.",
-   "source": {
-    "name": "SpacePolicyOnline",
-    "url": "https://spacepolicyonline.com/news/nasa-rejoices-in-first-images-from-roman-space-telescope/"
-   },
-   "edition": "2026-12-08-am",
-   "order": 14,
-   "id": "2026-12-08-am-014"
-  },
-  {
-   "topic": "chess",
-   "kind": "idea",
-   "title": "Threefold repetition",
-   "body": "If the same position appears three times — same player to move, same castling and en passant rights — a player can claim a draw. The repeats don't have to be in a row. Since 2014 FIDE rules also make a fivefold repetition an automatic draw, even if nobody claims it.",
-   "q": "Do the three repetitions need to happen on consecutive moves?",
-   "a": "No — any three occurrences of the same position (same side to move, same rights) count.",
-   "edition": "2026-12-08-am",
-   "order": 13,
-   "id": "2026-12-08-am-013"
   }
  ]
 }
