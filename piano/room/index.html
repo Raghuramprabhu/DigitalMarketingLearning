@@ -16,7 +16,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@500;700&family=Fraunces:opsz,wght@9..144,600&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="room.css?v=20261223f">
+  <link rel="stylesheet" href="room.css?v=20261223g">
 </head>
 <body data-fam="piano">
 <div class="app">
@@ -45,7 +45,7 @@
       <span class="w">Keys</span>
       <button type="button" id="wide" aria-label="Fewer keys, wider">+</button>
     </span>
-    <button type="button" class="tool" id="hum" aria-pressed="false">Hum</button>
+    <button type="button" class="tool" id="hum" aria-pressed="false">Tune</button>
     <button type="button" class="tool" id="beat" aria-pressed="false" aria-haspopup="dialog">Beat</button>
     <button type="button" class="tool" id="pitch" aria-expanded="false" aria-controls="pitchBar">Pitch</button>
     <button type="button" class="tool" id="sustain" aria-pressed="false">Sustain</button>
@@ -117,26 +117,40 @@
 </dialog>
 
 <dialog id="tuneDlg" aria-labelledby="tuneTitle">
-  <header><h2 id="tuneTitle">Hum a tune</h2><button type="button" class="icon" id="closeTune" aria-label="Close"><svg viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18"/></svg></button></header>
+  <header><h2 id="tuneTitle">Your tune</h2><button type="button" class="icon" id="closeTune" aria-label="Close"><svg viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18"/></svg></button></header>
+  <button type="button" class="btn just" id="tJust">Use what I just played</button>
   <div class="f2 src">
-    <button type="button" class="btn" id="tHum"><svg viewBox="0 0 24 24"><rect x="9" y="3" width="6" height="11" rx="3"/><path d="M5 11a7 7 0 0 0 14 0M12 18v3"/></svg><span>Hum</span></button>
+    <button type="button" class="btn ghost" id="tHum"><svg viewBox="0 0 24 24"><rect x="9" y="3" width="6" height="11" rx="3"/><path d="M5 11a7 7 0 0 0 14 0M12 18v3"/></svg><span>Hum</span></button>
     <label class="btn ghost" id="tPickLab"><input type="file" id="tFile" accept="audio/*,.mp3,.m4a,.wav,.aac,.ogg,video/mp4"><span>Choose a file</span></label>
   </div>
   <div class="level" id="tLevelBox" hidden><i id="tLevel"></i></div>
-  <p class="heard"><b id="tSay" role="status">Hum, whistle or sing up to a minute, or choose a short clip. The keyboard will play it back.</b> <button type="button" class="link" id="tCancel" hidden>Stop</button></p>
+  <p class="heard"><b id="tSay" role="status">Play something on the keys, hum it, or choose a short clip. Then I can suggest chords for it.</b> <button type="button" class="link" id="tCancel" hidden>Stop</button></p>
   <p class="samp" id="tSampleRow"><button type="button" class="link" id="tSample">Try a sample: Jingle Bells</button> <a class="link" href="samples/jingle-bells.mp3" download="Jingle Bells solo test.mp3">Download it</a></p>
   <div class="fld" id="tKindBox" hidden><span>What should I listen for?</span>
     <div class="tabs" id="tKind" role="group"><button type="button" data-v="voice">One voice</button><button type="button" data-v="melody">Song: tune only</button><button type="button" data-v="all">Song: all notes</button></div></div>
   <label class="fld" id="tFromBox" hidden><span id="tFromLab"></span><input type="range" id="tFrom" min="0" max="10" value="0"></label>
   <div id="tResult" hidden>
     <canvas id="tRoll" aria-label="The notes found, low to high and left to right"></canvas>
-    <div class="acts2"><button type="button" class="btn" id="tPlay">Play it on the keyboard</button><button type="button" class="tool" id="tOrig">Hear the original</button><button type="button" class="tool" id="tSave">Save</button></div>
+    <div class="fld"><span>Chords underneath</span><div class="chips moods" id="cMood" role="group" aria-label="Chord mood"></div></div>
+    <div id="cBox" hidden>
+      <p class="hint" id="cHint"></p>
+      <div class="cstrip" id="cStrip"></div>
+      <div id="cAlt" hidden><p class="hint" id="cAltLab"></p><div class="chips" id="cAlts"></div></div>
+      <div class="acts2"><button type="button" class="tool" id="cAgain">Another version</button></div>
+      <div class="f2">
+        <label class="fld"><span>Chords change</span><select id="cPace"><option value="3.6">Rarely</option><option value="2" selected>Normally</option><option value="1.1">Often</option></select></label>
+        <label class="fld"><span>Key</span><select id="cKey"></select></label>
+        <label class="fld"><span>Chord sound</span><select id="cSound"><option value="keys">Soft keys</option><option value="strings">Strings</option></select></label>
+        <label class="fld"><span>Chord volume</span><input type="range" id="cVol" min="0" max="100" value="45"></label>
+      </div>
+    </div>
+    <div class="acts2 go"><button type="button" class="btn" id="tPlay">Play it on the keyboard</button><button type="button" class="tool" id="tOrig">Hear the original</button><button type="button" class="tool" id="tSave">Save</button></div>
     <div class="f2">
-      <label class="fld"><span>Fewer notes … more detail</span><input type="range" id="tDetail" min="0" max="100" value="50"></label>
+      <label class="fld" id="tDetailBox"><span>Fewer notes … more detail</span><input type="range" id="tDetail" min="0" max="100" value="50"></label>
       <label class="fld"><span id="tSpeedLab">Speed 100%</span><input type="range" id="tSpeed" min="40" max="200" value="100" step="5"></label>
     </div>
     <div class="along octrow"><b>Octave</b><span class="seg"><button type="button" id="tDown" aria-label="One octave lower">−</button><button type="button" id="tUp" aria-label="One octave higher">+</button></span></div>
-    <label class="along"><input type="checkbox" id="tUnder"><span><b>Play the original softly underneath</b><small>Hear whether the keyboard keeps pace. Works at 100% speed; not included in recordings.</small></span></label>
+    <label class="along" id="tUnderBox"><input type="checkbox" id="tUnder"><span><b>Play the original softly underneath</b><small>Hear whether the keyboard keeps pace. Works at 100% speed; not included in recordings.</small></span></label>
     <label class="along" id="tTidyBox"><input type="checkbox" id="tTidy"><span><b>Tidy to one scale</b><small>Pulls doubtful notes towards the scale I hear in your tune.</small></span></label>
   </div>
   <div class="sep" id="tSavedBox" hidden><b>Saved tunes</b><ul id="tList"></ul></div>
@@ -150,12 +164,13 @@
   <p class="fine" id="fine"></p>
 </dialog>
 
-<script src="../engine.js?v=20261223f"></script>
-<script src="voices.js?v=20261223f"></script>
-<script src="band.js?v=20261223f"></script>
-<script src="bandui.js?v=20261223f"></script>
-<script src="tune.js?v=20261223f"></script>
-<script src="room.js?v=20261223f"></script>
-<script src="../clip.js?v=20261223f"></script>
+<script src="../engine.js?v=20261223g"></script>
+<script src="voices.js?v=20261223g"></script>
+<script src="band.js?v=20261223g"></script>
+<script src="bandui.js?v=20261223g"></script>
+<script src="chords.js?v=20261223g"></script>
+<script src="tune.js?v=20261223g"></script>
+<script src="room.js?v=20261223g"></script>
+<script src="../clip.js?v=20261223g"></script>
 </body>
 </html>

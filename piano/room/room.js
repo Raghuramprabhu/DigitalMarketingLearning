@@ -48,7 +48,9 @@
     tune = window.RoomTune({
       ac: ac, store: store, wake: wake, quiet: allOff, bandStop: function () { band.stop(); }, accent: function () { return accent; },
       session: function (t) { if (!t) setSession(); else try { if (session) session.type = t; } catch (e) { } },
+      out: PS.master, cents: shift, hint: function (keys, name) { hints = {}; if (keys) keys.forEach(function (m) { hints[m] = 1; }); hintName = keys ? name : ''; hintSig++; dirty = true; },
       on: function (m, v) { noteOn(m, v, stacked() && AT[m] >= pos + vis ? 7 : 0); }, off: noteOff,
+      fits: function (lo, hi) { return AT[hi] + 1 - AT[lo] <= span(); },
       show: function (m, r) { // slide the keyboard only when the coming notes would fall outside it
         var p = glideTo === null ? pos : glideTo, a = AT[r[0]], b = AT[r[1]] + 1; if (a >= p && b <= p + span()) return;
         glide(b - a <= span() ? (a + b) / 2 - span() / 2 : AT[m] - span() / 2);
@@ -84,7 +86,7 @@
     var v = V.play(inst.id, m, vel, undefined, shift()) || PS.INSTR.piano(m + semi, PS.freq(m + semi + fineC / 100), vel, ac.currentTime); // second half: only before the first note is calculated
     lastNote = performance.now();
     if (session && along && !store.get('told', '')) { store.set('told', '1'); toast('No sound? Turn off silent mode on your iPhone.', 5000); }
-    var rec = { m: m, v: v, held: true }; voices.push(rec); down[m] = rec; band.hear(m);
+    var rec = { m: m, v: v, held: true }; voices.push(rec); down[m] = rec; band.hear(m); tune.mark(m, vel);
     if (voices.length > 28) { var old = voices.shift(); old.v.kill(ac.currentTime); if (ringing[old.m] === old) delete ringing[old.m]; }
     ribbons.push({ m: m, t0: now(), t1: 0, c: accent, off: off || 0 }); if (ribbons.length > 240) ribbons.shift();
     dirty = true;
@@ -92,7 +94,7 @@
   function cut(m) { if (ringing[m]) { ringing[m].v.kill(ac.currentTime); drop(ringing[m]); delete ringing[m]; } }
   function drop(r) { var i = voices.indexOf(r); if (i >= 0) voices.splice(i, 1); }
   function noteOff(m) {
-    var r = down[m]; if (!r) return; delete down[m]; band.unhear(m); dirty = true;
+    var r = down[m]; if (!r) return; delete down[m]; band.unhear(m); tune.unmark(m); dirty = true;
     for (var i = ribbons.length - 1; i >= 0; i--) if (ribbons[i].m === m && !ribbons[i].t1) { ribbons[i].t1 = now(); break; }
     if (sustain) ringing[m] = r; else { r.v.release(ac.currentTime); drop(r); }
   }
@@ -152,6 +154,7 @@
   function rr(x, y, w, h, r) { r = Math.max(0, Math.min(r, w / 2, h / 2)); g.beginPath(); g.moveTo(x + r, y); g.arcTo(x + w, y, x + w, y + h, r); g.arcTo(x + w, y + h, x, y + h, r); g.arcTo(x, y + h, x, y, r); g.arcTo(x, y, x + w, y, r); g.closePath(); }
   function roundBottom(x, y, w, h, r) { g.beginPath(); g.moveTo(x, y); g.lineTo(x + w, y); g.arcTo(x + w, y + h, x, y + h, r); g.arcTo(x, y + h, x, y, r); g.closePath(); }
   var layer = document.createElement('canvas'), layerG = layer.getContext('2d'), layerSig = '', fontsIn = 0;
+  var hints = {}, hintName = '', hintSig = 0; // the suggested chord, shown on the keys
   var SPEED = 90; // ribbon px per second
 
   function draw(t) {
@@ -188,8 +191,10 @@
       g.textAlign = 'right'; g.fillStyle = '#1f1a16'; g.font = '600 ' + (small ? 20 : 32) + 'px Fraunces, Georgia, serif'; g.fillText(chord(held), W - 14, L.top + (small ? 18 : 28));
     }
 
+    if (hintName) { g.textAlign = 'center'; g.fillStyle = hintInk(); g.font = '600 ' + (small ? 20 : 30) + 'px Fraunces, Georgia, serif'; g.fillText(hintName, W * .62, L.top + (small ? 18 : 28)); }
+
     // keys and slider only change when you press or slide, so keep a picture of them and reuse it while ribbons move
-    var sig = [pos, vis, cv.width, cv.height, L.keyY, naming, accent, fontsIn, held, Object.keys(ringing)].join('|');
+    var sig = [pos, vis, cv.width, cv.height, L.keyY, naming, accent, fontsIn, held, Object.keys(ringing), hintSig].join('|');
     if (sig !== layerSig) {
       layerSig = sig; if (layer.width !== cv.width || layer.height !== cv.height) { layer.width = cv.width; layer.height = cv.height; }
       var main = g; g = layerG; g.setTransform(L.dpr, 0, 0, L.dpr, 0, 0); g.clearRect(0, 0, W, L.H);
@@ -208,6 +213,8 @@
       g.fillStyle = '#fff'; g.fill();
       if (on || rg) { g.globalAlpha = on ? .3 : .12; g.fillStyle = accent; g.fill(); g.globalAlpha = 1; }
       g.strokeStyle = '#cdbfa8'; g.lineWidth = 1; g.stroke();
+      if (hints[m] && !on) { g.globalAlpha = .3; g.fillStyle = hintInk(); g.fill(); g.globalAlpha = 1; }
+      if (hints[m]) { g.beginPath(); g.arc(x + ww / 2, y + L.keyH * .72, Math.min(8, ww * .2), 0, 7); g.fillStyle = hintInk(); g.fill(); roundBottom(x + .5, y, ww - 1, L.keyH - 2, Math.min(8, ww * .16)); }
       if (!on) { g.fillStyle = 'rgba(120,95,60,.13)'; g.fillRect(x + 1.5, H - 9, ww - 3, 5); }
       if (naming !== 'off' && ww > 17) {
         var c = m % 12 === 0; g.textAlign = 'center';
@@ -221,11 +228,13 @@
       x = X(i + 1, off) - bw / 2; on = down[m]; rg = ringing[m];
       roundBottom(x, y, bw, bh, Math.min(6, bw * .18)); g.fillStyle = on ? accent : '#26211d'; g.fill();
       if (!on) { roundBottom(x + bw * .14, y, bw * .72, bh * .9, Math.min(5, bw * .14)); g.fillStyle = rg ? accent : '#3b342e'; g.fill(); }
+      if (hints[m]) { g.beginPath(); g.arc(x + bw / 2, y + bh * .78, Math.min(7, bw * .26), 0, 7); g.fillStyle = on ? '#fff' : '#f0a92e'; g.fill(); }
       if (naming === 'sargam' && ww > 30) { g.textAlign = 'center'; g.fillStyle = '#fff'; g.font = '500 ' + clamp(ww * .26, 9, 13) + 'px "DM Sans", system-ui, sans-serif'; g.fillText(SARGAM[m % 12], x + bw / 2, y + bh - 12); }
     }
     g.fillStyle = accent; g.fillRect(0, y - 3, W, 3); // the felt strip
   }
 
+  function hintInk() { return body.dataset.fam === 'reeds' ? '#0b6b82' : '#b8720a'; }
   function drawSlider() { // all 88 keys in miniature; the frame is what you see below
     var x0 = L.stripX, y = L.stripY, h = L.stripH, u = L.stripW / N, i;
     g.save(); rr(x0, y, L.stripW, h, 7); g.clip();
