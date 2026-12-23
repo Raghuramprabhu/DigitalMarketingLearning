@@ -4,7 +4,7 @@
    come straight from Lichess or Chess.com, progress stays on this device.
    ===================================================================== */
 import { Chess } from '../vendor/chess.js';
-import { createStage, CALM } from './stage.js?v=2';
+import { createStage, CALM } from './stage.js?v=3';
 import { TALES, ORDER } from './tales.js?v=2';
 
 const Q = window.GRAIN, $ = s => document.querySelector(s), top = $('#top'), sky = $('#say'), tray = $('#tray'), stage = createStage($('#scene'));
@@ -86,15 +86,15 @@ async function shelf() {
 async function home() {
   G = null; reel++; top.classList.remove('on'); stage.setLand('india'); stage.rain(false); stage.setLevel(0); stage.king.lean(0); const d = pick(Q.mid.filter(q => side(q) === 'w')); stage.setPosition(d.fen, 'w', false); stage.go('far', 1600);
   say('<h1><span>One</span><span>Grain</span></h1>');
-  show(`<p class="ask" style="margin-bottom:12px">Sit across from a king. Find the move, and he <b>doubles your rice</b>. Win three squares, and he <b>tells you how the story ends</b>.</p><button type="button" class="slab" data-k="sit">Take your seat</button><div class="links"><button type="button" class="plain" data-k="tales">Tales</button><button type="button" class="plain" data-k="snd">${M.snd ? 'Sound is on' : 'Turn the sound on'}</button></div>`);
-  for (; ;) { const k = await press(); if (k === 'snd') { M.snd = !M.snd; save(); Snd.wake(); Snd.drum(); Snd.drum(.2); tray.querySelector('[data-k=snd]').textContent = M.snd ? 'Sound is on' : 'Turn the sound on'; continue; } if (k === 'tales') { await shelf(); return home(); } return seat(); }
+  show(`<p class="ask" style="margin-bottom:12px">Sit across from a king. Find the move, and he <b>doubles your rice</b>. Win three squares, and he <b>tells you how the story ends</b>.</p><button type="button" class="slab" data-k="sit">Take your seat</button><div class="links"><button type="button" class="plain" data-k="tales">Tales</button><a class="plain" href="../weigh/">My rating</a><button type="button" class="plain" data-k="snd">${M.snd ? 'Sound is on' : 'Sound is off'}</button></div>`);
+  for (; ;) { const k = await press(); if (k === 'snd') { M.snd = !M.snd; save(); Snd.wake(); Snd.drum(); Snd.drum(.2); tray.querySelector('[data-k=snd]').textContent = M.snd ? 'Sound is on' : 'Sound is off'; continue; } if (k === 'tales') { await shelf(); return home(); } return seat(); }
 }
 async function seat(note) {
   hush(); hide(); Snd.wood(); stage.go('seat', 2100); await wait(1500); const known = M.lvl > 0;
   const modes = () => `<div class="modes"><button type="button" data-k="mid" aria-pressed="${M.mode === 'mid'}">Middlegame<small>Look first, then choose</small></button><button type="button" data-k="puz" aria-pressed="${M.mode === 'puz'}">Puzzles<small>Straight to the move</small></button></div>`;
   let change = !known;
   for (; ;) {
-    say(change ? '<h2 class="sm">How strong are you?</h2>' : `<h2 class="sm">The king is waiting.</h2><p class="sub">${M.via ? `The ladder is set to your ${M.via} rating.` : 'The ladder is set to your level.'}</p>`);
+    say(change ? '<h2 class="sm">How strong are you?</h2>' : `<h2 class="sm">The king is waiting.</h2><p class="sub">${M.via === 'weighing' ? 'The ladder is set to your weighing.' : M.via ? `The ladder is set to your ${M.via} rating.` : 'The ladder is set to your level.'}</p>`);
     show(modes() + (note ? `<p class="lab" role="alert">${note}</p>` : '') + (change ? `<button type="button" class="slab" data-k="li">Log in with Lichess</button><form class="who"><input id="cc" autocomplete="off" autocapitalize="none" autocorrect="off" spellcheck="false" placeholder="Chess.com username" aria-label="Chess.com username"><button type="button" data-k="cc">Go</button></form><p class="lab">Or just tell the king</p><div class="four three" style="margin:0 0 8px"><button type="button" class="tile" data-k="l1" style="--i:0">New</button><button type="button" class="tile" data-k="l2" style="--i:1">Club</button><button type="button" class="tile" data-k="l3" style="--i:2">Strong</button></div>` : '<button type="button" class="slab" data-k="go">Start with one grain</button><button type="button" class="plain" data-k="ch">Change my level</button>'));
     const f = tray.querySelector('form'); if (f) f.onsubmit = e => { e.preventDefault(); tray.querySelector('[data-k=cc]').click(); }; const k = await press(); note = '';
     if (k === 'mid' || k === 'puz') { M.mode = k; save(); continue; } if (k === 'ch') { change = true; continue; }

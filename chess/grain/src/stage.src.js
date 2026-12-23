@@ -150,6 +150,24 @@ export function createStage(canvas, base = './') {
     for (const p in props) props[p].visible = false; if (L.props) { if (!props[k]) { const g = props[k] = new Group(); L.props(g); scene.add(g); } props[k].visible = true; } hot = performance.now() + 900;
   }
 
+  /* ---- the balance: used by The Weighing ---- */
+  let bal = null, tilt = 0, tiltV = 0, tiltTo = 0; const stone = { m: null, c: null, t: null };
+  function buildScale() {
+    bal = new Group(); const br = lac(0xd9a11a, { metalness: .35, roughness: .24 }), rd = lac(RED), f = lm(0x8a5f0c); bal.position.set(0, -.1, -5.5); scene.add(bal);
+    add(lathe([[0, 0], [1.05, 0], [1.1, .1], [.8, .22], [.34, .34], [.16, .6], [.13, 1.5], [.2, 1.62], [.12, 1.75], [.12, 2.1], [0, 2.1]]), br, 0, 0, 0, bal); const beam = new Group(); beam.position.y = 2.02; bal.add(beam); bal.beam = beam;
+    const cv = new CatmullRomCurve3([[-2.5, .1], [-1.7, .02], [-.7, .16], [0, .2], [.7, .16], [1.7, .02], [2.5, .1]].map(([x, y]) => new Vector3(x, y, 0))); add(new TubeGeometry(cv, 40, .085, 10), br, 0, 0, 0, beam); add(new SphereGeometry(.2, 20, 14), rd, 0, .2, 0, beam); add(new ConeGeometry(.07, .8, 10), rd, 0, .66, 0, beam);
+    bal.pans = [-1, 1].map(q => { const g = new Group(); add(lathe([[0, 0], [.6, .03], [.95, .16], [1.02, .3], [.97, .3], [.9, .2], [.56, .08], [0, .05]]), br, 0, -1.55, 0, g); for (let i = 0; i < 3; i++) { const a = i / 3 * 6.283 + .5, x = Math.sin(a) * .97, z = Math.cos(a) * .97, L = Math.hypot(.97, 1.3), c = add(new CylinderGeometry(.018, .018, L, 5), f, x / 2, -.6, z / 2, g, false); c.quaternion.setFromUnitVectors(new Vector3(0, 1, 0), new Vector3(-x, 1.3, -z).normalize()); } g.q = q; bal.add(g); return g; });
+    const me = new Group(); [face.w, side.w].length; const pw = new Mesh(geos.wP, [face.w, side.w]); pw.castShadow = true; pw.scale.setScalar(1.35); pw.position.set(0, -.86, -.1); me.add(pw); bal.pans[0].add(me); bal.me = me;
+    const w = new Group(); add(lathe([[0, 0], [.6, 0], [.64, .06], [.6, .92], [.52, 1], [.2, 1.02], [.2, 1.12], [.27, 1.24], [.2, 1.38], [0, 1.42]], 40), lac(INK), 0, 0, 0, w); const c = document.createElement('canvas'); c.width = 256; c.height = 128; stone.c = c; stone.t = new CanvasTexture(c); stone.t.colorSpace = SRGBColorSpace; const lb = new Mesh(new CylinderGeometry(.635, .655, .5, 24, 1, true, -.85, 1.7), new MeshBasicMaterial({ map: stone.t, transparent: true })); lb.position.y = .48; w.add(lb); w.position.y = -1.5; w.visible = false; bal.pans[1].add(w); stone.m = w;
+  }
+  const scale = {
+    show(v) { if (v && !bal) buildScale(); if (bal) bal.visible = v; hot = performance.now() + 500; },
+    piece(t) { const m = bal.me.children[0]; m.geometry = geos['w' + t]; },
+    weigh(n) { const g = stone.c.getContext('2d'); g.clearRect(0, 0, 256, 128); g.fillStyle = '#fff'; g.font = '800 92px Anek, sans-serif'; g.textAlign = 'center'; g.textBaseline = 'middle'; g.fillText(n, 128, 70); stone.t.needsUpdate = true; const w = stone.m; w.visible = true; return tw(520, t => { w.position.y = -1.5 + 6 * (1 - t); }, ease.in).then(() => { tiltV -= .5; hot = performance.now() + 1600; }); },
+    lift() { const w = stone.m; return tw(420, t => { w.position.y = -1.5 + 7 * t; }, ease.in).then(() => { w.visible = false; }); },
+    tip(v) { tiltTo = v; hot = performance.now() + 2600; if (CALM) tilt = v; }
+  };
+
   /* ---- rice ---- */
   const riceMat = (() => { const c = document.createElement('canvas'); c.width = c.height = 512; const g = c.getContext('2d'); g.fillStyle = '#c5ccd8'; g.fillRect(0, 0, 512, 512); for (let i = 0; i < 5200; i++) { const x = rnd(512), y = rnd(512), a = rnd(3.2), k = i / 5200; g.save(); g.translate(x, y); g.rotate(a); g.fillStyle = `rgb(${Math.round(190 + 65 * k)},${Math.round(196 + 59 * k)},${Math.round(208 + 46 * k)})`; g.beginPath(); g.ellipse(0, 0, 9, 3, 0, 0, 7); g.fill(); g.restore(); } const t = new CanvasTexture(c); t.colorSpace = SRGBColorSpace; t.wrapS = t.wrapT = RepeatWrapping; t.repeat.set(5, 2); t.anisotropy = 8; const b = t.clone(); b.colorSpace = ''; return new MeshStandardMaterial({ map: t, bumpMap: b, bumpScale: 2.4, roughness: .8 }); })();
   const heapG = (() => { const g = lathe([[1, 0], [.93, .05], [.74, .2], [.52, .43], [.32, .68], [.16, .88], [.06, .97], [0, 1]], 56), p = g.attributes.position; for (let i = 0; i < p.count; i++) { const x = p.getX(i), z = p.getZ(i), n = 1 + .06 * Math.sin(x * 9 + z * 5) + .05 * Math.sin(z * 13 - x * 4); p.setX(i, x * n); p.setZ(i, z * n); } g.computeVertexNormals(); return g; })();
@@ -173,6 +191,7 @@ export function createStage(canvas, base = './') {
     if (n === 'seat') return { az: 0, pol: 1.24, d: tall ? 16.5 : 12.5, tx: 0, ty: 1.5, tz: -5, fov: tall ? 56 : 46, dy: tall ? -HH * .05 : 0 };
     if (n === 'duel') return { az: -.16, pol: 1.34, d: tall ? 13.8 : 11, tx: 0, ty: 1.5, tz: -4.6, fov: tall ? 54 : 46, dy: tall ? -HH * .05 : 0 };
     if (n === 'rice') return { az: .28, pol: 1.27, d: tall ? 14 : 11, tx: 0, ty: 1.8, tz: -7, fov: tall ? 58 : 46, dy: 0 };
+    if (n === 'scale') return { az: .1, pol: 1.2, d: tall ? 13.6 : 11, tx: 0, ty: 1.5, tz: -5.4, fov: tall ? 50 : 42, dy: tall ? -HH * .035 : 0 };
     if (n === 'tale') return { az: -.2, pol: 1.4, d: tall ? 21 : 17, tx: 0, ty: 3.6, tz: -9, fov: tall ? 56 : 46, dy: tall ? HH * .1 : 0 };
     return { az: -.5, pol: 1.13, d: tall ? 40 : 32, tx: 0, ty: 3.6, tz: -12, fov: tall ? 54 : 44, dy: tall ? HH * .01 : 0 }; // land
   }
@@ -202,12 +221,13 @@ export function createStage(canvas, base = './') {
     (marks.hint || []).forEach(m => { m.material.opacity = .55 + .4 * Math.sin(n / 190); });
     blink -= dt; const bl = blink < .12 ? .12 : 1; if (blink < 0) blink = rnd(5, 2); lids.forEach(l => { if (l.bx != null) { l.position.x = l.bx + look[0] * .1; l.position.y = 1.45 + look[1] * .09; l.scale.y = bl; } else l.position.y = 1.92 + kingLean * -.14 + kingNod * .12; });
     king.rotation.x = kingLean * .16; headG.rotation.set(kingLean * .16 + Math.sin(n / 1500) * .02 + kingNod * .3, Math.sin(n / 2300) * .06, Math.sin(n / 1900) * .025); king.position.y = KY + Math.sin(n / 1700) * .03; stool.visible = C.pol > .5;
+    if (bal && bal.visible) { tiltV += ((tiltTo - tilt) * 46 - tiltV * 3.6) * dt; tilt += tiltV * dt; tilt = Math.max(-.42, Math.min(.42, tilt)); bal.beam.rotation.z = tilt; bal.pans.forEach(p => { p.position.set(p.q * 2.5 * Math.cos(tilt), 2.12 + p.q * 2.5 * Math.sin(tilt), 0); p.rotation.z = -tiltV * .09; }); }
     shake *= Math.pow(.004, dt); const sx = shake > .002 ? rnd(shake, -shake) : 0, sy = shake > .002 ? rnd(shake, -shake) : 0, idle = view === 'far' || view === 'land' || view === 'tale' ? Math.sin(n / 6000) * .13 : view === 'think' || view === 'swap' ? 0 : Math.sin(n / 5200) * .03, az = C.az + (CALM ? 0 : idle);
     cam.fov = C.fov; cam.position.set(C.tx + C.d * Math.sin(C.pol) * Math.sin(az) + sx, C.ty + C.d * Math.cos(C.pol) + sy, C.tz + C.d * Math.sin(C.pol) * Math.cos(az)); cam.lookAt(C.tx, C.ty, C.tz); cam.setViewOffset(W, HH, 0, C.dy, W, HH); cam.updateProjectionMatrix(); R.render(scene, cam);
   }
   resize(); snap('far'); requestAnimationFrame(frame);
   return Object.assign(api, {
-    setLand, land: () => land, setPosition, move, mark, arrow, ghost: setGhost, shock, hop, wob, code, go, snap, pour, burst, rain, riceTo, setLevel, screenOf, tw, setInsets(i) { const ch = Math.abs(i.bottom - insets.bottom) > 4 || i.top !== insets.top; insets = i; if (ch && view === 'think' && !moving) go('think', 380, ease.out); }, view: () => view,
+    setLand, land: () => land, scale, setPosition, move, mark, arrow, ghost: setGhost, shock, hop, wob, code, go, snap, pour, burst, rain, riceTo, setLevel, screenOf, tw, setInsets(i) { const ch = Math.abs(i.bottom - insets.bottom) > 4 || i.top !== insets.top; insets = i; if (ch && view === 'think' && !moving) go('think', 380, ease.out); }, view: () => view,
     king: { lean: (v, ms = 700) => { const a = kingLean; return tw(ms, t => { kingLean = lerp(a, v, t); }, ease.io); }, nod: () => tw(900, t => { kingNod = Math.sin(t * Math.PI * 2) * (1 - t); }, ease.lin), look: (x, y, ms = 500) => { const a = look; return tw(ms, t => { look = [lerp(a[0], x, t), lerp(a[1], y, t)]; }); } }, pause: v => { paused = v; }
   });
 }
