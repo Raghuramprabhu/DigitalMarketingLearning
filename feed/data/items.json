@@ -1,6 +1,343 @@
 {
- "updated": "2026-12-23T17:20:30+00:00",
+ "updated": "2026-12-24T02:18:27+00:00",
  "items": [
+  {
+   "topic": "mind",
+   "kind": "recall",
+   "title": "Quick retrieval: this edition",
+   "body": "Before you scroll on, try to recall three things from this morning without looking back: how little iron DESI 1917 has, what Python was named after, and on which date Earthrise was photographed.",
+   "q": "DESI 1917's iron? Python's namesake? Earthrise date?",
+   "a": "Under one 400,000th of the Sun's; Monty Python's Flying Circus; 24 December 1968.",
+   "edition": "2026-12-24-am",
+   "order": 29,
+   "id": "2026-12-24-am-029"
+  },
+  {
+   "topic": "facts",
+   "kind": "fact",
+   "title": "An ostrich's eye is bigger than its brain",
+   "body": "An ostrich's eye is about 5 centimetres across, the largest of any land animal and bigger than its own brain. Those big eyes let it spot movement far across open plains. A large eye collects more light and gives a sharper picture, which is a good trade for a bird that lives by watching the horizon.",
+   "q": "Which land animal has the largest eyes?",
+   "a": "The ostrich, about 5 cm across.",
+   "edition": "2026-12-24-am",
+   "order": 28,
+   "id": "2026-12-24-am-028"
+  },
+  {
+   "topic": "writing",
+   "kind": "poem",
+   "title": "Thursday, the star on the gate",
+   "body": "Someone in the lane\nhas hung a paper star on their gate.\nIt turns a little in the wind,\nlit from inside by one small bulb,\nand everyone who walks past\nslows down by half a step,\nas if the light had asked them to.",
+   "hook": "Wonder: what small thing could you put out that makes strangers slow down?",
+   "edition": "2026-12-24-am",
+   "order": 27,
+   "id": "2026-12-24-am-027"
+  },
+  {
+   "topic": "chess",
+   "kind": "idea",
+   "title": "The fortress: a draw built like a wall",
+   "body": "Sometimes the side with less material can't win, but can build a position the stronger side simply cannot break into: a fortress. The king and pieces sit on squares the attacker can't reach or dislodge, and the defender just shuffles safely back and forth. Spotting a fortress is a defensive superpower; strong engines famously struggled to recognise some of them, because the evaluation says 'winning' while no plan actually wins.",
+   "hook": "Wonder: where in life is 'more material' not enough to break a good structure?",
+   "edition": "2026-12-24-am",
+   "order": 26,
+   "id": "2026-12-24-am-026"
+  },
+  {
+   "topic": "history",
+   "kind": "fact",
+   "title": "Madurai's fourteen gateway towers",
+   "body": "The Meenakshi Amman temple at the heart of Madurai has fourteen gopurams, the sculpted gateway towers of South Indian temples. The tallest, the southern tower, rises about 50 metres and is covered with hundreds of painted figures of gods, animals and mythical beings. The old city's streets were laid out in rings around the temple, so Madurai grew, quite literally, around it.",
+   "hook": "Wonder: what would your town look like if it had been laid out around one building?",
+   "edition": "2026-12-24-am",
+   "order": 25,
+   "id": "2026-12-24-am-025"
+  },
+  {
+   "topic": "craft",
+   "kind": "idea",
+   "title": "Java 11: Optional.isEmpty",
+   "body": "Before Java 11, checking for an empty Optional meant !opt.isPresent(), and that little ! is easy to miss. Java 11 added opt.isEmpty(), the plain opposite. Small, but it reads the way you think. Even better, often you can skip the check entirely with map, orElse or ifPresentOrElse.",
+   "q": "Which Java version added Optional.isEmpty()?",
+   "a": "Java 11.",
+   "edition": "2026-12-24-am",
+   "order": 24,
+   "id": "2026-12-24-am-024"
+  },
+  {
+   "topic": "space",
+   "kind": "fact",
+   "title": "The Sun is white, not yellow",
+   "body": "Seen from space, sunlight is white: a blend of all colours. It looks yellow from the ground because our air scatters more of the blue light sideways (that's what paints the sky blue), leaving the direct beam a little warmer in tone. Near sunrise and sunset the light crosses even more air, so it turns orange and red.",
+   "hook": "Wonder: what colour would the sky be on a world with no air?",
+   "edition": "2026-12-24-am",
+   "order": 23,
+   "id": "2026-12-24-am-023"
+  },
+  {
+   "topic": "wisdom",
+   "kind": "quote",
+   "title": "Effort still pays its wages",
+   "body": "Even where fortune will not grant the prize, effort still pays the wages of the work.",
+   "who": "Thirukkural 619 (own rendering)",
+   "edition": "2026-12-24-am",
+   "order": 22,
+   "id": "2026-12-24-am-022"
+  },
+  {
+   "topic": "mind",
+   "kind": "idea",
+   "title": "Desirable difficulties",
+   "body": "Robert Bjork coined the term 'desirable difficulties' for ways of learning that feel slower but stick better: spacing sessions out, mixing topics, and testing yourself instead of rereading. The struggle is the point. When recall takes effort, the memory is strengthened more than when the answer is right in front of you. The trick is a difficulty you can still get through, not one that stops you cold.",
+   "q": "Who coined 'desirable difficulties'?",
+   "a": "Robert Bjork.",
+   "edition": "2026-12-24-am",
+   "order": 21,
+   "id": "2026-12-24-am-021"
+  },
+  {
+   "topic": "ai",
+   "kind": "news",
+   "title": "Can agents write chip-design tools? A new test",
+   "body": "MetaEDA-Bench asks whether AI agents can write the software used to lay out computer chips, not just use it. It covers 15 open-source circuits, with 90 standalone tasks and 15 end-to-end ones. Tools written by GPT-6.3 Astra produced acceptable layouts for all 15 circuits; tools from a DeepSeek model managed 7. The results and design files are public, so anyone can check them.",
+   "hook": "Wonder: what happens when the tools that make chips are themselves written by the models that run on chips?",
+   "source": {
+    "name": "AI Daily Digest, 23 Dec 2026 (DEV Community)",
+    "url": "https://dev.to/hiroki-ii-ai/ai-daily-digest-december-23-2026-deepmind-guards-agents-in-real-time-openai-publishes-a-safety-2ini"
+   },
+   "edition": "2026-12-24-am",
+   "order": 20,
+   "id": "2026-12-24-am-020"
+  },
+  {
+   "topic": "facts",
+   "kind": "fact",
+   "title": "Reindeer eyes change colour for winter",
+   "body": "Arctic reindeer have a reflective layer behind the retina, the tapetum lucidum, that is golden in summer and turns deep blue in the long dark winter. A 2013 study led by Glen Jeffery at University College London suggested the blue version scatters more light inside the eye, helping the animals see in the dim winter twilight.",
+   "q": "What colour is a reindeer's eye layer in winter?",
+   "a": "Deep blue (it's golden in summer).",
+   "edition": "2026-12-24-am",
+   "order": 19,
+   "id": "2026-12-24-am-019"
+  },
+  {
+   "topic": "computing",
+   "kind": "fact",
+   "title": "Why email addresses have an @",
+   "body": "In 1971, Ray Tomlinson, an engineer at BBN, sent messages between two computers on the ARPANET that sat side by side in the same room. He needed a symbol to separate a person's name from their machine's name, and chose @ because it read naturally as 'at' and didn't appear in people's names. He later said the first test messages were forgettable, something like a row of keyboard letters.",
+   "hook": "Wonder: which ordinary symbol might the next big idea borrow?",
+   "edition": "2026-12-24-am",
+   "order": 18,
+   "id": "2026-12-24-am-018"
+  },
+  {
+   "topic": "writing",
+   "kind": "tip",
+   "title": "Name the thing exactly",
+   "body": "'A bird sang' gives the reader a blur. 'A mynah argued with the gate' gives them a picture and a mood. Specific names (the tree, the dish, the brand of pencil) do a lot of quiet work: they suggest a place, a season and a person who notices. You don't need many. One exact noun per paragraph can make the whole thing feel real.",
+   "q": "Why does 'mynah' beat 'bird' in a sentence?",
+   "a": "The specific name gives a clear picture, a sense of place and a mood.",
+   "edition": "2026-12-24-am",
+   "order": 17,
+   "id": "2026-12-24-am-017"
+  },
+  {
+   "topic": "adhd",
+   "kind": "tip",
+   "title": "Keep a 'not this week' list",
+   "body": "During a holiday week, the to-do list can quietly grow guilt. Make a second list called 'not this week' and move anything that truly can wait onto it, on purpose. You haven't forgotten those things; you've scheduled them for later. The short list that remains is easier to look at, and easier to start.",
+   "hook": "Wonder: how much lighter does a list feel when 'later' is a decision instead of a failure?",
+   "edition": "2026-12-24-am",
+   "order": 16,
+   "id": "2026-12-24-am-016"
+  },
+  {
+   "topic": "chess",
+   "kind": "news",
+   "title": "Tari defends his title in Buenos Aires",
+   "body": "Norway's Aryan Tari won the Szmetan-Giardelli Masters in Buenos Aires for the second year running, finishing undefeated on 6½/9 with four wins and five draws in the ten-player round robin. Half a point behind, tied for second, were 13-year-old Faustino Oro and 59-year-old Julio Granda: a lovely picture of two chess generations sharing a podium.",
+   "q": "Who tied for second behind Tari?",
+   "a": "Faustino Oro (13) and Julio Granda (59).",
+   "source": {
+    "name": "ChessBase",
+    "url": "https://en.chessbase.com/post/szmetan-giardelli-masters-2026-report"
+   },
+   "edition": "2026-12-24-am",
+   "order": 15,
+   "id": "2026-12-24-am-015"
+  },
+  {
+   "topic": "craft",
+   "kind": "idea",
+   "title": "At-least-once plus dedup feels like exactly-once",
+   "body": "Over an unreliable network, a message can be delivered once, more than once, or not at all; true exactly-once delivery isn't something you can guarantee end to end. So most systems pick at-least-once delivery (retry until acknowledged) and make the consumer idempotent: it remembers message IDs it has processed and skips repeats. Retries plus dedup gives the effect of exactly-once processing, which is usually what you actually wanted.",
+   "q": "How do systems get 'exactly-once' behaviour over at-least-once delivery?",
+   "a": "Make the consumer idempotent, e.g. skip message IDs it has already processed.",
+   "edition": "2026-12-24-am",
+   "order": 14,
+   "id": "2026-12-24-am-014"
+  },
+  {
+   "topic": "space",
+   "kind": "fact",
+   "title": "Earthrise was photographed on Christmas Eve, 1968",
+   "body": "On 24 December 1968, Apollo 8 was orbiting the Moon when Earth rose over the grey lunar horizon. Astronaut Bill Anders grabbed a camera loaded with colour film and took the photo now called 'Earthrise'. Frank Borman and Jim Lovell were the other two on board, the first humans to see the whole Earth as a small blue world from the Moon.",
+   "hook": "Wonder: how might the world feel different if everyone saw it from far away just once?",
+   "edition": "2026-12-24-am",
+   "order": 13,
+   "id": "2026-12-24-am-013"
+  },
+  {
+   "topic": "history",
+   "kind": "fact",
+   "title": "A script from Kanchipuram that sailed east",
+   "body": "The script used by the Pallava kings of Kanchipuram, a southern form of Brahmi, travelled across the Bay of Bengal with traders and scholars. It became an ancestor of many scripts of Southeast Asia, including Khmer in Cambodia and old Kawi in Java. Some of the earliest inscriptions in Cambodia and Indonesia are carved in letters that a Pallava scribe would have recognised.",
+   "q": "Which modern Southeast Asian script descends from the Pallava script?",
+   "a": "Khmer (among several others, such as old Kawi in Java).",
+   "edition": "2026-12-24-am",
+   "order": 12,
+   "id": "2026-12-24-am-012"
+  },
+  {
+   "topic": "ai",
+   "kind": "news",
+   "title": "Flint: a small-footprint open coding model",
+   "body": "A company called Recursive has published Flint on Hugging Face, an open-weight coding model with 40 billion parameters in a mixture-of-experts design, of which only about 2.5 billion are active for each token. Support for it has been merged into llama.cpp, so it can run locally. The company reports 89.7% on SWE-Bench and says AI did much of the building, but these are its own figures and no independent evaluation had appeared yet.",
+   "hook": "Wonder: what's the difference between a big model and a big model that only wakes a small part of itself at a time?",
+   "source": {
+    "name": "AI Daily Digest, 23 Dec 2026 (DEV Community)",
+    "url": "https://dev.to/hiroki-ii-ai/ai-daily-digest-december-23-2026-deepmind-guards-agents-in-real-time-openai-publishes-a-safety-2ini"
+   },
+   "edition": "2026-12-24-am",
+   "order": 11,
+   "id": "2026-12-24-am-011"
+  },
+  {
+   "topic": "writing",
+   "kind": "story",
+   "title": "The bus that waited one minute",
+   "body": "The last bus from the market always left at nine forty. Except on Thursdays, when the driver let it idle until nine forty-one. Nobody knew why. Regulars guessed: a superstition, a slow watch. One night a new passenger asked him straight. He nodded toward the corner, where an old woman was hurrying, a bag of jasmine in each hand. 'She sells flowers till the end,' he said. 'One minute is cheap.' She climbed on, breathless, and the whole bus smelled like a wedding.",
+   "hook": "Wonder: whose minute are you quietly holding for them?",
+   "edition": "2026-12-24-am",
+   "order": 10,
+   "id": "2026-12-24-am-010"
+  },
+  {
+   "topic": "mind",
+   "kind": "idea",
+   "title": "If-then plans: decide the moment in advance",
+   "body": "Psychologist Peter Gollwitzer studied 'implementation intentions': plans written as 'If situation X, then I will do Y'. 'If I finish breakfast, then I open the draft' works better than 'I'll write more'. Across many studies, these plans helped people follow through, likely because the situation itself becomes the cue, so you don't have to remember or decide in the moment.",
+   "q": "What's the shape of an implementation intention?",
+   "a": "'If situation X happens, then I will do Y.'",
+   "edition": "2026-12-24-am",
+   "order": 9,
+   "id": "2026-12-24-am-009"
+  },
+  {
+   "topic": "facts",
+   "kind": "fact",
+   "title": "Silent Night was first sung on Christmas Eve, 1818",
+   "body": "On 24 December 1818, in the small church of St Nicholas in Oberndorf, near Salzburg in Austria, the carol 'Stille Nacht' was sung for the first time. The priest Joseph Mohr had written the words two years earlier; the schoolteacher and organist Franz Xaver Gruber wrote the melody. It was first performed with a guitar. It has since been translated into well over a hundred languages.",
+   "q": "What instrument accompanied the first 'Silent Night'?",
+   "a": "A guitar.",
+   "edition": "2026-12-24-am",
+   "order": 8,
+   "id": "2026-12-24-am-008"
+  },
+  {
+   "topic": "wisdom",
+   "kind": "quote",
+   "title": "First say what you would be",
+   "body": "First say to yourself what you would be; and then do what you have to do.",
+   "who": "Epictetus, Discourses 3.23 (tr. George Long)",
+   "edition": "2026-12-24-am",
+   "order": 7,
+   "id": "2026-12-24-am-007"
+  },
+  {
+   "topic": "craft",
+   "kind": "idea",
+   "title": "Snowflake IDs: unique without asking anyone",
+   "body": "Twitter's Snowflake (2010) made IDs that many machines can mint at once without a central counter. Each 64-bit ID packs about 41 bits of milliseconds since a chosen start date, 10 bits of machine number and 12 bits of sequence, so one machine can make 4,096 IDs per millisecond. Because time sits in the high bits, the IDs sort roughly by creation time, which databases love. The catch: machine clocks must not run backwards.",
+   "q": "Why do Snowflake IDs sort roughly by creation time?",
+   "a": "The timestamp sits in the most significant bits of the ID.",
+   "edition": "2026-12-24-am",
+   "order": 6,
+   "id": "2026-12-24-am-006"
+  },
+  {
+   "topic": "chess",
+   "kind": "news",
+   "title": "Tani Adewumi becomes a grandmaster at 16",
+   "body": "Tani Adewumi won the 2026 North American Junior Championship in Charlotte, North Carolina, with six wins and three draws, and that result brought his third and final grandmaster norm. A last-round draw with FM Linxi Zhu sealed the title. He's coached by GM Gregory Kaidanov, earned the IM title in 2025, and is now a GM-elect: the first Nigerian-born grandmaster and the third Black American grandmaster.",
+   "hook": "Wonder: how many quiet hours of study sit behind one last-round draw?",
+   "source": {
+    "name": "Chess.com",
+    "url": "https://www.chess.com/news/view/tani-adewumi-grandmaster-2026-north-american-junior-championship"
+   },
+   "edition": "2026-12-24-am",
+   "order": 5,
+   "id": "2026-12-24-am-005"
+  },
+  {
+   "topic": "computing",
+   "kind": "fact",
+   "title": "Python began over a Christmas holiday, 1989",
+   "body": "In December 1989, Guido van Rossum was looking for a hobby project to keep him busy during the Christmas week, with his office at CWI in Amsterdam closed. He started writing an interpreter for a new scripting language. He named it after Monty Python's Flying Circus, which he was reading scripts of at the time, not after the snake. The first public release came in February 1991.",
+   "q": "What was Python named after?",
+   "a": "The comedy show Monty Python's Flying Circus, not the snake.",
+   "edition": "2026-12-24-am",
+   "order": 4,
+   "id": "2026-12-24-am-004"
+  },
+  {
+   "topic": "adhd",
+   "kind": "tip",
+   "title": "Pick the task by energy, not by importance",
+   "body": "Holiday weeks scramble the usual rhythm. Instead of asking 'what matters most?', ask 'what fits the energy I have right now?' Keep three short lists: sharp-mind tasks, tired-but-willing tasks, and almost-asleep tasks (sorting photos, filing). When you have a spare half-hour, match the list to the moment. Something gets done instead of nothing waiting for the perfect mood.",
+   "hook": "Wonder: what would land on your 'almost-asleep' list?",
+   "edition": "2026-12-24-am",
+   "order": 3,
+   "id": "2026-12-24-am-003"
+  },
+  {
+   "topic": "space",
+   "kind": "news",
+   "title": "A star with almost no iron",
+   "body": "A star nicknamed DESI 1917, about 14,000 light-years away in Pisces, has less than one 400,000th of the Sun's iron. It was first flagged by the DESI survey instrument at Kitt Peak, then studied with the Gran Telescopio Canarias and ESO's Very Large Telescope; David Aguado of the Instituto de Astrofísica de Canarias led the work. It may be over 13 billion years old, which makes it a kind of time capsule: its gas may carry the chemistry left by the universe's very first stars.",
+   "q": "Why is a star with almost no iron so interesting?",
+   "a": "Iron builds up over generations of stars, so a nearly iron-free star may preserve the chemistry of the very first stars.",
+   "source": {
+    "name": "Sci.News",
+    "url": "https://www.sci.news/astronomy/iron-free-star-milky-ways-halo-15280.html"
+   },
+   "edition": "2026-12-24-am",
+   "order": 2,
+   "id": "2026-12-24-am-002"
+  },
+  {
+   "topic": "ai",
+   "kind": "news",
+   "title": "DeepMind gives agents a security guard that works in real time",
+   "body": "Google DeepMind has described an 'oversight agent' that watches another agent's tool calls as they happen and answers each one with Allow, Ask or Deny. It layers very fast in-memory rules, live lookups against Safe Browsing and a dependency database, and a language model for the unclear cases. In red-team tests on a Gemini agent, successful indirect prompt injections fell from about 1.3% to about 0.45%, while around 99% of ordinary developer actions passed without interruption. It's rolling out first in Antigravity's Auto mode.",
+   "hook": "Wonder: in your own work, which actions deserve 'Allow', which 'Ask', and which 'Deny'?",
+   "source": {
+    "name": "AI Daily Digest, 23 Dec 2026 (DEV Community)",
+    "url": "https://dev.to/hiroki-ii-ai/ai-daily-digest-december-23-2026-deepmind-guards-agents-in-real-time-openai-publishes-a-safety-2ini"
+   },
+   "edition": "2026-12-24-am",
+   "order": 1,
+   "id": "2026-12-24-am-001"
+  },
+  {
+   "topic": "writing",
+   "kind": "poem",
+   "title": "Haiku: Christmas Eve, early",
+   "body": "Christmas Eve, early,\nthe milk boy's bell, then the crows,\nthen the long quiet.",
+   "edition": "2026-12-24-am",
+   "order": 0,
+   "id": "2026-12-24-am-000"
+  },
   {
    "topic": "mind",
    "kind": "recall",
@@ -9813,356 +10150,6 @@
    "edition": "2026-12-09-pm",
    "order": 11,
    "id": "2026-12-09-pm-011"
-  },
-  {
-   "topic": "space",
-   "kind": "news",
-   "title": "Enceladus's ice grains sort themselves",
-   "body": "A team including Frank Postberg (Freie Universität Berlin) and Fabian Klenner (UC Riverside) looked again at nearly 1,000 ice grains caught by Cassini's dust analyser as it flew through the plumes of Saturn's moon Enceladus. Some grains were salty, others rich in carbonates or phosphates. Their explanation: ocean droplets freeze slowly and sort their ingredients into zones, then shatter, so each grain carries a different slice. Future missions may find more by studying grains one by one instead of mixing them.",
-   "q": "What does the new study suggest future missions to Enceladus should do?",
-   "a": "Analyse many individual ice grains, rather than combining them.",
-   "source": {
-    "name": "ScienceDaily",
-    "url": "https://www.sciencedaily.com/releases/2026/12/261207182459.htm"
-   },
-   "edition": "2026-12-09-pm",
-   "order": 10,
-   "id": "2026-12-09-pm-010"
-  },
-  {
-   "topic": "mind",
-   "kind": "idea",
-   "title": "The peak-end rule",
-   "body": "In a 1993 study, Daniel Kahneman and colleagues had people hold a hand in chilly water twice: once for 60 seconds, and once for 60 seconds plus 30 more while the water warmed very slightly. Asked which to repeat, most chose the longer one. Memory seems to sum up an experience by its most intense moment and its ending, and mostly ignores how long it lasted.",
-   "q": "According to the peak-end rule, which two moments shape how we remember an experience?",
-   "a": "The most intense moment and the end.",
-   "hook": "Wonder: how could you end tonight's work session so your memory of it is kind?",
-   "edition": "2026-12-09-pm",
-   "order": 9,
-   "id": "2026-12-09-pm-009"
-  },
-  {
-   "topic": "ai",
-   "kind": "news",
-   "title": "Cohere's Transcribe 2 listens in 14 languages",
-   "body": "Cohere released Transcribe 2 on 7 December, an open-weight speech-to-text model of about 2 billion parameters that covers 14 languages. It gives word-level timestamps, detects the language on its own, and can produce either a verbatim transcript (every 'um') or a clean one. A smaller sibling, Transcribe 2 Nano, at about 450 million parameters, is meant for devices and high-volume work.",
-   "hook": "Wonder: when you take notes, do you want the verbatim version or the clean one?",
-   "source": {
-    "name": "NoCode.MBA AI release tracker",
-    "url": "https://www.nocode.mba/ai-release-tracker/2026/12"
-   },
-   "edition": "2026-12-09-pm",
-   "order": 8,
-   "id": "2026-12-09-pm-008"
-  },
-  {
-   "topic": "facts",
-   "kind": "fact",
-   "title": "Earliest sunset isn't on the shortest day",
-   "body": "The shortest day of 2026 in the northern hemisphere is the solstice on 21 December. But the earliest sunset comes weeks before it: around 7–8 December at 40° north, and even earlier, late November to early December, nearer 30° north. The reason is that solar noon is drifting later by about half a minute a day in December, which pushes sunset later even as the day shrinks. The latest sunrises come in early January.",
-   "q": "In what order do these come: latest sunrise, earliest sunset, solstice?",
-   "a": "Earliest sunset, then the solstice, then the latest sunrise.",
-   "source": {
-    "name": "EarthSky",
-    "url": "https://earthsky.org/tonight/earliest-sunset-today-but-not-shortest-day/"
-   },
-   "edition": "2026-12-09-pm",
-   "order": 7,
-   "id": "2026-12-09-pm-007"
-  },
-  {
-   "topic": "history",
-   "kind": "fact",
-   "title": "Silappatikaram, the tale of an anklet",
-   "body": "Silappatikaram, attributed to the poet-prince Ilango Adigal, is counted among the five great epics of Tamil literature. Its name means 'the story of the anklet'. It is arranged in three books named after three cities: Puhar, the Chola port; Madurai, the Pandya capital; and Vanji, the Chera capital. So the epic is also a journey across the old Tamil country, full of music, dance, markets and festivals.",
-   "q": "Which three cities name the three books of Silappatikaram?",
-   "a": "Puhar, Madurai and Vanji.",
-   "edition": "2026-12-09-pm",
-   "order": 6,
-   "id": "2026-12-09-pm-006"
-  },
-  {
-   "topic": "adhd",
-   "kind": "tip",
-   "title": "Add a little friction to the distraction",
-   "body": "You don't have to beat a distraction with willpower; you can make it slightly harder to reach. Log out of the app so you'd have to type a password. Put the phone in a drawer in another room. Move the game icon off the home screen. Even 20 seconds of extra effort is often enough to let the impulse pass. Do the reverse for the task you want: leave it open and one click away.",
-   "hook": "Wonder: what's the one distraction that's currently zero clicks away from you?",
-   "edition": "2026-12-09-pm",
-   "order": 5,
-   "id": "2026-12-09-pm-005"
-  },
-  {
-   "topic": "craft",
-   "kind": "idea",
-   "title": "The Two Generals problem",
-   "body": "Two armies on two hills must attack at the same time, and can only talk by messengers who may be lost on the way. General A sends 'dawn'. Did it arrive? B replies 'agreed'. Did that arrive? Every acknowledgment needs its own acknowledgment, forever. It's been proved that no protocol over an unreliable link can make both sides certain. Real systems live with this: TCP, retries and idempotent requests give 'very likely' instead of 'certain'. Jim Gray named the puzzle in 1978.",
-   "q": "Why can't one more acknowledgment solve the Two Generals problem?",
-   "a": "The last message sent can always be the one that's lost, so its sender is never sure.",
-   "edition": "2026-12-09-pm",
-   "order": 4,
-   "id": "2026-12-09-pm-004"
-  },
-  {
-   "topic": "writing",
-   "kind": "poem",
-   "title": "Wednesday night, the new Moon",
-   "body": "No Moon tonight, they say,\nthough it is there, just turned away,\nits bright side facing only the Sun,\nits dark side facing us, and none\nof that is loss. The stars come through\nthe gap it leaves. Some nights do\ntheir kindest work by stepping back.",
-   "edition": "2026-12-09-pm",
-   "order": 3,
-   "id": "2026-12-09-pm-003"
-  },
-  {
-   "topic": "chess",
-   "kind": "news",
-   "title": "London: Svane takes the Challengers, Yip close to GM",
-   "body": "Alongside the London Chess Classic Masters, the Challengers section ended with Rasmus Svane of Germany and Carissa Yip of the USA level on 6.5 points. Svane took the title on tiebreak. Yip's live rating reached 2480, just 20 points from the 2500 mark that the grandmaster title asks for.",
-   "q": "What rating does the grandmaster title require?",
-   "a": "2500 (alongside GM norms).",
-   "source": {
-    "name": "Kursiv",
-    "url": "https://uz.kursiv.media/en/2026-12-05/nodirbek-abdusattorov-defends-london-chess-classic-title-without-defeat/"
-   },
-   "edition": "2026-12-09-pm",
-   "order": 2,
-   "id": "2026-12-09-pm-002"
-  },
-  {
-   "topic": "space",
-   "kind": "news",
-   "title": "The Sun has more silver than we thought",
-   "body": "Astronomers at Uppsala University in Sweden, led by PhD researcher Sema Caliskan, re-measured the Sun's silver with a more realistic 3D model of the solar atmosphere. The answer came out about 55% higher than older estimates. The new figure now largely agrees with primitive meteorites, which formed from the same cloud of gas and dust about 4.6 billion years ago. Two cousins, separated at birth, finally telling the same family story.",
-   "q": "Why do astronomers compare the Sun's chemistry with old meteorites?",
-   "a": "Both formed from the same cloud about 4.6 billion years ago, so their ingredients should match.",
-   "source": {
-    "name": "ScienceDaily",
-    "url": "https://www.sciencedaily.com/releases/2026/12/261202080905.htm"
-   },
-   "edition": "2026-12-09-pm",
-   "order": 1,
-   "id": "2026-12-09-pm-001"
-  },
-  {
-   "topic": "ai",
-   "kind": "news",
-   "title": "Atlantic: open models built to say 'I can't verify that'",
-   "body": "Krummholz AI released Atlantic 1.0 on 7 December in two open-weight sizes under Apache 2.0: Atlantic 27B, and Atlantic Lite 4B for phones and laptops. Both read text and images. The unusual design goal is humility: the models are built to search for evidence and to abstain when they can't verify an answer, and the small one ships with a search kit for adding citations.",
-   "hook": "Wonder: would you trust a helper more if it sometimes said 'I don't know'?",
-   "source": {
-    "name": "NoCode.MBA AI release tracker",
-    "url": "https://www.nocode.mba/ai-release-tracker/2026/12"
-   },
-   "edition": "2026-12-09-pm",
-   "order": 0,
-   "id": "2026-12-09-pm-000"
-  },
-  {
-   "topic": "facts",
-   "kind": "fact",
-   "title": "Why a 'jiffy' is a real time",
-   "body": "'In a jiffy' sounds vague, but scientists have borrowed it as a unit. In physics, the chemist Gilbert Lewis proposed a jiffy as the time light takes to travel one centimetre, about 33 picoseconds. In computing, a jiffy is one tick of a system's timer interrupt, which in Linux is often 1, 4 or 10 milliseconds depending on configuration.",
-   "q": "What is a jiffy in Linux?",
-   "a": "One tick of the kernel's timer interrupt.",
-   "edition": "2026-12-09-am",
-   "order": 29,
-   "id": "2026-12-09-am-029"
-  },
-  {
-   "topic": "chess",
-   "kind": "idea",
-   "title": "Rest days are part of the match",
-   "body": "World Championship matches build in rest days, and players use them differently: some prepare openings for hours, others walk, sleep or play football. After a loss, a rest day is a chance to reset as much as to study. Chess is long enough that calm decision-making matters as much as preparation.",
-   "hook": "Wonder: what would a 'rest day' between your own hard tasks look like?",
-   "edition": "2026-12-09-am",
-   "order": 28,
-   "id": "2026-12-09-am-028"
-  },
-  {
-   "topic": "mind",
-   "kind": "recall",
-   "title": "Quick retrieval: this edition",
-   "body": "Try answering before you peek: 1. In Raft, who accepts writes? 2. Who set up a private observatory in Madras in 1786? 3. What are the four parts of kishōtenketsu? 4. Where should you look for the Geminid radiant? 5. What did Hedy Lamarr co-patent in 1942?",
-   "q": "Answers",
-   "a": "1. The leader. 2. William Petrie. 3. Ki, shō, ten, ketsu. 4. Near Castor in Gemini. 5. Frequency hopping.",
-   "edition": "2026-12-09-am",
-   "order": 27,
-   "id": "2026-12-09-am-027"
-  },
-  {
-   "topic": "wisdom",
-   "kind": "quote",
-   "title": "Saying and doing",
-   "who": "Thirukkural 664 (own rendering)",
-   "body": "To say a thing is easy for anyone; to do it the way you said it is the hard part.",
-   "edition": "2026-12-09-am",
-   "order": 26,
-   "id": "2026-12-09-am-026"
-  },
-  {
-   "topic": "writing",
-   "kind": "poem",
-   "title": "Morning, the newspaper on the step",
-   "who": "Original",
-   "body": "It lands with a soft slap,\nrolled tight, rubber-banded,\nthe whole world folded small enough\nto carry in one hand.\nI leave it for a while.\nThe tea first.\nThe sky first.\nThe world can wait\nuntil the kettle sings.",
-   "edition": "2026-12-09-am",
-   "order": 25,
-   "id": "2026-12-09-am-025"
-  },
-  {
-   "topic": "craft",
-   "kind": "idea",
-   "title": "Amdahl's law: the part you can't speed up",
-   "body": "If 90% of a job can run in parallel and 10% must run one step at a time, even infinite processors can't make it more than 10× faster, because that serial 10% remains. Gene Amdahl made this point in 1967. Before adding more machines or threads, find the serial part: a single lock, one database, one queue. That's where the ceiling lives.",
-   "q": "If 10% of a task is serial, what's the maximum speed-up from parallelism?",
-   "a": "10×.",
-   "edition": "2026-12-09-am",
-   "order": 24,
-   "id": "2026-12-09-am-024"
-  },
-  {
-   "topic": "space",
-   "kind": "fact",
-   "title": "The Pale Blue Dot",
-   "body": "On 14 February 1990, Voyager 1, about 6 billion kilometres away, turned its camera back toward home at Carl Sagan's suggestion. In the photo, Earth is a speck less than a single pixel across, sitting in a band of scattered sunlight. Every place anyone has ever known fits inside that dot.",
-   "hook": "Wonder: what feels big today that would fit inside that pixel?",
-   "edition": "2026-12-09-am",
-   "order": 23,
-   "id": "2026-12-09-am-023"
-  },
-  {
-   "topic": "computing",
-   "kind": "fact",
-   "title": "Jacquard's loom read punched cards, 1804",
-   "body": "Around 1804 Joseph Marie Jacquard in France built a loom controlled by a chain of punched cards. Each card's holes decided which threads lifted for one row of the pattern, so a complex design became a stack of cards. Charles Babbage later planned to use cards like these to feed instructions and numbers to his Analytical Engine.",
-   "q": "What did each Jacquard card control?",
-   "a": "Which threads were lifted for one row of the weave.",
-   "edition": "2026-12-09-am",
-   "order": 22,
-   "id": "2026-12-09-am-022"
-  },
-  {
-   "topic": "adhd",
-   "kind": "tip",
-   "title": "Stop in the middle on purpose",
-   "body": "Ending a work session at a neat finish line makes tomorrow's start feel blank. Try stopping mid-step instead: half-way through a paragraph, or with the next line of code written as a comment. Tomorrow you'll start with something obvious to do, which is the hardest part of getting going.",
-   "q": "Why stop mid-step at the end of a session?",
-   "a": "So the next session starts with an obvious first action.",
-   "edition": "2026-12-09-am",
-   "order": 21,
-   "id": "2026-12-09-am-021"
-  },
-  {
-   "topic": "facts",
-   "kind": "fact",
-   "title": "Cats can't taste sweetness",
-   "body": "Cats lack a working version of one of the two genes needed for the sweet-taste receptor, so sugar likely tastes like nothing much to them. That fits their diet: as strict meat-eaters, they never needed to find ripe fruit. A cat's interest in your ice cream is probably about the fat and the smell.",
-   "hook": "Wonder: what flavours might exist that our own tongues can't detect?",
-   "edition": "2026-12-09-am",
-   "order": 20,
-   "id": "2026-12-09-am-020"
-  },
-  {
-   "topic": "ai",
-   "kind": "news",
-   "title": "Lumine2: an open agent that plays games by watching the screen",
-   "body": "Lumine Research released Lumine2, a 10-billion-parameter open model that plays video games from screenshots alone, sending a keyboard or mouse action every 200 milliseconds. The team reports it finished long story games in about a day of play time and runs in real time on one high-end consumer GPU. Weights and thousands of hours of gameplay data are out under Apache 2.0. Because it controls real input, the authors suggest running it on a separate machine or virtual machine.",
-   "source": {
-    "name": "AI Weekly",
-    "url": "https://aiweekly.co/alerts/lumine2-opens-10b-game-agent-that-beats-cyberpunk-in-237h"
-   },
-   "edition": "2026-12-09-am",
-   "order": 19,
-   "id": "2026-12-09-am-019"
-  },
-  {
-   "topic": "history",
-   "kind": "fact",
-   "title": "Madras Observatory began at home, 1786",
-   "body": "In 1786 William Petrie, an East India Company officer, set up a private observatory at his home in Madras. When he left, the Company took over his instruments, and from 1792 it ran as the Madras Observatory, used for timekeeping, mapping and star positions. Over a century later, its solar work moved to the hills of Kodaikanal, where the skies were clearer.",
-   "q": "Who started the private observatory that became the Madras Observatory?",
-   "a": "William Petrie, in 1786.",
-   "edition": "2026-12-09-am",
-   "order": 18,
-   "id": "2026-12-09-am-018"
-  },
-  {
-   "topic": "writing",
-   "kind": "idea",
-   "title": "Kishōtenketsu: a story without a fight",
-   "body": "Kishōtenketsu is a four-part structure from Chinese and Japanese poetry. Ki introduces, shō develops, ten brings an unexpected turn, and ketsu draws things together. The turn isn't a conflict; it's a shift in view, a new element that changes how you see the first two parts. It's a gentle way to build a story where nobody has to lose.",
-   "q": "What happens in the 'ten' part of kishōtenketsu?",
-   "a": "An unexpected turn or shift in perspective, not necessarily a conflict.",
-   "edition": "2026-12-09-am",
-   "order": 17,
-   "id": "2026-12-09-am-017"
-  },
-  {
-   "topic": "mind",
-   "kind": "idea",
-   "title": "Incubation: the answer in the shower",
-   "body": "Psychologists call it incubation: stepping away from a stuck problem and coming back often helps. Reviews of many experiments find a real, modest effect, strongest when the break involves a light, undemanding activity rather than another hard task. A walk, the dishes or a shower gives your mind room to drop the wrong path it was stuck on.",
-   "hook": "Wonder: which problem have you been staring at that might need a walk instead?",
-   "edition": "2026-12-09-am",
-   "order": 16,
-   "id": "2026-12-09-am-016"
-  },
-  {
-   "topic": "space",
-   "kind": "news",
-   "title": "Geminids from India: stay up past midnight",
-   "body": "The Geminids peak around 7:30 pm IST on 14 December, but from India that's too early: the shower's radiant, near Castor in Gemini, is barely rising then (and hasn't yet risen in Mumbai or Chennai). It climbs high by around 11 pm and is nearly overhead around 2 am, so the nights of 13 and 14 December after midnight are the ones to watch. The crescent Moon sets in the evening, leaving the sky dark.",
-   "q": "Why is the official Geminid peak time poor for viewers in India?",
-   "a": "The radiant is still very low or below the horizon at 7:30 pm IST.",
-   "source": {
-    "name": "Business Today",
-    "url": "https://www.businesstoday.in/science/photo/up-to-150-meteors-an-hour-when-to-watch-the-geminids-from-delhi-mumbai-and-chennai-570309-2026-11-30"
-   },
-   "edition": "2026-12-09-am",
-   "order": 15,
-   "id": "2026-12-09-am-015"
-  },
-  {
-   "topic": "craft",
-   "kind": "tip",
-   "title": "Java 8: computeIfAbsent for grouping",
-   "body": "Instead of checking whether a key exists, creating a list and putting it back, write: map.computeIfAbsent(key, k -> new ArrayList<>()).add(value). It returns the existing list or creates and stores a new one in a single call. One caution: don't modify the same map from inside the function you pass in.",
-   "q": "What does computeIfAbsent return when the key is already present?",
-   "a": "The existing value, without calling the function.",
-   "edition": "2026-12-09-am",
-   "order": 14,
-   "id": "2026-12-09-am-014"
-  },
-  {
-   "topic": "wisdom",
-   "kind": "quote",
-   "title": "Within is the fountain",
-   "who": "Marcus Aurelius, Meditations 7.59 (tr. George Long)",
-   "body": "Look within. Within is the fountain of good, and it will ever bubble up, if thou wilt ever dig.",
-   "edition": "2026-12-09-am",
-   "order": 13,
-   "id": "2026-12-09-am-013"
-  },
-  {
-   "topic": "ai",
-   "kind": "news",
-   "title": "Claris lets coding agents build FileMaker apps",
-   "body": "Claris, Apple's software subsidiary, opened early access on 2 December to an Agentic Development Kit for FileMaker Pro. It lets coding agents such as Claude Code and OpenAI's Codex open FileMaker files and change tables, layouts and scripts from plain-language requests. Changes come back as readable scripts a developer can review before shipping. The preview build runs beside the normal app; general release is planned for early 2027.",
-   "source": {
-    "name": "The Outpost",
-    "url": "https://theoutpost.ai/news-story/apple-s-claris-lets-ai-coding-agents-build-filemaker-apps-34494/"
-   },
-   "edition": "2026-12-09-am",
-   "order": 12,
-   "id": "2026-12-09-am-012"
-  },
-  {
-   "topic": "writing",
-   "kind": "story",
-   "title": "The tailor's last button",
-   "who": "Original",
-   "body": "Every shirt Ramesh stitched came with one spare button sewn inside the hem. 'Buttons get lost,' he said, 'and lost things make people feel careless.' Years later, a man returned with a shirt soft from washing. 'I never needed it,' he said, 'but every time I saw it, I felt someone had thought ahead for me.' Ramesh smiled and threaded his needle. That was the whole idea.",
-   "edition": "2026-12-09-am",
-   "order": 11,
-   "id": "2026-12-09-am-011"
   }
  ]
 }
