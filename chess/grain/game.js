@@ -4,7 +4,7 @@
    come straight from Lichess or Chess.com, progress stays on this device.
    ===================================================================== */
 import { Chess } from '../vendor/chess.js';
-import { createStage, CALM } from './stage.js?v=4';
+import { createStage, CALM } from './stage.js?v=5';
 import { TALES, ORDER } from './tales.js?v=2';
 
 const Q = window.GRAIN, $ = s => document.querySelector(s), top = $('#top'), sky = $('#say'), tray = $('#tray'), stage = createStage($('#scene'));

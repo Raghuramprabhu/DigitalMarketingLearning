@@ -4,7 +4,7 @@
    Nothing leaves this device.
    ===================================================================== */
 import { Chess } from '../vendor/chess.js';
-import { createStage, CALM } from '../grain/stage.js?v=4';
+import { createStage, CALM } from '../grain/stage.js?v=5';
 import * as E from './elo.js?v=1';
 
 const P = window.WEIGHTS, $ = s => document.querySelector(s), top = $('#top'), sky = $('#say'), tray = $('#tray'), stage = createStage($('#scene'), '../grain/');
