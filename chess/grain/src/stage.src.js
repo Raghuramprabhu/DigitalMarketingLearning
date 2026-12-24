@@ -91,16 +91,18 @@ export function createStage(canvas, base = './') {
   function setGhost(u) { if (ghost) { over.remove(ghost); ghost = null; } if (!u || !pcs[u.slice(0, 2)]) return; const src = pcs[u.slice(0, 2)], m = new Mesh(geos[src.code], [face[src.code[0]].clone(), side[src.code[0]].clone()]); m.material.forEach(x => { x.transparent = true; x.opacity = .72; }); m.rotation.x = -Math.PI / 2; m.a = xz(u.slice(0, 2)); m.b = xz(u.slice(2, 4)); m.t0 = performance.now(); ghost = m; over.add(m); }
   function shock(sq, color = GOLD) { const [x, z] = xz(sq); for (let i = 0; i < 2; i++) { const m = new Mesh(new RingGeometry(.42, .5, 60), flat(color, .9)); m.rotation.x = -Math.PI / 2; m.position.set(x, .03, z); over.add(m); tw(900, t => { m.scale.setScalar(1 + t * (3.4 + i * 1.8)); m.material.opacity = .9 * (1 - t); }, ease.out, i * 130).then(() => over.remove(m)); } }
 
+  /* gen: a new position makes every move still in the air belong to the past, so it can't leave a piece behind */
+  let gen = 0; const air = new Set(), standing = () => tray.children.filter(o => o.code).map(o => ({ code: o.code, x: o.position.x, y: o.position.y, z: o.position.z }));
   function setPosition(fen, s, land = true) {
-    sideOf = s; Object.values(pcs).forEach(p => tray.remove(p)); pcs = {}; ['last', 'sel', 'good', 'bad', 'hint', 'dot'].forEach(k => mark(k)); arrow(); setGhost(); const m = parse(fen); hot = performance.now() + 1400;
+    gen++; sideOf = s; Object.values(pcs).forEach(p => tray.remove(p)); air.forEach(p => tray.remove(p)); air.clear(); pcs = {}; ['last', 'sel', 'good', 'bad', 'hint', 'dot'].forEach(k => mark(k)); arrow(); setGhost(); const m = parse(fen); hot = performance.now() + 1400;
     Object.keys(m).forEach(sq => { const p = pcs[sq] = make(m[sq], sq); if (!land || CALM) return; const [x, z] = xz(sq), d = Math.hypot(x, z) * 55 + rnd(90); p.position.y = 9; p.visible = false; tw(620, t => { p.visible = true; p.position.y = 7 * (1 - t); }, t => t < .62 ? Math.pow(t / .62, 2) : 1 - .06 * Math.sin((t - .62) / .38 * Math.PI), d); });
   }
   const code = sq => pcs[sq] && pcs[sq].code;
   /* one move, then settle on the true position (castling, en passant, promotion) */
   async function move(u, fen, { ms = 560, slam = false } = {}) {
-    const a = u.slice(0, 2), b = u.slice(2, 4), p = pcs[a]; if (!p) return setPosition(fen, sideOf, false); const [x1, z1] = xz(a), [x2, z2] = xz(b), v = pcs[b], H = slam ? 2.6 : .9; delete pcs[a]; mark('last', [a, b]);
-    await tw(ms, t => { p.position.set(lerp(x1, x2, t), H * 4 * t * (1 - t) * (slam ? 1.1 : 1), lerp(z1, z2, t)); if (v && t > .8 && !v.gone) { v.gone = true; const dx = (x2 - x1) || .3, dz = z2 - z1, l = Math.hypot(dx, dz), sp = rnd(9, 5); tw(900, k => { v.position.set(x2 + dx / l * 7 * k, 4 * 3.2 * k * (1 - k) - k * k * 5, z2 + dz / l * 7 * k); v.rotation.set(k * sp, k * 3, k * sp * .6); }, ease.lin).then(() => tray.remove(v)); } }, slam ? t => t < .7 ? .5 * Math.pow(t / .7, .7) : .5 + .5 * Math.pow((t - .7) / .3, 2.4) : ease.io);
-    pcs[b] = p; p.position.set(x2, 0, z2); if (slam) { shock(b); shake = .22; }
+    const a = u.slice(0, 2), b = u.slice(2, 4), p = pcs[a]; if (!p) return setPosition(fen, sideOf, false); const [x1, z1] = xz(a), [x2, z2] = xz(b), v = pcs[b], H = slam ? 2.6 : .9, my = gen; delete pcs[a]; air.add(p); if (v) air.add(v); mark('last', [a, b]);
+    await tw(ms, t => { p.position.set(lerp(x1, x2, t), H * 4 * t * (1 - t) * (slam ? 1.1 : 1), lerp(z1, z2, t)); if (v && t > .8 && !v.gone) { v.gone = true; const dx = (x2 - x1) || .3, dz = z2 - z1, l = Math.hypot(dx, dz), sp = rnd(9, 5); tw(900, k => { v.position.set(x2 + dx / l * 7 * k, 4 * 3.2 * k * (1 - k) - k * k * 5, z2 + dz / l * 7 * k); v.rotation.set(k * sp, k * 3, k * sp * .6); }, ease.lin).then(() => { tray.remove(v); air.delete(v); }); } }, slam ? t => t < .7 ? .5 * Math.pow(t / .7, .7) : .5 + .5 * Math.pow((t - .7) / .3, 2.4) : ease.io);
+    if (my !== gen) return; air.delete(p); pcs[b] = p; p.position.set(x2, 0, z2); if (slam) { shock(b); shake = .22; }
     const m = parse(fen); for (const s in pcs) if (m[s] !== pcs[s].code) { tray.remove(pcs[s]); delete pcs[s]; } for (const s in m) if (!pcs[s]) pcs[s] = make(m[s], s);
   }
   const hop = sq => { const p = pcs[sq]; if (p) tw(420, t => { p.position.y = 1.3 * 4 * t * (1 - t) * .5; }, ease.lin); };
@@ -227,7 +229,7 @@ export function createStage(canvas, base = './') {
   }
   resize(); snap('far'); requestAnimationFrame(frame);
   return Object.assign(api, {
-    setLand, land: () => land, scale, setPosition, move, mark, arrow, ghost: setGhost, shock, hop, wob, code, go, snap, pour, burst, rain, riceTo, setLevel, screenOf, tw, setInsets(i) { const ch = Math.abs(i.bottom - insets.bottom) > 4 || i.top !== insets.top; insets = i; if (ch && view === 'think' && !moving) go('think', 380, ease.out); }, view: () => view,
+    setLand, land: () => land, scale, standing, setPosition, move, mark, arrow, ghost: setGhost, shock, hop, wob, code, go, snap, pour, burst, rain, riceTo, setLevel, screenOf, tw, setInsets(i) { const ch = Math.abs(i.bottom - insets.bottom) > 4 || i.top !== insets.top; insets = i; if (ch && view === 'think' && !moving) go('think', 380, ease.out); }, view: () => view,
     king: { lean: (v, ms = 700) => { const a = kingLean; return tw(ms, t => { kingLean = lerp(a, v, t); }, ease.io); }, nod: () => tw(900, t => { kingNod = Math.sin(t * Math.PI * 2) * (1 - t); }, ease.lin), look: (x, y, ms = 500) => { const a = look; return tw(ms, t => { look = [lerp(a[0], x, t), lerp(a[1], y, t)]; }); } }, pause: v => { paused = v; }
   });
 }

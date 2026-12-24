@@ -4,7 +4,7 @@
    Nothing leaves this device.
    ===================================================================== */
 import { Chess } from '../vendor/chess.js';
-import { createStage, CALM } from '../grain/stage.js?v=3';
+import { createStage, CALM } from '../grain/stage.js?v=4';
 import * as E from './elo.js?v=1';
 
 const P = window.WEIGHTS, $ = s => document.querySelector(s), top = $('#top'), sky = $('#say'), tray = $('#tray'), stage = createStage($('#scene'), '../grain/');
@@ -80,7 +80,7 @@ async function puzzle(q, p) {
 }
 let reel = 0; async function play(f, L, me, first) { const id = ++reel; stage.setPosition(f, me, false); if (first) { stage.arrow([{ u: L[0], k: first }]); await wait(480); } for (const u of L) { if (id !== reel) return; const n = after(f, u); stage.arrow(); await stage.move(u, n, { ms: 600 }); f = n; await wait(500); } }
 async function miss(q, f, i, u) {
-  const me = sideOf(q); buzz(50); if (u) { const w = i ? null : ((await whys())[q.id] || {})[u.slice(0, 4)]; await stage.move(u, after(f, u), { ms: 520, slam: true }); show(`<p class="ask"><b>Not ${san(f, u)}.</b></p><p class="tale short">${w ? w[0] : i ? `You started well. The follow-up was ${san(f, q.sol[i])}.` : 'It lets the moment pass.'}</p>${btn('n', 'Show me the move')}`); if (w && w[1]) wait(500).then(() => play(f, [u, ...w[1].split(' ')], me)); await press(); reel++; await wait(100); }
+  const me = sideOf(q); buzz(50); if (u) { const w = i ? null : ((await whys())[q.id] || {})[u.slice(0, 4)]; await stage.move(u, after(f, u), { ms: 520, slam: true }); show(`<p class="ask"><b>Not ${san(f, u)}.</b></p><p class="tale short">${w ? w[0] : i ? `You started well. The follow-up was ${san(f, q.sol[i])}.` : 'It lets the moment pass.'}</p>${btn('n', 'Show me the move')}`); const mine = ++reel; if (w && w[1]) wait(500).then(() => mine === reel && play(f, [u, ...w[1].split(' ')], me)); await press(); reel++; await wait(100); }
   show(`<p class="ask"><b>${san(f, q.sol[i])}</b></p><p class="tale short">${i ? "This is what finishes it." : q.y}</p>${btn('n', 'Back to the scale')}`); play(f, q.sol.slice(i), me, 'you'); await press(); reel++;
 }
 async function tipped(q, res) {
