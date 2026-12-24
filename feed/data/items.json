@@ -1,6 +1,357 @@
 {
- "updated": "2026-12-24T02:18:27+00:00",
+ "updated": "2026-12-24T17:21:23+00:00",
  "items": [
+  {
+   "topic": "mind",
+   "kind": "recall",
+   "title": "Quick retrieval: this edition",
+   "body": "Before you scroll on, try to recall three things from this evening without looking back: how long S301 takes to orbit our galaxy's black hole, what 'plum' meant in plum pudding, and what Pamban's 1914 opening span did.",
+   "q": "S301's orbit? 'Plum' in plum pudding? Pamban's 1914 span?",
+   "a": "About 8.7 years; dried fruit such as raisins; it rocked upward (Scherzer rolling lift) to let boats pass.",
+   "edition": "2026-12-24-pm",
+   "order": 30,
+   "id": "2026-12-24-pm-030"
+  },
+  {
+   "topic": "writing",
+   "kind": "poem",
+   "title": "Haiku: Christmas Eve, late",
+   "body": "the last bus goes by —\nthe paper star on the gate\nturns to watch it pass",
+   "edition": "2026-12-24-pm",
+   "order": 29,
+   "id": "2026-12-24-pm-029"
+  },
+  {
+   "topic": "ai",
+   "kind": "idea",
+   "title": "Ask for the test before the fix",
+   "body": "When an agent fixes a bug, ask it to first write a small test that fails because of the bug, show it failing, then make the fix and show it passing. The failing test proves the agent understood the problem; the passing one proves the fix touches it. You also keep the test, so the same bug can't quietly come back.",
+   "q": "What does a test that fails before the fix prove?",
+   "a": "That the agent has actually reproduced the bug it's fixing.",
+   "edition": "2026-12-24-pm",
+   "order": 28,
+   "id": "2026-12-24-pm-028"
+  },
+  {
+   "topic": "facts",
+   "kind": "fact",
+   "title": "Christmas Island's red crab walk",
+   "body": "On Christmas Island in the Indian Ocean, tens of millions of red crabs leave the forest with the first wet-season rains, usually between October and December, and walk to the sea to breed. The females release their eggs into the waves at a high tide timed to the phase of the Moon. Islanders close roads for them and have built crab bridges and tunnels so the procession can pass.",
+   "hook": "Wonder: how might a crab in a forest know what the Moon is doing?",
+   "edition": "2026-12-24-pm",
+   "order": 27,
+   "id": "2026-12-24-pm-027"
+  },
+  {
+   "topic": "chess",
+   "kind": "fact",
+   "title": "Why en passant exists",
+   "body": "Pawns once moved only one square at a time. When the two-square first move spread in Europe in the late Middle Ages, it let a pawn slip past an enemy pawn that could have captured it. En passant, 'in passing', restores that chance: for one move only, the enemy pawn may capture as if the pawn had moved a single square. Italy was among the last places to accept the rule, in the late 1800s.",
+   "q": "When can an en passant capture be made?",
+   "a": "Only on the very next move after a pawn's two-square advance.",
+   "edition": "2026-12-24-pm",
+   "order": 26,
+   "id": "2026-12-24-pm-026"
+  },
+  {
+   "topic": "wisdom",
+   "kind": "quote",
+   "title": "Learn it well, then live it",
+   "body": "Learn what is worth learning, and learn it without flaw; then let your life stand by what you have learned.",
+   "who": "Thirukkural 391 (own rendering)",
+   "q": "What does Kural 391 ask you to do after learning?",
+   "a": "Live by what you learned.",
+   "edition": "2026-12-24-pm",
+   "order": 25,
+   "id": "2026-12-24-pm-025"
+  },
+  {
+   "topic": "space",
+   "kind": "fact",
+   "title": "There is a Christmas Tree in the sky",
+   "body": "In the faint constellation Monoceros, just east of Orion, lies NGC 2264, the Christmas Tree Cluster, roughly 2,500 light-years away. Its young blue-white stars sketch a triangle, with the bright star S Monocerotis as the trunk and the dark Cone Nebula at the tip. In many photos the tree looks upside down, because astronomers usually put north at the top. December evenings are a fine time to find it with binoculars.",
+   "hook": "Wonder: which way is 'up' in space?",
+   "edition": "2026-12-24-pm",
+   "order": 24,
+   "id": "2026-12-24-pm-024"
+  },
+  {
+   "topic": "mind",
+   "kind": "idea",
+   "title": "Tie yourself to the mast",
+   "body": "Odysseus had himself tied to his ship's mast so he could hear the Sirens without steering toward them. Psychologists call this precommitment. In a 2002 study, Dan Ariely and Klaus Wertenbroch let students set their own deadlines for three papers; many chose spaced deadlines and did better than students with one deadline at term's end. Evenly spaced deadlines set by the teacher worked best of all.",
+   "q": "In Ariely and Wertenbroch's study, which deadlines worked best?",
+   "a": "Evenly spaced deadlines set by the teacher; self-chosen spaced ones came next.",
+   "edition": "2026-12-24-pm",
+   "order": 23,
+   "id": "2026-12-24-pm-023"
+  },
+  {
+   "topic": "computing",
+   "kind": "fact",
+   "title": "Why computers count from 1970",
+   "body": "Unix-like systems store time as the number of seconds since midnight UTC on 1 January 1970, the 'Unix epoch'. Early Unix counted in sixtieths of a second from a different start date, but that would have run out within a few years, so the designers moved to whole seconds and a tidy round date. Tonight that count is nearly 1.8 billion.",
+   "q": "What moment is the Unix epoch?",
+   "a": "Midnight UTC, 1 January 1970.",
+   "edition": "2026-12-24-pm",
+   "order": 22,
+   "id": "2026-12-24-pm-022"
+  },
+  {
+   "topic": "craft",
+   "kind": "idea",
+   "title": "Java 23: Javadoc in Markdown",
+   "body": "Since Java 23 (JEP 467), documentation comments can be written in Markdown using /// on each line:\n\n/// Returns the **larger** of two values.\n/// See also [Math#max(int, int)].\n\nNo more <p> and <code> tags; you write `backticks`, lists and links the way you would in a README, and Javadoc renders them. The old /** */ style still works.",
+   "q": "What comment marker starts a Markdown doc comment in Java 23?",
+   "a": "/// at the start of each line.",
+   "edition": "2026-12-24-pm",
+   "order": 21,
+   "id": "2026-12-24-pm-021"
+  },
+  {
+   "topic": "writing",
+   "kind": "idea",
+   "title": "Tell it through the quietest person",
+   "body": "Try narrating a scene from the character who matters least to it: the waiter at the proposal, the driver during the argument, the child at the reunion. They notice things the main people are too busy to see, and they don't explain the feelings, so the reader has to read them. A familiar scene can become new just by moving the camera to the edge of the room.",
+   "hook": "Wonder: who was the quietest person at the last gathering you went to, and what did they see?",
+   "edition": "2026-12-24-pm",
+   "order": 20,
+   "id": "2026-12-24-pm-020"
+  },
+  {
+   "topic": "ai",
+   "kind": "idea",
+   "title": "Pair the maker with a checker",
+   "body": "Today's NMR result has a lesson that travels: the agent team alone was weak, and the checker alone was weak, but a proposer paired with something that can test each proposal was strong. When you give an agent a task, ask what could check its answer cheaply: a test suite, a calculation, a schema, a second source. Then tell the agent to use it before it reports back.",
+   "hook": "Wonder: what's the cheapest checker for the last task you gave an AI?",
+   "edition": "2026-12-24-pm",
+   "order": 19,
+   "id": "2026-12-24-pm-019"
+  },
+  {
+   "topic": "history",
+   "kind": "fact",
+   "title": "Thanjavur's dolls that won't stay down",
+   "body": "Thanjavur's thalaiyatti bommai, 'head-shaking dolls', have a heavy rounded base, traditionally of clay, under a light painted body. Push one over and it rocks back upright, swaying gently until it settles: the low, heavy base keeps its centre of gravity below the point it rests on. Thanjavur dolls carry a Geographical Indication tag, protecting the name for the region's craftspeople.",
+   "q": "Why does a Thanjavur doll rock back upright?",
+   "a": "Its heavy, rounded base keeps the centre of gravity low.",
+   "edition": "2026-12-24-pm",
+   "order": 18,
+   "id": "2026-12-24-pm-018"
+  },
+  {
+   "topic": "adhd",
+   "kind": "tip",
+   "title": "Stop while you still know the next step",
+   "body": "Ernest Hemingway advised stopping a day's writing while it was still going well and you knew what came next. It works for any task. Instead of pushing until you're empty, pause at a point where the next move is obvious, and jot it in one line. Tomorrow you don't have to start; you only have to continue, and continuing is much easier to begin.",
+   "hook": "Wonder: where could you stop today so that tomorrow starts itself?",
+   "edition": "2026-12-24-pm",
+   "order": 17,
+   "id": "2026-12-24-pm-017"
+  },
+  {
+   "topic": "facts",
+   "kind": "fact",
+   "title": "Plum pudding has no plums",
+   "body": "In 17th-century English, 'plum' could mean any dried fruit, especially raisins. So plum pudding and plum cake were named for raisins and currants, not the fruit we call plums today. The name stayed even after the meaning of the word narrowed, which is why a Christmas pudding can be called plum pudding without a plum in sight.",
+   "q": "What did 'plum' mean in old recipes like plum pudding?",
+   "a": "Dried fruit, especially raisins.",
+   "edition": "2026-12-24-pm",
+   "order": 16,
+   "id": "2026-12-24-pm-016"
+  },
+  {
+   "topic": "chess",
+   "kind": "news",
+   "title": "1,909 young players in Ahmedabad",
+   "body": "India's 15th National Schools Chess Championship, held in Ahmedabad from 16 to 20 December, drew 1,909 players across 12 age groups from Under-7 to Under-17, nearly double the previous edition. FIDE calls it a record for a single-venue Indian national championship. The youngest player was three and a half. In the Under-9 girls' section, Pritika Nandi of Maharashtra scored a perfect 9 out of 9.",
+   "hook": "Wonder: what does a hall of nearly two thousand quiet chessboards sound like?",
+   "source": {
+    "name": "FIDE",
+    "url": "https://www.fide.com/15th-india-national-schools-chess-championships-break-participation-record/"
+   },
+   "edition": "2026-12-24-pm",
+   "order": 15,
+   "id": "2026-12-24-pm-015"
+  },
+  {
+   "topic": "craft",
+   "kind": "idea",
+   "title": "Raft terms: a calendar for leaders",
+   "body": "Raft (Ongaro and Ousterhout, 2014) picks a leader among servers using numbered terms. Each server waits a random timeout, often a few hundred milliseconds; if it hears nothing from a leader, it starts a new term and asks for votes. Every server votes at most once per term, so only one candidate can win a majority. Any message carrying an older term number is simply ignored, which is how a returning old leader learns it's been replaced.",
+   "q": "Why are Raft election timeouts randomised?",
+   "a": "So servers rarely start elections at the same moment and split the vote.",
+   "edition": "2026-12-24-pm",
+   "order": 14,
+   "id": "2026-12-24-pm-014"
+  },
+  {
+   "topic": "space",
+   "kind": "news",
+   "title": "Ryugu once held a nearly fresh underground ocean",
+   "body": "Samples brought back from the asteroid Ryugu suggest its ancient underground water was far fresher than expected: about 100 times less salty than Earth's seawater, and strongly alkaline. Japanese researchers used synchrotron X-ray methods to see where calcium and chlorine ended up in the minerals, and worked backwards to the water's chemistry. Mild, alkaline water like that suits the kind of reactions that build sugars from simple molecules. The study is in Nature Communications.",
+   "q": "How salty was Ryugu's ancient water compared with Earth's seas?",
+   "a": "About 100 times less salty.",
+   "source": {
+    "name": "Universe Today",
+    "url": "https://www.universetoday.com/articles/asteroid-ryugu-once-harbored-an-underground-almost-freshwater-ocean-perfect-for-prebiotic-chemistry"
+   },
+   "edition": "2026-12-24-pm",
+   "order": 13,
+   "id": "2026-12-24-pm-013"
+  },
+  {
+   "topic": "writing",
+   "kind": "story",
+   "title": "The carol that started late",
+   "body": "Every Christmas Eve the choir sang outside the old bakery, and every year Mr. Joseph came in a bar behind, his voice arriving like someone hurrying up the stairs. The choir master tried counting him in, pointing, nodding. Nothing helped.\n\nThis year Mr. Joseph stayed home with a cold. The carol began on time, clean and even, and something was wrong with it. Halfway through, a girl at the back started a bar late, on purpose. Then two more. By the last verse the whole choir was following her, a little behind, the way the song had always sounded.",
+   "hook": "Wonder: what 'mistake' in your family has quietly become a tradition?",
+   "edition": "2026-12-24-pm",
+   "order": 12,
+   "id": "2026-12-24-pm-012"
+  },
+  {
+   "topic": "computing",
+   "kind": "fact",
+   "title": "176 little pictures, 12 pixels square",
+   "body": "In 1999 Shigetaka Kurita, working on NTT Docomo's i-mode mobile internet in Japan, designed a set of 176 emoji, each drawn on a grid of just 12 by 12 pixels: weather, moods, transport, hearts. Earlier phone emoji existed, but his set became the famous one. In 2016 the Museum of Modern Art in New York added the original 176 to its collection.",
+   "q": "How big was the grid for Kurita's original emoji?",
+   "a": "12 by 12 pixels.",
+   "edition": "2026-12-24-pm",
+   "order": 11,
+   "id": "2026-12-24-pm-011"
+  },
+  {
+   "topic": "wisdom",
+   "kind": "quote",
+   "title": "Walk with the stars",
+   "body": "Look round at the courses of the stars, as if thou wert going along with them.",
+   "who": "Marcus Aurelius, Meditations 7.47 (George Long translation)",
+   "hook": "Wonder: what feels smaller after a few minutes under the night sky?",
+   "edition": "2026-12-24-pm",
+   "order": 10,
+   "id": "2026-12-24-pm-010"
+  },
+  {
+   "topic": "ai",
+   "kind": "news",
+   "title": "LM Studio's Bionic comes to iPhone and iPad",
+   "body": "LM Studio has released Bionic for iPhone and iPad. On its own it can chat with cloud models, local models, or Apple's on-device models. Its quieter trick is a Remote mode: it can start or continue agent sessions running on your own computer, showing diffs and asking you to approve tool calls, with traffic end-to-end encrypted. Voice dictation can run on the phone itself.",
+   "hook": "Wonder: what would you let an agent work on at your desk while you're out for a walk?",
+   "source": {
+    "name": "LM Studio blog",
+    "url": "https://lmstudio.ai/blog/bionic-ios"
+   },
+   "edition": "2026-12-24-pm",
+   "order": 9,
+   "id": "2026-12-24-pm-009"
+  },
+  {
+   "topic": "history",
+   "kind": "fact",
+   "title": "Pamban, India's first sea bridge",
+   "body": "On 24 February 1914 a railway bridge opened across the sea between mainland Tamil Nadu and Rameswaram island, about 2 kilometres long. Its middle had a Scherzer rolling-lift span: two leaves that rocked upward like a drawbridge so boats could pass. For over a century trains crossed just above the waves. Today they use a new vertical-lift bridge beside it, opened in 2025, whose span rises straight up instead.",
+   "q": "What kind of opening span did the 1914 Pamban bridge have?",
+   "a": "A Scherzer rolling-lift span that rocked upward to let boats through.",
+   "edition": "2026-12-24-pm",
+   "order": 8,
+   "id": "2026-12-24-pm-008"
+  },
+  {
+   "topic": "mind",
+   "kind": "idea",
+   "title": "A minute of awe",
+   "body": "In a 2015 study, Paul Piff and colleagues had people spend one minute looking up into a grove of very tall eucalyptus trees, while others looked at a tall building. Then someone 'accidentally' dropped a handful of pens. The tree-gazers picked up more of them. The researchers link awe to a 'small self': feeling part of something large makes our own worries shrink and makes us a little kinder.",
+   "hook": "Wonder: where near you could you find one minute of awe tonight?",
+   "edition": "2026-12-24-pm",
+   "order": 7,
+   "id": "2026-12-24-pm-007"
+  },
+  {
+   "topic": "facts",
+   "kind": "fact",
+   "title": "Tinsel began as real silver",
+   "body": "Tinsel is usually traced to Nuremberg in the early 1600s, where it was made from thin strips of hammered silver, meant to catch candlelight on the tree. Silver tarnishes, though, and it was costly, so makers later switched to cheaper metals and, much later, to metallised plastic. The word itself comes from an old French word for sparkle.",
+   "q": "What was the first tinsel made of?",
+   "a": "Thin strips of real silver, in Nuremberg in the 1600s.",
+   "edition": "2026-12-24-pm",
+   "order": 6,
+   "id": "2026-12-24-pm-006"
+  },
+  {
+   "topic": "chess",
+   "kind": "news",
+   "title": "Chennai will open the Total Chess Tour",
+   "body": "Chennai will host the first leg of the new Total Chess World Championship Tour in March 2027, under a three-year agreement with the Tamil Nadu government and its Sports Development Authority. The tour, created by Norway Chess and sanctioned by FIDE, mixes fast classical, rapid and blitz across four events, the last a grand final. It follows November's pilot in Budapest, won by Alireza Firouzja ahead of Anish Giri and Fabiano Caruana.",
+   "hook": "Wonder: how does a player's style change when one event asks for three speeds?",
+   "source": {
+    "name": "ChessBase",
+    "url": "https://en.chessbase.com/post/total-chess-tour-2027-chennai"
+   },
+   "edition": "2026-12-24-pm",
+   "order": 5,
+   "id": "2026-12-24-pm-005"
+  },
+  {
+   "topic": "craft",
+   "kind": "idea",
+   "title": "Java 25: a program without the ceremony",
+   "body": "Since Java 25 (JEP 512), a beginner's first program can be just:\n\nvoid main() {\n    IO.println(\"Hello\");\n}\n\nNo class declaration, no public static, no String[] args. The compiler wraps the file in an implicit class for you, and the new java.lang.IO class gives simple println and readln. It's the same language underneath; when the program grows, you add the class back and nothing else changes.",
+   "q": "Which JEP made 'void main()' programs final in Java 25?",
+   "a": "JEP 512, compact source files and instance main methods.",
+   "edition": "2026-12-24-pm",
+   "order": 4,
+   "id": "2026-12-24-pm-004"
+  },
+  {
+   "topic": "adhd",
+   "kind": "tip",
+   "title": "Guess, then time it",
+   "body": "Before a small task, write your guess: 'dishes, 10 min'. Then time it for real and write the true number beside it. No judging, just two numbers. After a week of these you'll see your own pattern, maybe that emails take three times longer than you think and tidying takes half. Planning gets easier when it rests on your own measured minutes instead of hopeful ones.",
+   "hook": "Wonder: which everyday task do you think takes far longer than it really does?",
+   "edition": "2026-12-24-pm",
+   "order": 3,
+   "id": "2026-12-24-pm-003"
+  },
+  {
+   "topic": "space",
+   "kind": "news",
+   "title": "S301: the fastest-orbiting star around our black hole",
+   "body": "Astronomers have found a star, S301, that circles Sagittarius A*, the black hole at the centre of the Milky Way, once every 8.7 years: the shortest orbit of any known star there. At its closest it swings within about 24 times the Earth–Sun distance of the black hole, moving at more than 8% of the speed of light. Its orbit already shifts by about 2 degrees each lap, as Einstein's gravity predicts, and the team says it may one day reveal how fast the black hole spins. The work is published in Nature.",
+   "q": "How long does S301 take to orbit the Milky Way's central black hole?",
+   "a": "About 8.7 years, the shortest known.",
+   "source": {
+    "name": "ScienceDaily",
+    "url": "https://www.sciencedaily.com/releases/2026/12/261216074042.htm"
+   },
+   "edition": "2026-12-24-pm",
+   "order": 2,
+   "id": "2026-12-24-pm-002"
+  },
+  {
+   "topic": "writing",
+   "kind": "poem",
+   "title": "Christmas Eve, the late kitchen",
+   "body": "Someone has left the oven door\njust open, to let the warmth out slowly.\nThe cake sits under a cloth\nlike a sleeping animal.\nOn the sill a single candle\nkeeps the window company,\nand the clock, for once,\nseems in no hurry at all.",
+   "hook": "Wonder: which room in your home feels most like itself late at night?",
+   "edition": "2026-12-24-pm",
+   "order": 1,
+   "id": "2026-12-24-pm-001"
+  },
+  {
+   "topic": "ai",
+   "kind": "news",
+   "title": "A team of agents that reads molecules from NMR",
+   "body": "Google researchers have described a team of Gemini 4 Argon agents that works out a molecule's structure from its NMR spectra, the magnetic fingerprints chemists use to see how atoms connect. The agents propose structures, and a physics-based simulator predicts the spectra each one would produce, so a wrong guess shows itself. On a 20-compound benchmark the team named the right structure first 19 times out of 20, and always had it in its top three. One agent with the checker managed 65%; the team without the checker, 35%.",
+   "hook": "Wonder: why might a team plus a checker beat either one on its own?",
+   "source": {
+    "name": "Crypto Briefing (on arXiv 2612.28288)",
+    "url": "https://cryptobriefing.com/google-gemini-4-argon-agents-molecule-identification/"
+   },
+   "edition": "2026-12-24-pm",
+   "order": 0,
+   "id": "2026-12-24-pm-000"
+  },
   {
    "topic": "mind",
    "kind": "recall",
@@ -9804,352 +10155,6 @@
    "edition": "2026-12-10-am",
    "order": 11,
    "id": "2026-12-10-am-011"
-  },
-  {
-   "topic": "wisdom",
-   "kind": "quote",
-   "title": "Transformation and opinion",
-   "who": "Marcus Aurelius, Meditations (tr. George Long)",
-   "body": "The universe is transformation: life is opinion.",
-   "edition": "2026-12-10-am",
-   "order": 10,
-   "id": "2026-12-10-am-010"
-  },
-  {
-   "topic": "computing",
-   "kind": "fact",
-   "title": "Pong began as a practice job, 1972",
-   "body": "In 1972 Nolan Bushnell gave a new Atari engineer, Allan Alcorn, a warm-up project: build a simple table-tennis video game. Alcorn made it play so well that Atari decided to sell it. A test machine went into a tavern in Sunnyvale, California, and Pong became one of the first big arcade hits, released that November.",
-   "hook": "Wonder: how many lasting things started as an exercise nobody expected to ship?",
-   "edition": "2026-12-10-am",
-   "order": 9,
-   "id": "2026-12-10-am-009"
-  },
-  {
-   "topic": "space",
-   "kind": "news",
-   "title": "Roman's wide look at the Orion Nebula",
-   "body": "One of the new images from NASA's Nancy Grace Roman Space Telescope, released on 7 December, shows the Orion Nebula as a mosaic of eight fields covering about 1,800 square light-years. Orion is about 1,500 light-years away and is the nearest big star nursery to us. Roman gathered it in roughly ten hours, work that earlier telescopes would have needed weeks for. Full science operations are due to start in January.",
-   "q": "About how far away is the Orion Nebula?",
-   "a": "About 1,500 light-years.",
-   "source": {
-    "name": "NASA Science",
-    "url": "https://science.nasa.gov/missions/roman-space-telescope/nasas-roman-image-of-orion-nebula-showcases-widespread-star-birth/"
-   },
-   "edition": "2026-12-10-am",
-   "order": 8,
-   "id": "2026-12-10-am-008"
-  },
-  {
-   "topic": "mind",
-   "kind": "idea",
-   "title": "The fluency illusion",
-   "body": "Re-reading your notes feels like learning because the words get familiar, and familiar feels like 'I know this'. But recognising something on the page is easier than recalling it from a blank one. Studies of retrieval practice keep finding that closing the book and trying to recall beats another re-read, even though it feels slower and less pleasant.",
-   "hook": "Wonder: if ease is a poor sign of learning, what feeling might be a better one?",
-   "edition": "2026-12-10-am",
-   "order": 7,
-   "id": "2026-12-10-am-007"
-  },
-  {
-   "topic": "history",
-   "kind": "fact",
-   "title": "Poompuhar, the port at the Kaveri's mouth",
-   "body": "Where the Kaveri meets the Bay of Bengal stood Puhar, also called Kaveripoompattinam, an early Chola port. Silappatikaram opens here: it is the home city of Kannagi and Kovalan. The Sangam poem Pattinappalai paints its busy harbour, warehouses and the goods that came by sea and by land. Archaeologists have since surveyed remains both on shore and in the shallow sea nearby.",
-   "q": "Which Tamil epic begins in the port city of Puhar?",
-   "a": "Silappatikaram, the tale of Kannagi and Kovalan.",
-   "edition": "2026-12-10-am",
-   "order": 6,
-   "id": "2026-12-10-am-006"
-  },
-  {
-   "topic": "ai",
-   "kind": "news",
-   "title": "Canva's Cora builds whole projects from a brief",
-   "body": "Canva has introduced Cora, an AI agent that works inside its editor. Give it something like a marketing brief and it can put together a presentation, social posts and campaign pieces, all left fully editable. It can follow a team's brand guidelines and draw on connected apps, and it is rolling out to Free and Pro users worldwide.",
-   "hook": "Wonder: when a tool hands you a finished draft, does your judgement work harder or less?",
-   "source": {
-    "name": "The Neuron, 9 Dec",
-    "url": "https://www.theneuron.ai/digest/everything-that-happened-in-ai-today-december-9-2026/"
-   },
-   "edition": "2026-12-10-am",
-   "order": 5,
-   "id": "2026-12-10-am-005"
-  },
-  {
-   "topic": "writing",
-   "kind": "poem",
-   "title": "Thursday morning, the milk packet",
-   "body": "The packet waits on the step,\ncold as a promise kept.\nSomeone rode through the dark\nso this small white weight\ncould be here when I wake.\nI carry it in like news\nthat everything is fine.",
-   "edition": "2026-12-10-am",
-   "order": 4,
-   "id": "2026-12-10-am-004"
-  },
-  {
-   "topic": "craft",
-   "kind": "idea",
-   "title": "Merkle trees: compare a million rows with one hash",
-   "body": "Two replicas want to know if their data matches. Sending every row is slow. Instead, each builds a Merkle tree: hash small ranges of keys, then hash pairs of hashes, up to one root. If the roots match, everything matches. If not, compare the two children and walk down only the branches that differ. Dynamo-style stores like Cassandra use this for anti-entropy repair, and Git's object hashes follow the same idea.",
-   "q": "If two Merkle roots differ, how do you find the mismatched data without scanning everything?",
-   "a": "Compare child hashes level by level and only descend into branches whose hashes differ.",
-   "edition": "2026-12-10-am",
-   "order": 3,
-   "id": "2026-12-10-am-003"
-  },
-  {
-   "topic": "adhd",
-   "kind": "tip",
-   "title": "Say the next step out loud",
-   "body": "When a task stalls, say the very next physical action out loud: 'Open the laptop. Find the email from Priya.' Hearing it gives your brain a second copy of the plan, outside your head, so working memory doesn't have to hold it alone. It also turns a fuzzy intention into a verb you can do in the next ten seconds.",
-   "hook": "Wonder: why does a spoken instruction feel easier to follow than the same thought held silently?",
-   "edition": "2026-12-10-am",
-   "order": 2,
-   "id": "2026-12-10-am-002"
-  },
-  {
-   "topic": "space",
-   "kind": "news",
-   "title": "Claude helps spot a possible new dwarf planet",
-   "body": "Anthropic reports that Claude, working with University of Toronto PhD student Nolan Koblischke, wrote software to stack telescope images along thousands of possible orbits, testing up to 25,000 paths per patch of sky. In under five hours it flagged a faint, distant object roughly 700–900 km across, about a third of Pluto's width, which then turned up in older archives too. An MIT team found the same object on its own, and combining both data sets sharpened its orbit about fourfold. For now it is a candidate, not an officially named dwarf planet.",
-   "q": "Why does stacking images along a guessed orbit reveal faint moving objects?",
-   "a": "If the guess matches the object's motion, its faint light adds up in the same spot across many frames while background noise averages out.",
-   "source": {
-    "name": "The Neuron, 9 Dec",
-    "url": "https://www.theneuron.ai/digest/everything-that-happened-in-ai-today-december-9-2026/"
-   },
-   "edition": "2026-12-10-am",
-   "order": 1,
-   "id": "2026-12-10-am-001"
-  },
-  {
-   "topic": "chess",
-   "kind": "news",
-   "title": "Geneva: Game 13 tonight, Sindarov with White",
-   "body": "Game 13 of the World Championship starts today at 15:00 in Geneva, which is 7:30 pm in India. Javokhir Sindarov has White and leads Gukesh 7–5 after twelve games. The match is first to 7½, so a draw in either of the last two games would be enough for Sindarov. Gukesh's path is a clean one to state: win today, win tomorrow, and the match goes to rapid tiebreaks on Saturday.",
-   "hook": "Wonder: why might a player who only needs a draw still find White the harder colour to play calmly?",
-   "source": {
-    "name": "Chessiro",
-    "url": "https://chessiro.com/gukesh-vs-sindarov/game-13"
-   },
-   "edition": "2026-12-10-am",
-   "order": 0,
-   "id": "2026-12-10-am-000"
-  },
-  {
-   "topic": "mind",
-   "kind": "recall",
-   "title": "Quick retrieval: this edition",
-   "body": "Try answering before you peek: 1. Who coined the word 'byte', and why the y? 2. Which three cities name the books of Silappatikaram? 3. Why can't the Two Generals ever be sure? 4. What protects a wood frog's cells when it freezes? 5. Which comes first: the earliest sunset or the solstice?",
-   "q": "Answers",
-   "a": "1. Werner Buchholz, so it wouldn't be confused with 'bit'. 2. Puhar, Madurai and Vanji. 3. The last message can always be lost. 4. Glucose. 5. The earliest sunset.",
-   "edition": "2026-12-09-pm",
-   "order": 30,
-   "id": "2026-12-09-pm-030"
-  },
-  {
-   "topic": "writing",
-   "kind": "poem",
-   "title": "Night, the clothes on the line",
-   "body": "Forgotten on the terrace line,\na shirt, two towels, a sari's shine\nof border, lifting in the dark\nas if to dance without remark.\nBy morning they'll be stiff and cool.\nTonight they breathe. No other rule.",
-   "edition": "2026-12-09-pm",
-   "order": 29,
-   "id": "2026-12-09-pm-029"
-  },
-  {
-   "topic": "craft",
-   "kind": "idea",
-   "title": "Fencing tokens: a number that outranks old bosses",
-   "body": "A lock with a timeout can still go wrong: a client pauses (say, a long garbage collection), its lock expires, someone else takes over, and then the first client wakes up and writes anyway. The fix: each time the lock service grants the lock, it hands out a number that only goes up. The storage remembers the highest number it has seen and rejects writes carrying an older one. The stale client is politely turned away.",
-   "q": "What does the storage do with a write carrying an older fencing token?",
-   "a": "Rejects it.",
-   "edition": "2026-12-09-pm",
-   "order": 28,
-   "id": "2026-12-09-pm-028"
-  },
-  {
-   "topic": "facts",
-   "kind": "fact",
-   "title": "A frog that freezes for winter",
-   "body": "The North American wood frog can spend winter partly frozen. Ice forms in its body cavity and under its skin, its heart stops and it stops breathing. Its liver floods its cells with glucose, which works like antifreeze and protects them. When spring warms the leaf litter, it thaws, its heart starts again, and it hops off to find a pond.",
-   "q": "What does the wood frog use as antifreeze?",
-   "a": "Glucose, made by its liver.",
-   "edition": "2026-12-09-pm",
-   "order": 27,
-   "id": "2026-12-09-pm-027"
-  },
-  {
-   "topic": "wisdom",
-   "kind": "quote",
-   "title": "Find the true thing",
-   "who": "Thirukkural 423 (own rendering)",
-   "body": "Whatever you hear, and from whomever you hear it, wisdom is seeing the true thing within it.",
-   "edition": "2026-12-09-pm",
-   "order": 26,
-   "id": "2026-12-09-pm-026"
-  },
-  {
-   "topic": "computing",
-   "kind": "fact",
-   "title": "VisiCalc, the blackboard that recalculated itself",
-   "body": "Dan Bricklin, a Harvard business student, watched a lecturer change one number in a table on the blackboard and then erase and redo every cell that depended on it. He imagined a screen that would do that by itself. With programmer Bob Frankston he built VisiCalc, released in 1979 for the Apple II. It was the first electronic spreadsheet for personal computers, and many people bought an Apple II just to run it.",
-   "hook": "Wonder: which everyday chore of yours is still an 'erase and redo every cell' blackboard?",
-   "edition": "2026-12-09-pm",
-   "order": 25,
-   "id": "2026-12-09-pm-025"
-  },
-  {
-   "topic": "ai",
-   "kind": "idea",
-   "title": "Ask for a 'checked' and 'not checked' list",
-   "body": "When an agent finishes, ask it to split its claims into two short lists: things it actually verified (ran a test, read the file, opened the source) and things it believes but didn't check. The second list is where your attention belongs. It turns a confident-sounding report into a map of where the real uncertainty lives.",
-   "q": "Which of an agent's two lists deserves your attention first?",
-   "a": "The 'believed but not checked' list.",
-   "edition": "2026-12-09-pm",
-   "order": 24,
-   "id": "2026-12-09-pm-024"
-  },
-  {
-   "topic": "chess",
-   "kind": "fact",
-   "title": "When the queen learned to fly",
-   "body": "In older chess the queen's ancestor, the fers or counsellor, moved just one square diagonally, and was one of the weakest pieces. In late 15th-century Spain she suddenly gained her modern range; one of the earliest records is a Catalan poem from Valencia, Scachs d'amor, from about 1475. Games sped up so much that the new style was nicknamed in Italy 'alla rabiosa', rabid chess.",
-   "q": "How did the queen's predecessor move?",
-   "a": "One square diagonally.",
-   "edition": "2026-12-09-pm",
-   "order": 23,
-   "id": "2026-12-09-pm-023"
-  },
-  {
-   "topic": "mind",
-   "kind": "tip",
-   "title": "End on a gentle note",
-   "body": "The peak-end rule suggests a practical trick: finish study sessions on something you can do. Close with an easy recall question you know, or a problem you've just mastered. You'll remember the session more kindly, and that memory makes it easier to come back tomorrow.",
-   "hook": "Wonder: what's an easy win you could save for the last five minutes?",
-   "edition": "2026-12-09-pm",
-   "order": 22,
-   "id": "2026-12-09-pm-022"
-  },
-  {
-   "topic": "history",
-   "kind": "fact",
-   "title": "Sittanavasal's painted ceiling",
-   "body": "Near Pudukkottai in Tamil Nadu, the rock-cut Jain cave temple of Sittanavasal still holds fragments of old paintings on its ceiling: a lotus pond with lilies, fish, ducks, elephants and people gathering flowers. They are mostly dated to around the 9th century, under the Pandyas. Close by, on the hill, are rock beds once used by Jain monks, some carved with inscriptions in Tamil-Brahmi script.",
-   "q": "What scene is painted on the ceiling at Sittanavasal?",
-   "a": "A lotus pond with fish, ducks, elephants and people gathering flowers.",
-   "edition": "2026-12-09-pm",
-   "order": 21,
-   "id": "2026-12-09-pm-021"
-  },
-  {
-   "topic": "writing",
-   "kind": "idea",
-   "title": "Let white space carry the time",
-   "body": "You don't need 'three years later' to move time forward. A blank line between scenes tells the reader that time has passed, and the first concrete detail after it says how much: the mango tree is taller, the child now walks to school alone. Let the gap do the work and let the details measure it.",
-   "hook": "Wonder: what single detail could tell a reader ten years have passed?",
-   "edition": "2026-12-09-pm",
-   "order": 20,
-   "id": "2026-12-09-pm-020"
-  },
-  {
-   "topic": "space",
-   "kind": "news",
-   "title": "Tianwen-2 picks up a piece of a tiny asteroid",
-   "body": "On 5 December, China's Tianwen-2 probe collected a sample from Kamo'oalewa (2016 HO3), an asteroid only about 27 metres across that travels near Earth's orbit. It hovered about 30 metres above the surface, descended, and gathered material using brushes and a burst of gas. China becomes the third country to sample an asteroid, after Japan and the US. The capsule is due home in April 2027, and the probe then heads on to the comet-like object 311P/PanSTARRS.",
-   "q": "Which countries had sampled an asteroid before China?",
-   "a": "Japan and the United States.",
-   "source": {
-    "name": "EarthSky",
-    "url": "https://earthsky.org/space/asteroid-sample-china-2016-ho3-kamooalewa/"
-   },
-   "edition": "2026-12-09-pm",
-   "order": 19,
-   "id": "2026-12-09-pm-019"
-  },
-  {
-   "topic": "adhd",
-   "kind": "tip",
-   "title": "Change rooms to change gears",
-   "body": "Switching tasks in the same chair can feel like trying to start a new chapter on the same page. A small move helps the brain mark the change: take the reading to the balcony, do calls standing in the kitchen, keep the bed for rest. Places become cues. Over time, sitting in the 'writing spot' starts the writing for you.",
-   "hook": "Wonder: which task in your day would benefit from having its own spot?",
-   "edition": "2026-12-09-pm",
-   "order": 18,
-   "id": "2026-12-09-pm-018"
-  },
-  {
-   "topic": "facts",
-   "kind": "fact",
-   "title": "A small cloud weighs about 500 tonnes",
-   "body": "A fair-weather cumulus cloud about a kilometre across holds roughly half a gram of water in each cubic metre. A cubic kilometre has a billion cubic metres, so the cloud carries around 500 tonnes of water, roughly the weight of 80 elephants. It floats because those droplets are tiny and spread out, and the air beneath them, rising and slightly warmer, holds them up.",
-   "q": "About how much water does a small cumulus cloud hold?",
-   "a": "Around 500 tonnes.",
-   "edition": "2026-12-09-pm",
-   "order": 17,
-   "id": "2026-12-09-pm-017"
-  },
-  {
-   "topic": "ai",
-   "kind": "news",
-   "title": "Ai2's Vernier turns a weather forecast into 100-metre detail",
-   "body": "The Allen Institute for AI released Vernier, an open research model that 'downscales' weather forecasts. It takes the US NOAA HRRR forecast and redraws it as 100-metre maps of near-surface wind, temperature and dew point, with both a single-answer version and a probabilistic one that gives a range.",
-   "hook": "Wonder: how much would a 100-metre forecast change when you hang the washing out?",
-   "source": {
-    "name": "NoCode.MBA AI release tracker",
-    "url": "https://www.nocode.mba/ai-release-tracker/2026/12"
-   },
-   "edition": "2026-12-09-pm",
-   "order": 16,
-   "id": "2026-12-09-pm-016"
-  },
-  {
-   "topic": "craft",
-   "kind": "tip",
-   "title": "Java 9: List.of is truly unmodifiable",
-   "body": "List.of(\"a\", \"b\") gives a list you can't change: add, remove and set all throw UnsupportedOperationException. It also refuses nulls, throwing NullPointerException at creation. That's a feature: you can hand it to other code without defensive copies. Need an unmodifiable copy of an existing list? Java 10 added List.copyOf(list).",
-   "q": "What happens if you put null into List.of(...)?",
-   "a": "It throws a NullPointerException.",
-   "edition": "2026-12-09-pm",
-   "order": 15,
-   "id": "2026-12-09-pm-015"
-  },
-  {
-   "topic": "writing",
-   "kind": "story",
-   "title": "The sign-painter's last letter",
-   "body": "Murugan painted shop signs by hand, and he always left the last letter for the owner. 'Your shop, your stroke,' he said, holding out the brush. The tea stall's K wobbled. The tailor's S leaned like a man laughing. Years later, when the street went over to printed boards, people still pointed at the old signs and said, 'That one, the crooked letter, that's his.' They meant the owner. Murugan never corrected them.",
-   "edition": "2026-12-09-pm",
-   "order": 14,
-   "id": "2026-12-09-pm-014"
-  },
-  {
-   "topic": "computing",
-   "kind": "fact",
-   "title": "'Byte' was spelled with a y on purpose",
-   "body": "In 1956, while designing the IBM Stretch computer, Werner Buchholz coined the word 'byte' for a group of bits handled together. He spelled it with a 'y' so it wouldn't be misread, or mistyped, as 'bit'. Early bytes could vary in size; the 8-bit byte became the norm with IBM's System/360 in 1964.",
-   "q": "Why is 'byte' spelled with a y?",
-   "a": "So it couldn't be confused with 'bit'.",
-   "edition": "2026-12-09-pm",
-   "order": 13,
-   "id": "2026-12-09-pm-013"
-  },
-  {
-   "topic": "wisdom",
-   "kind": "quote",
-   "title": "The soul is dyed",
-   "who": "Marcus Aurelius, Meditations 5.16 (tr. George Long)",
-   "body": "Such as are thy habitual thoughts, such also will be the character of thy mind; for the soul is dyed by the thoughts.",
-   "edition": "2026-12-09-pm",
-   "order": 12,
-   "id": "2026-12-09-pm-012"
-  },
-  {
-   "topic": "chess",
-   "kind": "idea",
-   "title": "Opposite-coloured bishops",
-   "body": "When each side has one bishop and they run on different colours, the endgame often ends in a draw, even with a pawn or two extra. The defender's bishop guards squares the attacker's bishop can never touch, so a blockade on the right colour holds. Curiously, the same imbalance in the middlegame helps the attacker: each bishop strikes squares the other can't defend.",
-   "q": "Why are opposite-coloured bishop endgames so drawish?",
-   "a": "The defending bishop controls squares the other bishop can never contest, so a blockade holds.",
-   "edition": "2026-12-09-pm",
-   "order": 11,
-   "id": "2026-12-09-pm-011"
   }
  ]
 }
