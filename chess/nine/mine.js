@@ -1,7 +1,7 @@
 /* Your own games, read on your own phone. Chess.com's public games come straight to this page, Stockfish runs here, nothing is sent anywhere else. */
 import { Chess } from '../vendor/chess.js';
 const V = { p: 1, n: 3, b: 3, r: 5, q: 9, k: 0 }, W = c => 1 / (1 + Math.exp(-.00368208 * c));
-class Engine {
+export class Engine {
   constructor() { this.q = []; this.w = new Worker('../vendor/stockfish-18-lite-single.js'); this.ready = new Promise((r, x) => { this.up = r; this.w.onerror = x; }); this.w.onmessage = e => this.line(typeof e.data === 'string' ? e.data : ''); this.w.postMessage('uci'); this.w.postMessage('isready'); }
   line(s) {
     if (s === 'readyok') return this.up(); const j = this.cur; if (!j) return; const m = s.match(/multipv (\d+) .*?score (cp|mate) (-?\d+).*? pv (.+)/) || (j.n === 1 && s.match(/(?:())score (cp|mate) (-?\d+).*? pv (.+)/));
