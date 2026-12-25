@@ -1,6 +1,367 @@
 {
- "updated": "2026-12-24T17:21:23+00:00",
+ "updated": "2026-12-25T02:19:58+00:00",
  "items": [
+  {
+   "topic": "writing",
+   "kind": "poem",
+   "title": "Christmas morning, the first cup",
+   "body": "Before anyone else is up\nthe kettle and I keep a small agreement:\nit will sing, and I won't hurry it.\nOutside, the street is still deciding\nwhat kind of day to be.\nThe ribbons wait on the table,\nthe oranges wait in their bowl,\nand for a few minutes\nnothing needs opening at all.",
+   "hook": "Wonder: what is the quietest moment you'll have today?",
+   "edition": "2026-12-25-am",
+   "order": 30,
+   "id": "2026-12-25-am-030"
+  },
+  {
+   "topic": "ai",
+   "kind": "idea",
+   "title": "Make approvals rare enough to read",
+   "body": "If an agent asks 'OK?' fifty times an hour, the fiftieth yes means nothing. From first principles: an approval is only worth something if you'd sometimes say no. So let the agent do safe, reversible steps freely (reading files, running tests) and save the questions for the few that reach other people or can't be undone. Fewer prompts, each one worth your attention.",
+   "hook": "Wonder: which of your agent's requests would you actually ever refuse?",
+   "edition": "2026-12-25-am",
+   "order": 29,
+   "id": "2026-12-25-am-029"
+  },
+  {
+   "topic": "facts",
+   "kind": "fact",
+   "title": "Why snowflakes have six arms",
+   "body": "Water molecules freezing into ordinary ice link up through hydrogen bonds into a hexagonal lattice. A snow crystal grows outward from that six-sided pattern, so its arms come in sixes. Each arm grows in nearly the same air, temperature and humidity as the others, which is why the six often look so alike, even though the crystal as a whole is shaped by its own path through the cloud.",
+   "hook": "Wonder: what would snow look like if ice froze into squares?",
+   "edition": "2026-12-25-am",
+   "order": 28,
+   "id": "2026-12-25-am-028"
+  },
+  {
+   "topic": "craft",
+   "kind": "idea",
+   "title": "Fencing tokens: a lease with a number on it",
+   "body": "A lease lets a lock expire if its holder goes quiet. But what if the holder only paused, say for a long garbage collection, and wakes up still believing it owns the lock? Fix: the lock service hands out a number that grows with each new lease. Every write to storage carries that number, and storage rejects any write with a number lower than one it has already seen. The sleepy old holder is turned away politely.",
+   "q": "Why does storage reject a write carrying an older fencing token?",
+   "a": "A newer lease has been granted, so the old holder no longer owns the lock.",
+   "edition": "2026-12-25-am",
+   "order": 27,
+   "id": "2026-12-25-am-027"
+  },
+  {
+   "topic": "wisdom",
+   "kind": "quote",
+   "title": "Whoever says it",
+   "body": "Whatever is said, and whoever says it, wisdom is seeing the truth within it.",
+   "who": "Thirukkural 423 (own rendering)",
+   "q": "What does Kural 423 say wisdom looks for?",
+   "a": "The truth in what is said, regardless of who says it.",
+   "edition": "2026-12-25-am",
+   "order": 26,
+   "id": "2026-12-25-am-026"
+  },
+  {
+   "topic": "chess",
+   "kind": "news",
+   "title": "Liang wins the first Trap Door championship",
+   "body": "Chess.com's Trap Door variant follows normal rules until after Black's 12th move. Then the outer ring of squares drops away, taking any pieces standing there, and a king that falls through loses. Grandmaster Awonder Liang won the first online championship on 23 December, an eight-player double-elimination bracket at three minutes a game, finishing with 11 wins and a draw and beating FM Luis Chan in the grand final.",
+   "hook": "Wonder: how would you place your king if you knew the edges would vanish on move 12?",
+   "source": {
+    "name": "Chess.com",
+    "url": "https://www.chess.com/news/view/liang-wins-2026-trap-door-chess-championship"
+   },
+   "edition": "2026-12-25-am",
+   "order": 25,
+   "id": "2026-12-25-am-025"
+  },
+  {
+   "topic": "computing",
+   "kind": "fact",
+   "title": "The loom that taught machines to read cards",
+   "body": "In the early 1800s Joseph-Marie Jacquard built a loom controlled by chains of punched cards: a hole let a hook lift a thread, no hole kept it down. Swap the cards and the same loom wove a different pattern. Charles Babbage planned to feed his Analytical Engine the same way, and in 1843 Ada Lovelace wrote that it 'weaves algebraical patterns just as the Jacquard-loom weaves flowers and leaves.'",
+   "q": "What did a hole in a Jacquard card do?",
+   "a": "It let a hook lift a thread; no hole meant the thread stayed down.",
+   "edition": "2026-12-25-am",
+   "order": 24,
+   "id": "2026-12-25-am-024"
+  },
+  {
+   "topic": "mind",
+   "kind": "idea",
+   "title": "The protégé effect",
+   "body": "In a 2014 study, John Nestojko and colleagues gave students a passage to study. Some were told they'd be tested; others that they'd have to teach it to someone. Nobody actually taught. Yet the 'teachers' recalled more, especially the main points, and their recall was better organised. Expecting to explain makes us look for structure, not just facts.",
+   "hook": "Wonder: if you had to teach today's most interesting idea to a friend, where would you start?",
+   "edition": "2026-12-25-am",
+   "order": 23,
+   "id": "2026-12-25-am-023"
+  },
+  {
+   "topic": "space",
+   "kind": "news",
+   "title": "Starship caught at both ends",
+   "body": "On Flight 16, launched from Starbase, Texas, on 21 December, SpaceX caught the Super Heavy booster with the launch tower's arms minutes after liftoff. Then, 22½ hours after launch, the tower caught the 171-foot upper stage, Ship 43, as it came home. It was the first time both stages of the rocket were recovered. The flight also released 24 Starlink satellites.",
+   "q": "What was new about Starship Flight 16?",
+   "a": "Both the booster and the upper stage were caught by the tower.",
+   "source": {
+    "name": "Universe Today",
+    "url": "https://www.universetoday.com/articles/spacex-completes-starship-double-catch-for-the-first-time-ushering-in-full-rocket-reusability"
+   },
+   "edition": "2026-12-25-am",
+   "order": 22,
+   "id": "2026-12-25-am-022"
+  },
+  {
+   "topic": "adhd",
+   "kind": "tip",
+   "title": "Keep a pocket list for waiting",
+   "body": "Queues, kettles and lifts hand out lots of two-minute gaps, and they usually go to scrolling. Keep a short note on your phone called 'pocket list' with tiny tasks that fit those gaps: reply to one message, add one date to the calendar, read one page. When a wait appears, open the list instead of the feed. Small things get done without stealing focus time.",
+   "hook": "Wonder: how many two-minute gaps did yesterday give you?",
+   "edition": "2026-12-25-am",
+   "order": 21,
+   "id": "2026-12-25-am-021"
+  },
+  {
+   "topic": "history",
+   "kind": "fact",
+   "title": "Sittanavasal's painted lotus pond",
+   "body": "Near Pudukkottai in Tamil Nadu, a rock-cut Jain cave temple called Sittanavasal holds some of the oldest surviving murals in the Tamil country, usually dated to around the 9th century under the Pandyas. On its ceiling is a lotus pond: flowers and leaves, fish, ducks, elephants and buffaloes, and people gathering lotuses. The paint has faded, but the pond still seems calm and full of life.",
+   "hook": "Wonder: why might monks have wanted a lotus pond above their heads?",
+   "edition": "2026-12-25-am",
+   "order": 20,
+   "id": "2026-12-25-am-020"
+  },
+  {
+   "topic": "ai",
+   "kind": "news",
+   "title": "What happens to oversight when approvals become routine",
+   "body": "A new study, 'Who Is Watching Now', looked at 88,787 tasks and more than 1.1 million tool calls from real AI coding-agent sessions. It found that people approve an agent's permission requests almost every time, and it examined what changes when a language-model classifier makes those approval calls instead. The authors present it as evidence about approval fatigue: when a yes becomes automatic, the person is no longer really watching.",
+   "hook": "Wonder: how many times can you be asked 'OK?' before you stop reading the question?",
+   "source": {
+    "name": "LLM Daily (on arXiv 2612.36092)",
+    "url": "https://buttondown.com/agent-k/archive/llm-daily-december-23-2026/"
+   },
+   "edition": "2026-12-25-am",
+   "order": 19,
+   "id": "2026-12-25-am-019"
+  },
+  {
+   "topic": "facts",
+   "kind": "fact",
+   "title": "Only some hollies have berries",
+   "body": "European holly comes as separate male and female plants. Only the females make the red berries, and only if a male holly grows close enough for bees to carry its pollen. So a berry-less holly in a garden isn't sickly; it may simply be a male, or a female without a neighbour.",
+   "q": "Why might a healthy holly never have berries?",
+   "a": "It's a male plant, or a female with no male nearby to pollinate it.",
+   "edition": "2026-12-25-am",
+   "order": 18,
+   "id": "2026-12-25-am-018"
+  },
+  {
+   "topic": "writing",
+   "kind": "idea",
+   "title": "Let a gift reveal the giver",
+   "body": "A gift is a tiny story about how one person sees another. The aunt who gives a dictionary, the friend who gives a kite to a grown man, the father who gives the same pen every year: each tells the reader something no description could. In a scene, let someone open a present and react, and let the reader work out what both of them believe about each other.",
+   "hook": "Wonder: what did the last gift you received say about how the giver sees you?",
+   "edition": "2026-12-25-am",
+   "order": 17,
+   "id": "2026-12-25-am-017"
+  },
+  {
+   "topic": "craft",
+   "kind": "idea",
+   "title": "Merkle trees: compare by fingerprints",
+   "body": "Two replicas each hold millions of rows. Which rows differ? Hash each row, then hash pairs of hashes, and keep going up until there's one root hash. If the roots match, everything matches. If not, compare the two children and follow only the branch that differs. You find a handful of differences by exchanging a few dozen hashes instead of the whole dataset. Dynamo-style stores such as Cassandra use this for background repair.",
+   "q": "If two Merkle roots match, what do you know?",
+   "a": "The data under them is (with overwhelming likelihood) identical.",
+   "edition": "2026-12-25-am",
+   "order": 16,
+   "id": "2026-12-25-am-016"
+  },
+  {
+   "topic": "wisdom",
+   "kind": "quote",
+   "title": "The virtues of those who live with thee",
+   "body": "When thou wishest to delight thyself, think of the virtues of those who live with thee; for instance, the activity of one, and the modesty of another, and the liberality of a third, and some other good quality of a fourth.",
+   "who": "Marcus Aurelius, Meditations 6.48 (George Long translation)",
+   "hook": "Wonder: what quiet good quality does someone at your table today have?",
+   "edition": "2026-12-25-am",
+   "order": 15,
+   "id": "2026-12-25-am-015"
+  },
+  {
+   "topic": "computing",
+   "kind": "fact",
+   "title": "VisiCalc, the spreadsheet that sold computers",
+   "body": "In 1979 Dan Bricklin and Bob Frankston released VisiCalc for the Apple II, the first electronic spreadsheet for personal computers. Bricklin got the idea at Harvard Business School, watching a professor erase and recompute a table of numbers on a blackboard every time one figure changed. With VisiCalc, change one cell and every dependent cell updates. Many people bought an Apple II just to run it.",
+   "q": "Which computer did VisiCalc first run on?",
+   "a": "The Apple II, in 1979.",
+   "edition": "2026-12-25-am",
+   "order": 14,
+   "id": "2026-12-25-am-014"
+  },
+  {
+   "topic": "chess",
+   "kind": "news",
+   "title": "Chess in Kakuma: 116 players, five years on",
+   "body": "On 15 December, 116 players gathered at a youth sports centre in Kakuma, northern Kenya, for an end-of-year tournament bringing together the refugee camps, the Kalobeyei settlement and the host community. Chol Mach Nhial won the open section on tiebreak with a perfect 6/6, level on points with Yaak Garang Khamich. Alek Atem won the women's section with 5½/6. The event marked five years of FIDE's Chess for Protection programme.",
+   "hook": "Wonder: what can sixty-four squares offer that a shared language sometimes can't?",
+   "source": {
+    "name": "ChessBase",
+    "url": "https://en.chessbase.com/post/kakuma-end-of-year-tournament-2026"
+   },
+   "edition": "2026-12-25-am",
+   "order": 13,
+   "id": "2026-12-25-am-013"
+  },
+  {
+   "topic": "mind",
+   "kind": "idea",
+   "title": "The peak-end rule",
+   "body": "In a 1993 study, Daniel Kahneman and colleagues had people hold a hand in chilly water for 60 seconds. In another trial they did the same 60 seconds, then kept the hand in for 30 more while the water warmed by about a degree. Asked which to repeat, most chose the longer one. We tend to remember an experience by its most intense moment and its ending, not by its total. A good last few minutes can reshape the whole memory.",
+   "q": "By which two moments do we tend to judge a past experience?",
+   "a": "Its peak and its end.",
+   "edition": "2026-12-25-am",
+   "order": 12,
+   "id": "2026-12-25-am-012"
+  },
+  {
+   "topic": "space",
+   "kind": "news",
+   "title": "A dark-matter-rich galaxy in a trail of galaxies without it",
+   "body": "In the NGC 1052 group, about 63 million light-years away in Cetus, astronomers had found a trail of small galaxies with almost no dark matter. Now a Swinburne University team led by Daniel Vaz has used the Keck Cosmic Web Imager to weigh a dwarf at the end of that trail, LEDA 4014647, and found it is about 70% dark matter. It may be one of the original galaxies in a collision, about 8 billion years ago, thought to have made the trail, or it may be unrelated. The study is in Monthly Notices of the Royal Astronomical Society.",
+   "q": "About how much of LEDA 4014647 is dark matter?",
+   "a": "About 70%.",
+   "source": {
+    "name": "Universe Today",
+    "url": "https://www.universetoday.com/articles/a-dark-matter-dominated-galaxy-could-explain-why-those-around-it-have-little-to-none"
+   },
+   "edition": "2026-12-25-am",
+   "order": 11,
+   "id": "2026-12-25-am-011"
+  },
+  {
+   "topic": "writing",
+   "kind": "story",
+   "title": "The gift-wrapper at the bookshop",
+   "body": "Every December the bookshop hired Mrs. Pillai to wrap gifts at a small table by the door. She folded corners like envelopes and tied the string with a knot no one could copy.\n\nOne evening a boy brought her a thin paperback and a handful of coins. 'It's for my grandfather. He already has this book. His copy fell apart.'\n\nMrs. Pillai wrapped it slowly. Then, before taping the last fold, she slipped in a bookmark she had cut from leftover paper, and on it wrote: 'For the second time through.'",
+   "hook": "Wonder: which book would you happily be given twice?",
+   "edition": "2026-12-25-am",
+   "order": 10,
+   "id": "2026-12-25-am-010"
+  },
+  {
+   "topic": "ai",
+   "kind": "news",
+   "title": "JetBrains plans an IDE built for agents",
+   "body": "JetBrains is preparing two new tools. Focus is a desktop IDE meant for working across several projects at once, due in early access in January 2027. IDE CLI gives AI agents access to JetBrains' code engine (its understanding of symbols, references and refactorings) without opening an editor window at all. The existing IntelliJ-based IDEs stay as they are.",
+   "hook": "Wonder: what does an IDE look like when the main user isn't looking at the screen?",
+   "source": {
+    "name": "AI Agent Store, weekly news",
+    "url": "https://aiagentstore.ai/ai-agent-news/this-week"
+   },
+   "edition": "2026-12-25-am",
+   "order": 9,
+   "id": "2026-12-25-am-009"
+  },
+  {
+   "topic": "history",
+   "kind": "fact",
+   "title": "Dholavira, the city that saved its rain",
+   "body": "Dholavira, a Harappan city on Khadir island in the Rann of Kutch, Gujarat, sat in a dry land and built its life around water. Its people cut large reservoirs into rock and channelled seasonal streams to fill them. Excavators also found a row of ten large Indus signs that may once have hung over a gateway, sometimes called the world's oldest signboard. Dholavira became a UNESCO World Heritage Site in 2021.",
+   "q": "How did Dholavira's people manage water in a dry region?",
+   "a": "They cut reservoirs into rock and channelled seasonal streams into them.",
+   "edition": "2026-12-25-am",
+   "order": 8,
+   "id": "2026-12-25-am-008"
+  },
+  {
+   "topic": "adhd",
+   "kind": "tip",
+   "title": "Give each switch a tiny ritual",
+   "body": "Switching tasks is where a lot of time leaks away: the old task keeps humming in your head and the new one has no front door. Try a two-minute ritual between them: stand up, drink some water, and write one line about where you left the old task. Then write the first visible action of the new one. The ritual is small, but it tells your brain that one thing has ended and another has begun.",
+   "hook": "Wonder: what small act could mark the line between your morning and your afternoon?",
+   "edition": "2026-12-25-am",
+   "order": 7,
+   "id": "2026-12-25-am-007"
+  },
+  {
+   "topic": "facts",
+   "kind": "fact",
+   "title": "Christmas and New Year share a weekday",
+   "body": "25 December and 1 January are exactly seven days apart, so they always fall on the same day of the week. This year both are Fridays. The same is true of Christmas Eve and New Year's Eve.",
+   "q": "Why do Christmas and New Year's Day always fall on the same weekday?",
+   "a": "They are exactly seven days apart.",
+   "edition": "2026-12-25-am",
+   "order": 6,
+   "id": "2026-12-25-am-006"
+  },
+  {
+   "topic": "craft",
+   "kind": "idea",
+   "title": "Java 15: String.formatted",
+   "body": "Since Java 15 you can call formatted on the string itself instead of passing it to String.format:\n\n\"Hello, %s! You have %d messages.\".formatted(name, count)\n\nIt does exactly what String.format does, but reads left to right and chains nicely after a text block. It arrived in the same release that made text blocks final.",
+   "q": "What is \"%s apples\".formatted(3) equivalent to?",
+   "a": "String.format(\"%s apples\", 3).",
+   "edition": "2026-12-25-am",
+   "order": 5,
+   "id": "2026-12-25-am-005"
+  },
+  {
+   "topic": "chess",
+   "kind": "news",
+   "title": "Jacobson wins Sitges with 9 out of 10",
+   "body": "American grandmaster Brandon Jacobson won the Open A at the 13th Sunway Sitges Festival in Spain (12–22 December) with 9/10, a full point ahead of Ukraine's Volodymyr Vetoshko. After the rest day he won all five of his remaining games. France's Jules Moussard took third place through a three-player blitz playoff. The festival drew 191 players.",
+   "hook": "Wonder: what changes in a player's mind after a rest day in the middle of a tournament?",
+   "source": {
+    "name": "ChessBase",
+    "url": "https://en.chessbase.com/post/sunway-sitges-2026-final-report"
+   },
+   "edition": "2026-12-25-am",
+   "order": 4,
+   "id": "2026-12-25-am-004"
+  },
+  {
+   "topic": "space",
+   "kind": "news",
+   "title": "Black holes that got a kick",
+   "body": "When two giant black holes merge, they can send out gravitational waves more strongly in one direction, and the merged black hole recoils the other way, like a gun after firing. Bence Bécsy and colleagues looked at about 100,000 quasars from the Sloan Digital Sky Survey and found that those whose black holes seem to be moving fastest tend to look redder, as a 2016 prediction suggested. Heavily dust-veiled quasars were three times as common in the fastest group. The study is in Monthly Notices of the Royal Astronomical Society.",
+   "q": "What makes a newly merged black hole recoil?",
+   "a": "Gravitational waves carried away more strongly in one direction.",
+   "source": {
+    "name": "ScienceDaily",
+    "url": "https://www.sciencedaily.com/releases/2026/12/261213035426.htm"
+   },
+   "edition": "2026-12-25-am",
+   "order": 3,
+   "id": "2026-12-25-am-003"
+  },
+  {
+   "topic": "ai",
+   "kind": "news",
+   "title": "Ant Group opens its Agent-Venus models",
+   "body": "Ant Group has released Agent-Venus, open-weight agent models in two sizes you can download: a 125-billion-parameter model that uses only about 6 billion per step, and a 35-billion model that uses about 3 billion. They are built for work that hops between tools, files, browsers and desktop apps. Model cards are published; hardware and running costs weren't given.",
+   "hook": "Wonder: why would a model with 125 billion parameters choose to use only 6 billion at a time?",
+   "source": {
+    "name": "AI Agent Store, weekly news",
+    "url": "https://aiagentstore.ai/ai-agent-news/this-week"
+   },
+   "edition": "2026-12-25-am",
+   "order": 2,
+   "id": "2026-12-25-am-002"
+  },
+  {
+   "topic": "writing",
+   "kind": "poem",
+   "title": "Haiku: Christmas morning",
+   "body": "paper on the floor —\nthe cat has chosen the box\nover what was in it",
+   "edition": "2026-12-25-am",
+   "order": 1,
+   "id": "2026-12-25-am-001"
+  },
+  {
+   "topic": "mind",
+   "kind": "recall",
+   "title": "Quick retrieval: this morning",
+   "body": "Before you scroll on, try to recall three things from this edition without looking back: Brandon Jacobson's winning score in Sitges, how much of the dwarf galaxy LEDA 4014647 is dark matter, and how long after liftoff Starship's upper stage was caught.",
+   "q": "Jacobson's score? LEDA 4014647's dark matter share? Hours until the Ship was caught?",
+   "a": "9 out of 10; about 70%; about 22½ hours.",
+   "edition": "2026-12-25-am",
+   "order": 0,
+   "id": "2026-12-25-am-000"
+  },
   {
    "topic": "mind",
    "kind": "recall",
@@ -9814,347 +10175,6 @@
    "edition": "2026-12-10-pm",
    "order": 12,
    "id": "2026-12-10-pm-012"
-  },
-  {
-   "topic": "history",
-   "kind": "fact",
-   "title": "The Madras Music Academy and the December season",
-   "body": "The Madras Music Academy was founded in 1928, growing out of a music conference held alongside a national meeting in the city the year before. Its winter concerts in the Tamil month of Margazhi grew into the Chennai December Music Season, when hundreds of Carnatic music and dance performances fill halls across the city, many of them in the early mornings and evenings of these cool weeks.",
-   "hook": "Wonder: why might a whole city choose its coolest month to listen together?",
-   "edition": "2026-12-10-pm",
-   "order": 11,
-   "id": "2026-12-10-pm-011"
-  },
-  {
-   "topic": "ai",
-   "kind": "idea",
-   "title": "Give the agent a few rows of real data",
-   "body": "An agent writing a parser or a report guesses at your data's shape from the description. Paste five real rows, including one awkward one with a blank field or an odd date. The guesses become checks, and the edge case you would have found next week is handled today.",
-   "edition": "2026-12-10-pm",
-   "order": 10,
-   "id": "2026-12-10-pm-010"
-  },
-  {
-   "topic": "space",
-   "kind": "news",
-   "title": "Interstellar comet 3I/ATLAS looks like a metal-flecked meteorite",
-   "body": "A study published on 10 December compares the colour of interstellar comet 3I/ATLAS with meteorites from NASA's Antarctic collection. Its dark, reddish spectrum best matches CR chondrites, primitive meteorites rich in carbon and specks of iron-nickel metal. The team suggests water warming inside the comet may have reacted with that fine metal, helping explain why it brightened so steadily as it neared the Sun. The likely picture: a dark, ancient, carbon-rich body flung out of another star's planetary system long ago.",
-   "hook": "Wonder: what can a rock from another star system tell us about how planets form everywhere?",
-   "source": {
-    "name": "Sci.News",
-    "url": "https://www.sci.news/astronomy/3i-atlas-metal-rich-cousin-primitive-meteorites-15254.html"
-   },
-   "edition": "2026-12-10-pm",
-   "order": 9,
-   "id": "2026-12-10-pm-009"
-  },
-  {
-   "topic": "wisdom",
-   "kind": "quote",
-   "title": "Practice and letting go",
-   "body": "Yes, the mind is restless and hard to hold, like the wind. Yet it can be steadied: by practice, and by letting go.",
-   "who": "Bhagavad Gita 6.35 (own rendering)",
-   "edition": "2026-12-10-pm",
-   "order": 8,
-   "id": "2026-12-10-pm-008"
-  },
-  {
-   "topic": "computing",
-   "kind": "fact",
-   "title": "Ada Lovelace was born on 10 December 1815",
-   "body": "Today is Ada Lovelace's birthday. Born in London in 1815, she later translated an Italian paper about Charles Babbage's Analytical Engine and added notes three times longer than the original. In them she imagined that such a machine might work with symbols, not just numbers, and could, for example, compose music if the rules of harmony were expressed for it.",
-   "hook": "Wonder: what did Lovelace see in a calculating machine that its own inventor didn't stress?",
-   "edition": "2026-12-10-pm",
-   "order": 7,
-   "id": "2026-12-10-pm-007"
-  },
-  {
-   "topic": "mind",
-   "kind": "idea",
-   "title": "The spotlight effect",
-   "body": "We feel far more noticed than we are. In a 2000 study, students who wore an embarrassing T-shirt into a room guessed that about half the people there noticed it; only about a quarter actually did. Everyone else is busy being the centre of their own story. A small stumble that feels huge to you is usually a footnote to others.",
-   "q": "In the T-shirt study, roughly what share of people actually noticed the shirt?",
-   "a": "About a quarter (the wearers guessed about half).",
-   "edition": "2026-12-10-pm",
-   "order": 6,
-   "id": "2026-12-10-pm-006"
-  },
-  {
-   "topic": "adhd",
-   "kind": "tip",
-   "title": "Write the 'why' at the top of the task",
-   "body": "A task like 'update spreadsheet' has no pull. Add one line above it: 'so Priya can send the invoices on Monday'. A reason that names a person or an outcome gives an interest-driven brain something to grab, and it also helps you notice when a task no longer matters and can be dropped.",
-   "edition": "2026-12-10-pm",
-   "order": 5,
-   "id": "2026-12-10-pm-005"
-  },
-  {
-   "topic": "history",
-   "kind": "fact",
-   "title": "Bharathi was born on 11 December 1882",
-   "body": "Subramania Bharati, the poet many simply call Mahakavi, was born in Ettayapuram on 11 December 1882. He wrote in a fresh, spoken-sounding Tamil that brought poetry closer to everyday readers, and he was also a journalist and translator. Tamil Nadu still marks his birthday each year with recitals of his songs.",
-   "hook": "Wonder: what makes a poem feel spoken rather than written?",
-   "edition": "2026-12-10-pm",
-   "order": 4,
-   "id": "2026-12-10-pm-004"
-  },
-  {
-   "topic": "writing",
-   "kind": "poem",
-   "title": "Thursday night, the porch light",
-   "body": "Someone left the porch light on —\na small sun for the moths,\na lantern for the late walker,\na promise that the door still knows my name.\n\nI turn the key without a sound.\nThe house breathes out.\nThe light stays on a moment longer,\nthen lets the dark come gently in.",
-   "edition": "2026-12-10-pm",
-   "order": 3,
-   "id": "2026-12-10-pm-003"
-  },
-  {
-   "topic": "chess",
-   "kind": "fact",
-   "title": "Chaturanga, chess's Indian ancestor",
-   "body": "The earliest clear ancestor of chess is chaturanga, played in India by around the 6th century CE. Its name means 'four limbs', after the four divisions of an ancient army: infantry, cavalry, elephants and chariots, which became pawns, knights, bishops and rooks. From India the game travelled to Persia as shatranj and onward to the rest of the world.",
-   "q": "What does 'chaturanga' mean?",
-   "a": "'Four limbs' — the four divisions of an ancient army.",
-   "edition": "2026-12-10-pm",
-   "order": 2,
-   "id": "2026-12-10-pm-002"
-  },
-  {
-   "topic": "space",
-   "kind": "news",
-   "title": "Webb catches a newborn planet flaring like a star",
-   "body": "In the Orion Nebula Cluster, about 1,000 light-years away, the James Webb Space Telescope watched a young planet-mass object, only one to three million years old, brighten in sudden flares, the way stars do. From the flares, the team infers a magnetic field of more than 100 gauss, roughly ten times Jupiter's. The work, co-led by Mary Anne Limbach of the University of Michigan, appeared in The Astrophysical Journal Letters on 9 December.",
-   "hook": "Wonder: what would a magnetic field ten times Jupiter's do to the light around a young world?",
-   "source": {
-    "name": "Space.com",
-    "url": "https://www.space.com/astronomy/exoplanets/james-webb-space-telescope-discovers-some-planets-might-flare-like-stars-were-seeing-a-lot-of-things-that-weve-never-seen-before"
-   },
-   "edition": "2026-12-10-pm",
-   "order": 1,
-   "id": "2026-12-10-pm-001"
-  },
-  {
-   "topic": "ai",
-   "kind": "news",
-   "title": "Google's Gemini agent opens to every Workspace organisation",
-   "body": "Google has made its always-on Gemini agent available to organisations of every size, two months after early access. It runs in the cloud and connects to tools such as Jira, Salesforce, ServiceNow and Microsoft 365. Alongside it come 'minis': small coworker agents, and a team mini can have its own Workspace account, email address, Drive and calendar. Both are in preview and are rolling out over the coming days.",
-   "q": "What does Google call the small coworker agents that can have their own Workspace account?",
-   "a": "Minis.",
-   "source": {
-    "name": "AI Daily Digest, dev.to (10 Dec 2026)",
-    "url": "https://dev.to/hiroki-ii-ai/ai-daily-digest-december-10-2026-google-ships-agent-coworkers-nvidias-damaging-10-q-codex-gec"
-   },
-   "edition": "2026-12-10-pm",
-   "order": 0,
-   "id": "2026-12-10-pm-000"
-  },
-  {
-   "topic": "mind",
-   "kind": "recall",
-   "title": "Quick retrieval: this edition",
-   "body": "Try answering before you peek: 1. How do Merkle trees find mismatched data fast? 2. When is Earth closest to the Sun? 3. How big is the possible new dwarf planet? 4. What did the first floppy disk do? 5. Why is re-reading a weak study method?",
-   "q": "Answers",
-   "a": "1. Compare hashes top-down and follow only differing branches. 2. Early January. 3. Roughly 700–900 km, about a third of Pluto's width. 4. Loaded microcode into IBM System/370 machines. 5. Familiarity feels like knowing, but recall is the real test.",
-   "edition": "2026-12-10-am",
-   "order": 29,
-   "id": "2026-12-10-am-029"
-  },
-  {
-   "topic": "writing",
-   "kind": "poem",
-   "title": "Thursday night, the steel bucket",
-   "body": "Tomorrow's bath water waits\nin the steel bucket by the tap,\nholding a small moon\nthat came in through the window.\nI leave it there.\nSome things should be allowed\nto shine for no one.",
-   "edition": "2026-12-10-am",
-   "order": 28,
-   "id": "2026-12-10-am-028"
-  },
-  {
-   "topic": "ai",
-   "kind": "idea",
-   "title": "Ask for two options and one pick",
-   "body": "Instead of asking an agent 'do it', ask: 'Give me two ways to do this, the main trade-off between them, and which you'd choose.' You see the shape of the problem in a minute, your own knowledge gets a chance to weigh in, and the agent's pick comes with its reason attached.",
-   "q": "What three things should you ask for before letting an agent pick an approach?",
-   "a": "Two options, the main trade-off between them, and its recommendation.",
-   "edition": "2026-12-10-am",
-   "order": 27,
-   "id": "2026-12-10-am-027"
-  },
-  {
-   "topic": "chess",
-   "kind": "idea",
-   "title": "The Trebuchet: whoever moves, loses",
-   "body": "In the endgame called the Trebuchet, each side has a king and one pawn, the pawns blocked against each other, and each king attacks the enemy pawn while guarding its own. It is mutual zugzwang: whoever has to move must step away, lose their pawn and usually the game. Winning it is all about counting tempi so the other side is the one to move.",
-   "hook": "Wonder: in which part of life is the strongest move simply waiting?",
-   "edition": "2026-12-10-am",
-   "order": 26,
-   "id": "2026-12-10-am-026"
-  },
-  {
-   "topic": "facts",
-   "kind": "fact",
-   "title": "The Moon is drifting away, slowly",
-   "body": "The Moon moves about 3.8 cm farther from Earth each year, roughly as fast as your fingernails grow. We know because Apollo astronauts left mirrors on the surface, and observatories still bounce laser pulses off them and time the round trip. Tides are the cause: Earth's tidal bulge tugs the Moon forward, and Earth's spin slows a little in exchange.",
-   "hook": "Wonder: if the Moon keeps drifting, will total solar eclipses one day stop happening?",
-   "edition": "2026-12-10-am",
-   "order": 25,
-   "id": "2026-12-10-am-025"
-  },
-  {
-   "topic": "craft",
-   "kind": "idea",
-   "title": "Two-phase commit can get stuck waiting",
-   "body": "In two-phase commit, a coordinator asks every participant to prepare, then tells them all to commit. Once a participant has voted yes, it may not decide alone; it must wait for the coordinator's word. If the coordinator goes down at that moment, participants sit holding their locks until it returns. That blocking is why many systems prefer consensus-backed coordinators or sagas.",
-   "q": "Why can a participant in two-phase commit get stuck?",
-   "a": "After voting yes it must wait for the coordinator's commit or abort, so if the coordinator is down it holds its locks.",
-   "edition": "2026-12-10-am",
-   "order": 24,
-   "id": "2026-12-10-am-024"
-  },
-  {
-   "topic": "wisdom",
-   "kind": "quote",
-   "title": "The work, not the fruit",
-   "who": "Bhagavad Gita 2.47 (own rendering)",
-   "body": "Your right is to the work alone, never to its fruits. Let the fruit not be your reason for acting, and do not lean towards doing nothing.",
-   "edition": "2026-12-10-am",
-   "order": 23,
-   "id": "2026-12-10-am-023"
-  },
-  {
-   "topic": "computing",
-   "kind": "fact",
-   "title": "The first floppy disk, 1971",
-   "body": "IBM's first floppy disk, released in 1971, was 8 inches wide and read-only. Its job was humble: to load small control programs (microcode) into large System/370 machines, easier to post and swap than other media. Writable floppies came soon after, then smaller ones: 5¼-inch in 1976 and 3½-inch in the early 1980s.",
-   "q": "What was the very first floppy disk used for?",
-   "a": "Loading microcode into IBM System/370 computers; it was read-only.",
-   "edition": "2026-12-10-am",
-   "order": 22,
-   "id": "2026-12-10-am-022"
-  },
-  {
-   "topic": "writing",
-   "kind": "story",
-   "title": "The ticket checker's pencil",
-   "body": "Every night on the last train, the checker used the same stub of pencil to mark the seats. When it grew too short to hold, a regular passenger, a schoolteacher, handed him a new one without a word. He tucked the old stub behind his ear anyway. 'For the seats nobody sat in,' he said, and the train went on into the quiet.",
-   "edition": "2026-12-10-am",
-   "order": 21,
-   "id": "2026-12-10-am-021"
-  },
-  {
-   "topic": "ai",
-   "kind": "news",
-   "title": "Niantic Spatial's Vega maps real places you can search",
-   "body": "Niantic Spatial, spun out of the company behind Pokémon Go, introduced Vega, a model that builds updatable 3D versions of real places from images and sensor data. It says it rebuilds scenes from 360-degree video about 25 times faster than its previous system, and lets people search a mapped site in plain words, like 'where are the fire extinguishers?'. Early access is open now, with a wider rollout planned for January.",
-   "hook": "Wonder: if every building had a searchable twin, what would you ask your own home?",
-   "source": {
-    "name": "The Neuron, 9 Dec",
-    "url": "https://www.theneuron.ai/digest/everything-that-happened-in-ai-today-december-9-2026/"
-   },
-   "edition": "2026-12-10-am",
-   "order": 20,
-   "id": "2026-12-10-am-020"
-  },
-  {
-   "topic": "history",
-   "kind": "fact",
-   "title": "Thirumalai Nayak's palace in Madurai",
-   "body": "In 1636 the Madurai Nayak king Thirumalai Nayak built a palace near the Meenakshi temple. Its great courtyard is ringed by tall, thick pillars, and its domes and arches mix Dravidian craft with styles from other Indian courts. What stands today is only part of the original complex; later rulers took pieces away. Restored in the 19th century, it is now a protected monument.",
-   "hook": "Wonder: what does a building tell you about who its builders had been talking to?",
-   "edition": "2026-12-10-am",
-   "order": 19,
-   "id": "2026-12-10-am-019"
-  },
-  {
-   "topic": "mind",
-   "kind": "tip",
-   "title": "The method of loci",
-   "body": "Picture a place you know well, like the walk from your gate to your kitchen, and leave one vivid image of each thing to remember at a spot along the way. To recall, walk the route in your mind. Memory champions rely on it, and in a 2017 study ordinary people who practised it for six weeks more than doubled how many words they could recall.",
-   "q": "What does the method of loci attach each item to?",
-   "a": "A specific place along a familiar route you imagine walking.",
-   "edition": "2026-12-10-am",
-   "order": 18,
-   "id": "2026-12-10-am-018"
-  },
-  {
-   "topic": "space",
-   "kind": "news",
-   "title": "A comet that hid as an asteroid for 27 years",
-   "body": "The near-Earth object 1998 SH2, about 380 metres across, had looked like a plain rock since its discovery. In August 2025 a radar search didn't find it where expected; days later a telescope in Brazil spotted it slightly off its predicted path. Follow-up with larger telescopes, including ESO's Very Large Telescope, showed a faint coma and a thin tail. It's a quiet comet, nudged by its own gentle outgassing, and it poses no known risk.",
-   "hook": "Wonder: how could a small push from escaping gas move something as big as a stadium?",
-   "source": {
-    "name": "Astronomy",
-    "url": "https://www.astronomy.com/science/astronomers-catch-a-comet-masquerading-as-an-asteroid/"
-   },
-   "edition": "2026-12-10-am",
-   "order": 17,
-   "id": "2026-12-10-am-017"
-  },
-  {
-   "topic": "adhd",
-   "kind": "tip",
-   "title": "Decide 'good enough' before you start",
-   "body": "Perfectionism often hides inside starting trouble: if it must be excellent, it feels safer not to begin. Before you open the task, write one line saying what a good-enough version is, such as 'three clear paragraphs, no polish'. Then you're aiming at a target you can actually hit today, and polishing becomes an optional second round.",
-   "hook": "Wonder: how much of 'I can't start' is really 'I can't finish it perfectly'?",
-   "edition": "2026-12-10-am",
-   "order": 16,
-   "id": "2026-12-10-am-016"
-  },
-  {
-   "topic": "craft",
-   "kind": "tip",
-   "title": "Java 9: Optional.ifPresentOrElse",
-   "body": "Handling both cases of an Optional used to need an if/else on isPresent(). Since Java 9 you can write it in one call:\nuser.ifPresentOrElse(u -> greet(u), () -> showLogin());\nThe first lambda gets the value; the second runs when it's empty.",
-   "q": "Which Java version added Optional.ifPresentOrElse?",
-   "a": "Java 9.",
-   "edition": "2026-12-10-am",
-   "order": 15,
-   "id": "2026-12-10-am-015"
-  },
-  {
-   "topic": "ai",
-   "kind": "news",
-   "title": "Google's Nano Banana 3 makes layered, editable images",
-   "body": "Google's Nano Banana 3 image model can export designs in layers, separating background, graphics and text, so you can change a headline without redrawing the picture. It can match exact hex colours and named fonts, keep products and characters consistent across edits, and make transparent-background product shots. It is available through Google's business API, at the same price per image as the previous version.",
-   "q": "What does layered output let a designer change without regenerating the whole image?",
-   "a": "Individual parts such as the text or a graphic, for example a headline.",
-   "source": {
-    "name": "The Neuron",
-    "url": "https://www.theneuron.ai/news/googles-nano-banana-3-is-built-for-real-design-work/"
-   },
-   "edition": "2026-12-10-am",
-   "order": 14,
-   "id": "2026-12-10-am-014"
-  },
-  {
-   "topic": "writing",
-   "kind": "idea",
-   "title": "Let the reader do the last step",
-   "body": "If a story says 'She was heartbroken', the reader is told. If it says 'She set two cups out, then put one back', the reader works it out, and what you work out yourself you feel more. Give the clue, trust the reader, and stop a beat before you explain.",
-   "hook": "Wonder: why does a feeling we infer land harder than one we're told?",
-   "edition": "2026-12-10-am",
-   "order": 13,
-   "id": "2026-12-10-am-013"
-  },
-  {
-   "topic": "chess",
-   "kind": "idea",
-   "title": "The wrong-coloured bishop",
-   "body": "King, bishop and a rook's pawn (an a- or h-pawn) against a lone king looks like an easy win. But if the bishop can't control the corner square where the pawn would promote, and the defending king reaches that corner, it is a draw. The king just shuffles in the corner, and the attacker can never drive it out without giving stalemate.",
-   "q": "When is king, bishop and rook's pawn versus king a draw?",
-   "a": "When the bishop doesn't control the promotion square's colour and the defending king reaches that corner.",
-   "edition": "2026-12-10-am",
-   "order": 12,
-   "id": "2026-12-10-am-012"
-  },
-  {
-   "topic": "facts",
-   "kind": "fact",
-   "title": "Earth is closest to the Sun in January",
-   "body": "Earth reaches perihelion, its closest point to the Sun, in early January, at about 147 million km. In early July it is farthest, about 152 million km. So the northern winter happens while we are nearest the Sun. Seasons come from Earth's tilt, which changes how high the Sun climbs and how long it stays up, not from our distance.",
-   "q": "If distance doesn't cause the seasons, what does?",
-   "a": "Earth's axial tilt, which changes the Sun's height in the sky and the length of the day.",
-   "edition": "2026-12-10-am",
-   "order": 11,
-   "id": "2026-12-10-am-011"
   }
  ]
 }
