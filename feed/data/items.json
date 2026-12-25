@@ -1,6 +1,342 @@
 {
- "updated": "2026-12-25T02:19:58+00:00",
+ "updated": "2026-12-25T17:14:54+00:00",
  "items": [
+  {
+   "topic": "mind",
+   "kind": "recall",
+   "title": "Quick retrieval: this edition",
+   "body": "Without scrolling up, try to answer: (1) When is Earth closest to the Sun? (2) What did the stronger students in Chi's study do? (3) Which vanished constellation named a meteor shower?",
+   "q": "Answers?",
+   "a": "(1) About 2 January. (2) They explained each worked step to themselves. (3) Quadrans Muralis, the Mural Quadrant.",
+   "edition": "2026-12-25-pm",
+   "order": 28,
+   "id": "2026-12-25-pm-028"
+  },
+  {
+   "topic": "writing",
+   "kind": "poem",
+   "title": "Haiku: Christmas, late",
+   "body": "paper crowns asleep\nthe last candle leans and drinks\nits own small brightness",
+   "edition": "2026-12-25-pm",
+   "order": 27,
+   "id": "2026-12-25-pm-027"
+  },
+  {
+   "topic": "ai",
+   "kind": "idea",
+   "title": "Skills beat a longer prompt",
+   "body": "An agent that rereads a giant prompt every time gets slower and more confused. A skill is a short, named note ('how to file an expense'), loaded only when the task needs it. First principles: attention is limited for models as for people. Keep the always-on context small, and let knowledge wait on a shelf until it's called.",
+   "q": "Why load a skill only when needed instead of putting everything in the prompt?",
+   "a": "Context is limited; a small always-on prompt keeps the agent focused, and specific knowledge arrives only for the task that needs it.",
+   "edition": "2026-12-25-pm",
+   "order": 26,
+   "id": "2026-12-25-pm-026"
+  },
+  {
+   "topic": "chess",
+   "kind": "news",
+   "title": "World Rapid starts tomorrow in Istanbul",
+   "body": "The FIDE World Rapid and Blitz Championships run 26–30 December in Istanbul. The Rapid (15 minutes + 10 seconds) runs 26–28 December; the Blitz follows on 29–30, ending with a four-player knockout in each section. Carlsen and Erigaisi top the Open seeds, with Praggnanandhaa and Nihal Sarin among the Indian players.",
+   "source": {
+    "name": "The Week in Chess",
+    "url": "https://theweekinchess.com/chessnews/events/fide-world-rapid-and-blitz-championships-2026"
+   },
+   "edition": "2026-12-25-pm",
+   "order": 25,
+   "id": "2026-12-25-pm-025"
+  },
+  {
+   "topic": "space",
+   "kind": "fact",
+   "title": "Venus rules the dawn in early January",
+   "body": "Venus reaches its greatest western elongation on 3 January 2027, its farthest apparent distance from the Sun in the morning sky. Look low in the southeast before sunrise for a steady, brilliant point, around magnitude −4.6, brighter than anything else in the sky but the Sun and the Moon.",
+   "q": "Why does Venus never appear high in the midnight sky?",
+   "a": "Its orbit lies inside Earth's, so it always stays fairly close to the Sun, seen only in the evening or morning sky.",
+   "source": {
+    "name": "Sky & Telescope: This Week's Sky at a Glance",
+    "url": "https://skyandtelescope.org/astronomy-news/observing-news/this-weeks-sky-at-a-glance-december-18-27-2/"
+   },
+   "edition": "2026-12-25-pm",
+   "order": 24,
+   "id": "2026-12-25-pm-024"
+  },
+  {
+   "topic": "adhd",
+   "kind": "tip",
+   "title": "Close the extra windows before you start",
+   "body": "Every visible tab is a tiny invitation. Before a focus block, close or park everything not needed for this one task, leaving one window and one document. If you fear losing something, drop the links into a 'later' note first. A smaller screen means fewer exits.",
+   "hook": "Wonder: how many doors out of your task are open right now?",
+   "edition": "2026-12-25-pm",
+   "order": 23,
+   "id": "2026-12-25-pm-023"
+  },
+  {
+   "topic": "history",
+   "kind": "fact",
+   "title": "Fort St. George, Chennai's first stone",
+   "body": "Fort St. George was completed in 1644 on the shore at Madraspatnam, and a city grew around it. Inside stands St. Mary's Church, consecrated in 1680, often called the oldest surviving Anglican church east of Suez. Today the fort houses Tamil Nadu's Secretariat and a museum.",
+   "q": "Which Chennai landmark, completed in 1644, became the seed of the city?",
+   "a": "Fort St. George.",
+   "edition": "2026-12-25-pm",
+   "order": 22,
+   "id": "2026-12-25-pm-022"
+  },
+  {
+   "topic": "computing",
+   "kind": "fact",
+   "title": "Git was written in about ten days, 2005",
+   "body": "In April 2005, after Linux lost free use of the BitKeeper version-control tool, Linus Torvalds began writing his own. Within days Git could manage its own source code; its first commit, on 7 April 2005, called it 'the information manager from hell'. Its core idea is a store of snapshots named by their content hashes.",
+   "q": "What names every object Git stores?",
+   "a": "A hash of its content, so identical content always gets the same name.",
+   "edition": "2026-12-25-pm",
+   "order": 21,
+   "id": "2026-12-25-pm-021"
+  },
+  {
+   "topic": "writing",
+   "kind": "idea",
+   "title": "Bookend the story with one object",
+   "body": "Put an object in your first paragraph and bring it back in the last: a pen, a cup, a key. The reader feels the circle close, and the object's meaning has changed on the way. The second appearance needs no explanation; the story between the two does the work.",
+   "q": "What does a bookend object do for a short story?",
+   "a": "It closes the circle: the object returns at the end, and the reader feels how its meaning has changed.",
+   "edition": "2026-12-25-pm",
+   "order": 20,
+   "id": "2026-12-25-pm-020"
+  },
+  {
+   "topic": "facts",
+   "kind": "fact",
+   "title": "Gentoo penguins collect pebbles",
+   "body": "On rocky Antarctic shores, gentoo penguins build nests out of pebbles, which keep eggs above meltwater. Stones are scarce, so they are prized: penguins carry them one at a time, offer them to mates, and are sometimes seen quietly borrowing them from a neighbour's nest.",
+   "hook": "Wonder: what is your colony's 'pebble', the small thing everyone values?",
+   "edition": "2026-12-25-pm",
+   "order": 19,
+   "id": "2026-12-25-pm-019"
+  },
+  {
+   "topic": "mind",
+   "kind": "idea",
+   "title": "Incubation: the stuck problem keeps working",
+   "body": "Stepping away from a hard problem often helps. A 2009 meta-analysis by Sio and Ormerod found a real incubation effect, strongest for open-ended, creative problems, and stronger when the break was filled with light, undemanding activity. The trick is to work hard on the problem first, then truly leave it.",
+   "hook": "Wonder: which problem would you like your mind to carry on a walk tonight?",
+   "edition": "2026-12-25-pm",
+   "order": 18,
+   "id": "2026-12-25-pm-018"
+  },
+  {
+   "topic": "wisdom",
+   "kind": "quote",
+   "title": "The first letter",
+   "body": "As the letter A stands first among all letters, so the Primal One stands first in the world.",
+   "who": "Thirukkural 1 (own rendering)",
+   "edition": "2026-12-25-pm",
+   "order": 17,
+   "id": "2026-12-25-pm-017"
+  },
+  {
+   "topic": "ai",
+   "kind": "news",
+   "title": "Memor: one memory of a scene, many uses",
+   "body": "Meta and Carnegie Mellon released Memor, a 6-billion-parameter spatial model. It folds up to 1,024 views of a place into a single scene memory. With that core frozen, small add-on decoders handle different jobs: 3D reconstruction, tracking motion over time, finding objects from a sentence, robot navigation and rendering new viewpoints.",
+   "q": "In Memor, what stays frozen while small decoders handle different tasks?",
+   "a": "The backbone that builds the shared scene memory from up to 1,024 views.",
+   "source": {
+    "name": "AI Weekly (Dec 24, 2026)",
+    "url": "https://aiweekly.co/ai-news-today/edition/2026-12-24"
+   },
+   "edition": "2026-12-25-pm",
+   "order": 16,
+   "id": "2026-12-25-pm-016"
+  },
+  {
+   "topic": "chess",
+   "kind": "news",
+   "title": "Sophie Li wins the North American Girls U20",
+   "body": "At the North American Junior Championship in Charlotte (18–23 December), WFM Sophie Li won the Girls U20 with 7.5/9, earning the WIM title and a WGM norm. WFM Irene Fei took silver on 7/9 and WIM Omya Vidyarthi bronze, edging WIM Laurie Qiu on tiebreak.",
+   "source": {
+    "name": "FIDE",
+    "url": "https://www.fide.com/2026-north-american-junior-championship/"
+   },
+   "edition": "2026-12-25-pm",
+   "order": 15,
+   "id": "2026-12-25-pm-015"
+  },
+  {
+   "topic": "computing",
+   "kind": "fact",
+   "title": "Unix began on a spare PDP-7, 1969",
+   "body": "In 1969 at Bell Labs, Ken Thompson found a little-used PDP-7 minicomputer and started writing a small operating system on it, with Dennis Ritchie soon joining in. Thompson later recalled that with his family away for a few weeks, he gave about a week each to the kernel's parts: an assembler, an editor and a shell. That small system grew into Unix.",
+   "hook": "Wonder: what could you build with three uninterrupted weeks and one spare machine?",
+   "edition": "2026-12-25-pm",
+   "order": 14,
+   "id": "2026-12-25-pm-014"
+  },
+  {
+   "topic": "craft",
+   "kind": "tip",
+   "title": "Java 8: computeIfAbsent builds the bucket for you",
+   "body": "Grouping into a Map<String, List<Order>> used to need 'if (!map.containsKey(k)) map.put(k, new ArrayList<>());'. Now: map.computeIfAbsent(k, x -> new ArrayList<>()).add(order). It looks up once, creates the list only when it's missing, and returns whichever list is there. One caution: don't modify the same map from inside the function.",
+   "q": "What does map.computeIfAbsent(k, f) return?",
+   "a": "The existing value for k, or the new value f produced and stored when k was absent.",
+   "edition": "2026-12-25-pm",
+   "order": 13,
+   "id": "2026-12-25-pm-013"
+  },
+  {
+   "topic": "space",
+   "kind": "fact",
+   "title": "The Quadrantids are named after a vanished constellation",
+   "body": "The year's first meteor shower, the Quadrantids, peaks around 3–4 January 2027, with a sharp peak lasting only a few hours, timed this year to favour Europe. The name comes from Quadrans Muralis, the 'Mural Quadrant', a constellation drawn in 1795 that was left off the official list in 1922. Its stars now sit in Boötes, near the handle of the Big Dipper. A thin crescent Moon will keep the sky fairly dark.",
+   "q": "Why does no star chart show the constellation the Quadrantids are named after?",
+   "a": "Quadrans Muralis was dropped when the official 88 constellations were set in 1922; its stars are now in Boötes.",
+   "source": {
+    "name": "Universe Today: Top Skywatching Events for 2027",
+    "url": "https://www.universetoday.com/articles/top-skywatching-events-for-2027"
+   },
+   "edition": "2026-12-25-pm",
+   "order": 12,
+   "id": "2026-12-25-pm-012"
+  },
+  {
+   "topic": "writing",
+   "kind": "story",
+   "title": "The man who returned the fountain pen",
+   "body": "For eleven years the fountain pen lay in Mr. Raman's desk drawer: green, heavy, with a gold band engraved 'S.K.'.\n\nOn the twelfth Christmas, tidying the desk, his daughter asked whose it was. 'A stranger lent it to me at the post office in 2015 to fill in a form,' he said. 'His token was called before I could give it back.'\n\nShe photographed the band and posted it to the neighbourhood group. By evening a reply came: 'My father. Subramaniam Krishnan. He still talks about the pen that never came home.'\n\nThe next morning Mr. Raman walked it over himself. The two old men stood at the gate a long time, neither in a hurry, taking turns writing their names on the back of an envelope, just to see if the ink still flowed. It did.",
+   "hook": "Wonder: what small thing are you still keeping safe for someone?",
+   "edition": "2026-12-25-pm",
+   "order": 11,
+   "id": "2026-12-25-pm-011"
+  },
+  {
+   "topic": "facts",
+   "kind": "fact",
+   "title": "The Moon drifts 3.8 cm farther each year",
+   "body": "Apollo astronauts left mirrors on the Moon, and observatories still bounce lasers off them. The timing shows the Moon moving away from Earth by about 3.8 cm a year, roughly as fast as your fingernails grow. Tides do it: Earth's tidal bulge tugs the Moon forward, and Earth's spin slows a little in return.",
+   "q": "How do we know the Moon is receding by about 3.8 cm a year?",
+   "a": "By timing laser pulses reflected off mirrors left on the Moon by Apollo crews.",
+   "edition": "2026-12-25-pm",
+   "order": 10,
+   "id": "2026-12-25-pm-010"
+  },
+  {
+   "topic": "mind",
+   "kind": "idea",
+   "title": "The self-explanation effect",
+   "body": "In a 1989 study led by Michelene Chi, physics students studied worked examples. The ones who paused to explain each step to themselves ('this works because…') learned more and solved new problems better. Explaining exposes the gaps that rereading glides over. You don't need an audience; a whisper or a margin note will do.",
+   "q": "What did the stronger students in Chi's study do with worked examples?",
+   "a": "They explained each step to themselves, which revealed gaps in their understanding.",
+   "edition": "2026-12-25-pm",
+   "order": 9,
+   "id": "2026-12-25-pm-009"
+  },
+  {
+   "topic": "ai",
+   "kind": "news",
+   "title": "Nous Research's Hermes, an agent that turns tasks into skills",
+   "body": "Nous Research's open-source Hermes agent keeps your preferences, can search its past conversations, and saves repeated tasks as reusable skills. It runs on your own machine or a server, works with many model providers, and can be reached from chat apps such as Telegram, Discord, Slack and Signal, or the command line.",
+   "hook": "Wonder: which of your weekly tasks could be written down once as a 'skill'?",
+   "source": {
+    "name": "GitHub: NousResearch/hermes-agent",
+    "url": "https://github.com/NousResearch/hermes-agent"
+   },
+   "edition": "2026-12-25-pm",
+   "order": 8,
+   "id": "2026-12-25-pm-008"
+  },
+  {
+   "topic": "wisdom",
+   "kind": "quote",
+   "title": "Be like the promontory",
+   "body": "Be like the promontory against which the waves continually break, but it stands firm and tames the fury of the water around it.",
+   "who": "Marcus Aurelius, Meditations 4.49 (tr. George Long)",
+   "edition": "2026-12-25-pm",
+   "order": 7,
+   "id": "2026-12-25-pm-007"
+  },
+  {
+   "topic": "craft",
+   "kind": "idea",
+   "title": "Two-phase commit: ask everyone before anyone acts",
+   "body": "When one transaction touches several databases, two-phase commit uses a coordinator. Phase 1 (prepare): every participant promises it can commit and holds its locks. Phase 2: if all said yes, the coordinator says commit; if any said no, abort. The catch: if the coordinator vanishes after 'prepare', participants wait, locks held. That blocking is why many systems prefer sagas.",
+   "q": "What is the weak spot of two-phase commit?",
+   "a": "If the coordinator fails after participants have prepared, they block with locks held until it returns.",
+   "edition": "2026-12-25-pm",
+   "order": 6,
+   "id": "2026-12-25-pm-006"
+  },
+  {
+   "topic": "history",
+   "kind": "fact",
+   "title": "Poompuhar, the port where the Kaveri met the sea",
+   "body": "Poompuhar, also called Kaveripattinam or Puhar, was a great Chola port at the mouth of the Kaveri. The Tamil epic Silappatikaram opens there, and the Sangam poem Pattinappalai describes its busy harbour, warehouses and goods arriving by sea. Today much of the old town lies under sand and shallow water, and offshore surveys have looked for traces of it.",
+   "hook": "Wonder: what would a harbour poem from your own city list as its cargo?",
+   "edition": "2026-12-25-pm",
+   "order": 5,
+   "id": "2026-12-25-pm-005"
+  },
+  {
+   "topic": "chess",
+   "kind": "news",
+   "title": "9z wins its fourth straight Chess Club Showdown",
+   "body": "About 8,500 players on 13 teams joined Chess.com's December Chess Club Showdown. GM Jose Martinez won the individual arena, overtaking IM Eray Kilic with two draws in the final seconds. In the team final, 9z Globant beat Team Liquid 62.5–37.5 for a fourth title in a row, though Liquid posted its best score yet.",
+   "source": {
+    "name": "Chess.com",
+    "url": "https://www.chess.com/news/view/9z-globant-chess-club-showdown-december-2026"
+   },
+   "edition": "2026-12-25-pm",
+   "order": 4,
+   "id": "2026-12-25-pm-004"
+  },
+  {
+   "topic": "adhd",
+   "kind": "tip",
+   "title": "Write the end time, not the duration",
+   "body": "'Work on the report for an hour' floats. 'Report until 4:15' is anchored to the clock you can actually see. ADHD time often feels like 'now' and 'not now'; a written end time turns the hour into a place on the wall. When the clock reaches it, stop, note the next step, and choose again.",
+   "hook": "Wonder: does a task feel smaller when you can see where it ends?",
+   "edition": "2026-12-25-pm",
+   "order": 3,
+   "id": "2026-12-25-pm-003"
+  },
+  {
+   "topic": "space",
+   "kind": "fact",
+   "title": "Earth is closest to the Sun on 2 January",
+   "body": "On 2 January 2027 Earth reaches perihelion, its closest point to the Sun for the year: about 147 million km, versus about 152 million km in early July. So the northern winter happens when we are nearest the Sun. Seasons come from Earth's 23.4° tilt, not its distance.",
+   "q": "If Earth is nearest the Sun in January, why is it winter in India and Europe?",
+   "a": "Seasons come from the axial tilt (about 23.4°), which sets how directly sunlight strikes; the 3% change in distance matters far less.",
+   "source": {
+    "name": "Sky & Telescope: This Week's Sky at a Glance",
+    "url": "https://skyandtelescope.org/astronomy-news/observing-news/this-weeks-sky-at-a-glance-december-18-27-2/"
+   },
+   "edition": "2026-12-25-pm",
+   "order": 2,
+   "id": "2026-12-25-pm-002"
+  },
+  {
+   "topic": "ai",
+   "kind": "news",
+   "title": "Z.ai opens GLM-5.4, a model that loops its own layers",
+   "body": "Z.ai released open weights for GLM-5.4, a 754-billion-parameter model and its first flagship built on a 'Loop Transformer' design. Instead of stacking ever more unique layers, a loop transformer runs some blocks more than once, getting extra depth without storing extra weights. Z.ai says it performs like dense models several times its size; independent tests will tell.",
+   "q": "What does a loop transformer reuse to get depth without more weights?",
+   "a": "Its own blocks: some layers are run more than once in a pass.",
+   "source": {
+    "name": "AI Weekly (Dec 24, 2026)",
+    "url": "https://aiweekly.co/ai-news-today/edition/2026-12-24"
+   },
+   "edition": "2026-12-25-pm",
+   "order": 1,
+   "id": "2026-12-25-pm-001"
+  },
+  {
+   "topic": "writing",
+   "kind": "poem",
+   "title": "Christmas night, the dishes done",
+   "body": "The last plate dries on the rack.\nSomeone has left a paper crown\non the arm of the chair, still folded\nin the shape of a laughing head.\n\nThe house exhales.\nThe fridge hums its one long note.\nOutside, a single window across the road\nstays lit a little longer than the rest,\nas if it, too, is reluctant\nto let the day be over.",
+   "hook": "Wonder: which small object from today will you remember a year from now?",
+   "edition": "2026-12-25-pm",
+   "order": 0,
+   "id": "2026-12-25-pm-000"
+  },
   {
    "topic": "writing",
    "kind": "poem",
@@ -9860,321 +10196,6 @@
    "edition": "2026-12-11-am",
    "order": 12,
    "id": "2026-12-11-am-012"
-  },
-  {
-   "topic": "ai",
-   "kind": "news",
-   "title": "Teams of agents help shape a car",
-   "body": "OpenAI described how its engineers worked with Mazda on aerodynamic design, using teams of AI agents to explore and refine car body shapes for lower drag.",
-   "hook": "Wonder: what is an agent team good at that a single, cleverer agent isn't?",
-   "source": {
-    "name": "Arrow AI news roundup, 9 Dec 2026",
-    "url": "https://arrow-ai.us/blog/ai-news-december-2026/"
-   },
-   "edition": "2026-12-11-am",
-   "order": 11,
-   "id": "2026-12-11-am-011"
-  },
-  {
-   "topic": "facts",
-   "kind": "fact",
-   "title": "A pineapple is a crowd of fruits",
-   "body": "A pineapple isn't one fruit but many: each of the little diamond-shaped segments grew from its own flower, and they fused together around a central stalk. Botanists call this a multiple fruit.",
-   "hook": "Wonder: how many flowers went into the last pineapple you ate?",
-   "edition": "2026-12-11-am",
-   "order": 10,
-   "id": "2026-12-11-am-010"
-  },
-  {
-   "topic": "wisdom",
-   "kind": "quote",
-   "title": "The little candle",
-   "body": "How far that little candle throws his beams!\nSo shines a good deed in a naughty world.",
-   "who": "Shakespeare, The Merchant of Venice",
-   "edition": "2026-12-11-am",
-   "order": 9,
-   "id": "2026-12-11-am-009"
-  },
-  {
-   "topic": "computing",
-   "kind": "fact",
-   "title": "The first hard disk, 1956",
-   "body": "IBM's 350 disk unit, part of the RAMAC system, held about 5 million characters on fifty spinning platters, each 24 inches across. It was the size of two refrigerators. What was new was random access: a machine could jump straight to any record instead of winding through a tape.",
-   "q": "What did the 1956 RAMAC disk offer that tape couldn't?",
-   "a": "Random access: jumping straight to any record.",
-   "edition": "2026-12-11-am",
-   "order": 8,
-   "id": "2026-12-11-am-008"
-  },
-  {
-   "topic": "history",
-   "kind": "fact",
-   "title": "Keeladi, a Sangam-era town by the Vaigai",
-   "body": "Near Madurai, excavations at Keeladi (Keezhadi) since 2015 have uncovered brick buildings, drains, dice, spindle whorls and pottery scratched with Tamil-Brahmi letters. Tamil Nadu's archaeology department has dated some layers to around the 6th century BCE, suggesting a literate, urban life along the Vaigai far earlier than once thought.",
-   "hook": "Wonder: what would you scratch on a pot if you knew someone would read it 2,500 years later?",
-   "edition": "2026-12-11-am",
-   "order": 7,
-   "id": "2026-12-11-am-007"
-  },
-  {
-   "topic": "craft",
-   "kind": "idea",
-   "title": "Hedged requests: ask twice, take the first",
-   "body": "In 'The Tail at Scale' (2013), Jeff Dean and Luiz Barroso described a simple trick for slow outliers: send a request to one replica, and if it hasn't answered within, say, the usual 95th-percentile time, send the same request to a second replica and use whichever replies first. A small amount of extra load buys a much shorter slow tail. It only works safely for requests that are fine to run twice.",
-   "q": "When is it safe to hedge a request?",
-   "a": "When the request is idempotent (safe to run twice), like a read.",
-   "edition": "2026-12-11-am",
-   "order": 6,
-   "id": "2026-12-11-am-006"
-  },
-  {
-   "topic": "mind",
-   "kind": "idea",
-   "title": "The von Restorff effect",
-   "body": "In 1933 Hedwig von Restorff showed that in a list of similar items, the one that stands out (a number among words, a red word among black) is remembered far better. Distinctiveness is a memory handle. Use it gently: highlight one thing per page, not ten.",
-   "q": "What does the von Restorff effect say?",
-   "a": "An item that stands out from similar items is remembered better.",
-   "edition": "2026-12-11-am",
-   "order": 5,
-   "id": "2026-12-11-am-005"
-  },
-  {
-   "topic": "adhd",
-   "kind": "tip",
-   "title": "Let a coin break the tie",
-   "body": "When two options are honestly close, the deciding can cost more energy than either choice. Flip a coin. If you feel a small 'oh no' when it lands, you've learned what you actually wanted; if you feel nothing, just go with it. Either way, you're moving.",
-   "hook": "Wonder: why does a coin reveal a preference you couldn't find by thinking?",
-   "edition": "2026-12-11-am",
-   "order": 4,
-   "id": "2026-12-11-am-004"
-  },
-  {
-   "topic": "writing",
-   "kind": "poem",
-   "title": "Friday morning, the mist on the field",
-   "body": "The paddy has pulled a white sheet\nup to its chin.\nA heron stands in it\nlike a question no one asked.\nBy nine the sun will answer.\nFor now, the field and I\nare both still deciding\nwhether to get up.",
-   "edition": "2026-12-11-am",
-   "order": 3,
-   "id": "2026-12-11-am-003"
-  },
-  {
-   "topic": "chess",
-   "kind": "news",
-   "title": "Sindarov is the new World Champion",
-   "body": "Game 13 in Geneva ended in a calm 68-move draw. Sindarov had White and Gukesh answered 1.e4 with the Sicilian; Sindarov chose the Alapin, 2.c3, named after the 19th-century master Semyon Alapin. The half point took Sindarov to 7½–5½, enough to win the match with a game to spare. The closing ceremony is at CERN on Saturday evening.",
-   "q": "What score did Sindarov need to win the 14-game match outright?",
-   "a": "7½ points; he reached 7½–5½ after Game 13.",
-   "source": {
-    "name": "FIDE",
-    "url": "https://www.fide.com/javokhir-sindarov-is-the-new-world-champion/"
-   },
-   "edition": "2026-12-11-am",
-   "order": 2,
-   "id": "2026-12-11-am-002"
-  },
-  {
-   "topic": "space",
-   "kind": "news",
-   "title": "Gaia's holiday lights: 9,600 possible planets",
-   "body": "NASA's Astronomy Picture of the Day for 9 December showed the Milky Way twinkling with lights, each one a possible planet found by ESA's Gaia mission. Across 5.5 years of data, Gaia flagged about 9,600 candidate planets in our galaxy and the Magellanic Clouds, most of them by spotting the tiny wobble a planet tugs into its star. For scale: about 6,500 exoplanets had been confirmed by every method combined since 1992.",
-   "q": "How did Gaia find most of its candidate planets?",
-   "a": "Astrometry: measuring the tiny wobble a planet causes in its star's position.",
-   "source": {
-    "name": "NASA APOD, 9 Dec 2026",
-    "url": "https://science.nasa.gov/image-article/apod-2026-december-9-gaia-discovers-thousands-of-potential-exoplanets/"
-   },
-   "edition": "2026-12-11-am",
-   "order": 1,
-   "id": "2026-12-11-am-001"
-  },
-  {
-   "topic": "ai",
-   "kind": "news",
-   "title": "Claude learns to keep the books in QuickBooks",
-   "body": "Anthropic and Intuit announced plugins (in beta) that let Claude read and write a QuickBooks ledger. It can sort transactions, reconcile accounts, handle bills and draft gentle reminders for overdue invoices. Every change is shown for review before it is saved.",
-   "hook": "Wonder: why does 'show me before you save' make an agent easier to trust than a smarter agent would?",
-   "source": {
-    "name": "Arrow AI news roundup, 8 Dec 2026",
-    "url": "https://arrow-ai.us/blog/ai-news-december-2026/"
-   },
-   "edition": "2026-12-11-am",
-   "order": 0,
-   "id": "2026-12-11-am-000"
-  },
-  {
-   "topic": "mind",
-   "kind": "recall",
-   "title": "Quick retrieval: this edition",
-   "body": "Before you scroll on, try to recall without looking: what Google calls its small coworker agents, which meteorites interstellar comet 3I/ATLAS most resembles, what 'chaturanga' means, and what share of people actually noticed the T-shirt in the spotlight study. Retrieving beats rereading.",
-   "q": "Which meteorite type does 3I/ATLAS most resemble, and what does 'chaturanga' mean?",
-   "a": "CR chondrites; 'four limbs'.",
-   "edition": "2026-12-10-pm",
-   "order": 28,
-   "id": "2026-12-10-pm-028"
-  },
-  {
-   "topic": "ai",
-   "kind": "idea",
-   "title": "Ask which step it is least sure about",
-   "body": "After an agent finishes a multi-step task, ask one question: 'Which step are you least confident about, and why?' It points your review to the one place worth five minutes, instead of re-reading everything with tired eyes.",
-   "edition": "2026-12-10-pm",
-   "order": 27,
-   "id": "2026-12-10-pm-027"
-  },
-  {
-   "topic": "writing",
-   "kind": "poem",
-   "title": "December tea",
-   "body": "Steam writes a slow word\nabove the cup —\nnot yet, not yet,\nthen it's gone up.\n\nI hold the warmth\nwith both my hands;\nthe morning waits,\nand understands.",
-   "edition": "2026-12-10-pm",
-   "order": 26,
-   "id": "2026-12-10-pm-026"
-  },
-  {
-   "topic": "craft",
-   "kind": "idea",
-   "title": "Java 21: guards in switch patterns",
-   "body": "Pattern matching for switch lets you add a condition with `when`: `case Circle c when c.radius() > 10 -> \"big circle\";`. The guard runs only if the pattern matches, and cases are checked top to bottom, so put the specific guarded case before the general one. It replaces a nest of instanceof and if-else with a flat, readable table.",
-   "hook": "Wonder: where in your code is an if-else ladder secretly a lookup table?",
-   "edition": "2026-12-10-pm",
-   "order": 25,
-   "id": "2026-12-10-pm-025"
-  },
-  {
-   "topic": "wisdom",
-   "kind": "quote",
-   "title": "Tongues in trees",
-   "body": "And this our life, exempt from public haunt,\nFinds tongues in trees, books in the running brooks,\nSermons in stones, and good in every thing.",
-   "who": "Shakespeare, As You Like It (Act 2, Scene 1)",
-   "edition": "2026-12-10-pm",
-   "order": 24,
-   "id": "2026-12-10-pm-024"
-  },
-  {
-   "topic": "chess",
-   "kind": "idea",
-   "title": "Why a queen sacrifice can work",
-   "body": "A queen is worth about nine pawns, but material only matters if the game continues. When giving up the queen forces checkmate or wins it back with interest, the 'cost' never gets paid. Strong players look for these moments by checking every forcing move first (checks, captures, threats), even the ones that look absurd.",
-   "hook": "Wonder: which move in your current position looks silliest, and have you checked it?",
-   "edition": "2026-12-10-pm",
-   "order": 23,
-   "id": "2026-12-10-pm-023"
-  },
-  {
-   "topic": "facts",
-   "kind": "fact",
-   "title": "The Arctic tern's year-long summer",
-   "body": "Arctic terns breed near the North Pole and spend the northern winter near Antarctica, so they see more daylight than almost any other animal. Tiny trackers in a 2010 study showed they fly about 70,000 km a year on their winding route, far more than a straight line would need, because they follow the winds.",
-   "q": "Roughly how far does an Arctic tern fly in a year?",
-   "a": "About 70,000 km.",
-   "edition": "2026-12-10-pm",
-   "order": 22,
-   "id": "2026-12-10-pm-022"
-  },
-  {
-   "topic": "craft",
-   "kind": "idea",
-   "title": "Sticky sessions vs a shared session store",
-   "body": "A sticky load balancer sends each user back to the same server, so session data can live in that server's memory. It's simple, but when that server restarts, its users lose their sessions, and load can pile up unevenly. Moving sessions to a shared store (like Redis or a database) makes every server interchangeable, at the cost of one extra network hop per request.",
-   "q": "What is the main cost of moving sessions to a shared store?",
-   "a": "An extra network hop (and one more system to run) on each request.",
-   "edition": "2026-12-10-pm",
-   "order": 21,
-   "id": "2026-12-10-pm-021"
-  },
-  {
-   "topic": "writing",
-   "kind": "idea",
-   "title": "Give the reader one concrete object",
-   "body": "Abstract feelings slide past; objects stay. Instead of 'she missed her father', write 'she still kept his reading glasses by the phone'. One specific thing, chosen carefully, lets the reader do the feeling themselves, and that is why it lands.",
-   "edition": "2026-12-10-pm",
-   "order": 20,
-   "id": "2026-12-10-pm-020"
-  },
-  {
-   "topic": "computing",
-   "kind": "fact",
-   "title": "Shannon's 1948 paper and the word 'bit'",
-   "body": "In 1948 Claude Shannon published 'A Mathematical Theory of Communication' in the Bell System Technical Journal. It showed how to measure information and how much can be sent reliably over a noisy channel. The paper also popularised the word 'bit', short for binary digit, which Shannon credited to his colleague John Tukey.",
-   "q": "Whom did Shannon credit with coining the word 'bit'?",
-   "a": "John Tukey.",
-   "edition": "2026-12-10-pm",
-   "order": 19,
-   "id": "2026-12-10-pm-019"
-  },
-  {
-   "topic": "adhd",
-   "kind": "tip",
-   "title": "Close the loops you can see",
-   "body": "Open tabs, half-read messages and unfinished notes all whisper 'me next'. Before a focus block, spend two minutes closing what you can: bookmark the tabs into one folder, star the messages, drop the notes into your parking-lot page. Fewer visible loops means fewer tugs on your attention.",
-   "edition": "2026-12-10-pm",
-   "order": 18,
-   "id": "2026-12-10-pm-018"
-  },
-  {
-   "topic": "ai",
-   "kind": "news",
-   "title": "Proton releases Lumo Code, a free coding agent",
-   "body": "Proton, known for its privacy-focused email, has released Lumo Code, a free and open-source coding agent for macOS, Windows and Linux. It can work with Proton's own Lumo models or with models from other providers, including ones you run locally. Proton has not published coding benchmarks yet, so it's one to try rather than rank.",
-   "hook": "Wonder: what changes when a coding agent can run entirely on your own machine?",
-   "source": {
-    "name": "AI Daily Digest, dev.to (10 Dec 2026)",
-    "url": "https://dev.to/hiroki-ii-ai/ai-daily-digest-december-10-2026-google-ships-agent-coworkers-nvidias-damaging-10-q-codex-gec"
-   },
-   "edition": "2026-12-10-pm",
-   "order": 17,
-   "id": "2026-12-10-pm-017"
-  },
-  {
-   "topic": "space",
-   "kind": "idea",
-   "title": "Find the Winter Hexagon",
-   "body": "On December evenings, look east after about 10 p.m. Six bright stars make a huge ring around Orion: Sirius, Procyon, Pollux, Capella, Aldebaran and Rigel. Trace them in order and you have the Winter Hexagon, one of the largest star patterns in the sky. Betelgeuse sits inside it, a little off-centre.",
-   "q": "Which bright red star sits inside the Winter Hexagon?",
-   "a": "Betelgeuse.",
-   "edition": "2026-12-10-pm",
-   "order": 16,
-   "id": "2026-12-10-pm-016"
-  },
-  {
-   "topic": "craft",
-   "kind": "idea",
-   "title": "Java: try-with-resources closes in reverse order",
-   "body": "In `try (var in = open(a); var out = open(b)) { ... }`, Java closes `out` first, then `in`, the reverse of how they were opened, just like unwinding a stack. If closing throws while another exception is already in flight, the close error is attached as a 'suppressed' exception, so you can still find it with getSuppressed().",
-   "hook": "Wonder: why is reverse order the safe order for closing things that depend on each other?",
-   "edition": "2026-12-10-pm",
-   "order": 15,
-   "id": "2026-12-10-pm-015"
-  },
-  {
-   "topic": "writing",
-   "kind": "story",
-   "title": "The sweater with one blue sleeve",
-   "body": "Her grandmother ran out of grey wool with one sleeve to go, so the last sleeve was blue. For years the girl hid it under her coat. The winter she left for college, she wore it on the train without a coat at all, and a stranger asked where she'd found such a lovely thing. 'It was made by someone who refused to stop,' she said, and only then understood it was true.",
-   "edition": "2026-12-10-pm",
-   "order": 14,
-   "id": "2026-12-10-pm-014"
-  },
-  {
-   "topic": "chess",
-   "kind": "idea",
-   "title": "Zwischenzug: the in-between move",
-   "body": "When your opponent captures, the 'obvious' reply is to recapture. A zwischenzug (German for 'in-between move') is a forcing move played first, usually a check or a bigger threat, that improves your position before you take back. The habit that finds it is simple: before any automatic recapture, pause and ask whether there's a check first.",
-   "q": "What does 'zwischenzug' mean?",
-   "a": "'In-between move'.",
-   "edition": "2026-12-10-pm",
-   "order": 13,
-   "id": "2026-12-10-pm-013"
-  },
-  {
-   "topic": "facts",
-   "kind": "fact",
-   "title": "'Mango' came from Tamil and Malayalam",
-   "body": "The English word 'mango' travelled through Portuguese 'manga', which came from the Malayalam 'manga' and Tamil 'mangai'. Portuguese traders on the Malabar coast picked it up in the 1500s, and it sailed on into many European languages.",
-   "hook": "Wonder: how many fruit names on your table started their journey in South India?",
-   "edition": "2026-12-10-pm",
-   "order": 12,
-   "id": "2026-12-10-pm-012"
   }
  ]
 }
