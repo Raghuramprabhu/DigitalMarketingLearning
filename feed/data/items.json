@@ -1,6 +1,339 @@
 {
- "updated": "2026-12-25T17:14:54+00:00",
+ "updated": "2026-12-26T02:19:22+00:00",
  "items": [
+  {
+   "topic": "mind",
+   "kind": "recall",
+   "title": "Quick retrieval: this edition",
+   "body": "Try these without scrolling back:\n1. About how many 'pinnacle' theorems are in the Lean golden library?\n2. How long is a sidereal day?\n3. What did the first floppy disk do?",
+   "q": "Answers?",
+   "a": "1. 421. 2. 23 h 56 min 4 s. 3. Loaded start-up instructions into IBM System/370 machines.",
+   "edition": "2026-12-26-am",
+   "order": 29,
+   "id": "2026-12-26-am-029"
+  },
+  {
+   "topic": "facts",
+   "kind": "fact",
+   "title": "Honeycomb-shaped columns at Giant's Causeway",
+   "body": "On the coast of Northern Ireland, about 40,000 stone columns fit together like a tiled floor, many of them six-sided. They formed around 50–60 million years ago when a thick lava flow cooled slowly and shrank, cracking into columns the way drying mud cracks into polygons. Legend credits a giant building a road to Scotland; geology credits patience.",
+   "q": "What made the Giant's Causeway columns?",
+   "a": "Lava cooling slowly and shrinking, cracking into mostly six-sided columns.",
+   "edition": "2026-12-26-am",
+   "order": 28,
+   "id": "2026-12-26-am-028"
+  },
+  {
+   "topic": "wisdom",
+   "kind": "quote",
+   "title": "Even to the bones",
+   "body": "Those without love keep everything for themselves; those with love belong to others, even to their bones.",
+   "who": "Thirukkural 72 (own rendering)",
+   "edition": "2026-12-26-am",
+   "order": 27,
+   "id": "2026-12-26-am-027"
+  },
+  {
+   "topic": "craft",
+   "kind": "idea",
+   "title": "Sticky sessions vs a shared session store",
+   "body": "If a web server keeps your login in its own memory, the load balancer must keep sending you to that same server: 'sticky sessions'. It's simple, but if that server goes away, so does your session, and load spreads unevenly. The alternative is to keep sessions in a shared store (a cache like Redis, or a signed token the client carries), so any server can handle any request. Stateless servers are easier to add, remove and restart.",
+   "q": "What's the main weakness of sticky sessions?",
+   "a": "Your session lives on one server, so losing that server loses the session, and load can bunch up.",
+   "edition": "2026-12-26-am",
+   "order": 26,
+   "id": "2026-12-26-am-026"
+  },
+  {
+   "topic": "chess",
+   "kind": "news",
+   "title": "2027 begins in Kolkata on 7 January",
+   "body": "ChessBase's 2027 calendar opens with Tata Steel Chess India in Kolkata, 7–10 January, with Open and Women's sections. The European Women's Rapid and Blitz runs in Monte Carlo from 7 to 11 January, and the 89th Tata Steel Chess Tournament follows at Wijk aan Zee, 15–31 January. A new European Chess Superleague comes to Bucharest in early February.",
+   "source": {
+    "name": "ChessBase",
+    "url": "https://en.chessbase.com/post/chess-calendar-2027"
+   },
+   "edition": "2026-12-26-am",
+   "order": 25,
+   "id": "2026-12-26-am-025"
+  },
+  {
+   "topic": "facts",
+   "kind": "fact",
+   "title": "Wood frogs freeze for the winter",
+   "body": "In Alaska and Canada, wood frogs spend the winter frozen in the leaf litter. Up to around two-thirds of the water in their bodies can turn to ice; breathing and heartbeat pause. Their livers flood their cells with glucose, which works like antifreeze and keeps the cells themselves from bursting. In spring they thaw from the inside out and hop off to find a pond.",
+   "hook": "Wonder: what does a frog 'remember' after months on pause?",
+   "edition": "2026-12-26-am",
+   "order": 24,
+   "id": "2026-12-26-am-024"
+  },
+  {
+   "topic": "writing",
+   "kind": "poem",
+   "title": "Saturday, the leftover rice",
+   "body": "Yesterday's rice\nwakes up in the pan\nwith mustard seeds talking\nand curry leaves holding their breath.\n\nNothing new today.\nJust the old things,\nwarmed,\ngiven one more turn.",
+   "edition": "2026-12-26-am",
+   "order": 23,
+   "id": "2026-12-26-am-023"
+  },
+  {
+   "topic": "computing",
+   "kind": "fact",
+   "title": "Ada Lovelace's Note G, 1843",
+   "body": "In 1843 Ada Lovelace translated an Italian engineer's article on Charles Babbage's Analytical Engine, then added notes three times longer than the article. The last, Note G, laid out step by step how the machine could compute Bernoulli numbers, a table often called the first published computer program. She also guessed the engine might one day work with music or other symbols, not just numbers.",
+   "q": "What did Lovelace's Note G show the Analytical Engine computing?",
+   "a": "Bernoulli numbers.",
+   "edition": "2026-12-26-am",
+   "order": 22,
+   "id": "2026-12-26-am-022"
+  },
+  {
+   "topic": "ai",
+   "kind": "idea",
+   "title": "Distillation: a teacher's soft answers",
+   "body": "A small model can learn from a big one by copying not just its answers but its hesitations. In 'knowledge distillation' (Hinton, Vinyals and Dean, 2015), the student is trained on the teacher's full set of probabilities. If the teacher says '80% cat, 15% fox, 5% car', the student also learns that a cat looks more like a fox than a car. Those soft answers carry far more information than a single label, which is how compact models can get surprisingly good.",
+   "q": "Why does training on a teacher's probabilities beat training on plain labels?",
+   "a": "The probabilities show how similar the wrong options are, which carries extra information.",
+   "edition": "2026-12-26-am",
+   "order": 21,
+   "id": "2026-12-26-am-021"
+  },
+  {
+   "topic": "history",
+   "kind": "fact",
+   "title": "Sanchi's stone gateways",
+   "body": "The Great Stupa at Sanchi, in Madhya Pradesh, began as a brick mound commissioned by Emperor Ashoka in the 3rd century BCE. Later it was enlarged and cased in stone, and around the 1st century BCE four carved gateways (toranas) were added, covered with scenes from the Buddha's life and the Jataka tales. One inscription credits the ivory carvers of nearby Vidisha. The Buddha himself is never shown as a person there, only by symbols: a tree, a wheel, footprints.",
+   "hook": "Wonder: why would sculptors tell the Buddha's story without ever showing him?",
+   "edition": "2026-12-26-am",
+   "order": 20,
+   "id": "2026-12-26-am-020"
+  },
+  {
+   "topic": "adhd",
+   "kind": "tip",
+   "title": "Flip a coin to hear yourself",
+   "body": "Stuck between two fine options? Assign each to a side and flip a coin. You don't have to obey it. Notice the small feeling as it lands: relief or a little 'oh no'. That flicker often tells you what you already wanted, and it ends the loop of weighing pros and cons for the ninth time.",
+   "edition": "2026-12-26-am",
+   "order": 19,
+   "id": "2026-12-26-am-019"
+  },
+  {
+   "topic": "space",
+   "kind": "fact",
+   "title": "Your stars arrive four minutes early",
+   "body": "Earth spins once relative to the stars every 23 hours, 56 minutes and 4 seconds, a 'sidereal day'. The extra four minutes in our 24-hour day come from Earth also moving along its orbit, so it has to turn a bit further to bring the Sun back to the same spot. That's why each star rises about four minutes earlier every night, and why Orion, now an evening sight, slowly slides into the dusk over the coming months.",
+   "q": "How long does Earth take to spin once relative to the stars?",
+   "a": "About 23 hours, 56 minutes and 4 seconds.",
+   "edition": "2026-12-26-am",
+   "order": 18,
+   "id": "2026-12-26-am-018"
+  },
+  {
+   "topic": "mind",
+   "kind": "fact",
+   "title": "The jam study, and what came after",
+   "body": "In a 2000 study, Sheena Iyengar and Mark Lepper set up a tasting table with either 24 or 6 jams. More people stopped at the big display, but about 30% of those at the small one bought a jar, against about 3% at the large one. It became the famous example of 'choice overload'. Later reviews found the effect is real but not universal: it shows up mainly when options are hard to compare, people are unsure what they want, or the decision feels heavy.",
+   "q": "In the jam study, which display led to more purchases?",
+   "a": "The smaller one, with 6 jams (about 30% bought, versus about 3% with 24).",
+   "edition": "2026-12-26-am",
+   "order": 17,
+   "id": "2026-12-26-am-017"
+  },
+  {
+   "topic": "writing",
+   "kind": "idea",
+   "title": "Give the weather one job",
+   "body": "Weather in a story often just sits there: 'It was cold.' Give it a task instead. Let the cold make a character pull a sleeve over her hand before shaking someone's, or let the rain keep two people under one awning a minute longer than they planned. When the weather does something to the people, readers feel it without being told.",
+   "edition": "2026-12-26-am",
+   "order": 16,
+   "id": "2026-12-26-am-016"
+  },
+  {
+   "topic": "craft",
+   "kind": "tip",
+   "title": "Java 16: instanceof that names the result",
+   "body": "Before Java 16 you checked and then cast: if (obj instanceof String) { String s = (String) obj; ... }. With pattern matching for instanceof (JEP 394) it's one step: if (obj instanceof String s && !s.isBlank()) { use(s); }. The variable s exists only where the check is known to be true, so the compiler won't let you use it by mistake on the wrong path.",
+   "q": "In 'obj instanceof String s && s.isBlank()', why is using s on the right of && safe?",
+   "a": "Because s is only in scope where the instanceof test has already succeeded.",
+   "edition": "2026-12-26-am",
+   "order": 15,
+   "id": "2026-12-26-am-015"
+  },
+  {
+   "topic": "chess",
+   "kind": "fact",
+   "title": "Leonardo da Cutro and the Madrid tournament of 1575",
+   "body": "A ChessBase feature traces modern chess back to Calabria in southern Italy. Before Gioachino Greco, there was Giovanni Leonardo di Bona, called Leonardo da Cutro or 'Il Puttino', the little one. In 1560 in Rome he lost to the Spanish priest Ruy López. He spent years travelling and improving, and in 1575 at the court of Philip II in Madrid he beat the leading players of the day, López among them, after losing his first two games to him.",
+   "q": "Which Spanish player gave his name to the Ruy López opening?",
+   "a": "Ruy López de Segura, a 16th-century priest.",
+   "source": {
+    "name": "ChessBase",
+    "url": "https://en.chessbase.com/post/calabria-cradle-of-modern-chess"
+   },
+   "edition": "2026-12-26-am",
+   "order": 14,
+   "id": "2026-12-26-am-014"
+  },
+  {
+   "topic": "facts",
+   "kind": "fact",
+   "title": "Mango came to English from the Tamil coast",
+   "body": "The word 'mango' reached English through Portuguese manga, which the Portuguese picked up on India's south-west coast from Malayalam māṅṅa, related to Tamil māṅkāy. So when you say 'mango' you're saying, roughly, a word from Kerala and Tamil Nadu with a Portuguese accent.",
+   "hook": "Wonder: which other fruits carry their journey in their names?",
+   "edition": "2026-12-26-am",
+   "order": 13,
+   "id": "2026-12-26-am-013"
+  },
+  {
+   "topic": "ai",
+   "kind": "idea",
+   "title": "Why checkers make generators trustworthy",
+   "body": "From first principles: a language model is good at proposing and unreliable at guaranteeing. A proof checker like Lean is the reverse: it can't invent anything, but it never lets a wrong step through. Put them together and you get something neither can do alone. The general trick is everywhere: pair a creative generator with a cheap, strict verifier (tests for code, a compiler for types, a checker for proofs), and let the generator try as many times as it needs.",
+   "q": "What's the general pattern behind pairing a model with Lean?",
+   "a": "A creative but unreliable generator plus a cheap, strict verifier.",
+   "edition": "2026-12-26-am",
+   "order": 12,
+   "id": "2026-12-26-am-012"
+  },
+  {
+   "topic": "wisdom",
+   "kind": "quote",
+   "title": "Dyed by thoughts",
+   "body": "Such as are thy habitual thoughts, such also will be the character of thy mind; for the soul is dyed by the thoughts.",
+   "who": "Marcus Aurelius, Meditations 5.16 (trans. George Long)",
+   "edition": "2026-12-26-am",
+   "order": 11,
+   "id": "2026-12-26-am-011"
+  },
+  {
+   "topic": "space",
+   "kind": "news",
+   "title": "Did a faster spin end Venus's wet years?",
+   "body": "A new study by Andrea Salazar, Eli Tziperman and colleagues, reported by Universe Today, uses climate and spin models to ask how long young Venus could have stayed mild. Their answer: perhaps a few hundred million years, early on. Atmospheric tides may have gradually changed the planet's spin until its sun-shielding clouds thinned, after which the oceans steamed away, more than three billion years ago.",
+   "hook": "Wonder: could a planet's day length decide whether it keeps its oceans?",
+   "source": {
+    "name": "Universe Today",
+    "url": "https://www.universetoday.com/articles/could-life-have-ever-existed-on-venus"
+   },
+   "edition": "2026-12-26-am",
+   "order": 10,
+   "id": "2026-12-26-am-010"
+  },
+  {
+   "topic": "computing",
+   "kind": "fact",
+   "title": "The first floppy disk, 1971",
+   "body": "IBM shipped the first floppy disk in 1971. It was eight inches across, could only be read, not written, and held about 80 kilobytes. Its job was humble: loading start-up instructions into IBM's big System/370 machines, so engineers didn't have to swap hardware to update them. A team led by David Noble designed it. Later versions shrank to 5¼ and then 3½ inches, and the 3½-inch shape still survives as the 'save' icon.",
+   "q": "What was the very first floppy disk used for?",
+   "a": "Loading start-up instructions (microcode) into IBM System/370 computers.",
+   "edition": "2026-12-26-am",
+   "order": 9,
+   "id": "2026-12-26-am-009"
+  },
+  {
+   "topic": "writing",
+   "kind": "story",
+   "title": "The man who kept the wrapping paper",
+   "body": "Every year, after the gifts, Uncle Mani went round the room smoothing out the paper. He folded it into squares and put it in a tin labelled NEXT TIME. Nobody ever saw him use it. When the tin finally came to his niece, she opened it expecting a stack of old paper. Instead every sheet had a date pencilled in one corner, and a name, and one word: 'laughed', 'surprised', 'cried a little', 'hugged me'. She sat on the floor and read forty Christmases in a row.",
+   "edition": "2026-12-26-am",
+   "order": 8,
+   "id": "2026-12-26-am-008"
+  },
+  {
+   "topic": "history",
+   "kind": "fact",
+   "title": "Keezhadi, a Sangam-era town by the Vaigai",
+   "body": "At Keezhadi, a village near Madurai on the Vaigai river, digging that began in 2015 has uncovered the remains of an old urban settlement: brick walls, drainage channels, wells, dice, spindle whorls and pottery. Some potsherds carry names scratched in Tamil-Brahmi letters, showing that ordinary people there could write. A museum near the site now displays the finds.",
+   "q": "Which script appears scratched on pottery at Keezhadi?",
+   "a": "Tamil-Brahmi.",
+   "edition": "2026-12-26-am",
+   "order": 7,
+   "id": "2026-12-26-am-007"
+  },
+  {
+   "topic": "craft",
+   "kind": "idea",
+   "title": "The two generals problem",
+   "body": "Two generals on opposite hills must attack together, and can only send messengers through a valley where any messenger might be caught. General A sends 'attack at dawn'. But A can't be sure it arrived, so B sends a confirmation, and B can't be sure that arrived either. No finite number of messages ever gives both sides certainty. First described in 1975 by Akkoyunlu, Ekanadham and Huber and named by Jim Gray in 1978, it's why real systems settle for 'good enough': timeouts, retries and idempotent operations instead of perfect agreement over a lossy network.",
+   "hook": "Wonder: why does TCP's three-way handshake stop at three, if certainty is impossible?",
+   "edition": "2026-12-26-am",
+   "order": 6,
+   "id": "2026-12-26-am-006"
+  },
+  {
+   "topic": "mind",
+   "kind": "idea",
+   "title": "Flow lives just past comfortable",
+   "body": "Psychologist Mihaly Csikszentmihalyi described flow as the absorbed state where time seems to vanish. In his work it tends to show up when a task's challenge is a little above your current skill, the goal is clear, and you get quick feedback. Too easy and you drift into boredom; too hard and it turns into strain. To invite flow, nudge the difficulty up a notch and make the feedback faster.",
+   "q": "According to Csikszentmihalyi, what balance tends to produce flow?",
+   "a": "A challenge slightly above your skill, with clear goals and quick feedback.",
+   "edition": "2026-12-26-am",
+   "order": 5,
+   "id": "2026-12-26-am-005"
+  },
+  {
+   "topic": "chess",
+   "kind": "news",
+   "title": "Christmas Eve blitz: Sarana, Caruana, Zhigalko",
+   "body": "Chess.com's 3+0 Thursday tournaments ran on Christmas Eve, three 11-round events for titled players. Alexey Sarana won the first on tiebreak over Pranav Venkatesh, both on 9½. Fabiano Caruana took the second, edging Hikaru Nakamura on tiebreak. Sergei Zhigalko won the third, losing only one game, while Jeffery Xiong, who joined late, reeled off seven straight wins.",
+   "q": "In a three-minute game with no increment, what usually decides close games?",
+   "a": "The clock: keeping a time edge often matters more than a small edge on the board.",
+   "source": {
+    "name": "Chess.com",
+    "url": "https://www.chess.com/news/view/sarana-caruana-zhigalko-3-0-thursday-12-24-2026"
+   },
+   "edition": "2026-12-26-am",
+   "order": 4,
+   "id": "2026-12-26-am-004"
+  },
+  {
+   "topic": "adhd",
+   "kind": "tip",
+   "title": "A small Saturday reset",
+   "body": "Set a timer for 15 minutes and do only three things: clear one surface, put tomorrow's things by the door, and write next week's first task on a card. Then stop, even if more is undone. A reset that's short enough to finish teaches your brain that resets end, which makes the next one easier to start.",
+   "hook": "Wonder: what's the one surface that, once clear, makes the whole room feel lighter?",
+   "edition": "2026-12-26-am",
+   "order": 3,
+   "id": "2026-12-26-am-003"
+  },
+  {
+   "topic": "space",
+   "kind": "news",
+   "title": "Fifteen rovers, one kilometre-wide telescope on the Moon",
+   "body": "NASA's NIAC programme has given Phase II funding to the Artemis-enabled Stellar Imager, led by Kenneth Carpenter at NASA Goddard. The idea: about 15 small robotic rovers, each carrying a mirror roughly a metre across, spread out over a kilometre on the Moon and work together as one giant telescope, sharp enough to see the surfaces of other stars. The next study looks at lunar dust, rover design, and where to put it. It's a far-future concept, late 2030s at the earliest.",
+   "q": "How can 15 one-metre mirrors act like a kilometre-wide telescope?",
+   "a": "By combining their light (interferometry): sharpness depends on how far apart the mirrors are, not only on how big each one is.",
+   "source": {
+    "name": "Universe Today",
+    "url": "https://www.universetoday.com/articles/nasa-moves-forward-on-phase-ii-design-for-a-kilometer-wide-super-telescope-on-the-moon"
+   },
+   "edition": "2026-12-26-am",
+   "order": 2,
+   "id": "2026-12-26-am-002"
+  },
+  {
+   "topic": "ai",
+   "kind": "news",
+   "title": "A 'golden library' of mathematics in Lean",
+   "body": "Quantum topologist David Jordan, working with Anthropic, has released a large library of mathematics written in Lean, a language where a computer checks every step of a proof. It holds 421 landmark results he calls 'pinnacles', along with 1,819 supporting theorems, 58 conjectures and nearly 25,000 definitions. The release also includes a four-stage toolkit (Cataloger, Author, Referee and Auditor); the Referee even plants deliberate mistakes to test whether the checking catches them.",
+   "hook": "Wonder: if a machine can check every step, what part of a proof is still the mathematician's?",
+   "source": {
+    "name": "AI Weekly",
+    "url": "https://aiweekly.co/alerts/anthropic-david-jordan-ship-421-pinnacle-lean-golden-library"
+   },
+   "edition": "2026-12-26-am",
+   "order": 1,
+   "id": "2026-12-26-am-001"
+  },
+  {
+   "topic": "writing",
+   "kind": "poem",
+   "title": "Haiku: Saturday after Christmas",
+   "body": "the day after — \nfolded paper on the chair\nwaiting to be useful",
+   "edition": "2026-12-26-am",
+   "order": 0,
+   "id": "2026-12-26-am-000"
+  },
   {
    "topic": "mind",
    "kind": "recall",
@@ -9850,352 +10183,6 @@
    "edition": "2026-12-11-pm",
    "order": 13,
    "id": "2026-12-11-pm-013"
-  },
-  {
-   "topic": "wisdom",
-   "kind": "quote",
-   "title": "Content to be thought foolish",
-   "body": "If you wish to improve, be content to appear clueless about some things.",
-   "who": "Epictetus, Enchiridion 13 (own rendering)",
-   "edition": "2026-12-11-pm",
-   "order": 12,
-   "id": "2026-12-11-pm-012"
-  },
-  {
-   "topic": "space",
-   "kind": "news",
-   "title": "Proxima's planets may have magnetic shields",
-   "body": "A team led by María Rosa Zapatero Osorio of Madrid's Centro de Astrobiología used 117 observations from the ESPRESSO instrument on the Very Large Telescope to study Proxima Centauri, our nearest star after the Sun. Its flares repeat about every 5.1 days, matching the orbit of the small planet Proxima d, which hints that planet and star are magnetically linked. The team estimates a field of roughly 16 gauss, much stronger than Earth's 0.6.",
-   "hook": "Wonder: how can a star's flares tell you about a planet you can't see?",
-   "source": {
-    "name": "EarthSky",
-    "url": "https://earthsky.org/space/closest-rocky-exoplanets-magnetic-fields-proxima-centauri/"
-   },
-   "edition": "2026-12-11-pm",
-   "order": 11,
-   "id": "2026-12-11-pm-011"
-  },
-  {
-   "topic": "computing",
-   "kind": "fact",
-   "title": "ASCII, 1963",
-   "body": "The American Standard Code for Information Interchange was first published in 1963. It gave each letter, digit and punctuation mark a 7-bit number, 128 codes in all, so machines from different makers could finally share text. 'A' is 65 and 'a' is 97: exactly 32 apart, so flipping a single bit changes the case.",
-   "q": "Why are 'A' (65) and 'a' (97) a neat pair in ASCII?",
-   "a": "They differ by exactly 32, a single bit.",
-   "edition": "2026-12-11-pm",
-   "order": 10,
-   "id": "2026-12-11-pm-010"
-  },
-  {
-   "topic": "facts",
-   "kind": "fact",
-   "title": "'Shampoo' means 'press!'",
-   "body": "'Shampoo' came into English in the 1700s from Hindi chāmpo, the command form of chāmpnā, 'to press or knead'. It first meant a head and body massage; only in the 1800s did it come to mean washing hair, and later the soap itself.",
-   "q": "What did 'shampoo' first mean in English?",
-   "a": "A massage (from Hindi chāmpo, 'press!').",
-   "edition": "2026-12-11-pm",
-   "order": 9,
-   "id": "2026-12-11-pm-009"
-  },
-  {
-   "topic": "ai",
-   "kind": "news",
-   "title": "Gemini in Chrome remembers your skills",
-   "body": "Gemini in Chrome can now apply saved 'skills' automatically. You build a skill just by chatting with Gemini about how you like a task done, and you can attach reference files alongside the instructions, so the same steps can be reused on later pages without retyping them.",
-   "hook": "Wonder: which of your browser chores is really one skill you repeat by hand?",
-   "source": {
-    "name": "AIToolly, on TechCrunch's report, 10 Dec 2026",
-    "url": "https://aitoolly.com/ai-news/article/2026-12-11-gemini-in-chrome-updates-automatic-application-of-saved-ai-skills-and-reference-files"
-   },
-   "edition": "2026-12-11-pm",
-   "order": 8,
-   "id": "2026-12-11-pm-008"
-  },
-  {
-   "topic": "history",
-   "kind": "fact",
-   "title": "Mandagapattu: a temple without brick or timber",
-   "body": "In the early 7th century, the Pallava king Mahendravarman I had a shrine cut straight into rock at Mandagapattu, near Villupuram. Its inscription proudly says it was made without brick, timber, metal or mortar. It is among the earliest rock-cut temples in Tamil country, and a first step toward the carvings later made at Mamallapuram.",
-   "q": "What four materials does the Mandagapattu inscription say were not used?",
-   "a": "Brick, timber, metal and mortar.",
-   "edition": "2026-12-11-pm",
-   "order": 7,
-   "id": "2026-12-11-pm-007"
-  },
-  {
-   "topic": "mind",
-   "kind": "idea",
-   "title": "The self-reference effect",
-   "body": "In a 1977 study, Rogers, Kuiper and Kirker asked people different questions about words: is it in capitals? does it rhyme? does it mean something like…? does it describe you? Words judged against 'me' were remembered best. Linking a new idea to your own life gives it many hooks. Ask: where have I seen this in my own week?",
-   "q": "Which question made words most memorable in the 1977 study?",
-   "a": "'Does this word describe you?'",
-   "edition": "2026-12-11-pm",
-   "order": 6,
-   "id": "2026-12-11-pm-006"
-  },
-  {
-   "topic": "adhd",
-   "kind": "tip",
-   "title": "Pre-decide your defaults",
-   "body": "Every small choice (what to eat for breakfast, what to wear on a workday, which bag to take) costs a little starting energy. Pick a default for the boring ones and write it down. Defaults aren't rules; you can break them any day. They just mean that on a foggy morning, the answer is already waiting.",
-   "hook": "Wonder: which tiny daily decision would you happily never make again?",
-   "edition": "2026-12-11-pm",
-   "order": 5,
-   "id": "2026-12-11-pm-005"
-  },
-  {
-   "topic": "chess",
-   "kind": "news",
-   "title": "Sindarov's road to the crown",
-   "body": "Javokhir Sindarov, born in Tashkent in December 2005, became the 19th undisputed world champion at 21. His path: winning the FIDE World Cup in Goa in November 2025 (beating Wei Yi in the final), then the Candidates in Cyprus in April 2026, unbeaten with 10 out of 14. In Geneva he finished 7½–5½ against Gukesh, so the 14th game was never needed.",
-   "hook": "Wonder: what does it take to stay calm for three tournaments in a row at the very top?",
-   "source": {
-    "name": "Euronews",
-    "url": "https://www.euronews.com/2026/12/11/uzbekistans-javokhir-sindarov-dethrones-gukesh-as-world-chess-champion"
-   },
-   "edition": "2026-12-11-pm",
-   "order": 4,
-   "id": "2026-12-11-pm-004"
-  },
-  {
-   "topic": "craft",
-   "kind": "idea",
-   "title": "Gossip protocols: news spreads like a rumour",
-   "body": "In a gossip protocol, every few moments each node picks a few random peers and swaps what it knows. No one is in charge, yet news reaches all N nodes in roughly log N rounds, the same way a rumour crosses a school. Cassandra and many cluster-membership systems use gossip to share who is alive and who holds what. It is slow-ish and approximate, but almost impossible to break.",
-   "q": "Roughly how many gossip rounds does it take for news to reach N nodes?",
-   "a": "About log N rounds.",
-   "edition": "2026-12-11-pm",
-   "order": 3,
-   "id": "2026-12-11-pm-003"
-  },
-  {
-   "topic": "writing",
-   "kind": "poem",
-   "title": "Friday night, waiting for the Geminids",
-   "body": "Two chairs on the terrace,\none blanket, one flask.\nWe agree not to count.\nThe sky takes its time,\nthe way a shy friend does,\nand then, low in the east,\na single white stitch\npulled quickly through the dark.\nWe both say 'there'\nat the same moment,\nand that is the whole evening.",
-   "hook": "Wonder: why does a shared glimpse feel bigger than a private one?",
-   "edition": "2026-12-11-pm",
-   "order": 2,
-   "id": "2026-12-11-pm-002"
-  },
-  {
-   "topic": "ai",
-   "kind": "news",
-   "title": "Gemini Transcribe: long files and live calls",
-   "body": "Google DeepMind released two speech-to-text models. Gemini Transcribe 1 handles recordings up to eight hours in 93 languages, with word-level timestamps and labels for who is speaking. Gemini Transcribe Live 1 streams text for voice agents in 88 languages and is built to cope with noisy, low-quality phone audio. Both accept a custom vocabulary of up to 1,000 terms.",
-   "hook": "Wonder: why would a list of 1,000 special words matter more to a doctor's office than raw accuracy?",
-   "source": {
-    "name": "AIToolly, 11 Dec 2026",
-    "url": "https://aitoolly.com/ai-news/article/2026-12-11-google-deepmind-launches-gemini-transcribe-1-and-live-1-for-real-world-audio"
-   },
-   "edition": "2026-12-11-pm",
-   "order": 1,
-   "id": "2026-12-11-pm-001"
-  },
-  {
-   "topic": "space",
-   "kind": "news",
-   "title": "BepiColombo's two orbiters go their own ways",
-   "body": "Around Mercury, the BepiColombo spacecraft split into its two science orbiters on 9 December: ESA's MPO and JAXA's Mio. They reached Mercury orbit together on 21 November after a journey that began in 2018 and used one Earth flyby, two Venus flybys and six Mercury flybys. Each will now settle into its own orbit, with science planned to begin in April 2027.",
-   "q": "Which two agencies built BepiColombo's two orbiters?",
-   "a": "ESA (MPO) and JAXA (Mio).",
-   "source": {
-    "name": "EarthSky",
-    "url": "https://earthsky.org/space/bepicolombo-mission-mercury/"
-   },
-   "edition": "2026-12-11-pm",
-   "order": 0,
-   "id": "2026-12-11-pm-000"
-  },
-  {
-   "topic": "facts",
-   "kind": "fact",
-   "title": "'Pyjama' means leg garment",
-   "body": "'Pyjama' came into English from Hindi and Urdu, which took it from Persian: pāy, 'leg', plus jāma, 'garment'. The original pyjamas were loose trousers tied at the waist, worn in daylight, not just at bedtime.",
-   "q": "What do the two Persian parts of 'pyjama' mean?",
-   "a": "'Leg' (pāy) and 'garment' (jāma).",
-   "edition": "2026-12-11-am",
-   "order": 28,
-   "id": "2026-12-11-am-028"
-  },
-  {
-   "topic": "craft",
-   "kind": "idea",
-   "title": "Java 16: Stream.mapMulti",
-   "body": "mapMulti lets each element push zero, one or many results into a consumer, without building a small stream for each one like flatMap does. For example, numbers.stream().<Integer>mapMulti((n, out) -> { if (n % 2 == 0) { out.accept(n); out.accept(n * 10); } }) keeps the evens and adds ten times each. Handy when most elements produce only a few results.",
-   "hook": "Wonder: when is building a tiny stream per element more cost than help?",
-   "edition": "2026-12-11-am",
-   "order": 27,
-   "id": "2026-12-11-am-027"
-  },
-  {
-   "topic": "mind",
-   "kind": "idea",
-   "title": "The hypercorrection effect",
-   "body": "Surprisingly, mistakes you were confident about are easier to fix than ones you were unsure of. Butterfield and Metcalfe (2001) found that high-confidence errors, once corrected, are remembered correctly more often. The surprise of being wrong seems to grab attention. So being confidently wrong in practice is a gift, not a failure.",
-   "q": "Which errors does the hypercorrection effect say are easiest to correct?",
-   "a": "The ones you were most confident about.",
-   "edition": "2026-12-11-am",
-   "order": 26,
-   "id": "2026-12-11-am-026"
-  },
-  {
-   "topic": "adhd",
-   "kind": "tip",
-   "title": "One browser window per task",
-   "body": "Give each task its own browser window (or profile) and close the window when the task is done. Tabs stop piling into one long, guilt-making row, and switching tasks becomes a deliberate act instead of a drift.",
-   "hook": "Wonder: how many tasks are hiding in your open tabs right now?",
-   "edition": "2026-12-11-am",
-   "order": 25,
-   "id": "2026-12-11-am-025"
-  },
-  {
-   "topic": "writing",
-   "kind": "idea",
-   "title": "Tell it from the quieter one",
-   "body": "In a scene with a talker and a listener, try writing it from the listener's side. The quiet character notices things, holds back what they think, and gives the reader room to feel what isn't said. Often the scene gets better just by moving the camera.",
-   "edition": "2026-12-11-am",
-   "order": 24,
-   "id": "2026-12-11-am-024"
-  },
-  {
-   "topic": "chess",
-   "kind": "fact",
-   "title": "Anand was born on 11 December 1969",
-   "body": "Viswanathan Anand, India's first grandmaster, was born on this day in 1969 in Mayiladuthurai, Tamil Nadu. He became famous for playing very fast, earning the nickname 'Lightning Kid' in his early years.",
-   "q": "Where was Viswanathan Anand born?",
-   "a": "Mayiladuthurai, Tamil Nadu.",
-   "edition": "2026-12-11-am",
-   "order": 23,
-   "id": "2026-12-11-am-023"
-  },
-  {
-   "topic": "space",
-   "kind": "news",
-   "title": "Big galaxy groups siphon the gas",
-   "body": "Ke Xu and Tao Wang of Nanjing University studied 1,453 nearby galaxies and found that lonely galaxies near massive galaxy groups get less of the cool gas they need to make stars. The idea, called cosmic siphoning: the big group's gravity catches gas flowing along the cosmic web before it reaches its quiet neighbour.",
-   "hook": "Wonder: is a galaxy ever really alone?",
-   "source": {
-    "name": "Universe Today",
-    "url": "https://www.universetoday.com/articles/massive-galaxy-groups-stifle-the-flow-of-star-forming-gas-to-their-nearby-isolated-neighbours"
-   },
-   "edition": "2026-12-11-am",
-   "order": 22,
-   "id": "2026-12-11-am-022"
-  },
-  {
-   "topic": "ai",
-   "kind": "news",
-   "title": "Glasses that translate as you walk",
-   "body": "Google's Gemini-equipped eyewear, made with Samsung, went on sale in stores including Gentle Monster and Warby Parker. It offers live translation in more than 70 languages, turn-by-turn directions and spoken notifications.",
-   "hook": "Wonder: which conversation would you most like to understand without a phone in your hand?",
-   "source": {
-    "name": "Arrow AI news roundup, 10 Dec 2026",
-    "url": "https://arrow-ai.us/blog/ai-news-december-2026/"
-   },
-   "edition": "2026-12-11-am",
-   "order": 21,
-   "id": "2026-12-11-am-021"
-  },
-  {
-   "topic": "facts",
-   "kind": "fact",
-   "title": "Raindrops aren't tear-shaped",
-   "body": "Small raindrops are nearly round, held together by surface tension. Larger ones get pushed flat underneath by the air as they fall, so they look more like a hamburger bun than a teardrop. The very biggest wobble and break apart.",
-   "q": "What shape is a medium-to-large falling raindrop?",
-   "a": "Like a hamburger bun: flattened on the bottom, not tear-shaped.",
-   "edition": "2026-12-11-am",
-   "order": 20,
-   "id": "2026-12-11-am-020"
-  },
-  {
-   "topic": "wisdom",
-   "kind": "quote",
-   "title": "The hand that catches the cloth",
-   "body": "As a hand moves on its own to catch a garment slipping loose, so true friendship moves to ease a friend's trouble.",
-   "who": "Thirukkural 788 (own rendering)",
-   "edition": "2026-12-11-am",
-   "order": 19,
-   "id": "2026-12-11-am-019"
-  },
-  {
-   "topic": "computing",
-   "kind": "fact",
-   "title": "SQL was first spelled SEQUEL",
-   "body": "In 1974 Donald Chamberlin and Raymond Boyce at IBM described SEQUEL, a Structured English Query Language for Codd's relational databases. The name had to change because of a trademark, so it became SQL, which is why many people still say 'sequel'.",
-   "q": "Why was SEQUEL renamed SQL?",
-   "a": "Because of a trademark on the name SEQUEL.",
-   "edition": "2026-12-11-am",
-   "order": 18,
-   "id": "2026-12-11-am-018"
-  },
-  {
-   "topic": "history",
-   "kind": "fact",
-   "title": "Thanjavur paintings and their gold",
-   "body": "Thanjavur paintings flourished under the Maratha rulers of Thanjavur in the 17th to 19th centuries. Artists built up raised details with a chalky paste, then pressed on real gold foil and glass beads, so the jewellery in a painting catches the light like the real thing.",
-   "hook": "Wonder: why might a painter choose real gold over gold-coloured paint?",
-   "edition": "2026-12-11-am",
-   "order": 17,
-   "id": "2026-12-11-am-017"
-  },
-  {
-   "topic": "craft",
-   "kind": "idea",
-   "title": "Java 11: String.repeat",
-   "body": "Since Java 11 you can write \"-\".repeat(20) to get a line of twenty dashes, or \"ab\".repeat(3) for \"ababab\". No loop, no StringBuilder. A count of 0 gives the empty string; a negative count throws IllegalArgumentException.",
-   "q": "What does \"ab\".repeat(3) return?",
-   "a": "\"ababab\"",
-   "edition": "2026-12-11-am",
-   "order": 16,
-   "id": "2026-12-11-am-016"
-  },
-  {
-   "topic": "mind",
-   "kind": "idea",
-   "title": "The production effect: say it aloud",
-   "body": "Words you read aloud are remembered better than words you read silently. Colin MacLeod and colleagues called it the production effect (2010): saying, mouthing or writing a word makes it more distinct in memory. A quiet mutter over your key notes is enough.",
-   "hook": "Wonder: if every word were spoken aloud, would any of them still stand out?",
-   "edition": "2026-12-11-am",
-   "order": 15,
-   "id": "2026-12-11-am-015"
-  },
-  {
-   "topic": "writing",
-   "kind": "story",
-   "title": "The barber's radio",
-   "body": "The barber kept the radio on a shelf, tuned to nothing in particular. Customers changed the station while they waited, and he never changed it back. By evening it played whatever the last person had chosen, and he swept the floor to it, a little different every day. 'It's the only way I hear new songs,' he said, and turned it up.",
-   "edition": "2026-12-11-am",
-   "order": 14,
-   "id": "2026-12-11-am-014"
-  },
-  {
-   "topic": "chess",
-   "kind": "news",
-   "title": "India's new national champions",
-   "body": "The Indian National Championship 2026 has finished, with Abhijeet Gupta and Rakshitta Ravi taking the titles.",
-   "source": {
-    "name": "FIDE",
-    "url": "https://www.fide.com/indian-national-championship-2026-abhijeet-gupta-and-rakshitta-ravi-win-titles/"
-   },
-   "edition": "2026-12-11-am",
-   "order": 13,
-   "id": "2026-12-11-am-013"
-  },
-  {
-   "topic": "space",
-   "kind": "news",
-   "title": "6,200 new rocks found in Rubin's first data",
-   "body": "The B612 Foundation's Asteroid Institute searched images from 24 nights of Rubin Observatory data from July 2025 and found about 6,200 possibly new asteroids and comets. So far 4,825 have been confirmed as new by the Minor Planet Center. One, 2025 NQ585, may be a 10-km comet from the distant Oort Cloud on an orbit about 8,000 years long.",
-   "q": "About how long is the orbit of the possible comet 2025 NQ585?",
-   "a": "About 8,000 years.",
-   "source": {
-    "name": "Universe Today",
-    "url": "https://www.universetoday.com/articles/asteroid-sleuths-identify-6200-new-prospects-in-rubin-observatory-data"
-   },
-   "edition": "2026-12-11-am",
-   "order": 12,
-   "id": "2026-12-11-am-012"
   }
  ]
 }
