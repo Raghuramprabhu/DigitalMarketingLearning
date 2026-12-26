@@ -1,6 +1,371 @@
 {
- "updated": "2026-12-26T02:19:22+00:00",
+ "updated": "2026-12-26T17:15:46+00:00",
  "items": [
+  {
+   "topic": "mind",
+   "kind": "recall",
+   "title": "Quick retrieval: this edition",
+   "body": "Try these without scrolling back:\n1. Which errors are most likely to be corrected after feedback?\n2. What does 'chaturanga' mean?\n3. About how hot can a lightning channel get?",
+   "q": "Answers?",
+   "a": "1. The ones made with high confidence. 2. 'Four limbs', the four divisions of an army. 3. About 30,000 kelvin, roughly five times the Sun's surface.",
+   "edition": "2026-12-26-pm",
+   "order": 30,
+   "id": "2026-12-26-pm-030"
+  },
+  {
+   "topic": "writing",
+   "kind": "poem",
+   "title": "Saturday night, the shelf of jars",
+   "body": "Rice, dal, the tea leaves running low —\nI line the jars up in a row.\nThe week is shelved; the lids are tight.\nTomorrow can find its own light.",
+   "who": "Original",
+   "edition": "2026-12-26-pm",
+   "order": 29,
+   "id": "2026-12-26-pm-029"
+  },
+  {
+   "topic": "facts",
+   "kind": "fact",
+   "title": "Days are slowly getting longer",
+   "body": "Earth's spin is gradually slowing, mostly because the Moon's tides act like a gentle brake on the oceans. Averaged over the last few thousand years, the day has grown by about 1.8 milliseconds per century, as worked out from records of ancient eclipses. About 1.4 billion years ago, a day may have been closer to 19 hours. The same tidal tug is why the Moon creeps a little farther away each year.",
+   "q": "What mainly slows Earth's spin?",
+   "a": "Tidal friction from the Moon's pull on the oceans.",
+   "hook": "Wonder: how did eclipse records from Babylon help measure milliseconds?",
+   "edition": "2026-12-26-pm",
+   "order": 28,
+   "id": "2026-12-26-pm-028"
+  },
+  {
+   "topic": "ai",
+   "kind": "idea",
+   "title": "Tell the agent what 'done' looks like",
+   "body": "An agent given 'improve the login page' will keep improving: there is always one more thing. From first principles, a task without an end condition has no natural place to stop. So say what finished means before it starts: 'done when the form validates email, the existing tests pass, and nothing outside login/ changed.' A clear finish line saves time, keeps changes small, and makes the result easy to check.",
+   "q": "Why should an agent's task include a finish line?",
+   "a": "Without an end condition it has no natural place to stop, and the result is harder to check.",
+   "hook": "Wonder: what would your own to-do list look like if every item said when it was done?",
+   "edition": "2026-12-26-pm",
+   "order": 27,
+   "id": "2026-12-26-pm-027"
+  },
+  {
+   "topic": "craft",
+   "kind": "idea",
+   "title": "Java 21: record patterns unpack as they match",
+   "body": "With records and pattern matching together (Java 21), you can test a shape and pull out its parts in one step:\n\nrecord Point(int x, int y) {}\n\nif (obj instanceof Point(int x, int y)) {\n    System.out.println(x + y);\n}\n\nIt works in switch too, and patterns can nest: case Line(Point(var x1, var y1), Point p2) -> ... No getters, no casts — the shape of the code follows the shape of the data.",
+   "q": "What do record patterns let you do in one step?",
+   "a": "Check that an object is a record type and extract its components at the same time.",
+   "hook": "Wonder: how deep would you nest a pattern before it stops being readable?",
+   "edition": "2026-12-26-pm",
+   "order": 26,
+   "id": "2026-12-26-pm-026"
+  },
+  {
+   "topic": "wisdom",
+   "kind": "quote",
+   "title": "Laugh when trouble comes",
+   "body": "When trouble comes, smile at it; nothing meets and masters trouble quite like a smile.",
+   "who": "Thirukkural 621 (own rendering)",
+   "edition": "2026-12-26-pm",
+   "order": 25,
+   "id": "2026-12-26-pm-025"
+  },
+  {
+   "topic": "chess",
+   "kind": "fact",
+   "title": "Chess began as a little army",
+   "body": "Chess's oldest known ancestor is chaturanga, played in India by about the 6th century CE. Its name means 'four limbs', the four divisions of an ancient Indian army: infantry, cavalry, elephants and chariots. They became today's pawns, knights, bishops and rooks. The game travelled to Persia as chatrang, then into the Arab world as shatranj, and from there to Europe, where the queen and bishop slowly gained their long moves.",
+   "q": "What were the four 'limbs' of chaturanga?",
+   "a": "Infantry, cavalry, elephants and chariots.",
+   "hook": "Wonder: which piece do you think changed the most on its journey?",
+   "edition": "2026-12-26-pm",
+   "order": 24,
+   "id": "2026-12-26-pm-024"
+  },
+  {
+   "topic": "history",
+   "kind": "fact",
+   "title": "Thirumalai Nayak's palace in Madurai",
+   "body": "Around 1636, the Nayak king Thirumalai built a grand palace in Madurai. It blends southern Indian temple-building traditions with arches and domes from Islamic architecture, and its courtyard is ringed by massive, tall pillars. What stands today is only a part of the original complex — roughly a quarter, by common estimates — but the courtyard alone still makes visitors look straight up.",
+   "q": "Which two architectural traditions meet in the Thirumalai Nayak Mahal?",
+   "a": "Southern Indian (Dravidian) temple architecture and Islamic arches and domes.",
+   "hook": "Wonder: what does a building's mix of styles tell you about who visited a city?",
+   "edition": "2026-12-26-pm",
+   "order": 23,
+   "id": "2026-12-26-pm-023"
+  },
+  {
+   "topic": "ai",
+   "kind": "news",
+   "title": "An agent that checks the other agents' runs",
+   "body": "GitHub shared an 'Auditor' example for its Agentic Workflows on 25 December. Every hour it looks for agent runs that newly failed and, when a problem seems worth reviewing, opens a draft pull request for a person to look at. It has a 40-minute timeout and a concurrency limit, and it can't merge anything itself. It's a tidy pattern: the watcher proposes, people decide.",
+   "hook": "Wonder: where else would a 'propose, don't act' helper save you time?",
+   "source": {
+    "name": "AI Agent Store, December 2026 news",
+    "url": "https://aiagentstore.ai/ai-agent-news/2026-december"
+   },
+   "edition": "2026-12-26-pm",
+   "order": 22,
+   "id": "2026-12-26-pm-022"
+  },
+  {
+   "topic": "facts",
+   "kind": "fact",
+   "title": "Lightning is hotter than the Sun's surface",
+   "body": "A lightning channel can heat the air around it to about 30,000 kelvin for a split second. The visible surface of the Sun is about 5,800 kelvin, so the bolt is roughly five times hotter. The air expands so suddenly that it makes a shock wave, and that is the thunder you hear.",
+   "q": "What makes thunder?",
+   "a": "Air heated by lightning expands so fast that it creates a shock wave.",
+   "hook": "Wonder: why do we see lightning before we hear its thunder?",
+   "edition": "2026-12-26-pm",
+   "order": 21,
+   "id": "2026-12-26-pm-021"
+  },
+  {
+   "topic": "space",
+   "kind": "fact",
+   "title": "Pluto's heart is a slow-stirring glacier",
+   "body": "When New Horizons flew past Pluto in 2015, it saw a pale, heart-shaped region. Its left half, Sputnik Planitia, is a basin roughly a thousand kilometres wide, filled with frozen nitrogen. The surface is divided into cells tens of kilometres across, where warmer ice slowly rises in the middle and sinks at the edges, renewing the surface over hundreds of thousands of years. That's why it has no craters: it keeps quietly resurfacing itself.",
+   "q": "Why does Sputnik Planitia have no impact craters?",
+   "a": "Slowly churning nitrogen ice keeps renewing its surface.",
+   "hook": "Wonder: how cold must it be for nitrogen to form glaciers?",
+   "edition": "2026-12-26-pm",
+   "order": 20,
+   "id": "2026-12-26-pm-020"
+  },
+  {
+   "topic": "mind",
+   "kind": "idea",
+   "title": "The memory palace still works",
+   "body": "The method of loci asks you to picture a place you know well, like your home, and leave each thing to remember at a spot along a walk through it. To recall, you take the walk again in your mind. It goes back to ancient Greece, and it still holds up: in a 2017 study by Martin Dresler and colleagues, people with no memory training who practised it for six weeks more than doubled how many words they could recall from a list.",
+   "q": "How does the method of loci help recall?",
+   "a": "Items are placed along a mental walk through a familiar place, then recalled by retracing the walk.",
+   "hook": "Wonder: which room in your home would hold your best ideas?",
+   "edition": "2026-12-26-pm",
+   "order": 19,
+   "id": "2026-12-26-pm-019"
+  },
+  {
+   "topic": "computing",
+   "kind": "fact",
+   "title": "Apollo's memory was woven by hand",
+   "body": "The Apollo Guidance Computer stored its programs in 'core rope memory'. Workers threaded copper wire through or around tiny magnetic rings: a wire through a core meant a 1, a wire passing around it meant a 0. Once woven, the program could not be changed, and it was extremely sturdy. Each finished rope held a fixed program, so the software had to be ready months before a launch.",
+   "q": "In core rope memory, how was a 1 told apart from a 0?",
+   "a": "Whether the wire passed through the magnetic core (1) or around it (0).",
+   "hook": "Wonder: what would it feel like to hold software in your hands?",
+   "edition": "2026-12-26-pm",
+   "order": 18,
+   "id": "2026-12-26-pm-018"
+  },
+  {
+   "topic": "adhd",
+   "kind": "tip",
+   "title": "Answer messages in two batches",
+   "body": "Every ping invites a switch, and each switch costs an ADHD brain more than it looks. Try choosing two set times a day — say, late morning and late afternoon — to read and reply to messages, with notifications quiet in between. Write the times on a sticky note so the itch to check has somewhere to go: 'not now, at 4.' Urgent people find another way to reach you; everything else can wait a few hours.",
+   "hook": "Wonder: how many of today's messages truly needed an answer within the hour?",
+   "edition": "2026-12-26-pm",
+   "order": 17,
+   "id": "2026-12-26-pm-017"
+  },
+  {
+   "topic": "writing",
+   "kind": "idea",
+   "title": "Open on a small motion",
+   "body": "Instead of opening with a description of a place, open on a character's hands doing something small: folding a letter, peeling an orange, straightening a crooked frame. Motion pulls the eye, and the choice of task quietly tells us who they are. Someone peeling an orange in one long spiral is a different person from someone tearing it open. Let the room arrive around that gesture.",
+   "hook": "Wonder: what small task would your main character never do carelessly?",
+   "edition": "2026-12-26-pm",
+   "order": 16,
+   "id": "2026-12-26-pm-016"
+  },
+  {
+   "topic": "craft",
+   "kind": "idea",
+   "title": "Java 14: switch that returns a value",
+   "body": "Since Java 14, switch can be an expression:\n\nint days = switch (month) {\n    case FEB -> 28;\n    case APR, JUN, SEP, NOV -> 30;\n    default -> 31;\n};\n\nArrow labels never fall through, so no forgotten break. Several labels can share one case. If a case needs more than one line, put it in braces and hand back the value with yield. And for an enum, if you cover every constant, the compiler can check that nothing is missing without a default.",
+   "q": "In a switch expression, how does a multi-line case return its value?",
+   "a": "With the yield keyword inside the case's block.",
+   "hook": "Wonder: how many bugs in old code came from a missing break?",
+   "edition": "2026-12-26-pm",
+   "order": 15,
+   "id": "2026-12-26-pm-015"
+  },
+  {
+   "topic": "space",
+   "kind": "fact",
+   "title": "A mountain too wide to see the top of",
+   "body": "Olympus Mons on Mars rises about 22 kilometres above its surroundings, roughly two and a half times the height of Everest above sea level. It is a shield volcano, built by runny lava over a long time, so its slopes are gentle and its base spreads about 600 kilometres across. It's so broad that from its outer edge the summit would sit beyond the horizon: you could climb the tallest volcano in the Solar System and hardly notice you were on a mountain.",
+   "q": "Why are Olympus Mons's slopes so gentle?",
+   "a": "It's a shield volcano, built up by many flows of runny lava that spread wide.",
+   "hook": "Wonder: why can mountains grow taller on Mars than on Earth?",
+   "edition": "2026-12-26-pm",
+   "order": 14,
+   "id": "2026-12-26-pm-014"
+  },
+  {
+   "topic": "wisdom",
+   "kind": "quote",
+   "title": "Hold every hour",
+   "body": "Hold every hour in your grasp. Lay hold of to-day's task, and you will not need to depend so much upon to-morrow's.",
+   "who": "Seneca, Letters to Lucilius 1 (tr. Gummere, 1917)",
+   "edition": "2026-12-26-pm",
+   "order": 13,
+   "id": "2026-12-26-pm-013"
+  },
+  {
+   "topic": "chess",
+   "kind": "idea",
+   "title": "The wrong-coloured bishop",
+   "body": "King, bishop and pawn against a lone king sounds easy to win. But if the pawn is a rook pawn (on the a- or h-file) and the bishop can't cover the promotion square, because it runs on the other colour, the defender just walks his king into that corner. The bishop can never chase him out, and the game is a draw. It's a useful thing to remember when you're the one defending: trade into it on purpose.",
+   "q": "Why does king, bishop and rook pawn sometimes fail to win?",
+   "a": "If the bishop can't control the promotion square's colour, the defending king sits in the corner and can't be driven out.",
+   "hook": "Wonder: how many more half-points are hiding in endgames that 'look' winning?",
+   "edition": "2026-12-26-pm",
+   "order": 12,
+   "id": "2026-12-26-pm-012"
+  },
+  {
+   "topic": "ai",
+   "kind": "news",
+   "title": "Kiro adds Claude Sonnet 5.6",
+   "body": "Amazon's Kiro coding tool added experimental support for Claude Sonnet 5.6 on 24 December, across its IDE, command line, Crew and web versions. It is available on paid plans and to Enterprise organisations in the us-east-1 region, and uses credits at 1.3 times the base rate.",
+   "q": "At what rate does Sonnet 5.6 use Kiro credits?",
+   "a": "At 1.3 times the base rate.",
+   "source": {
+    "name": "BeevR, AI coding agent news, December 2026",
+    "url": "https://beevr.ai/blog/ai-coding-agent-news-december-2026"
+   },
+   "edition": "2026-12-26-pm",
+   "order": 11,
+   "id": "2026-12-26-pm-011"
+  },
+  {
+   "topic": "writing",
+   "kind": "story",
+   "title": "The woman who fixed the clock tower",
+   "body": "Every winter the town clock lost four minutes, and every winter Meenakshi climbed the tower with a tin of oil and a cloth. Nobody asked her to. She simply noticed. This year a boy followed her up, out of breath. 'Why bother? Everyone has phones.' She wiped the brass wheel, set the hands, and pointed through the slats. Below, an old man at the tea stall looked up, checked his wristwatch, and nodded. 'For him,' she said. 'And for whoever looks up next.'",
+   "who": "Original",
+   "edition": "2026-12-26-pm",
+   "order": 10,
+   "id": "2026-12-26-pm-010"
+  },
+  {
+   "topic": "facts",
+   "kind": "fact",
+   "title": "The dot on an i has a name",
+   "body": "The little dot over a lowercase i or j is called a tittle. The word comes from Latin titulus, a small mark written above a letter. It survives in the phrase 'to a T' and the older 'jot and tittle', meaning every last tiny detail.",
+   "hook": "Wonder: which other small marks in writing have names you've never needed?",
+   "edition": "2026-12-26-pm",
+   "order": 9,
+   "id": "2026-12-26-pm-009"
+  },
+  {
+   "topic": "computing",
+   "kind": "fact",
+   "title": "Pascal's adding machine, 1642",
+   "body": "At about 19, Blaise Pascal began building a calculator to help his father, a tax official in Rouen, with endless sums. The Pascaline used toothed wheels, one per digit, and a clever carry mechanism that nudged the next wheel along when one passed from 9 to 0. It added directly and could subtract using complements. He built around twenty of them, and a few survive in museums today.",
+   "q": "What problem did the Pascaline's carry mechanism solve?",
+   "a": "Moving the next digit wheel forward automatically when a wheel rolled from 9 to 0.",
+   "hook": "Wonder: is a carry the very first 'algorithm' built into a machine?",
+   "edition": "2026-12-26-pm",
+   "order": 8,
+   "id": "2026-12-26-pm-008"
+  },
+  {
+   "topic": "mind",
+   "kind": "idea",
+   "title": "The hypercorrection effect",
+   "body": "You might expect the mistakes we're most sure about to be the hardest to fix. Lisa Butterfield and Janet Metcalfe found the opposite in 2001: when people learned that a confident answer was wrong and saw the right one, they were more likely to remember the correction later than for errors they had made with low confidence. Surprise seems to grab attention. So a confident wrong guess, quickly checked, is not a failure; it's a strong hook for the right answer.",
+   "q": "Which errors are most likely to be corrected after feedback?",
+   "a": "The ones made with high confidence.",
+   "hook": "Wonder: what was the last thing you were sure about and happily wrong?",
+   "edition": "2026-12-26-pm",
+   "order": 7,
+   "id": "2026-12-26-pm-007"
+  },
+  {
+   "topic": "history",
+   "kind": "fact",
+   "title": "Arikamedu, where Rome came to trade",
+   "body": "Just south of Puducherry, on the Ariyankuppam river, lies Arikamedu, an ancient trading port. Excavations, including Mortimer Wheeler's in 1945, turned up Roman amphorae that once held wine and olive oil, and fine red Roman tableware, alongside a busy local bead-making industry. Around two thousand years ago, ships linked this Tamil coast with the Mediterranean world, carrying beads, textiles and pepper one way and coins and wine the other.",
+   "q": "What Roman finds showed Arikamedu was a Mediterranean trading partner?",
+   "a": "Roman amphorae (wine and oil jars) and fine red Roman tableware.",
+   "hook": "Wonder: what would a Roman sailor have made of a Tamil monsoon?",
+   "edition": "2026-12-26-pm",
+   "order": 6,
+   "id": "2026-12-26-pm-006"
+  },
+  {
+   "topic": "adhd",
+   "kind": "tip",
+   "title": "Give the in-between week one anchor",
+   "body": "The days between Christmas and New Year can blur: no school run, no fixed meetings, and an ADHD brain loses its handholds. You don't need a full routine back. Pick one anchor — the same wake-up time, a morning walk, or tea at four — and keep only that. One fixed point gives the rest of the day something to arrange itself around.",
+   "hook": "Wonder: which single habit makes your other habits easier?",
+   "edition": "2026-12-26-pm",
+   "order": 5,
+   "id": "2026-12-26-pm-005"
+  },
+  {
+   "topic": "craft",
+   "kind": "idea",
+   "title": "Hedged requests: ask twice, take the first answer",
+   "body": "In a big system, one slow server can hold up a whole page. Jeffrey Dean and Luiz André Barroso described a simple fix in 'The Tail at Scale' (2013): send the request to one replica, and if it hasn't answered within roughly the 95th-percentile expected time, send the same request to a second replica. Use whichever reply comes first and cancel the other. Because only the slowest few percent of requests get a second copy, the extra load is small, but the long tail of slow responses shrinks a lot. It only works for requests that are safe to run twice, like reads.",
+   "q": "When does a hedged request send its second copy?",
+   "a": "Only after the first has been waiting longer than about the 95th-percentile expected latency.",
+   "hook": "Wonder: why must a hedged request be safe to run twice?",
+   "edition": "2026-12-26-pm",
+   "order": 4,
+   "id": "2026-12-26-pm-004"
+  },
+  {
+   "topic": "space",
+   "kind": "news",
+   "title": "A possible new Christmas meteor shower",
+   "body": "On 22 December the IAU flagged a possible new, unnamed meteor shower, provisionally called M2026-Y6, found by Damir Šegon of the Croatian Meteor Network and colleagues. Cameras caught a few slow meteors on 17–19 December, and activity was possible on the nights of 24–26 December from both hemispheres. The trails point back to Pegasus, and the likely source is dust shed by Comet 289P/Blanpain during its passes in 1861, 1866 and 1872. Nobody can predict its strength, which is half the charm.",
+   "hook": "Wonder: how can dust released in 1866 still arrive on time, 160 years later?",
+   "source": {
+    "name": "EarthSky",
+    "url": "https://earthsky.org/tonight/new-christmas-meteor-shower/"
+   },
+   "edition": "2026-12-26-pm",
+   "order": 3,
+   "id": "2026-12-26-pm-003"
+  },
+  {
+   "topic": "ai",
+   "kind": "news",
+   "title": "Copilot for JetBrains gets scheduled automations",
+   "body": "GitHub's 24 December changelog for Copilot in JetBrains IDEs makes assisted approvals for agent sessions generally available. Automations can now start on a cron schedule (in preview), and MCP servers can pause to ask you a question in the chat instead of guessing. The note also says remote access is on by default, so it's worth a quick look at that setting.",
+   "q": "What can an MCP server now do mid-task in Copilot for JetBrains?",
+   "a": "Ask the user for input in the chat instead of guessing.",
+   "source": {
+    "name": "BeevR, AI coding agent news, December 2026",
+    "url": "https://beevr.ai/blog/ai-coding-agent-news-december-2026"
+   },
+   "edition": "2026-12-26-pm",
+   "order": 2,
+   "id": "2026-12-26-pm-002"
+  },
+  {
+   "topic": "chess",
+   "kind": "news",
+   "title": "World Rapid, day one: Akobian upsets Nepomniachtchi",
+   "body": "The World Rapid Championship opened in Istanbul on 26 December: 13 rounds for the open and 11 for the women over three days, at 15 minutes plus 10 seconds a move. In round 3, Varuzhan Akobian beat Ian Nepomniachtchi with the black pieces, while Carlsen, Caruana, Arjun Erigaisi, Praggnanandhaa and Abdusattorov all won. In the women's section, Humpy Koneru won with Black against Anna M. Sargsyan, and defending champion Aleksandra Goryachkina drew.",
+   "hook": "Wonder: why do upsets happen more often at 15 minutes a game than at classical time controls?",
+   "source": {
+    "name": "ChessBase",
+    "url": "https://en.chessbase.com/post/world-rapid-blitz-2026-live"
+   },
+   "edition": "2026-12-26-pm",
+   "order": 1,
+   "id": "2026-12-26-pm-001"
+  },
+  {
+   "topic": "writing",
+   "kind": "poem",
+   "title": "Haiku: the year's last Saturday",
+   "body": "Last Saturday night —\nthe calendar's thin pages\nrustle, then go still",
+   "who": "Original",
+   "edition": "2026-12-26-pm",
+   "order": 0,
+   "id": "2026-12-26-pm-000"
+  },
   {
    "topic": "mind",
    "kind": "recall",
@@ -9841,348 +10206,6 @@
    "edition": "2026-12-12-am",
    "order": 13,
    "id": "2026-12-12-am-013"
-  },
-  {
-   "topic": "ai",
-   "kind": "news",
-   "title": "Claude Duet opens without a waitlist",
-   "body": "Anthropic made Claude Duet, its proactive work agent, available without a waitlist in more than 150 countries. It runs on Claude Opus 5.5, can use a cloud browser, and connects to many work apps. Users in the EEA, UK and Switzerland are not included yet.",
-   "source": {
-    "name": "Mike's AI Lab news digest, 11 Dec 2026",
-    "url": "https://library.mikesailab.com/news/ai-news/ai-news/december-2026/2026-12-11/"
-   },
-   "edition": "2026-12-12-am",
-   "order": 12,
-   "id": "2026-12-12-am-012"
-  },
-  {
-   "topic": "computing",
-   "kind": "fact",
-   "title": "The Altair 8800 on a magazine cover, 1975",
-   "body": "The January 1975 issue of Popular Electronics put the Altair 8800 kit on its cover. It had no keyboard and no screen — you flipped switches on the front panel and read blinking lights. Hobbyists loved it anyway, and a young Bill Gates and Paul Allen wrote a BASIC interpreter for it, the first product of the company that became Microsoft.",
-   "q": "How did you enter a program into the original Altair 8800?",
-   "a": "By flipping toggle switches on its front panel; output came as blinking lights.",
-   "edition": "2026-12-12-am",
-   "order": 11,
-   "id": "2026-12-12-am-011"
-  },
-  {
-   "topic": "space",
-   "kind": "news",
-   "title": "Europa Clipper's parting look at Earth",
-   "body": "On 3 December, NASA's Europa Clipper swung past Earth for its final gravity boost toward Jupiter, where it is due in 2030. On the way in, its E-THEMIS heat-sensing instrument built an infrared portrait showing South America, part of West Africa and Antarctica, and its star-tracker cameras caught a thin crescent Earth. Its main cameras stay covered until Europa, to protect them from sunlight.",
-   "hook": "Wonder: why use a planet to speed up a spacecraft instead of more fuel?",
-   "source": {
-    "name": "Universe Today",
-    "url": "https://www.universetoday.com/articles/hello-earth-goodbye-earth-the-europa-clippers-parting-shots-of-our-planet"
-   },
-   "edition": "2026-12-12-am",
-   "order": 10,
-   "id": "2026-12-12-am-010"
-  },
-  {
-   "topic": "writing",
-   "kind": "story",
-   "title": "The postcard that arrived late",
-   "body": "The postcard came eleven years after it was sent — a picture of a lighthouse, a stamp nobody used anymore. 'Weather lovely. Wish you were here,' it said, in her grandmother's looping hand.\n\nMeera propped it against the sugar jar. That afternoon she booked a weekend at the coast, found the same lighthouse, and stood exactly where the photographer must have stood.\n\nThe weather was lovely. She wrote a card back, addressed it to her own front door, and let it take as long as it liked.",
-   "edition": "2026-12-12-am",
-   "order": 9,
-   "id": "2026-12-12-am-009"
-  },
-  {
-   "topic": "facts",
-   "kind": "fact",
-   "title": "Oxford is older than the Aztec capital",
-   "body": "Teaching at Oxford was underway by 1096. Tenochtitlan, the Aztec capital, was founded around 1325 — more than two centuries later. Our mental timelines tend to put 'ancient' and 'medieval' in neat boxes; the real world overlaps in surprising ways.",
-   "q": "Roughly when was Tenochtitlan founded?",
-   "a": "Around 1325 — after teaching had already begun at Oxford (by 1096).",
-   "edition": "2026-12-12-am",
-   "order": 8,
-   "id": "2026-12-12-am-008"
-  },
-  {
-   "topic": "mind",
-   "kind": "idea",
-   "title": "Chunking: how experts see more",
-   "body": "In the 1970s, Chase and Simon showed chess masters positions for a few seconds. Masters recalled real game positions far better than novices — but when the pieces were placed randomly, their advantage mostly vanished. Experts don't have bigger memories; they see meaningful chunks ('castled king', 'pawn chain') where beginners see 25 separate pieces.",
-   "hook": "Wonder: what do you see in chunks that a beginner would see as pieces?",
-   "edition": "2026-12-12-am",
-   "order": 7,
-   "id": "2026-12-12-am-007"
-  },
-  {
-   "topic": "history",
-   "kind": "fact",
-   "title": "Prinsep reads Ashoka's letters, 1837",
-   "body": "For centuries, the pillars and rocks inscribed by Emperor Ashoka stood across India, but no one could read their script. In 1837 James Prinsep, working in Calcutta, cracked Brahmi — partly by noticing short repeated words on donor inscriptions at Sanchi. Suddenly a king from the 3rd century BCE could speak again, in his own words.",
-   "q": "Which ancient script did James Prinsep decipher in 1837?",
-   "a": "Brahmi — the script of Ashoka's edicts.",
-   "edition": "2026-12-12-am",
-   "order": 6,
-   "id": "2026-12-12-am-006"
-  },
-  {
-   "topic": "craft",
-   "kind": "idea",
-   "title": "Bulkheads: one leak shouldn't sink the ship",
-   "body": "Ships are split into watertight compartments so one hole floods one section, not the whole hull. In software, the bulkhead pattern gives each downstream dependency its own small pool of threads or connections. If the payments service hangs, only the payment pool fills up — search and login keep their own lanes free.",
-   "q": "In the bulkhead pattern, what gets separated?",
-   "a": "Resources (thread pools, connection pools) per dependency, so one slow dependency can't exhaust everything.",
-   "edition": "2026-12-12-am",
-   "order": 5,
-   "id": "2026-12-12-am-005"
-  },
-  {
-   "topic": "adhd",
-   "kind": "tip",
-   "title": "Shrink the task until it's almost silly",
-   "body": "If a task won't start, it's usually too big in your head. Keep shrinking it: 'clean the kitchen' → 'clear the counter' → 'put away three cups'. Stop when the step feels almost too small to bother with. That's the one your brain will actually agree to.",
-   "hook": "Wonder: what's the silliest-small version of the thing you're avoiding?",
-   "edition": "2026-12-12-am",
-   "order": 4,
-   "id": "2026-12-12-am-004"
-  },
-  {
-   "topic": "chess",
-   "kind": "fact",
-   "title": "Deep Blue, May 1997",
-   "body": "In May 1997, in New York, IBM's Deep Blue beat world champion Garry Kasparov 3.5–2.5 in a six-game rematch — the first time a computer won a classical match against a reigning champion. A year earlier, Kasparov had won their first match 4–2. Today a free phone app plays far stronger than Deep Blue did, and humans still love the game just as much.",
-   "q": "What was the score when Deep Blue beat Kasparov in 1997?",
-   "a": "3.5–2.5, over six games.",
-   "edition": "2026-12-12-am",
-   "order": 3,
-   "id": "2026-12-12-am-003"
-  },
-  {
-   "topic": "ai",
-   "kind": "news",
-   "title": "DeepMind tools to ease busy power lines",
-   "body": "Google DeepMind published two tools, CANOS-PST and CANOS-Switch, meant to help grid operators relieve congestion on power lines within milliseconds. The idea: when electricity piles up on one route, software suggests quick adjustments that spread the flow more evenly — a traffic controller for current.",
-   "hook": "Wonder: why might rerouting electricity be harder than rerouting cars?",
-   "source": {
-    "name": "Mike's AI Lab news digest, 11 Dec 2026",
-    "url": "https://library.mikesailab.com/news/ai-news/ai-news/december-2026/2026-12-11/"
-   },
-   "edition": "2026-12-12-am",
-   "order": 2,
-   "id": "2026-12-12-am-002"
-  },
-  {
-   "topic": "space",
-   "kind": "news",
-   "title": "Voyager 1 is talking to Earth again",
-   "body": "After going quiet on 14 November (it kept sending only a bare carrier tone), Voyager 1 began returning engineering data again on 8 December. Engineers reset its flight data subsystem, the computer that packages data for the trip home, and corrected a list of settings that had drifted. They found the fix partly by reading records from a similar episode in 1981. The craft is now about one light-day away, so every command and its reply take roughly a day each way.",
-   "q": "How long does a radio message take to reach Voyager 1 now?",
-   "a": "About a day — the spacecraft is roughly one light-day (about 26 billion km) away.",
-   "source": {
-    "name": "NASA Science",
-    "url": "https://science.nasa.gov/blogs/voyager/2026/12/10/nasas-voyager-1-sending-data-to-earth-again/"
-   },
-   "edition": "2026-12-12-am",
-   "order": 1,
-   "id": "2026-12-12-am-001"
-  },
-  {
-   "topic": "writing",
-   "kind": "poem",
-   "title": "Saturday morning, the slow kettle",
-   "body": "No alarm today.\nThe kettle takes its time\nand so do I —\ntwo of us, warming up\nwithout anyone watching the clock.",
-   "hook": "Wonder: what changes in a morning when nothing is waiting for you?",
-   "edition": "2026-12-12-am",
-   "order": 0,
-   "id": "2026-12-12-am-000"
-  },
-  {
-   "topic": "writing",
-   "kind": "poem",
-   "title": "Night, the kolam washed away",
-   "body": "By night the rice-flour flower\nat the gate\nhas been walked into the street,\nhalf by the postman,\nhalf by the ants.\nTomorrow at dawn\nher hand will draw it again,\nnot worried at all,\nas if the point\nwas never the keeping.",
-   "edition": "2026-12-11-pm",
-   "order": 30,
-   "id": "2026-12-11-pm-030"
-  },
-  {
-   "topic": "facts",
-   "kind": "fact",
-   "title": "Polar bears have black skin",
-   "body": "Under that white coat, a polar bear's skin is black. The fur itself isn't white either: each hair is translucent and hollow, and it scatters light so the coat looks white, like snow does.",
-   "q": "What colour is a polar bear's skin?",
-   "a": "Black.",
-   "edition": "2026-12-11-pm",
-   "order": 29,
-   "id": "2026-12-11-pm-029"
-  },
-  {
-   "topic": "wisdom",
-   "kind": "quote",
-   "title": "The wing wherewith we fly",
-   "body": "Ignorance is the curse of God,\nKnowledge the wing wherewith we fly to heaven.",
-   "who": "Shakespeare, Henry VI, Part 2",
-   "edition": "2026-12-11-pm",
-   "order": 28,
-   "id": "2026-12-11-pm-028"
-  },
-  {
-   "topic": "ai",
-   "kind": "idea",
-   "title": "Give the agent an off-limits list",
-   "body": "Alongside what you want done, list what must stay untouched: the config file, the public API, the tests that already pass. Agents tend to tidy things nearby, and a short off-limits list keeps the change small and easy to review. It is kinder than undoing a helpful-but-unwanted edit afterwards.",
-   "hook": "Wonder: what in your project would you most hate an eager helper to 'improve'?",
-   "edition": "2026-12-11-pm",
-   "order": 27,
-   "id": "2026-12-11-pm-027"
-  },
-  {
-   "topic": "chess",
-   "kind": "fact",
-   "title": "The Turk, 1770",
-   "body": "In 1770 Wolfgang von Kempelen showed the Empress Maria Theresa a 'machine' that played chess: a robed figure seated at a cabinet. It toured Europe and America for decades and beat many visitors. The secret was a strong human player hidden inside the cabinet. It was a trick, but it made people ask a real question: could a machine ever think about chess?",
-   "hook": "Wonder: how long did it take for the Turk's question to get a real answer?",
-   "edition": "2026-12-11-pm",
-   "order": 26,
-   "id": "2026-12-11-pm-026"
-  },
-  {
-   "topic": "craft",
-   "kind": "idea",
-   "title": "Load shedding: drop work early, on purpose",
-   "body": "When a service is overloaded, trying to serve everyone means serving everyone slowly, and timeouts pile up. Load shedding refuses some requests right at the door (often with HTTP 503 and a Retry-After header) so the rest finish quickly. Shed the cheapest-to-retry work first, like background jobs, before anything a person is waiting on.",
-   "q": "Why reject some requests instead of queueing them all?",
-   "a": "So the accepted ones finish fast instead of all of them timing out.",
-   "edition": "2026-12-11-pm",
-   "order": 25,
-   "id": "2026-12-11-pm-025"
-  },
-  {
-   "topic": "mind",
-   "kind": "recall",
-   "title": "Quick retrieval: this edition",
-   "body": "Try answering from memory before you scroll back.",
-   "q": "Name the effect where words linked to 'me' are remembered best, and the one where part of your mind stays on an unfinished task.",
-   "a": "The self-reference effect, and attention residue.",
-   "edition": "2026-12-11-pm",
-   "order": 24,
-   "id": "2026-12-11-pm-024"
-  },
-  {
-   "topic": "space",
-   "kind": "idea",
-   "title": "Watch the Moon during the Geminids",
-   "body": "The Geminids peak around 14:00 UT on 14 December, which is about 7:30 pm in India. On the evenings of 13 and 14 December, Sky & Telescope suggests also watching the dark part of the thin crescent Moon (about 20% lit). Meteoroids striking the Moon can make brief flashes, faint and rare, but real: Artemis II astronauts reported five in under an hour.",
-   "hook": "Wonder: who on the Moon would see a Geminid, if no one is there?",
-   "source": {
-    "name": "Sky & Telescope",
-    "url": "https://skyandtelescope.org/astronomy-news/watch-for-lunar-impact-flashes-during-the-geminid-meteor-shower/"
-   },
-   "edition": "2026-12-11-pm",
-   "order": 23,
-   "id": "2026-12-11-pm-023"
-  },
-  {
-   "topic": "computing",
-   "kind": "fact",
-   "title": "Core memory: tiny rings that remembered",
-   "body": "In the early 1950s, Jay Forrester's team at MIT gave the Whirlwind computer magnetic-core memory: a grid of tiny ferrite rings threaded with wires. Each ring held one bit as the direction of its magnetism, and kept it even with the power off. Core memory became the standard for about twenty years, which is why some programmers still say 'core dump'.",
-   "q": "Why do programmers say 'core dump'?",
-   "a": "Because early main memory was magnetic-core memory.",
-   "edition": "2026-12-11-pm",
-   "order": 22,
-   "id": "2026-12-11-pm-022"
-  },
-  {
-   "topic": "adhd",
-   "kind": "tip",
-   "title": "Leave the good habit in plain sight",
-   "body": "Things in cupboards are things you forget. Leave the guitar on its stand, the book on your pillow, the water bottle on the desk. A visible object is a quiet invitation; you don't have to remember the habit if it keeps catching your eye.",
-   "hook": "Wonder: which habit would come back if you just took it out of the drawer?",
-   "edition": "2026-12-11-pm",
-   "order": 21,
-   "id": "2026-12-11-pm-021"
-  },
-  {
-   "topic": "writing",
-   "kind": "story",
-   "title": "The astronomer's spare stool",
-   "body": "Every December the old man set up his telescope at the end of the lane, and every December he brought two stools. Children came, then their parents, then the vegetable seller with her basket. Nobody ever saw anyone sit on the second stool. 'It's for whoever looks up next,' he said, and moved it a little closer to the eyepiece.",
-   "edition": "2026-12-11-pm",
-   "order": 20,
-   "id": "2026-12-11-pm-020"
-  },
-  {
-   "topic": "history",
-   "kind": "fact",
-   "title": "Manimekalai, the anklet's sequel",
-   "body": "Manimekalai, one of the five great Tamil epics, continues the story of Silappatikaram. Its heroine is Manimekalai, daughter of Kovalan and the dancer Madhavi, who chooses the life of a Buddhist nun and feeds the hungry from a bowl that never empties. The poem is credited to Seethalai Sathanar and paints a lively picture of Puhar and Kanchi.",
-   "hook": "Wonder: what would you serve from a bowl that never runs out?",
-   "edition": "2026-12-11-pm",
-   "order": 19,
-   "id": "2026-12-11-pm-019"
-  },
-  {
-   "topic": "facts",
-   "kind": "fact",
-   "title": "A giraffe's neck has seven bones",
-   "body": "A giraffe's long neck has seven vertebrae, the same number as yours and a mouse's. Almost all mammals share that count. In a giraffe, each bone is simply stretched, some to over 25 cm long.",
-   "q": "How many neck vertebrae does a giraffe have?",
-   "a": "Seven, the same as a human.",
-   "edition": "2026-12-11-pm",
-   "order": 18,
-   "id": "2026-12-11-pm-018"
-  },
-  {
-   "topic": "ai",
-   "kind": "news",
-   "title": "Apple's HomeView learns to talk to other assistants",
-   "body": "Apple's first major update for its HomeView smart display, software version 27.3, lets people talk to third-party chatbots including ChatGPT, Gemini and Claude. It needs an iPhone running iOS 27.3 to pair with.",
-   "hook": "Wonder: would you choose one assistant for the kitchen and another for your desk?",
-   "source": {
-    "name": "AIToolly, on The Verge's report, 10 Dec 2026",
-    "url": "https://aitoolly.com/ai-news/article/2026-12-11-the-homeviews-first-major-update-lets-you-chat-with-ai-assistants-like-chatgpt-and-claude"
-   },
-   "edition": "2026-12-11-pm",
-   "order": 17,
-   "id": "2026-12-11-pm-017"
-  },
-  {
-   "topic": "mind",
-   "kind": "idea",
-   "title": "Attention residue",
-   "body": "Sophie Leroy (2009) found that when people switched away from an unfinished task, part of their attention stayed behind, and they did worse on the next one. She called it attention residue. A small fix: before switching, write one line on where you stopped and what comes next. It lets the mind put the old task down.",
-   "hook": "Wonder: how much of you is still in the last thing you were doing?",
-   "edition": "2026-12-11-pm",
-   "order": 16,
-   "id": "2026-12-11-pm-016"
-  },
-  {
-   "topic": "chess",
-   "kind": "idea",
-   "title": "The bad bishop",
-   "body": "A 'bad' bishop is one hemmed in by its own pawns standing on its colour. If your pawns are fixed on light squares, your light-squared bishop has few open diagonals and mostly guards them. The cure is usually to move pawns to the other colour, or to trade the bad bishop for an enemy piece. A bad bishop can still defend well; it's just rarely the star.",
-   "q": "What makes a bishop 'bad'?",
-   "a": "Its own pawns are fixed on its colour, blocking its diagonals.",
-   "edition": "2026-12-11-pm",
-   "order": 15,
-   "id": "2026-12-11-pm-015"
-  },
-  {
-   "topic": "craft",
-   "kind": "idea",
-   "title": "Java 21: StringBuilder.repeat",
-   "body": "Java 21 added repeat to StringBuilder, so you can append a run without a loop: new StringBuilder(\"[\").repeat(\"=\", 10).append(\"]\") builds a ten-character bar. There is also repeat(int codePoint, int count) for a single character. It's the builder's cousin of String.repeat from Java 11.",
-   "q": "Which Java version added StringBuilder.repeat?",
-   "a": "Java 21.",
-   "edition": "2026-12-11-pm",
-   "order": 14,
-   "id": "2026-12-11-pm-014"
-  },
-  {
-   "topic": "writing",
-   "kind": "idea",
-   "title": "Let them answer a different question",
-   "body": "Real people rarely answer the question asked. In dialogue, let a character reply to what they heard underneath: 'Did you lock the door?' 'I wasn't the one who left.' The gap between question and answer tells the reader more than any explanation, and it makes the scene feel alive.",
-   "edition": "2026-12-11-pm",
-   "order": 13,
-   "id": "2026-12-11-pm-013"
   }
  ]
 }
