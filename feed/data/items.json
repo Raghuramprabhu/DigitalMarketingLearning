@@ -1,6 +1,375 @@
 {
- "updated": "2026-12-26T17:15:46+00:00",
+ "updated": "2026-12-27T02:20:36+00:00",
  "items": [
+  {
+   "topic": "mind",
+   "kind": "recall",
+   "title": "Quick retrieval: this edition",
+   "body": "Try these without scrolling back:\n1. Which question made words most memorable in the 1977 self-reference study?\n2. What does the Persian 'māt' in checkmate mean?\n3. What did 'pineapple' mean before the fruit reached Europe?",
+   "q": "Answers?",
+   "a": "1. 'Does this word describe you?' 2. Helpless or stunned. 3. A pine cone.",
+   "edition": "2026-12-27-am",
+   "order": 29,
+   "id": "2026-12-27-am-029"
+  },
+  {
+   "topic": "writing",
+   "kind": "poem",
+   "title": "Sunday, the slow pot",
+   "body": "The rasam simmers, slow and clear,\nthe tamarind and pepper near.\nNo clock today, no list, no rush —\njust steam, and then a gentle hush.",
+   "who": "Original",
+   "edition": "2026-12-27-am",
+   "order": 28,
+   "id": "2026-12-27-am-028"
+  },
+  {
+   "topic": "facts",
+   "kind": "fact",
+   "title": "Tamarind means 'date of India'",
+   "body": "The word tamarind comes from the Arabic tamr hindī, 'Indian date', because Arab traders knew the sticky brown pulp from India and thought it looked like dates. The tree itself is native to tropical Africa, but it has grown in India for so long that South Indian cooking — rasam, sambar, puli kuzhambu — is hard to imagine without it.",
+   "q": "What does 'tamarind' mean in Arabic?",
+   "a": "'Indian date' (tamr hindī).",
+   "hook": "Wonder: how many kitchen words carry a trade route inside them?",
+   "edition": "2026-12-27-am",
+   "order": 27,
+   "id": "2026-12-27-am-027"
+  },
+  {
+   "topic": "wisdom",
+   "kind": "quote",
+   "title": "A little candle",
+   "body": "How far that little candle throws his beams!\nSo shines a good deed in a naughty world.",
+   "who": "Shakespeare, The Merchant of Venice, Act 5, Scene 1",
+   "edition": "2026-12-27-am",
+   "order": 26,
+   "id": "2026-12-27-am-026"
+  },
+  {
+   "topic": "ai",
+   "kind": "news",
+   "title": "Tencent's Hy4.1 Flash: a big model that mostly rests",
+   "body": "Tencent has released Hy4.1 Flash as an open model. It has 220 billion parameters in all, but only about 12 billion are switched on for any given token: a mixture-of-experts design that sends each piece of text to a few specialist sub-networks. The result is knowledge stored at a large scale with running costs closer to a much smaller model.",
+   "q": "How many of Hy4.1 Flash's parameters are active at a time?",
+   "a": "About 12 billion of its 220 billion.",
+   "hook": "Wonder: how does the model decide which experts to wake for each word?",
+   "source": {
+    "name": "AI Digest, 26 Dec 2026",
+    "url": "https://buttondown.com/JacopoCastellano/archive/ai-digest-2026-12-26/"
+   },
+   "edition": "2026-12-27-am",
+   "order": 25,
+   "id": "2026-12-27-am-025"
+  },
+  {
+   "topic": "computing",
+   "kind": "fact",
+   "title": "The first website still lives at CERN",
+   "body": "Tim Berners-Lee put the first website online at CERN in late 1990 and opened it to the outside world in August 1991. It explained what the World Wide Web was, how to make pages and how to set up a server. In 2013, CERN restored it at its original address, info.cern.ch, so you can still read the very first page: plain text, blue links, nothing else needed.",
+   "q": "At what address does CERN host the restored first website?",
+   "a": "info.cern.ch",
+   "hook": "Wonder: how much of today's web would still work in that first browser?",
+   "edition": "2026-12-27-am",
+   "order": 24,
+   "id": "2026-12-27-am-024"
+  },
+  {
+   "topic": "chess",
+   "kind": "fact",
+   "title": "Checkmate means 'the king is helpless'",
+   "body": "'Checkmate' comes from the Persian shāh māt. Shāh is the king; māt is often translated as 'dead', but it means helpless, stunned, out of moves. The phrase travelled through Arabic and Old French (eschec mat) into English. It fits the game nicely: in chess the king is never actually taken. The game simply ends when he can no longer escape.",
+   "q": "What does the 'mate' in checkmate mean?",
+   "a": "Helpless or stunned, from Persian māt — the king isn't captured, just out of escapes.",
+   "hook": "Wonder: why do you think chess never lets the king actually be captured?",
+   "edition": "2026-12-27-am",
+   "order": 23,
+   "id": "2026-12-27-am-023"
+  },
+  {
+   "topic": "craft",
+   "kind": "idea",
+   "title": "Load shedding: say no early, and quickly",
+   "body": "When more requests arrive than a service can handle, queueing them all feels kind but backfires: every request waits, timeouts pile up, clients retry, and the queue grows. Load shedding refuses the excess straight away, with a quick 'busy, try later' (often HTTP 503 or 429), so the requests you do accept finish on time. Good versions shed the least important work first, like analytics before checkout, and decide early, before spending effort on a request.",
+   "q": "Why is quickly rejecting extra requests better than queueing all of them?",
+   "a": "A long queue makes every request slow and triggers timeouts and retries; shedding keeps accepted requests fast.",
+   "hook": "Wonder: where in your day would a polite early 'no' keep everything else on time?",
+   "edition": "2026-12-27-am",
+   "order": 22,
+   "id": "2026-12-27-am-022"
+  },
+  {
+   "topic": "space",
+   "kind": "fact",
+   "title": "Sirius has a tiny, heavy companion",
+   "body": "Sirius, the brightest star in the night sky, isn't alone. In 1844 Friedrich Bessel noticed it wobbling as it moved, as if tugged by something unseen. In 1862 Alvan Graham Clark spotted the companion while testing a new telescope lens. Sirius B is a white dwarf: roughly the size of Earth, but with about as much mass as the Sun, packed so tightly that a teaspoon of it would weigh tonnes.",
+   "q": "How was Sirius B first detected?",
+   "a": "From the wobble it caused in Sirius's motion, worked out by Bessel in 1844, before Clark saw it in 1862.",
+   "hook": "Wonder: how many unseen companions are tugging on stars we think are single?",
+   "edition": "2026-12-27-am",
+   "order": 21,
+   "id": "2026-12-27-am-021"
+  },
+  {
+   "topic": "adhd",
+   "kind": "tip",
+   "title": "A five-minute look at the coming week",
+   "body": "Sunday is a good moment to glance ahead, briefly. Open the calendar, see what's fixed, and pick the one or two things that matter most this week. Write them on a sticky note where you'll see Monday morning. Keep it to five minutes; the point isn't a perfect plan, just fewer surprises, so Monday starts with a direction instead of a scramble.",
+   "hook": "Wonder: which one thing, done this week, would make the rest feel lighter?",
+   "edition": "2026-12-27-am",
+   "order": 20,
+   "id": "2026-12-27-am-020"
+  },
+  {
+   "topic": "ai",
+   "kind": "news",
+   "title": "Can agents improve their own harness?",
+   "body": "RSIBench asks whether AI agents can improve the harness they work inside — their prompts, tools and routines — and get better over time. It tested seven frontier models on 100 container-isolated tasks in four domains. Claude Opus 5 showed the largest gain, 8.33 percentage points, while GPT-5.5 gained 0.55 points and did worse on held-out tasks. The pattern to notice: improving yourself only counts if it carries over to tasks you haven't seen.",
+   "hook": "Wonder: how would you tell real learning apart from getting good at one exam?",
+   "q": "Why does RSIBench check held-out tasks?",
+   "a": "To see whether self-improvement carries over to new tasks, not just the ones practised on.",
+   "source": {
+    "name": "RIO Rundown, AI news, 26 Dec 2026",
+    "url": "https://riorundown.substack.com/p/ai-news-dec-26-2026-ai-products-security"
+   },
+   "edition": "2026-12-27-am",
+   "order": 19,
+   "id": "2026-12-27-am-019"
+  },
+  {
+   "topic": "history",
+   "kind": "fact",
+   "title": "Rameswaram's long corridors",
+   "body": "The Ramanathaswamy temple on Rameswaram island is known for its pillared corridors, often called the longest of any Hindu temple in India. Built up over centuries, much of it under the Sethupathi rulers of Ramanathapuram in the 1600s and 1700s, the outer corridor runs in long, straight, shaded lines of carved pillars, so that walking it feels like looking down an endless row of mirrors.",
+   "q": "What is the Ramanathaswamy temple best known for architecturally?",
+   "a": "Its very long pillared corridors.",
+   "hook": "Wonder: why did builders choose to make a temple you walk through slowly?",
+   "edition": "2026-12-27-am",
+   "order": 18,
+   "id": "2026-12-27-am-018"
+  },
+  {
+   "topic": "writing",
+   "kind": "idea",
+   "title": "Give each character a different way of saying no",
+   "body": "Refusal reveals character fast. One person says 'no' flatly. Another says 'let me think about it' and never returns. A third changes the subject to tea. A fourth agrees and then quietly doesn't do it. If every character turns things down the same way, they blur together. Decide how each one says no, and you'll find you know them much better.",
+   "hook": "Wonder: how do you say no, when you don't want to say it?",
+   "edition": "2026-12-27-am",
+   "order": 17,
+   "id": "2026-12-27-am-017"
+  },
+  {
+   "topic": "mind",
+   "kind": "idea",
+   "title": "The production effect: say it to keep it",
+   "body": "Colin MacLeod and colleagues found in 2010 that words people read aloud were remembered better than words they read silently. The likely reason is distinctiveness: speaking adds sound and movement, so those items stand out among the rest. The catch is that it works best for a chosen few; read everything aloud and nothing is special anymore. So when revising, say only the key lines out loud.",
+   "q": "Why does reading aloud help memory?",
+   "a": "Speaking makes those items distinctive, through sound and movement, so they stand out from silently read ones.",
+   "hook": "Wonder: which three sentences from today deserve to be said out loud?",
+   "edition": "2026-12-27-am",
+   "order": 16,
+   "id": "2026-12-27-am-016"
+  },
+  {
+   "topic": "space",
+   "kind": "news",
+   "title": "New Year's night: the Winter Triangle stands up",
+   "body": "Sky & Telescope's weekly guide notes that on New Year's night Sirius is high in the south after dark, and the Winter Triangle — Sirius, Betelgeuse and Procyon — stands upright, with Jupiter and Mars rising in the east. The three stars make a large, nearly equal-sided triangle that's easy to spot even from a city. A few nights earlier, on the 29th, the Andromeda Galaxy passes close to overhead soon after dark for mid-northern skies.",
+   "hook": "Wonder: what will the sky look like over you at the moment the year turns?",
+   "q": "Which three stars make the Winter Triangle?",
+   "a": "Sirius, Betelgeuse and Procyon.",
+   "source": {
+    "name": "Sky & Telescope",
+    "url": "https://skyandtelescope.org/astronomy-news/observing-news/this-weeks-sky-at-a-glance-december-18-27-2/"
+   },
+   "edition": "2026-12-27-am",
+   "order": 15,
+   "id": "2026-12-27-am-015"
+  },
+  {
+   "topic": "craft",
+   "kind": "idea",
+   "title": "Java 11: String.repeat",
+   "body": "Before Java 11, repeating a string meant a loop or a StringBuilder. Now it's one call:\n\n\"-\".repeat(20)     // a line of 20 dashes\n\"ab\".repeat(3)     // \"ababab\"\n\"x\".repeat(0)      // \"\"\n\nA negative count throws IllegalArgumentException. Handy for padding, simple text tables and quick test data.",
+   "q": "What does \"ab\".repeat(3) return?",
+   "a": "\"ababab\"",
+   "hook": "Wonder: how many small loops in your code are really just one library call?",
+   "edition": "2026-12-27-am",
+   "order": 14,
+   "id": "2026-12-27-am-014"
+  },
+  {
+   "topic": "chess",
+   "kind": "idea",
+   "title": "Rooks go behind passed pawns",
+   "body": "Siegbert Tarrasch's old rule of thumb: put your rook behind a passed pawn, whether it's yours or your opponent's. Behind your own pawn, the rook gets more room every time the pawn steps forward. Behind the enemy's pawn, it attacks the pawn more and more freely the farther it advances, while a rook in front of a pawn gets more and more cramped. There are exceptions, as with every rule, but it's the right first guess in most rook endings.",
+   "q": "Why is a rook behind its own passed pawn so strong?",
+   "a": "Its range grows with every step the pawn takes, while a rook in front of the pawn gets squeezed.",
+   "hook": "Wonder: where else does a helper work best from behind?",
+   "edition": "2026-12-27-am",
+   "order": 13,
+   "id": "2026-12-27-am-013"
+  },
+  {
+   "topic": "ai",
+   "kind": "news",
+   "title": "Nvidia opens tools for agents that make little films",
+   "body": "Nvidia has released Nano Code2Video, an open-source skill (Apache 2.0) that lets AI coding agents write code for 3D scenes, camera moves and sound, so a film becomes something you can edit line by line rather than a fixed video file. Across 23 side-by-side procedural-video comparisons, the project reports on average 51.4% less code, 68.7% fewer session tokens and 53.2% lower cost. A multi-agent harness for making films in Blender arrived as a research preview on 24 December.",
+   "hook": "Wonder: what would it mean to 'fix a typo' in a film?",
+   "q": "Why does Code2Video describe films as code?",
+   "a": "So scenes, camera moves and sound stay editable, line by line, instead of being a fixed video file.",
+   "source": {
+    "name": "AI.info",
+    "url": "https://ai.info/news/nvidia-nano-code2video-editable-3d-films"
+   },
+   "edition": "2026-12-27-am",
+   "order": 12,
+   "id": "2026-12-27-am-012"
+  },
+  {
+   "topic": "writing",
+   "kind": "story",
+   "title": "The man who returned library books for strangers",
+   "body": "Every Sunday, Mr. Iyer walked the long way to the library, and every Sunday he passed the book drop outside the bus stand, where people left books they meant to return. Nobody had asked him, but he carried them in anyway: a cookery book, a physics guide with a bus ticket for a bookmark, a novel with a pressed jasmine flower. The librarian stamped them without a word. One week she slid a book across the counter for him. Inside the cover, in pencil: 'For whoever keeps bringing these back. Thank you.'",
+   "who": "Original",
+   "edition": "2026-12-27-am",
+   "order": 11,
+   "id": "2026-12-27-am-011"
+  },
+  {
+   "topic": "facts",
+   "kind": "fact",
+   "title": "Pineapple first meant pine cone",
+   "body": "In medieval English, a 'pineapple' was a pine cone: the fruit of the pine tree. When Europeans met the tropical fruit in the Americas, its scaly skin looked so much like a pine cone that the name was passed along, and by the later 1600s 'pineapple' meant the fruit. The cones then needed a new word, and 'pine cone' turns up in the 1690s. Most other languages call the fruit 'ananas', from the Tupi-Guarani name.",
+   "q": "What did 'pineapple' mean before the fruit reached Europe?",
+   "a": "A pine cone.",
+   "hook": "Wonder: which other words quietly changed what they point to?",
+   "edition": "2026-12-27-am",
+   "order": 10,
+   "id": "2026-12-27-am-010"
+  },
+  {
+   "topic": "wisdom",
+   "kind": "quote",
+   "title": "Dig within",
+   "body": "Look within. Within is the fountain of good, and it will ever bubble up, if thou wilt ever dig.",
+   "who": "Marcus Aurelius, Meditations 7.59 (tr. George Long)",
+   "edition": "2026-12-27-am",
+   "order": 9,
+   "id": "2026-12-27-am-009"
+  },
+  {
+   "topic": "computing",
+   "kind": "fact",
+   "title": "Hollerith's cards counted America, 1890",
+   "body": "The 1880 US census took the best part of a decade to tabulate by hand. For 1890, Herman Hollerith offered a machine: each person's answers were punched as holes in a card, and when a card was pressed into his reader, little pins dropped through the holes into cups of mercury, closing circuits that ticked dials forward. The basic count came in months rather than years. His Tabulating Machine Company later merged into the firm that, in 1924, renamed itself IBM.",
+   "q": "How did Hollerith's machine 'read' a hole in a card?",
+   "a": "A pin passed through the hole into a cup of mercury, completing an electric circuit that advanced a counter.",
+   "hook": "Wonder: how many of today's databases still think in fixed-width 'cards'?",
+   "edition": "2026-12-27-am",
+   "order": 8,
+   "id": "2026-12-27-am-008"
+  },
+  {
+   "topic": "adhd",
+   "kind": "tip",
+   "title": "Start with a two-minute warm-up task",
+   "body": "The hardest part of a big task is often the very first minute. So don't start with it. Start with something tiny and related that's almost impossible to fail: open the file and fix one typo, rename a variable, write the heading. Two minutes of easy motion gets the engine turning, and the switch to the real task is shorter from there than from a standing start.",
+   "hook": "Wonder: what's the smallest step of today's task that you could do without thinking?",
+   "edition": "2026-12-27-am",
+   "order": 7,
+   "id": "2026-12-27-am-007"
+  },
+  {
+   "topic": "history",
+   "kind": "fact",
+   "title": "Gingee, a fort across three hills",
+   "body": "In Villupuram district, Tamil Nadu, Gingee Fort spreads over three rocky hills — Rajagiri, Krishnagiri and Chandrayandurg — joined by long walls into one great triangle. Much of what stands was built under the Gingee Nayaks in the 1500s. Climb Rajagiri and you pass gateways, granaries, a temple and water tanks cut to catch the rain, with the plains of the Tamil country spread out below.",
+   "q": "How many hills does Gingee Fort cover?",
+   "a": "Three: Rajagiri, Krishnagiri and Chandrayandurg.",
+   "hook": "Wonder: how do you keep water on top of a rock hill?",
+   "edition": "2026-12-27-am",
+   "order": 6,
+   "id": "2026-12-27-am-006"
+  },
+  {
+   "topic": "craft",
+   "kind": "idea",
+   "title": "Bulkheads: one leak shouldn't sink the ship",
+   "body": "Ships are split into watertight compartments so a hole floods one section, not the whole hull. Software can do the same. If every outgoing call shares one thread pool, a single slow dependency can tie up all the threads, and suddenly nothing works. Give each dependency its own small pool (or connection limit): when the payments service crawls, only payment calls wait, and search, login and the rest keep going. Michael Nygard made the name popular in 'Release It!'. It pairs well with timeouts and circuit breakers.",
+   "q": "What does the bulkhead pattern stop?",
+   "a": "One slow dependency using up shared resources (like a common thread pool) and dragging everything else down.",
+   "hook": "Wonder: which part of your system shares a pool it shouldn't?",
+   "edition": "2026-12-27-am",
+   "order": 5,
+   "id": "2026-12-27-am-005"
+  },
+  {
+   "topic": "space",
+   "kind": "news",
+   "title": "Looking for dark matter in the first bubbles of light",
+   "body": "When the first stars and galaxies switched on, they carved growing bubbles of ionised gas into the neutral hydrogen around them. A team led by Wang Zihan at the Shanghai Astronomical Observatory ran 230 simulations with different kinds of self-interacting dark matter. Overall numbers looked almost the same across models, because star-formation details can mimic dark matter's effects. But the shapes and layout of those bubbles came out differently, which the Square Kilometre Array could map through hydrogen's faint 21-centimetre glow. The study appears in The Astrophysical Journal Letters.",
+   "hook": "Wonder: can the pattern of bubbles tell you about something that never glows at all?",
+   "source": {
+    "name": "Universe Today",
+    "url": "https://www.universetoday.com/articles/new-study-suggests-looking-for-dark-matter-in-the-very-early-universe"
+   },
+   "edition": "2026-12-27-am",
+   "order": 4,
+   "id": "2026-12-27-am-004"
+  },
+  {
+   "topic": "mind",
+   "kind": "idea",
+   "title": "The self-reference effect",
+   "body": "In 1977, T. B. Rogers, N. A. Kuiper and W. S. Kirker gave people lists of adjectives and asked different questions about each: is it in capitals, does it rhyme with a given word, what does it mean, or does it describe you? The 'describes you' words were remembered best of all. Linking something to yourself gives it many hooks into what you already know. A small study trick: for each new idea, ask 'where have I seen this in my own life?'",
+   "q": "Which question made words most memorable in the 1977 study?",
+   "a": "'Does this word describe you?'",
+   "hook": "Wonder: why would the self be such a good filing cabinet?",
+   "edition": "2026-12-27-am",
+   "order": 3,
+   "id": "2026-12-27-am-003"
+  },
+  {
+   "topic": "ai",
+   "kind": "news",
+   "title": "A test for agents that build 3D games",
+   "body": "A new benchmark, 3DGameAgentBench, asks coding agents to build browser-based 3D games from plain-language requests and then revise them as the requests keep coming: 65 games, 529 requests, 25 agent setups and 1,525 builds. Its most useful finding is about regressions. Of 53 builds that passed every test on the final turn, 25 had failed at least one test along the way. Passing at the end doesn't mean the path there was clean.",
+   "hook": "Wonder: if the last check passes, how would you know something broke and got fixed by accident?",
+   "q": "What did 3DGameAgentBench find about builds that passed every final test?",
+   "a": "Almost half (25 of 53) had failed at least one earlier test along the way.",
+   "source": {
+    "name": "RIO Rundown, AI news, 26 Dec 2026",
+    "url": "https://riorundown.substack.com/p/ai-news-dec-26-2026-ai-products-security"
+   },
+   "edition": "2026-12-27-am",
+   "order": 2,
+   "id": "2026-12-27-am-002"
+  },
+  {
+   "topic": "chess",
+   "kind": "news",
+   "title": "World Rapid: Sarana alone on 5 out of 5",
+   "body": "After five rounds of the open World Rapid in Istanbul, Alexey Sarana is the only player with a perfect score. Seeded 13th, he beat Arjun Erigaisi and then Fabiano Caruana, both with the black pieces. Two lower-seeded grandmasters, Aldiyar Ansat and Leon Livaic, are half a point behind, and a group of 13 on 4 points includes Carlsen, Niemann, Praggnanandhaa and Vachier-Lagrave. Sunday's round 6 pairs Sarana with Livaic, and Ansat takes White against Carlsen.",
+   "hook": "Wonder: what changes in a player's head when they're the only one left on a perfect score?",
+   "q": "Who leads the open World Rapid after five rounds?",
+   "a": "Alexey Sarana, with 5 out of 5.",
+   "source": {
+    "name": "ChessBase",
+    "url": "https://en.chessbase.com/post/world-rapid-blitz-2026-open-1"
+   },
+   "edition": "2026-12-27-am",
+   "order": 1,
+   "id": "2026-12-27-am-001"
+  },
+  {
+   "topic": "writing",
+   "kind": "poem",
+   "title": "Haiku: Sunday, first light",
+   "body": "Sunday, first light —\nthe milk packet at the gate\nstill cold from the night",
+   "who": "Original",
+   "edition": "2026-12-27-am",
+   "order": 0,
+   "id": "2026-12-27-am-000"
+  },
   {
    "topic": "mind",
    "kind": "recall",
@@ -9874,338 +10243,6 @@
    "edition": "2026-12-12-pm",
    "order": 12,
    "id": "2026-12-12-pm-012"
-  },
-  {
-   "topic": "space",
-   "kind": "news",
-   "title": "The planet that slipped out of view",
-   "body": "TOI-2535 b is a hot Jupiter about 1,000 light-years away that circles its star every 8.25 days. NASA's TESS watched it pass in front of the star from 2019 onward — but over the years the transits drifted by up to six hours, grew shorter and shallower, and by 2026 stopped altogether. A UCLA-led team (Samuel Yee, Erik Petigura and colleagues) explains it with an unseen neighbouring planet whose gravity is slowly tilting the orbit, so it no longer lines up with our view. The planet is fine; it just won't cross its star for us again for 30 to 50 years.",
-   "q": "Why did TOI-2535 b's transits disappear?",
-   "a": "A hidden neighbouring planet's gravity tilted its orbit, so it no longer passes between its star and Earth.",
-   "source": {
-    "name": "ScienceDaily (UCLA)",
-    "url": "https://www.sciencedaily.com/releases/2026/12/261209060225.htm"
-   },
-   "edition": "2026-12-12-pm",
-   "order": 11,
-   "id": "2026-12-12-pm-011"
-  },
-  {
-   "topic": "computing",
-   "kind": "fact",
-   "title": "The transistor's first winter, 1947",
-   "body": "In December 1947 at Bell Labs, John Bardeen and Walter Brattain got a sliver of germanium touched by two gold contacts to amplify a signal — the first transistor. They showed it to colleagues on 23 December. With William Shockley, whose group they worked in, they shared the 1956 Nobel Prize in Physics. That fingernail-sized gadget became the switch inside every chip; a modern processor holds billions of them.",
-   "q": "What semiconductor material was the first transistor made from?",
-   "a": "Germanium.",
-   "edition": "2026-12-12-pm",
-   "order": 10,
-   "id": "2026-12-12-pm-010"
-  },
-  {
-   "topic": "writing",
-   "kind": "story",
-   "title": "The clockmaker's quiet hour",
-   "body": "Every clock in the shop ticked on its own schedule, so the room never went silent — a soft rain of tiny sounds.\n\nOnce a year, on the shortest week, old Ramesh stopped them all. One by one he opened the little glass doors and held the pendulums still, until only the street hummed outside.\n\n'Why?' asked his apprentice.\n\n'So they remember,' he said, 'that they keep time. They don't make it.'\n\nThen he set them going again, all at once, and for a moment they ticked together, like a choir finding the note.",
-   "edition": "2026-12-12-pm",
-   "order": 9,
-   "id": "2026-12-12-pm-009"
-  },
-  {
-   "topic": "history",
-   "kind": "fact",
-   "title": "Arjuna's Penance, a river carved in stone",
-   "body": "At Mamallapuram, Pallava sculptors of the 7th century carved a huge open-air relief across two boulders, roughly 30 metres wide. Gods, people, elephants and serpent beings all turn toward a natural cleft down the middle, which represents a river — scholars still debate whether the scene shows Arjuna's penance or Bhagiratha bringing the Ganga to earth. Look closely and you'll find a cat standing on its hind legs, imitating an ascetic, while mice play around its feet.",
-   "hook": "Wonder: why would sculptors hide a little joke inside a sacred scene?",
-   "edition": "2026-12-12-pm",
-   "order": 8,
-   "id": "2026-12-12-pm-008"
-  },
-  {
-   "topic": "adhd",
-   "kind": "tip",
-   "title": "Set the alarm for leaving, not for arriving",
-   "body": "An alarm at the appointment time is useless — by then you're late. Set it for the moment you need to stand up and put shoes on, and give it a label that says what to do: 'Shoes, keys, go'. Time-blindness is easier to work with when the reminder points at the action, not the clock.",
-   "edition": "2026-12-12-pm",
-   "order": 7,
-   "id": "2026-12-12-pm-007"
-  },
-  {
-   "topic": "mind",
-   "kind": "idea",
-   "title": "Ebbinghaus and the forgetting curve",
-   "body": "In 1885 Hermann Ebbinghaus published the results of memorising lists of nonsense syllables (like 'DAX' and 'BOK') and testing himself later. Forgetting was steep at first, then levelled off. But he also found 'savings': relearning a half-forgotten list took far less effort than learning it the first time. So forgetting isn't wasted work — the trace is still there, waiting for a quick refresh.",
-   "q": "What did Ebbinghaus mean by 'savings'?",
-   "a": "Relearning something partly forgotten takes less time than learning it fresh — evidence the memory trace persists.",
-   "edition": "2026-12-12-pm",
-   "order": 6,
-   "id": "2026-12-12-pm-006"
-  },
-  {
-   "topic": "chess",
-   "kind": "news",
-   "title": "Geneva ends with good manners on both sides",
-   "body": "FIDE's report on the end of the World Championship lingers on the sportsmanship. Gukesh congratulated Sindarov before answering his first question at the press conference, praised his play and wished him success, then went out to the Fan Zone to meet spectators. Sindarov, in turn, had thanked his opponent after each game and said he learned a great deal from him. The match finished 7½–5½, and the closing ceremony is at CERN this evening, 12 December.",
-   "hook": "Wonder: what does it take to be gracious in the hour you most wanted to win?",
-   "source": {
-    "name": "FIDE",
-    "url": "https://www.fide.com/javokhir-sindarov-is-the-new-world-champion/"
-   },
-   "edition": "2026-12-12-pm",
-   "order": 5,
-   "id": "2026-12-12-pm-005"
-  },
-  {
-   "topic": "facts",
-   "kind": "fact",
-   "title": "Sea otters hold hands while they nap",
-   "body": "Sea otters often rest floating on their backs, and pairs or groups sometimes hold paws or wrap themselves in kelp so they don't drift apart while they doze. They have no blubber; instead they have the densest fur of any animal — up to about a million hairs per square inch — which traps a layer of air to keep them warm.",
-   "q": "What keeps a sea otter warm, since it has no blubber?",
-   "a": "Extremely dense fur (up to ~1 million hairs per square inch) that traps insulating air.",
-   "edition": "2026-12-12-pm",
-   "order": 4,
-   "id": "2026-12-12-pm-004"
-  },
-  {
-   "topic": "ai",
-   "kind": "news",
-   "title": "Naver's personal agent 'Bud' nears launch",
-   "body": "South Korea's Naver is in final testing of Bud, a personal AI agent that could launch as early as 16 December. Instead of only chatting, it is wired straight into Naver's own services — Place, Maps, Naver Pay and Naver Store — so it can look things up and act inside them, drawing on the reviews, blogs and community posts Naver already hosts. Partnerships with outside shops and services are planned for later.",
-   "hook": "Wonder: does an agent get more useful by knowing more, or by being able to do more?",
-   "source": {
-    "name": "Seoul Economic Daily",
-    "url": "https://en.sedaily.com/business/2026/12/11/navers-ai-agent-bud-set-to-launch-as-early-as-dec-16"
-   },
-   "edition": "2026-12-12-pm",
-   "order": 3,
-   "id": "2026-12-12-pm-003"
-  },
-  {
-   "topic": "craft",
-   "kind": "idea",
-   "title": "CQRS: one model for writing, another for reading",
-   "body": "Command Query Responsibility Segregation splits a system into a write side that accepts commands ('place order') and a read side shaped for queries ('orders this month by city'). The write model stays small and strict; the read models can be denormalised copies, rebuilt from events, each tuned for one screen. The cost: reads may lag writes by a moment, and there are now two models to keep in step. Greg Young named the pattern around 2010, building on Bertrand Meyer's older idea of command–query separation.",
-   "q": "What is the main trade-off CQRS accepts in exchange for fast, tailored reads?",
-   "a": "Read models can be slightly stale (eventual consistency), and there's more moving parts to keep in sync.",
-   "edition": "2026-12-12-pm",
-   "order": 2,
-   "id": "2026-12-12-pm-002"
-  },
-  {
-   "topic": "space",
-   "kind": "news",
-   "title": "Three candidate moons around a lonely world in Orion",
-   "body": "Using 36 hours of James Webb imaging of the Orion Nebula Cluster, a team led by Mary Anne Limbach (University of Michigan) and Andrew Vanderburg reports three possible moons circling STORM 58, a young world of about 8.5 Jupiter masses that floats free, with no star of its own. The candidates may be puffy, 3 to 7 times Earth's width, and would loop around in 20 hours to 3 days. The work appeared on 10 December as eight papers in The Astrophysical Journal Letters. Other astronomers say they are still very much candidates — most were seen dimming only once — so this is a 'maybe', a lovely one.",
-   "hook": "Wonder: if a world has no sun, is a moon around it a moon, or a tiny planet?",
-   "source": {
-    "name": "Sky & Telescope",
-    "url": "https://skyandtelescope.org/astronomy-news/did-astronomers-just-find-three-exomoons/"
-   },
-   "edition": "2026-12-12-pm",
-   "order": 1,
-   "id": "2026-12-12-pm-001"
-  },
-  {
-   "topic": "writing",
-   "kind": "poem",
-   "title": "Saturday night, the last dish dried",
-   "body": "The last plate is dried\nand stacked with the others,\nwhite on white,\nlike a small tower of finished things.\nThe tap gives one final drip,\na full stop.\nWhatever the week was,\nthe kitchen has forgiven it.",
-   "edition": "2026-12-12-pm",
-   "order": 0,
-   "id": "2026-12-12-pm-000"
-  },
-  {
-   "topic": "writing",
-   "kind": "poem",
-   "title": "Night, the folded map",
-   "body": "The map we never needed\nlies folded in the drawer,\nits roads still waiting patiently\nfor someone to explore.\nTomorrow, maybe. Not tonight —\ntonight the house is the whole world.",
-   "edition": "2026-12-12-am",
-   "order": 30,
-   "id": "2026-12-12-am-030"
-  },
-  {
-   "topic": "facts",
-   "kind": "fact",
-   "title": "Sharks are older than trees",
-   "body": "The earliest sharks appear in the fossil record around 450 million years ago. The first true trees, such as Archaeopteris, came later, around 385 million years ago. Sharks have been swimming the seas through every age of forests on land.",
-   "hook": "Wonder: what else has outlasted almost everything around it?",
-   "edition": "2026-12-12-am",
-   "order": 29,
-   "id": "2026-12-12-am-029"
-  },
-  {
-   "topic": "chess",
-   "kind": "tip",
-   "title": "Before you move, ask 'what changed?'",
-   "body": "Your opponent's last move changed something: a new attack, an opened line, a square left undefended. Before choosing your own move, spend five seconds asking 'what did that move make possible?' Many club games are decided by one move that nobody looked at closely.",
-   "edition": "2026-12-12-am",
-   "order": 28,
-   "id": "2026-12-12-am-028"
-  },
-  {
-   "topic": "craft",
-   "kind": "idea",
-   "title": "Timeouts belong on every network call",
-   "body": "A call with no timeout can wait forever, holding a thread the whole time. Set a timeout on every remote call, and make it shorter than the caller's own timeout so failures surface where they can be handled. In Java's HttpClient, that's HttpRequest.newBuilder(uri).timeout(Duration.ofSeconds(2)).",
-   "q": "Why should an inner call's timeout be shorter than its caller's?",
-   "a": "So the inner failure is detected and handled before the caller gives up, instead of both timing out together.",
-   "edition": "2026-12-12-am",
-   "order": 27,
-   "id": "2026-12-12-am-027"
-  },
-  {
-   "topic": "wisdom",
-   "kind": "quote",
-   "title": "Learn it fully, then live it",
-   "body": "Learn what is worth learning, learn it without gaps — and then stand by it in how you live.",
-   "who": "Thirukkural 391 (own rendering)",
-   "hook": "Wonder: what's one thing you've learned but not yet lived?",
-   "edition": "2026-12-12-am",
-   "order": 26,
-   "id": "2026-12-12-am-026"
-  },
-  {
-   "topic": "mind",
-   "kind": "idea",
-   "title": "The generation effect",
-   "body": "Information you produce yourself is remembered better than information you just read. Filling in 'hot – c_ld' sticks better than reading 'hot – cold' (Slamecka & Graf, 1978). Practical use: before reading an answer, try to generate it, even a wrong guess. The effort is the point.",
-   "q": "What is the generation effect?",
-   "a": "We remember information better when we generate it ourselves than when we simply read it.",
-   "edition": "2026-12-12-am",
-   "order": 25,
-   "id": "2026-12-12-am-025"
-  },
-  {
-   "topic": "writing",
-   "kind": "poem",
-   "title": "Haiku: the library at noon",
-   "body": "Pages turn softly —\na sparrow on the sill reads\nnothing, and is pleased.",
-   "edition": "2026-12-12-am",
-   "order": 24,
-   "id": "2026-12-12-am-024"
-  },
-  {
-   "topic": "computing",
-   "kind": "fact",
-   "title": "UNIVAC I goes to work, 1951",
-   "body": "In 1951 the US Census Bureau accepted UNIVAC I, one of the first computers built for sale rather than for a single lab. It stored data on magnetic tape instead of punched cards and used about 5,000 vacuum tubes. Its designers, J. Presper Eckert and John Mauchly, had earlier built ENIAC.",
-   "q": "What storage medium did UNIVAC I use for data instead of punched cards?",
-   "a": "Magnetic tape.",
-   "edition": "2026-12-12-am",
-   "order": 23,
-   "id": "2026-12-12-am-023"
-  },
-  {
-   "topic": "ai",
-   "kind": "news",
-   "title": "Flora's Ivy swaps the chat box for a whiteboard",
-   "body": "The creative-tools startup Flora introduced Ivy, an AI agent that drops the usual prompt box in favour of a digital whiteboard where you lay out ideas visually. It can connect to design apps such as Photoshop and Figma, part of a wider move to build 'harnesses' that let agents work inside creative software.",
-   "hook": "Wonder: would you think differently if you drew your request instead of typing it?",
-   "source": {
-    "name": "AI News Brief (indexing WIRED)",
-    "url": "https://www.ai-news-brief.info/ai-startups-are-racing-to-build-a-harness-for-your-creative-apps-2/"
-   },
-   "edition": "2026-12-12-am",
-   "order": 22,
-   "id": "2026-12-12-am-022"
-  },
-  {
-   "topic": "history",
-   "kind": "fact",
-   "title": "Konark: a temple shaped like a chariot",
-   "body": "Around 1250 CE, King Narasimhadeva I of the Eastern Ganga dynasty built the Sun Temple at Konark in Odisha as the Sun god's stone chariot: 24 great carved wheels along its base, pulled by seven horses. Each wheel is covered in fine carving of everyday life, dancers and animals. It is a UNESCO World Heritage Site.",
-   "hook": "Wonder: why might a builder choose wheels and horses for a temple to the Sun?",
-   "edition": "2026-12-12-am",
-   "order": 21,
-   "id": "2026-12-12-am-021"
-  },
-  {
-   "topic": "facts",
-   "kind": "fact",
-   "title": "Bees build hexagons for a reason",
-   "body": "Of the three regular shapes that tile a flat surface without gaps — triangles, squares, hexagons — the hexagon encloses the most area for the least wall. Mathematician Thomas Hales proved in 1999 that hexagons are the most efficient way to divide a plane into equal areas. Bees arrived at the answer long before the proof.",
-   "q": "Which three regular shapes can tile a plane with no gaps?",
-   "a": "Equilateral triangles, squares and regular hexagons.",
-   "edition": "2026-12-12-am",
-   "order": 20,
-   "id": "2026-12-12-am-020"
-  },
-  {
-   "topic": "adhd",
-   "kind": "tip",
-   "title": "Keep a 'done' list next to the to-do list",
-   "body": "A to-do list only ever shows what's missing. Next to it, jot what you actually finished — even 'replied to one email'. At day's end, the done list tells a truer story than the leftover tasks, and it gives tomorrow's you some proof that things do get done.",
-   "edition": "2026-12-12-am",
-   "order": 19,
-   "id": "2026-12-12-am-019"
-  },
-  {
-   "topic": "space",
-   "kind": "news",
-   "title": "IMAP spots a wisp at the edge of the Sun's bubble",
-   "body": "Six months into its mission, NASA's IMAP spacecraft has mapped new structures at the heliosphere's edge — the boundary of the bubble the solar wind blows around our solar system. Among them is a thin 'filament' that scientists think may be the first sign of a swirl in the solar wind scalloping the boundary. The results were shared at the AGU meeting in San Francisco on 7–8 December.",
-   "q": "What is the heliosphere?",
-   "a": "The vast bubble carved out by the solar wind around the Sun and planets.",
-   "source": {
-    "name": "CASRAI (on NASA's IMAP results)",
-    "url": "https://casrai.org/news/nasa-imap-filament-heliosphere-structures-agu-2026"
-   },
-   "edition": "2026-12-12-am",
-   "order": 18,
-   "id": "2026-12-12-am-018"
-  },
-  {
-   "topic": "writing",
-   "kind": "idea",
-   "title": "Give your character a small, private ritual",
-   "body": "A character who taps the doorframe twice before leaving, or always folds the receipt into a tiny square, becomes real in one line. Rituals show inner life without explanation. Later, when the ritual is skipped, the reader feels that something has shifted — and you didn't have to say a word.",
-   "hook": "Wonder: what small ritual of yours would tell a stranger the most about you?",
-   "edition": "2026-12-12-am",
-   "order": 17,
-   "id": "2026-12-12-am-017"
-  },
-  {
-   "topic": "craft",
-   "kind": "idea",
-   "title": "Java 22: the unnamed variable _",
-   "body": "Since Java 22 you can write _ for a variable you must declare but never use: catch (NumberFormatException _) { … } or for (var _ : items) count++. It tells the reader 'deliberately ignored' instead of leaving an unused name that looks like a bug.",
-   "q": "What does _ signal in modern Java code like catch (Exception _)?",
-   "a": "An unnamed variable — declared because the syntax needs it, deliberately unused.",
-   "edition": "2026-12-12-am",
-   "order": 16,
-   "id": "2026-12-12-am-016"
-  },
-  {
-   "topic": "mind",
-   "kind": "recall",
-   "title": "Quick retrieval: this edition",
-   "body": "Try answering from memory before you scroll back.",
-   "q": "What did Chase and Simon find when chess pieces were placed randomly?",
-   "a": "Masters' memory advantage mostly disappeared — their skill is seeing meaningful chunks, not a bigger memory.",
-   "edition": "2026-12-12-am",
-   "order": 15,
-   "id": "2026-12-12-am-015"
-  },
-  {
-   "topic": "chess",
-   "kind": "idea",
-   "title": "Underpromotion: when a knight beats a queen",
-   "body": "A pawn reaching the last rank can become any piece, and nearly always the queen is best. But sometimes a knight is the only right choice — because a knight can give check from an angle a queen can't, or because a new queen would leave the opponent with no legal moves and the game would end in stalemate. Asking 'what does this piece do right now?' beats 'which piece is strongest?'",
-   "q": "Give one reason to promote to a knight instead of a queen.",
-   "a": "To give a check a queen can't (the knight's L-shaped jump), or to avoid stalemating the opponent.",
-   "edition": "2026-12-12-am",
-   "order": 14,
-   "id": "2026-12-12-am-014"
-  },
-  {
-   "topic": "wisdom",
-   "kind": "quote",
-   "title": "Retire into thyself",
-   "body": "Men seek retreats for themselves, houses in the country, sea-shores, and mountains… But it is in thy power whenever thou shalt choose to retire into thyself.",
-   "who": "Marcus Aurelius, Meditations IV.3 (tr. George Long)",
-   "hook": "Wonder: where is your inner sea-shore?",
-   "edition": "2026-12-12-am",
-   "order": 13,
-   "id": "2026-12-12-am-013"
   }
  ]
 }
