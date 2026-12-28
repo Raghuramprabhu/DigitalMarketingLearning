@@ -1,6 +1,348 @@
 {
- "updated": "2026-12-27T17:18:50+00:00",
+ "updated": "2026-12-28T02:19:57+00:00",
  "items": [
+  {
+   "topic": "writing",
+   "kind": "poem",
+   "title": "Monday, the year's last week",
+   "body": "Nothing is due today\nthat can't wait one more day.\nThe pencil on the desk\nhas worn down to a stub\nfrom twelve months of small notes,\nand still has a little left.",
+   "edition": "2026-12-28-am",
+   "order": 30,
+   "id": "2026-12-28-am-030"
+  },
+  {
+   "topic": "mind",
+   "kind": "recall",
+   "title": "Quick retrieval: this edition",
+   "body": "Close your eyes and try to recall three things from this edition before you scroll back up. Pulling them out is what makes them stay.",
+   "q": "Name three: how long a Mercury day lasts, what List.of does with null, and what Procyon's name means.",
+   "a": "About 176 Earth days; it throws a NullPointerException; 'before the dog'.",
+   "edition": "2026-12-28-am",
+   "order": 29,
+   "id": "2026-12-28-am-029"
+  },
+  {
+   "topic": "ai",
+   "kind": "idea",
+   "title": "Write five test cases before the prompt",
+   "body": "Before you write instructions for an agent, write five small examples of input and the answer you'd accept. Include one easy case, one tricky case and one the agent should refuse. Then write the prompt and run all five. You'll know at once whether a change helped, instead of judging by feel from one run.",
+   "hook": "Wonder: what would your five cases be for the agent task you use most?",
+   "edition": "2026-12-28-am",
+   "order": 28,
+   "id": "2026-12-28-am-028"
+  },
+  {
+   "topic": "facts",
+   "kind": "fact",
+   "title": "Calendar comes from the Kalends",
+   "body": "The Romans called the first day of each month the Kalendae, the Kalends. It was when the new month was announced and accounts were settled, so a moneylender's account book was a kalendarium. Through Old French that word became English 'calendar'. This week, every calendar on Earth turns to a fresh Kalends.",
+   "hook": "Wonder: which other everyday words began as Roman bookkeeping?",
+   "edition": "2026-12-28-am",
+   "order": 27,
+   "id": "2026-12-28-am-027"
+  },
+  {
+   "topic": "chess",
+   "kind": "idea",
+   "title": "Prophylaxis: ask what they want",
+   "body": "Before choosing your move, ask: if it were my opponent's turn, what would they most like to play? Then see whether you can stop it quietly while improving your own position. Aron Nimzowitsch made the idea famous in My System, and Tigran Petrosian built a world-champion career on it. Often the strongest move is the one that makes the opponent's plan pointless.",
+   "q": "What question sits at the heart of prophylaxis?",
+   "a": "'What would my opponent like to do next, and can I prevent it?'",
+   "edition": "2026-12-28-am",
+   "order": 26,
+   "id": "2026-12-28-am-026"
+  },
+  {
+   "topic": "wisdom",
+   "kind": "quote",
+   "title": "Easy to say",
+   "body": "Speaking of it is easy for anyone; doing it the way it was spoken is hard.",
+   "who": "Thirukkural 664 (own rendering)",
+   "edition": "2026-12-28-am",
+   "order": 25,
+   "id": "2026-12-28-am-025"
+  },
+  {
+   "topic": "space",
+   "kind": "fact",
+   "title": "On Mercury, a day outlasts a year",
+   "body": "Mercury circles the Sun every 88 Earth days and spins once on its axis every 59. Combined, the time from one sunrise to the next is about 176 Earth days, two full Mercury years. If you stood there, you'd celebrate two birthdays between breakfast and the next breakfast.",
+   "q": "How long is a solar day on Mercury?",
+   "a": "About 176 Earth days, two of its 88-day years.",
+   "edition": "2026-12-28-am",
+   "order": 24,
+   "id": "2026-12-28-am-024"
+  },
+  {
+   "topic": "craft",
+   "kind": "idea",
+   "title": "Graceful shutdown: drain, then stop",
+   "body": "When a service is told to stop, a hard exit drops requests in flight. A graceful shutdown does three things in order: stop accepting new work (fail the readiness check so the load balancer looks elsewhere), finish what's already running, then close connections and pools, all within a deadline. Kubernetes sends SIGTERM and waits 30 seconds by default before SIGKILL; in Java, a shutdown hook is a good place for the cleanup.",
+   "q": "What are the three steps of a graceful shutdown?",
+   "a": "Stop taking new work, finish in-flight work, then release resources, all within a deadline.",
+   "edition": "2026-12-28-am",
+   "order": 23,
+   "id": "2026-12-28-am-023"
+  },
+  {
+   "topic": "computing",
+   "kind": "fact",
+   "title": "The first hard disk, 1956",
+   "body": "IBM's 350 disk unit, part of the RAMAC system announced in 1956, stacked fifty metal platters, each 24 inches across, in a cabinet the size of two refrigerators. It held about 5 million characters, around 3.75 MB today. Before it, data lived mostly on punched cards and tape, read in order; a disk let a machine jump straight to the record it needed.",
+   "hook": "Wonder: what changes when you can reach any record directly instead of reading in order?",
+   "edition": "2026-12-28-am",
+   "order": 22,
+   "id": "2026-12-28-am-022"
+  },
+  {
+   "topic": "writing",
+   "kind": "idea",
+   "title": "Try starting one paragraph later",
+   "body": "First drafts often start with the writer warming up: weather, background, a character waking up. Cover the first paragraph with your hand and read from the second. If nothing important is missing, cut it. If one detail is missing, carry just that detail forward. The story usually begins where something starts to change.",
+   "q": "What's a quick test for a slow opening?",
+   "a": "Read from the second paragraph; if nothing essential is lost, cut the first.",
+   "edition": "2026-12-28-am",
+   "order": 21,
+   "id": "2026-12-28-am-021"
+  },
+  {
+   "topic": "adhd",
+   "kind": "tip",
+   "title": "Turn a repeated job into a checklist",
+   "body": "If you do something every week, such as packing a bag, paying a bill or closing the laptop for the day, write its steps once as a short checklist and keep it where the job happens. Then you're following a list, not remembering a list. It frees working memory for the parts that actually need thought. Pilots and surgeons use checklists for the same reason.",
+   "edition": "2026-12-28-am",
+   "order": 20,
+   "id": "2026-12-28-am-020"
+  },
+  {
+   "topic": "history",
+   "kind": "fact",
+   "title": "Kumbakonam's twelve-year festival",
+   "body": "Every twelve years, when Jupiter enters Leo during the Tamil month of Masi, crowds gather at the Mahamaham tank in Kumbakonam for a holy dip. The large temple tank is ringed by sixteen small shrines. The festival was last held in 2016, so the next one falls in 2028.",
+   "hook": "Wonder: why would a town time its biggest festival by a planet?",
+   "edition": "2026-12-28-am",
+   "order": 19,
+   "id": "2026-12-28-am-019"
+  },
+  {
+   "topic": "facts",
+   "kind": "fact",
+   "title": "Tea, chai and the two roads",
+   "body": "Almost every language calls tea either something like 'te' or something like 'cha'. 'Te' came from the Min Nan dialect of the Fujian coast and spread mostly by sea, with Dutch traders, into English, French and German. 'Cha' spread over land and through Portuguese Macau; 'chai' arrived via Persian.",
+   "q": "Which word for tea mostly travelled by sea: 'te' or 'cha'?",
+   "a": "'Te', from the Min Nan dialect of coastal Fujian, carried by Dutch traders.",
+   "edition": "2026-12-28-am",
+   "order": 18,
+   "id": "2026-12-28-am-018"
+  },
+  {
+   "topic": "ai",
+   "kind": "idea",
+   "title": "Speculative decoding: a quick draft, a careful check",
+   "body": "A big language model writes one token at a time, and each step is slow. In speculative decoding, a small, fast model guesses the next few tokens. The big model then checks all of them in a single pass, keeps the guesses it agrees with and fixes the first one it doesn't. Done carefully, the output is the same as the big model working alone, only faster. That's what Ling-3.3-flash's tiny draft model is for.",
+   "q": "In speculative decoding, what does the large model do?",
+   "a": "It checks the small model's guessed tokens in one pass, keeping the ones it agrees with.",
+   "edition": "2026-12-28-am",
+   "order": 17,
+   "id": "2026-12-28-am-017"
+  },
+  {
+   "topic": "space",
+   "kind": "fact",
+   "title": "Tonight: the star that comes before the dog",
+   "body": "After dinner this evening, look low in the east-southeast for Sirius, the brightest star in the night sky. About two fist-widths to its left is Procyon. Its name is Greek for 'before the dog': from mid-northern latitudes, Procyon rises a little before Sirius, the Dog Star, as if announcing it. North of about 30° N, Procyon is the higher of the two this evening.",
+   "hook": "Wonder: which of the two is higher from where you are?",
+   "source": {
+    "name": "Sky & Telescope",
+    "url": "https://skyandtelescope.org/astronomy-news/observing-news/this-weeks-sky-at-a-glance-december-18-27-2/"
+   },
+   "edition": "2026-12-28-am",
+   "order": 16,
+   "id": "2026-12-28-am-016"
+  },
+  {
+   "topic": "mind",
+   "kind": "idea",
+   "title": "Practising some things can hide the others",
+   "body": "In a 1994 study, Anderson, Bjork and Bjork had people learn category lists like 'fruit: orange, banana'. Practising some of the pairs made the unpractised ones from the same category harder to recall later. It's called retrieval-induced forgetting. When you review, sweep across the whole topic, not just the favourite bits.",
+   "q": "What is retrieval-induced forgetting?",
+   "a": "Practising some items from a category makes related, unpractised items harder to recall.",
+   "edition": "2026-12-28-am",
+   "order": 15,
+   "id": "2026-12-28-am-015"
+  },
+  {
+   "topic": "craft",
+   "kind": "idea",
+   "title": "Gossip: news spreads like a rumour",
+   "body": "In a big cluster, no single server can tell everyone everything. With a gossip protocol, each node every second or so picks a few random peers and swaps what it knows: who's alive, who's busy, what changed. Like a rumour in a village, the news reaches every node in a number of rounds that grows only with the logarithm of the cluster size. Cassandra and HashiCorp's Serf use gossip this way.",
+   "q": "Why does gossip scale well to large clusters?",
+   "a": "Each node talks to only a few random peers per round, yet news reaches all nodes in about log(N) rounds.",
+   "edition": "2026-12-28-am",
+   "order": 14,
+   "id": "2026-12-28-am-014"
+  },
+  {
+   "topic": "writing",
+   "kind": "story",
+   "title": "The man who wound the office clocks",
+   "body": "On the last Monday of each year, Mr. Iyer came in early and wound the six old clocks in the records room, though nobody read them any more; everyone had phones. He set each one by ear, listening for the moment the ticks fell into step. A new clerk asked why he bothered. 'They kept time for us for forty years,' he said. 'Someone should keep time for them.'",
+   "edition": "2026-12-28-am",
+   "order": 13,
+   "id": "2026-12-28-am-013"
+  },
+  {
+   "topic": "chess",
+   "kind": "news",
+   "title": "Lagno takes the women's lead on her birthday",
+   "body": "In the women's World Rapid, Kateryna Lagno won all four of her games on day two, which fell on her birthday, finishing with a win over Nana Dzagnidze. She leads alone on 7 out of 8, half a point ahead of Dzagnidze, Mariya Muzychuk, Humpy Koneru and Polina Shuvalova. Three rounds remain today.",
+   "source": {
+    "name": "FIDE",
+    "url": "https://www.fide.com/fide-world-rapid-championship-2026-day-2-15-year-old-im-khagan-ahmad-leads-the-open-lagno-dominates-the-women/"
+   },
+   "edition": "2026-12-28-am",
+   "order": 12,
+   "id": "2026-12-28-am-012"
+  },
+  {
+   "topic": "wisdom",
+   "kind": "quote",
+   "title": "Be such",
+   "body": "No longer talk at all about the kind of man that a good man ought to be, but be such.",
+   "who": "Marcus Aurelius, Meditations 10.16 (tr. George Long)",
+   "edition": "2026-12-28-am",
+   "order": 11,
+   "id": "2026-12-28-am-011"
+  },
+  {
+   "topic": "computing",
+   "kind": "fact",
+   "title": "Tennis for Two, 1958",
+   "body": "For a visitors' day in October 1958, physicist William Higinbotham at Brookhaven National Laboratory wanted something more fun than static displays. He wired an analog computer to an oscilloscope to show a side view of a tennis court, with a bouncing dot for a ball and two boxes with a knob and a button for players. Queues formed. It's one of the earliest video games.",
+   "q": "What screen did Tennis for Two use?",
+   "a": "An oscilloscope, driven by an analog computer.",
+   "edition": "2026-12-28-am",
+   "order": 10,
+   "id": "2026-12-28-am-010"
+  },
+  {
+   "topic": "ai",
+   "kind": "news",
+   "title": "Ling-3.3-flash: a big open model for agents",
+   "body": "Ant Group's inclusionAI team released Ling-3.3-flash under the MIT licence. It's a mixture-of-experts model with about 560 billion parameters in total but roughly 25 billion active for each token, and it reads text, images and video with a native context of a million tokens. It's aimed at agents, terminal tasks and workflow automation rather than heavy coding. A tiny companion 'draft' model comes with it to speed up generation.",
+   "hook": "Wonder: why ship a small model alongside a big one?",
+   "source": {
+    "name": "Neurohive",
+    "url": "https://neurohive.io/en/news/ling-3-3-flash-inclusionai-open-agent-model/"
+   },
+   "edition": "2026-12-28-am",
+   "order": 9,
+   "id": "2026-12-28-am-009"
+  },
+  {
+   "topic": "facts",
+   "kind": "fact",
+   "title": "Hippos make their own sunscreen",
+   "body": "Hippos ooze a thick fluid that turns red and then brown, which is why people once said they sweat blood. It's neither sweat nor blood. In 2004 Japanese chemists found two pigments in it, one red and one orange, that absorb ultraviolet light and seem to slow the growth of bacteria. A hippo carries its own sunscreen and antiseptic.",
+   "q": "What does the reddish fluid on a hippo's skin do?",
+   "a": "Its pigments absorb UV light and seem to hold back bacteria, working like sunscreen.",
+   "edition": "2026-12-28-am",
+   "order": 8,
+   "id": "2026-12-28-am-008"
+  },
+  {
+   "topic": "history",
+   "kind": "fact",
+   "title": "A cat pretending to meditate at Mamallapuram",
+   "body": "In the 7th century, Pallava sculptors carved one of the world's largest open-air reliefs on two huge boulders at Mamallapuram, about 30 metres long. It's called Arjuna's Penance or the Descent of the Ganga, and a natural cleft between the rocks stands for the river. Among the gods, sages and life-size elephants is a small joke: a cat standing on its hind legs like an ascetic, while mice play at its feet.",
+   "hook": "Wonder: why would sculptors hide a joke inside a sacred scene?",
+   "edition": "2026-12-28-am",
+   "order": 7,
+   "id": "2026-12-28-am-007"
+  },
+  {
+   "topic": "adhd",
+   "kind": "tip",
+   "title": "Talk yourself through it, quietly",
+   "body": "When a task keeps slipping away, narrate it under your breath: 'Open the file. Find the second table. Change the date.' Saying the next step out loud puts the plan outside your head, where it's harder to lose. Children do this naturally, and many adults with ADHD find it steadies their attention. A whisper or moving lips is enough.",
+   "edition": "2026-12-28-am",
+   "order": 6,
+   "id": "2026-12-28-am-006"
+  },
+  {
+   "topic": "space",
+   "kind": "news",
+   "title": "A plan to bring Venus's clouds home",
+   "body": "NASA's Innovative Advanced Concepts programme has given a Phase II award, of up to $750,000, to a Venus cloud sample-return idea led by Christopher Carr at Georgia Tech. A balloon would float inside the sulfuric-acid clouds collecting gas and droplets; a small rocket would launch from the balloon to an orbiter, which would send the sample to Earth. Scientists want to study it in full-size labs, partly to learn what in the clouds absorbs so much ultraviolet sunlight.",
+   "hook": "Wonder: how do you launch a rocket from something that sways in the wind?",
+   "source": {
+    "name": "Universe Today",
+    "url": "https://www.universetoday.com/articles/nasa-just-funded-a-bold-plan-to-scoop-up-venuss-acid-clouds-and-bring-them-back-to-earth"
+   },
+   "edition": "2026-12-28-am",
+   "order": 5,
+   "id": "2026-12-28-am-005"
+  },
+  {
+   "topic": "craft",
+   "kind": "idea",
+   "title": "Java 9: List.of says no to null",
+   "body": "List.of(a, b, c) gives you a compact, unmodifiable list, but it has two surprises. Adding or removing throws UnsupportedOperationException. And it refuses null completely: List.of(\"x\", null) throws a NullPointerException, and so does list.contains(null). If your data might hold nulls, use Arrays.asList or a new ArrayList instead.",
+   "q": "What does List.of(\"a\").contains(null) do?",
+   "a": "It throws a NullPointerException; List.of collections reject null even in queries.",
+   "edition": "2026-12-28-am",
+   "order": 4,
+   "id": "2026-12-28-am-004"
+  },
+  {
+   "topic": "mind",
+   "kind": "idea",
+   "title": "Chunks: memory's carrying bags",
+   "body": "In 1956 George Miller wrote that we can hold about 'seven, plus or minus two' items in mind at once. Later work, notably by Nelson Cowan, suggests the real number is closer to four, but the items can be any size if they're meaningful chunks. 1-9-4-7-2-0-2-6 is eight digits; '1947' and '2026' are two chunks. Experts aren't holding more; they're packing better.",
+   "q": "Roughly how many chunks does modern research suggest working memory holds?",
+   "a": "About four (Cowan), rather than Miller's 'seven plus or minus two'.",
+   "edition": "2026-12-28-am",
+   "order": 3,
+   "id": "2026-12-28-am-003"
+  },
+  {
+   "topic": "chess",
+   "kind": "news",
+   "title": "World Rapid: six share the lead going into the last day",
+   "body": "After nine of thirteen rounds in Istanbul, six players are level on 7 points: Magnus Carlsen, Fabiano Caruana, Praggnanandhaa, Arjun Erigaisi, Marc'Andrea Maurizzi and 15-year-old IM Khagan Ahmad of Azerbaijan, who is still unbeaten. Ahmad began as the 160th seed. The day-one leader, Alexey Sarana, lost to Leon Livaic in round six. The last four rounds are played today, 28 December.",
+   "q": "Who is the youngest of the six co-leaders at the World Rapid?",
+   "a": "15-year-old IM Khagan Ahmad of Azerbaijan, seeded 160th.",
+   "source": {
+    "name": "FIDE",
+    "url": "https://www.fide.com/fide-world-rapid-championship-2026-day-2-15-year-old-im-khagan-ahmad-leads-the-open-lagno-dominates-the-women/"
+   },
+   "edition": "2026-12-28-am",
+   "order": 2,
+   "id": "2026-12-28-am-002"
+  },
+  {
+   "topic": "ai",
+   "kind": "news",
+   "title": "Baidu's Xiaoda: an assistant that keeps watch",
+   "body": "At its AI agent conference in Shanghai, Baidu showed Xiaoda, a workplace assistant designed to follow tasks through on its own: it can juggle several jobs, keep an eye on changes in a business around the clock, and act from past context instead of waiting to be asked. Baidu has opened applications for a beta of the desktop app. It also said its enterprise agent platform, Dazi, now serves more than 7,000 companies.",
+   "hook": "Wonder: what's the difference between an assistant you ask and one that notices?",
+   "source": {
+    "name": "TechNode",
+    "url": "https://technode.com/2026/12/25/baidu-unveils-proactive-ai-assistant-as-its-enterprise-agent-platform-reaches-7000-companies/"
+   },
+   "edition": "2026-12-28-am",
+   "order": 1,
+   "id": "2026-12-28-am-001"
+  },
+  {
+   "topic": "writing",
+   "kind": "poem",
+   "title": "Haiku: the year's last Monday",
+   "body": "calendar's thin page —\nthe kettle doesn't know\nit's almost a new year",
+   "edition": "2026-12-28-am",
+   "order": 0,
+   "id": "2026-12-28-am-000"
+  },
   {
    "topic": "mind",
    "kind": "recall",
@@ -9891,360 +10233,6 @@
    "edition": "2026-12-13-pm",
    "order": 13,
    "id": "2026-12-13-pm-013"
-  },
-  {
-   "topic": "computing",
-   "kind": "fact",
-   "title": "Turing's imaginary machine, 1936",
-   "body": "In 1936, aged 24, Alan Turing wrote 'On Computable Numbers', a paper about what can be calculated at all. To answer it he imagined a machine with an endless paper tape, a head that reads and writes one symbol at a time, and a short table of rules.\nNo such machine was built. It didn't need to be: almost every computer since is, in principle, a fast version of that thought experiment.",
-   "hook": "Wonder: how much can a mind build with only paper, a pencil and a very clear question?",
-   "edition": "2026-12-13-pm",
-   "order": 12,
-   "id": "2026-12-13-pm-012"
-  },
-  {
-   "topic": "space",
-   "kind": "news",
-   "title": "Hot Jupiters grew fat on rocky snacks",
-   "body": "James Webb spectra of seven hot Jupiters suggest each planet gained most of its carbon, oxygen and other heavy elements by swallowing small rocky and icy bodies (planetesimals) rather than from gas alone. The BOWIE-ALIGN team, led from the Max Planck Institute for Astronomy and Imperial College London, has secured more Webb time to widen the sample.",
-   "source": {
-    "name": "ScienceDaily (Max Planck Institute for Astronomy)",
-    "url": "https://www.sciencedaily.com/releases/2026/12/261207182456.htm"
-   },
-   "q": "According to the Webb study, where did these hot Jupiters get most of their heavy elements?",
-   "a": "From swallowing planetesimals (small rocky and icy bodies).",
-   "edition": "2026-12-13-pm",
-   "order": 11,
-   "id": "2026-12-13-pm-011"
-  },
-  {
-   "topic": "writing",
-   "kind": "story",
-   "title": "The tuner's last note",
-   "body": "The piano tuner worked through the house in silence, one key at a time, while the family pretended not to listen.\nWhen he finished he played nothing grand, only a single middle C, and let it ring until it was gone.\n'That's the one I tune for,' he told the little girl. 'All the others just have to agree with it.'",
-   "edition": "2026-12-13-pm",
-   "order": 10,
-   "id": "2026-12-13-pm-010"
-  },
-  {
-   "topic": "mind",
-   "kind": "idea",
-   "title": "The Einstellung effect: when the old trick blinds you",
-   "body": "In Abraham Luchins's 1942 water-jar experiments, people who first solved several puzzles with a long formula kept using it on later puzzles that had a much simpler answer. Many missed the easy route entirely.\nA method that worked can quietly narrow what you see. When stuck, ask: 'If I had never solved one of these before, what would I try?'",
-   "q": "What is the Einstellung effect?",
-   "a": "A familiar solution method blocks you from seeing a simpler or better one.",
-   "edition": "2026-12-13-pm",
-   "order": 9,
-   "id": "2026-12-13-pm-009"
-  },
-  {
-   "topic": "facts",
-   "kind": "fact",
-   "title": "'Avatar' means 'descent'",
-   "body": "The word 'avatar' comes from the Sanskrit avatāra, 'descent' or 'crossing down', from ava (down) and tṛ (to cross). It first meant a god descending to Earth in a bodily form, as Vishnu does in his avatars.\nSo every profile picture is, in its own small way, you crossing down into the internet.",
-   "q": "What does the Sanskrit 'avatāra' literally mean?",
-   "a": "Descent, a crossing down.",
-   "edition": "2026-12-13-pm",
-   "order": 8,
-   "id": "2026-12-13-pm-008"
-  },
-  {
-   "topic": "ai",
-   "kind": "news",
-   "title": "Midjourney V9 sketches while you type",
-   "body": "Midjourney made V9 its default image model on 9 December. It starts showing live previews in the prompt bar as you type (rolling out gradually), accepts prompts up to four times longer than V8.2, adds a Thinking mode, and brings an upscaler that enlarges images to 4,096 pixels.",
-   "source": {
-    "name": "The Neuron",
-    "url": "https://www.theneuron.ai/news/midjourney-v9-live-image-previews/"
-   },
-   "hook": "Wonder: does seeing the picture form as you type change what you decide to ask for?",
-   "edition": "2026-12-13-pm",
-   "order": 7,
-   "id": "2026-12-13-pm-007"
-  },
-  {
-   "topic": "history",
-   "kind": "fact",
-   "title": "Nalanda, a university of the 5th century",
-   "body": "In what is now Bihar, Nalanda grew from around the 5th century CE, under Gupta-era patronage, into one of the world's earliest residential centres of learning, with libraries, lecture halls and dormitories for monks and students. The Chinese pilgrim Xuanzang studied there in the 7th century and wrote about it at length.\nIts excavated ruins became a UNESCO World Heritage Site in 2016.",
-   "hook": "Wonder: what would a timetable at Nalanda have looked like?",
-   "edition": "2026-12-13-pm",
-   "order": 6,
-   "id": "2026-12-13-pm-006"
-  },
-  {
-   "topic": "craft",
-   "kind": "idea",
-   "title": "Sliding windows: rate limits without the edge burst",
-   "body": "A fixed-window limiter (100 requests per minute, reset at :00) has a blind spot: a client can send 100 at 0:59 and 100 more at 1:00, which is 200 in two seconds.\nA sliding window looks back over the last 60 seconds from now, either by keeping timestamps (exact) or by blending the current and previous window counts (cheap and close enough). The limit then means what it says at every moment.",
-   "q": "Why can a fixed-window rate limiter let through about twice the limit?",
-   "a": "A client can burst at the end of one window and again at the start of the next.",
-   "edition": "2026-12-13-pm",
-   "order": 5,
-   "id": "2026-12-13-pm-005"
-  },
-  {
-   "topic": "chess",
-   "kind": "news",
-   "title": "Nakamura wins a Bullet Brawl by 103 points",
-   "body": "Hikaru Nakamura won Chess.com's 12 December Bullet Brawl arena with 260 points, including a streak of 31 straight wins, finishing a record 103 points ahead of Emin Ohanyan (157). It was his 11th Chess.com titled-event win in a row.",
-   "source": {
-    "name": "Chess.com",
-    "url": "https://www.chess.com/news/view/hikaru-nakamura-wins-bullet-brawl-dec-12-2026"
-   },
-   "q": "How many consecutive wins did Nakamura string together in the 12 December Bullet Brawl?",
-   "a": "31.",
-   "edition": "2026-12-13-pm",
-   "order": 4,
-   "id": "2026-12-13-pm-004"
-  },
-  {
-   "topic": "adhd",
-   "kind": "tip",
-   "title": "Rename the task as its first action",
-   "body": "'Taxes' is a fog. 'Find last year's Form 16 in the email' is a step.\nWhen a to-do sits untouched for days, rewrite it as the first physical action, starting with a verb. The brain resists vague clouds far more than it resists small, visible moves.",
-   "q": "How do you rewrite a stuck to-do so it's easier to start?",
-   "a": "As its first physical action, starting with a verb.",
-   "edition": "2026-12-13-pm",
-   "order": 3,
-   "id": "2026-12-13-pm-003"
-  },
-  {
-   "topic": "space",
-   "kind": "news",
-   "title": "Two giant black holes, only 570 light-years apart",
-   "body": "Using NASA's Chandra X-ray Observatory and the VLT, astronomers confirmed two supermassive black holes in the system MG B2016+112 sitting just 570 light-years apart, seen as they were when the universe was about two billion years old. That is the closest confirmed pair from such an early time. A foreground galaxy's gravity acted as a natural magnifying lens, and the pair may merge in roughly two billion years.",
-   "source": {
-    "name": "ScienceDaily (NASA Chandra)",
-    "url": "https://www.sciencedaily.com/releases/2026/12/261209235644.htm"
-   },
-   "hook": "Wonder: what will that merger's gravitational ripples feel like to whoever is listening, billions of years from now?",
-   "edition": "2026-12-13-pm",
-   "order": 2,
-   "id": "2026-12-13-pm-002"
-  },
-  {
-   "topic": "ai",
-   "kind": "news",
-   "title": "Thinking Machines opens the raw Inkling 2 Mini",
-   "body": "Thinking Machines Lab released Inkling 2 Mini Base under Apache 2.0: the pretrained checkpoint before any chat tuning, meant for researchers and fine-tuners. It has 26.4 billion parameters but only about 5.4 billion active per token, and its middle 12 layers are run three times with shared weights, a 'looped' design that gets more thinking out of the same parameters.",
-   "source": {
-    "name": "Thinking Machines model card",
-    "url": "https://thinkingmachines.ai/model-card/inkling-2-mini-base/"
-   },
-   "q": "What is unusual about the middle layers of Inkling 2 Mini Base?",
-   "a": "Its middle 12 layers run three times with shared weights (a looped design).",
-   "edition": "2026-12-13-pm",
-   "order": 1,
-   "id": "2026-12-13-pm-001"
-  },
-  {
-   "topic": "writing",
-   "kind": "poem",
-   "title": "Sunday night, the Geminids again",
-   "body": "Second night of falling lights.\nThe neighbour's dog has given up barking at them.\nI keep one eye on the sky\nand one on the tea going cold,\nand both are fine with it.",
-   "edition": "2026-12-13-pm",
-   "order": 0,
-   "id": "2026-12-13-pm-000"
-  },
-  {
-   "topic": "writing",
-   "kind": "poem",
-   "title": "Sunday night, the terrace mat",
-   "body": "We spread the old mat on the terrace\nand count the quick white scratches\nthe sky makes and mends.\nNo one wishes out loud.\nThe silence does it for us.",
-   "edition": "2026-12-13-am",
-   "order": 29,
-   "id": "2026-12-13-am-029"
-  },
-  {
-   "topic": "mind",
-   "kind": "recall",
-   "title": "Quick retrieval: this edition",
-   "body": "Three quick questions from this edition. Try answering before peeking.",
-   "q": "(1) Which red giant's storms may help spread planet-building material? (2) What does the Czech 'robota' mean? (3) In which year was Engelbart's big demo?",
-   "a": "(1) Mira. (2) Forced labour or drudgery. (3) 1968.",
-   "edition": "2026-12-13-am",
-   "order": 28,
-   "id": "2026-12-13-am-028"
-  },
-  {
-   "topic": "chess",
-   "kind": "news",
-   "title": "Nakamura sets a new blitz record on his birthday",
-   "body": "Hikaru Nakamura turned 39 on 9 December and marked it by pushing his all-time Chess.com blitz rating record higher, to 3506.",
-   "source": {
-    "name": "Chess.com",
-    "url": "https://www.chess.com/news/view/hikaru-nakamura-chesscom-blitz-rating-record"
-   },
-   "edition": "2026-12-13-am",
-   "order": 27,
-   "id": "2026-12-13-am-027"
-  },
-  {
-   "topic": "wisdom",
-   "kind": "quote",
-   "title": "Master of himself",
-   "body": "No man is free who is not master of himself.",
-   "who": "Epictetus, Fragments",
-   "edition": "2026-12-13-am",
-   "order": 26,
-   "id": "2026-12-13-am-026"
-  },
-  {
-   "topic": "ai",
-   "kind": "news",
-   "title": "LangSmith Managed Agents",
-   "body": "LangChain announced LangSmith Managed Agents, a hosted runtime that pairs its Deep Agents framework with LangSmith's agent server. It handles memory, schedules and durable execution, so a long-running agent can pause, resume and survive restarts without the builder wiring that up.",
-   "source": {
-    "name": "AI Agent Store, daily news 12 Dec",
-    "url": "https://aiagentstore.ai/ai-agent-news/daily/2026-12-12"
-   },
-   "q": "Name one of the three things LangSmith Managed Agents handles for builders.",
-   "a": "Memory, schedules, or durable execution.",
-   "edition": "2026-12-13-am",
-   "order": 25,
-   "id": "2026-12-13-am-025"
-  },
-  {
-   "topic": "computing",
-   "kind": "fact",
-   "title": "The Mother of All Demos, 9 December 1968",
-   "body": "In San Francisco, Douglas Engelbart and his team showed a room of engineers the mouse, linked hypertext, windows, shared on-screen editing and live video between two sites, all in one 90-minute session.\nMuch of how you work today was previewed on a single afternoon 58 years ago this week.",
-   "hook": "Wonder: what quiet demo today will feel obvious in 2080?",
-   "edition": "2026-12-13-am",
-   "order": 24,
-   "id": "2026-12-13-am-024"
-  },
-  {
-   "topic": "space",
-   "kind": "fact",
-   "title": "The farthest thing your eyes can see",
-   "body": "On a dark December evening, look high in the north-east sky for a faint smudge near the stars of Andromeda. That is the Andromeda Galaxy, about 2.5 million light-years away.\nThe light entering your eye left it long before humans existed.",
-   "q": "Roughly how far away is the Andromeda Galaxy?",
-   "a": "About 2.5 million light-years.",
-   "edition": "2026-12-13-am",
-   "order": 23,
-   "id": "2026-12-13-am-023"
-  },
-  {
-   "topic": "craft",
-   "kind": "tip",
-   "title": "Java: Optional is for return values",
-   "body": "Optional was designed to say 'this method might not have an answer'. It shines as a return type.\nAs a field, a constructor parameter or a collection element it adds an object, isn't Serializable, and invites Optional-of-null bugs. Keep fields nullable and private; return Optional from the getter if you like.",
-   "hook": "Wonder: what does a type communicate before anyone reads the docs?",
-   "edition": "2026-12-13-am",
-   "order": 22,
-   "id": "2026-12-13-am-022"
-  },
-  {
-   "topic": "adhd",
-   "kind": "tip",
-   "title": "Five minutes of tomorrow's list before bed",
-   "body": "In a 2018 sleep-lab study (Scullin and colleagues), people who spent five minutes writing a specific to-do list for the next days fell asleep faster than those who wrote about tasks already done.\nPutting the loops on paper tells the brain it can stop holding them.",
-   "q": "In Scullin's 2018 study, what bedtime writing helped people fall asleep faster?",
-   "a": "A specific to-do list for the coming days.",
-   "edition": "2026-12-13-am",
-   "order": 21,
-   "id": "2026-12-13-am-021"
-  },
-  {
-   "topic": "facts",
-   "kind": "fact",
-   "title": "Saturn is less dense than water",
-   "body": "Saturn's average density is about 0.69 grams per cubic centimetre, lower than water's 1. People like to say it would float in a big enough bathtub; really it would fall apart. But the number itself is true and lovely: a giant made mostly of the lightest gases.",
-   "edition": "2026-12-13-am",
-   "order": 20,
-   "id": "2026-12-13-am-020"
-  },
-  {
-   "topic": "writing",
-   "kind": "idea",
-   "title": "Every scene should turn",
-   "body": "Check each scene: does something change between its first line and its last? A hope becomes a doubt, a stranger becomes an ally, a plan becomes a problem.\nIf nothing turns, the scene is probably information wearing a costume. Cut it or give it a turn.",
-   "q": "What simple test tells you a scene is earning its place?",
-   "a": "Something changes (turns) between its start and end.",
-   "edition": "2026-12-13-am",
-   "order": 19,
-   "id": "2026-12-13-am-019"
-  },
-  {
-   "topic": "ai",
-   "kind": "news",
-   "title": "Apple's SimpleFold2 folds proteins with plain transformers",
-   "body": "Apple's machine-learning research team released SimpleFold2, a protein co-folding model built only from general-purpose transformer blocks rather than specialised geometry modules. It comes in several sizes up to 3 billion parameters and runs with MLX and PyTorch.",
-   "source": {
-    "name": "AI Daily Digest, 12 Dec",
-    "url": "https://github.com/diclogic/ai-daily-digest/issues/241"
-   },
-   "hook": "Wonder: how much 'special structure' does a problem really need, if a general model can learn it?",
-   "edition": "2026-12-13-am",
-   "order": 18,
-   "id": "2026-12-13-am-018"
-  },
-  {
-   "topic": "history",
-   "kind": "fact",
-   "title": "The Big Temple does cast a shadow",
-   "body": "A popular story says the vimana of Thanjavur's Brihadisvara temple, completed under Rajaraja Chola around 1010 CE, casts no shadow at noon. It does. Like any tall tower, its shadow simply falls close to its own base around midday and stretches out at other hours.\nThe real marvel needs no myth: a granite tower about 66 metres high, raised a thousand years ago.",
-   "q": "Does the Brihadisvara temple's tower cast a shadow?",
-   "a": "Yes; the 'no shadow' story is a myth.",
-   "edition": "2026-12-13-am",
-   "order": 17,
-   "id": "2026-12-13-am-017"
-  },
-  {
-   "topic": "craft",
-   "kind": "idea",
-   "title": "Write-through vs write-back caches",
-   "body": "Write-through: every write goes to the cache and the database together. Simple and safe, but each write pays the database's price.\nWrite-back (write-behind): write to the cache now, flush to the database later in batches. Fast, but if the cache node dies before flushing, those writes are gone.\nChoose by asking: what does losing the last few seconds of writes cost?",
-   "q": "What is the main risk of a write-back cache?",
-   "a": "Losing writes that hadn't been flushed to the database if the cache fails.",
-   "edition": "2026-12-13-am",
-   "order": 16,
-   "id": "2026-12-13-am-016"
-  },
-  {
-   "topic": "mind",
-   "kind": "fact",
-   "title": "The wandering mind",
-   "body": "In a 2010 study using phone check-ins, Killingsworth and Gilbert found people's minds were wandering in nearly half (about 47%) of the moments sampled.\nWandering is the default, not a failure. The skill isn't never drifting; it's noticing and gently coming back.",
-   "hook": "Wonder: where did your mind go just before you read this?",
-   "edition": "2026-12-13-am",
-   "order": 15,
-   "id": "2026-12-13-am-015"
-  },
-  {
-   "topic": "chess",
-   "kind": "idea",
-   "title": "Open board, happy bishop",
-   "body": "Bishops love open diagonals; knights love closed, locked pawn chains where they can hop over walls. Before trading a bishop for a knight, ask: will the pawns open up or stay jammed?\nThe trade isn't good or bad by itself; the pawn structure decides.",
-   "q": "Which minor piece usually prefers a closed, locked position?",
-   "a": "The knight.",
-   "edition": "2026-12-13-am",
-   "order": 14,
-   "id": "2026-12-13-am-014"
-  },
-  {
-   "topic": "space",
-   "kind": "news",
-   "title": "Geminids peak tonight",
-   "body": "The Geminid meteor shower peaks on the night of 13–14 December, with up to about 50 meteors an hour visible from dark sites and little interference from the Moon. Lie back, let your eyes adjust for twenty minutes, and look a little away from Gemini rather than straight at it.",
-   "source": {
-    "name": "ScienceDaily",
-    "url": "https://www.sciencedaily.com/releases/2026/12/261210215139.htm"
-   },
-   "edition": "2026-12-13-am",
-   "order": 13,
-   "id": "2026-12-13-am-013"
-  },
-  {
-   "topic": "writing",
-   "kind": "story",
-   "title": "The observatory's night watchman",
-   "body": "For thirty years Ilango locked the observatory gate at dusk and never once looked through the telescope. 'It's their job to look,' he said. 'Mine is to keep the door.'\nOn his last night the astronomers set the eyepiece on Saturn and stepped back. He bent, looked, and stayed bent a long time.\n'Well,' he said finally, straightening, 'I've been guarding something beautiful.'",
-   "edition": "2026-12-13-am",
-   "order": 12,
-   "id": "2026-12-13-am-012"
   }
  ]
 }
