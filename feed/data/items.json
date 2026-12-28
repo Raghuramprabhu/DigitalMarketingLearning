@@ -1,6 +1,353 @@
 {
- "updated": "2026-12-28T02:19:57+00:00",
+ "updated": "2026-12-28T17:15:38+00:00",
  "items": [
+  {
+   "topic": "mind",
+   "kind": "recall",
+   "title": "Quick retrieval: this edition",
+   "body": "Try these without scrolling back:\n1. What did Mistral change to lift Nano's agent score?\n2. How did Turing run his first chess program?\n3. What does the pretesting effect say?\n4. When is Jupiter at opposition?\n5. Bamboo belongs to which plant family?",
+   "q": "Which of the five can you answer right now?",
+   "a": "1. The harness, not the model. 2. By hand on paper. 3. Guessing before learning improves later memory. 4. 10 February 2027. 5. The grasses.",
+   "edition": "2026-12-28-pm",
+   "order": 30,
+   "id": "2026-12-28-pm-030"
+  },
+  {
+   "topic": "writing",
+   "kind": "poem",
+   "title": "Haiku: Monday, late",
+   "body": "last tea of the night\nsteam writes something on the glass\nand rubs it out",
+   "edition": "2026-12-28-pm",
+   "order": 29,
+   "id": "2026-12-28-pm-029"
+  },
+  {
+   "topic": "ai",
+   "kind": "idea",
+   "title": "Why a re-read can be cheap",
+   "body": "Agents reread the same long context on every step: instructions, files, history. Prompt caching lets a provider keep the processed form of an unchanged prefix, so repeated reads cost a small fraction of fresh input. From first principles, it rewards a simple layout: put what never changes (instructions, tools) first and what changes (the latest step) last, so the stable part stays cacheable.",
+   "q": "For good prompt caching, what should go at the start of the context?",
+   "a": "The parts that don't change, such as instructions and tool definitions.",
+   "edition": "2026-12-28-pm",
+   "order": 28,
+   "id": "2026-12-28-pm-028"
+  },
+  {
+   "topic": "facts",
+   "kind": "fact",
+   "title": "Honeybees beat their wings over 200 times a second",
+   "body": "A honeybee's wings beat more than 200 times per second, and that rapid beat makes the familiar hum. Bees also use the same flight muscles, with wings held still, to shiver and warm the hive in winter.",
+   "q": "How do honeybees warm their hive in winter?",
+   "a": "By shivering their flight muscles with their wings held still.",
+   "edition": "2026-12-28-pm",
+   "order": 27,
+   "id": "2026-12-28-pm-027"
+  },
+  {
+   "topic": "chess",
+   "kind": "idea",
+   "title": "Count the 'checks, captures, threats' before you move",
+   "body": "A simple habit many coaches teach: before each move, list your opponent's checks, captures and threats, then your own. It takes a few seconds and catches most one-move blunders. In fast games like blitz, it's the checks and captures that bite first.",
+   "hook": "Wonder: how many of your lost games began with a check you didn't see?",
+   "edition": "2026-12-28-pm",
+   "order": 26,
+   "id": "2026-12-28-pm-026"
+  },
+  {
+   "topic": "craft",
+   "kind": "tip",
+   "title": "Java 19: an ExecutorService you can close",
+   "body": "Since Java 19, ExecutorService implements AutoCloseable. So: try (var ex = Executors.newVirtualThreadPerTaskExecutor()) { ex.submit(taskA); ex.submit(taskB); } When the block ends, close() waits for submitted tasks to finish, then shuts the pool down. No forgotten shutdown(), no leaked threads.",
+   "q": "Since Java 19, what does closing an ExecutorService in try-with-resources do?",
+   "a": "It waits for submitted tasks to finish, then shuts the executor down.",
+   "edition": "2026-12-28-pm",
+   "order": 25,
+   "id": "2026-12-28-pm-025"
+  },
+  {
+   "topic": "wisdom",
+   "kind": "quote",
+   "title": "The stem of the lily",
+   "body": "The lily's stem is as long as the water is deep; a person's height is as great as the heart behind it.",
+   "who": "Thirukkural 595 (own rendering)",
+   "edition": "2026-12-28-pm",
+   "order": 24,
+   "id": "2026-12-28-pm-024"
+  },
+  {
+   "topic": "ai",
+   "kind": "news",
+   "title": "Kimi K3.2 Flash arrives with a million-token window",
+   "body": "Moonshot AI's Kimi K3.2 Flash, the company's first 'Flash' model, became available through Vercel's AI Gateway on 25 December. It has a context window of about one million tokens, accepts images, supports tool use and structured outputs, and always reasons before answering. Vercel lists it at $0.30 per million input tokens and $1.20 per million output tokens.",
+   "source": {
+    "name": "Vercel changelog via ai.info, 26 Dec 2026",
+    "url": "https://ai.info/news/vercel-ai-gateway-kimi-k3-2-flash"
+   },
+   "edition": "2026-12-28-pm",
+   "order": 23,
+   "id": "2026-12-28-pm-023"
+  },
+  {
+   "topic": "space",
+   "kind": "fact",
+   "title": "Jupiter is brightening toward February",
+   "body": "Jupiter is already shining at about magnitude –2.4 in the late evening, rising in the east. It will reach opposition, directly opposite the Sun and at its closest and brightest for the year, on 10 February 2027; Mars follows on 19 February. Even small binoculars can show its four largest moons as tiny points in a line.",
+   "q": "When is Jupiter at opposition in 2027?",
+   "a": "10 February 2027 (Mars follows on 19 February).",
+   "source": {
+    "name": "Sky & Telescope, This Week's Sky at a Glance",
+    "url": "https://skyandtelescope.org/astronomy-news/observing-news/this-weeks-sky-at-a-glance-december-18-27-2/"
+   },
+   "edition": "2026-12-28-pm",
+   "order": 22,
+   "id": "2026-12-28-pm-022"
+  },
+  {
+   "topic": "history",
+   "kind": "fact",
+   "title": "Four lions facing four ways",
+   "body": "Around 250 BCE, craftsmen of the emperor Ashoka carved a pillar capital at Sarnath, where the Buddha is said to have given his first teaching. Four lions sit back to back on a drum carved with an elephant, a bull, a horse and a lion, separated by spoked wheels. The whole piece was polished to a glassy shine. India adopted it as its national emblem on 26 January 1950, and the wheel went onto the flag. The original rests in the Sarnath Museum.",
+   "q": "Which four animals walk around the drum of the Sarnath lion capital?",
+   "a": "An elephant, a bull, a horse and a lion, separated by wheels.",
+   "edition": "2026-12-28-pm",
+   "order": 21,
+   "id": "2026-12-28-pm-021"
+  },
+  {
+   "topic": "adhd",
+   "kind": "tip",
+   "title": "Decide 'good enough' before you begin",
+   "body": "Open-ended tasks can swell: one more tweak, one more check. Before starting, write one line saying what 'done' looks like this time: 'three bullet points, sent by 4 pm'. When you reach it, you're allowed to stop. Polishing can be a separate, optional task later.",
+   "q": "What one line can you write before starting to stop a task from swelling?",
+   "a": "A short definition of 'good enough' or done, e.g. 'three bullets, sent by 4 pm'.",
+   "edition": "2026-12-28-pm",
+   "order": 20,
+   "id": "2026-12-28-pm-020"
+  },
+  {
+   "topic": "computing",
+   "kind": "fact",
+   "title": "The Altair 8800 on a magazine cover, 1975",
+   "body": "The January 1975 issue of Popular Electronics put the Altair 8800, a build-it-yourself computer kit from MITS, on its cover. It had no keyboard or screen, just switches and lights. Two young programmers, Bill Gates and Paul Allen, wrote a BASIC interpreter for it, and Altair BASIC became the first product of their new company, Microsoft.",
+   "hook": "Wonder: what does it feel like to program a computer that answers only with blinking lights?",
+   "edition": "2026-12-28-pm",
+   "order": 19,
+   "id": "2026-12-28-pm-019"
+  },
+  {
+   "topic": "facts",
+   "kind": "fact",
+   "title": "Every rainbow is secretly a circle",
+   "body": "A rainbow forms where sunlight bends inside raindrops at about 42 degrees from the point directly opposite the Sun. All the drops at that angle make a full ring. From the ground, the horizon cuts off the bottom half, so we see an arc. From a plane or a high cliff, with the Sun behind you, you can sometimes see the whole circle.",
+   "q": "Why do we usually see only an arc of a rainbow?",
+   "a": "The ground cuts off the lower part of what is really a full circle.",
+   "edition": "2026-12-28-pm",
+   "order": 18,
+   "id": "2026-12-28-pm-018"
+  },
+  {
+   "topic": "mind",
+   "kind": "idea",
+   "title": "Teach yourself the question, not just the answer",
+   "body": "When you finish reading something, try writing two questions it answered, before writing any notes. Questions are hooks: later, the question pulls the answer back. This combines two well-supported ideas, retrieval practice and elaboration, in about a minute.",
+   "hook": "Wonder: what question did the last thing you read actually answer?",
+   "edition": "2026-12-28-pm",
+   "order": 17,
+   "id": "2026-12-28-pm-017"
+  },
+  {
+   "topic": "writing",
+   "kind": "idea",
+   "title": "End the scene on a thing, not a verdict",
+   "body": "A scene that closes with 'She finally understood her father' tells the reader what to feel. Close instead on an object or action that carries the meaning: she puts his reading glasses in her own pocket. The reader does the understanding, and keeps it longer because it's theirs.",
+   "q": "Instead of stating the emotional conclusion, what can a scene end on?",
+   "a": "A concrete object or action that carries the meaning.",
+   "edition": "2026-12-28-pm",
+   "order": 16,
+   "id": "2026-12-28-pm-016"
+  },
+  {
+   "topic": "chess",
+   "kind": "fact",
+   "title": "The Turk: a chess machine with a secret",
+   "body": "In 1770 Wolfgang von Kempelen showed the Habsburg court a life-sized figure in a turban seated at a cabinet, which seemed to play chess on its own. For decades it toured Europe and America and beat many visitors. The secret: a strong human player hidden inside, moving the pieces with levers and following the game through magnets under the board.",
+   "hook": "Wonder: why were people so ready to believe a machine could think, in 1770?",
+   "edition": "2026-12-28-pm",
+   "order": 15,
+   "id": "2026-12-28-pm-015"
+  },
+  {
+   "topic": "craft",
+   "kind": "tip",
+   "title": "Java 9: Optional.ifPresentOrElse",
+   "body": "Before Java 9, handling both cases of an Optional meant an if/else around isPresent() and get(). Now: user.ifPresentOrElse(u -> greet(u), () -> showLogin()); The first lambda runs with the value if there is one; the second runs if it's empty. No get(), so no chance of forgetting the check.",
+   "q": "Which Optional method, added in Java 9, takes one action for 'present' and another for 'empty'?",
+   "a": "ifPresentOrElse(consumer, runnable).",
+   "edition": "2026-12-28-pm",
+   "order": 14,
+   "id": "2026-12-28-pm-014"
+  },
+  {
+   "topic": "ai",
+   "kind": "news",
+   "title": "vLLM 0.36 learns to speak 'Messages'",
+   "body": "vLLM, the open-source engine many teams use to serve language models, released version 0.36.0 on 25 December, with 1,055 commits from 427 contributors (107 of them new). It adds support for Qwen4 mixture-of-experts models across Nvidia, AMD and Intel hardware, and its Rust frontend now offers an Anthropic-style /v1/messages endpoint, so tools written for one API can talk to self-hosted models.",
+   "source": {
+    "name": "vLLM release notes, v0.36.0",
+    "url": "https://ai.info/news/vllm-0-36-0-inference-release"
+   },
+   "edition": "2026-12-28-pm",
+   "order": 13,
+   "id": "2026-12-28-pm-013"
+  },
+  {
+   "topic": "space",
+   "kind": "news",
+   "title": "Rings that could outshine their planets",
+   "body": "A new paper in The Astronomical Journal simulated how NASA's proposed Habitable Worlds Observatory would see moons and rings around distant planets. Bright icy rings and moons can reflect more light than the planet itself, which could confuse measurements of the planet but also make them findable: Saturn-like rings might be spotted out to about 100 parsecs. No moon or ring beyond our Solar System has been confirmed yet.",
+   "hook": "Wonder: if you saw only a point of light, how would you tell a planet from its rings?",
+   "source": {
+    "name": "Universe Today, 28 Dec 2026",
+    "url": "https://www.universetoday.com/articles/alien-rings-could-be-brighter-than-their-own-planets"
+   },
+   "edition": "2026-12-28-pm",
+   "order": 12,
+   "id": "2026-12-28-pm-012"
+  },
+  {
+   "topic": "wisdom",
+   "kind": "quote",
+   "title": "A retreat you carry",
+   "body": "Men seek retreats for themselves, houses in the country, sea-shores, and mountains... But it is in thy power whenever thou shalt choose to retire into thyself.",
+   "who": "Marcus Aurelius, Meditations 4.3 (tr. George Long)",
+   "edition": "2026-12-28-pm",
+   "order": 11,
+   "id": "2026-12-28-pm-011"
+  },
+  {
+   "topic": "writing",
+   "kind": "story",
+   "title": "The man who wound the lighthouse clock",
+   "body": "The lighthouse had run itself for twenty years, but Velu still climbed the stairs every Sunday to wind the old clock in the lamp room. It no longer told anyone anything. Ships had their own clocks now. 'Then why?' asked the young engineer who came to service the light. Velu turned the key eleven times, listened to the tick settle, and handed her the key. 'So someone knows the way up,' he said. She wound it the next Sunday, and the one after that.",
+   "edition": "2026-12-28-pm",
+   "order": 10,
+   "id": "2026-12-28-pm-010"
+  },
+  {
+   "topic": "computing",
+   "kind": "fact",
+   "title": "Turing's chess program, played by hand",
+   "body": "In 1948 Alan Turing and David Champernowne wrote a chess-playing algorithm, later called Turochamp, before any computer could run it. In 1952 Turing played it against his colleague Alick Glennie by working out each move on paper, taking around half an hour a move. The paper machine lost, but it was one of the first chess programs ever played.",
+   "q": "How did Turing 'run' his chess program in 1952?",
+   "a": "By hand, calculating each move on paper, about half an hour per move.",
+   "edition": "2026-12-28-pm",
+   "order": 9,
+   "id": "2026-12-28-pm-009"
+  },
+  {
+   "topic": "facts",
+   "kind": "fact",
+   "title": "The Pacific is wider than the Moon",
+   "body": "At its widest, from Indonesia to near Colombia, the Pacific Ocean stretches about 19,800 km. The Moon is about 3,474 km across. You could line up more than five Moons side by side across that water.",
+   "q": "About how many Moons would fit across the widest part of the Pacific?",
+   "a": "More than five (about 19,800 km vs 3,474 km).",
+   "edition": "2026-12-28-pm",
+   "order": 8,
+   "id": "2026-12-28-pm-008"
+  },
+  {
+   "topic": "history",
+   "kind": "fact",
+   "title": "Nalanda, a university with a library of jewels",
+   "body": "Nalanda, in today's Bihar, was a great Buddhist centre of learning from around the 5th century CE. Scholars came from across Asia; the Chinese pilgrim Xuanzang studied there in the 7th century and wrote about it. Later Tibetan accounts name its library Dharmaganja, 'mart of truth', with buildings called Ratnasagara, Ratnodadhi and Ratnaranjaka, the ocean, sea and delighter of jewels. Its ruins are a UNESCO World Heritage Site.",
+   "hook": "Wonder: what would you name a library if each building were a kind of treasure?",
+   "edition": "2026-12-28-pm",
+   "order": 7,
+   "id": "2026-12-28-pm-007"
+  },
+  {
+   "topic": "mind",
+   "kind": "idea",
+   "title": "Guess first: the pretesting effect",
+   "body": "Being quizzed on something before you've studied it sounds pointless; you'll mostly get it wrong. Yet many experiments find that taking a short pretest, then learning the material, improves later memory compared with just studying for the same time. Guessing seems to prepare slots for the answers and tells your attention what to look for.",
+   "q": "What is the pretesting effect?",
+   "a": "Trying to answer questions before learning the material, even wrongly, tends to improve later memory of it.",
+   "edition": "2026-12-28-pm",
+   "order": 6,
+   "id": "2026-12-28-pm-006"
+  },
+  {
+   "topic": "chess",
+   "kind": "news",
+   "title": "World Blitz begins in Istanbul on 29 December",
+   "body": "After three days of rapid chess in Istanbul, the World Blitz Championship follows on 29 and 30 December, with the first round at 14:00 local time on the 29th. Going into the rapid's last day, six players shared the open lead on 7/9, including 15-year-old Khagan Ahmad, who started as the 160th seed.",
+   "source": {
+    "name": "FERZ, World Rapid and Blitz 2026",
+    "url": "https://www.ferz.co/blog/world-rapid-and-blitz-championship-2026"
+   },
+   "edition": "2026-12-28-pm",
+   "order": 5,
+   "id": "2026-12-28-pm-005"
+  },
+  {
+   "topic": "craft",
+   "kind": "idea",
+   "title": "CQRS: one model for writing, another for reading",
+   "body": "Command Query Responsibility Segregation splits a system in two. Commands (place order, change address) go to a write model built to check rules and keep data correct. Queries go to read models shaped exactly like the screens that need them, often copied and denormalised. The price is that reads may lag writes by a moment, so use it where reading and writing really do look different, not everywhere.",
+   "q": "What does the 'C' and 'Q' in CQRS separate?",
+   "a": "Commands (changes) from Queries (reads), each with its own model.",
+   "edition": "2026-12-28-pm",
+   "order": 4,
+   "id": "2026-12-28-pm-004"
+  },
+  {
+   "topic": "adhd",
+   "kind": "tip",
+   "title": "Try a sound you like as a 'start' signal",
+   "body": "Some people with ADHD find steady background sound (brown noise, rain, a café hum) makes it easier to settle. The research is still small and mixed, so treat it as an experiment, not a cure. The useful trick may be less the noise itself than the ritual: same sound, same task, every time, until pressing play starts to mean 'we're working now'.",
+   "hook": "Wonder: could a sound become a doorway your brain learns to walk through?",
+   "edition": "2026-12-28-pm",
+   "order": 3,
+   "id": "2026-12-28-pm-003"
+  },
+  {
+   "topic": "ai",
+   "kind": "news",
+   "title": "Same model, better harness: Mistral Nano jumps",
+   "body": "Mistral updated Vibe, the harness that wraps its models when they act as coding agents. According to Mistral, Mistral 5 Nano rose from 31 to 42 on Artificial Analysis's Coding Agent Index without any change to the model itself; Flash moved from 43 to 47. The catch: Nano now reads more (mostly cached input), so its estimated cost per task went up about 20%.",
+   "q": "In the Mistral Vibe update, what changed: the model or the harness?",
+   "a": "The harness. Nano itself was unchanged; its agent score rose from 31 to 42.",
+   "source": {
+    "name": "ai.info, 26 Dec 2026",
+    "url": "https://ai.info/news/mistral-vibe-update-nano-coding-agent-score"
+   },
+   "edition": "2026-12-28-pm",
+   "order": 2,
+   "id": "2026-12-28-pm-002"
+  },
+  {
+   "topic": "space",
+   "kind": "news",
+   "title": "The Moon may keep a diary of nearby supernovae",
+   "body": "A University of Hawai'i team led by Emily Costello built a model of how meteorite impacts slowly churn lunar soil, a process called 'impact gardening'. Tested against Apollo core samples, it reproduced how radioactive iron-60 changes with depth. The team argues the soil could hold a record of nearby exploding stars stretching back 80 to 100 million years or more, and suggests Artemis astronauts drill cores to check. It's a prediction, not yet a finding.",
+   "hook": "Wonder: what else might quietly settle out of the sky and wait for someone to dig?",
+   "source": {
+    "name": "ScienceDaily (University of Hawai'i), 27 Dec 2026",
+    "url": "https://www.sciencedaily.com/releases/2026/12/261213035446.htm"
+   },
+   "edition": "2026-12-28-pm",
+   "order": 1,
+   "id": "2026-12-28-pm-001"
+  },
+  {
+   "topic": "writing",
+   "kind": "poem",
+   "title": "Monday night, the year almost folded",
+   "body": "Three days of paper left\non the kitchen calendar.\nI do not tear them early.\nThe year can keep its corners\na little longer,\nlike a letter you hold\nbefore you seal it.",
+   "edition": "2026-12-28-pm",
+   "order": 0,
+   "id": "2026-12-28-pm-000"
+  },
   {
    "topic": "writing",
    "kind": "poem",
@@ -9883,356 +10230,6 @@
    "edition": "2026-12-14-am",
    "order": 14,
    "id": "2026-12-14-am-014"
-  },
-  {
-   "topic": "writing",
-   "kind": "idea",
-   "title": "Pick one head per scene",
-   "body": "If a scene drifts between several characters' thoughts, the reader stops knowing whose eyes they're using. Choose one point-of-view character per scene and let everyone else be seen only from outside: their faces, their words, what they do with their hands. Switch heads at a scene break, not mid-paragraph.",
-   "q": "Where's the clean place to change point-of-view character?",
-   "a": "At a scene break, not in the middle of a scene.",
-   "edition": "2026-12-14-am",
-   "order": 13,
-   "id": "2026-12-14-am-013"
-  },
-  {
-   "topic": "space",
-   "kind": "news",
-   "title": "Busy black holes may not starve their galaxies after all",
-   "body": "Astronomers went back through 13 years of archived ALMA observations and found that active black holes don't systematically empty the cold gas from the central ~6,500 light-years of their galaxies. That gas is the raw material for new stars, so the result gently narrows the search for what really makes galaxies stop forming stars.",
-   "hook": "Wonder: how many discoveries are already sitting in old data, waiting for a second look?",
-   "source": {
-    "name": "Universe Today",
-    "url": "https://www.universetoday.com/articles/alma-data-suggests-black-holes-may-not-supress-star-formation-after-all"
-   },
-   "edition": "2026-12-14-am",
-   "order": 12,
-   "id": "2026-12-14-am-012"
-  },
-  {
-   "topic": "wisdom",
-   "kind": "quote",
-   "title": "To thine own self",
-   "body": "This above all: to thine own self be true,\nAnd it must follow, as the night the day,\nThou canst not then be false to any man.",
-   "who": "William Shakespeare, Hamlet (Polonius)",
-   "edition": "2026-12-14-am",
-   "order": 11,
-   "id": "2026-12-14-am-011"
-  },
-  {
-   "topic": "computing",
-   "kind": "fact",
-   "title": "The Xerox Alto, 1973",
-   "body": "At Xerox PARC in 1973, engineers built the Alto: a computer with a portrait-shaped bitmapped screen, a mouse, windows and an early networked printer. Xerox never sold it widely, but visitors who saw it, Steve Jobs among them in 1979, carried its ideas into the computers we use now.",
-   "q": "Which 1973 machine first put windows, a mouse and a bitmapped screen together?",
-   "a": "The Xerox Alto, built at Xerox PARC.",
-   "edition": "2026-12-14-am",
-   "order": 10,
-   "id": "2026-12-14-am-010"
-  },
-  {
-   "topic": "mind",
-   "kind": "idea",
-   "title": "Concreteness fading",
-   "body": "Teach with real objects first, then sketches, then symbols. Start fractions with pizza slices, move to drawn circles, end with 3/4. Research on 'concreteness fading' suggests this order helps learners both understand an idea and carry it to new problems, better than staying concrete or starting abstract.",
-   "hook": "Wonder: what's the 'pizza slice' version of the next thing you want to learn?",
-   "edition": "2026-12-14-am",
-   "order": 9,
-   "id": "2026-12-14-am-009"
-  },
-  {
-   "topic": "ai",
-   "kind": "news",
-   "title": "On OpenRouter, agents now use most of the tokens",
-   "body": "OpenRouter's year-end report says API keys that behave like agents used 79% of the tokens on the platform in November, up from 19% a year earlier, though they made only about a fifth of the requests. The reason is length: an average agent-style request in October carried roughly 86,000 tokens, versus about 3,500 for a person chatting. The report classifies keys by usage pattern, not by how autonomous they really are.",
-   "q": "Agent-style keys sent ~21% of requests but ~79% of tokens. Why?",
-   "a": "Each agent request is far longer, around 86,000 tokens versus about 3,500 for a human chat.",
-   "source": {
-    "name": "Decrypt",
-    "url": "https://decrypt.co/384910/ai-agents-now-drive-nearly-80-token-usage-openrouter"
-   },
-   "edition": "2026-12-14-am",
-   "order": 8,
-   "id": "2026-12-14-am-008"
-  },
-  {
-   "topic": "facts",
-   "kind": "fact",
-   "title": "'Curry' comes from Tamil",
-   "body": "The English word 'curry' traces back to the Tamil kari, meaning a sauce or relish eaten with rice. Portuguese traders picked it up first, and English borrowed it from there in the 1500s and 1600s.",
-   "q": "Which Tamil word gave English 'curry'?",
-   "a": "Kari, a sauce or relish served with rice.",
-   "edition": "2026-12-14-am",
-   "order": 7,
-   "id": "2026-12-14-am-007"
-  },
-  {
-   "topic": "adhd",
-   "kind": "tip",
-   "title": "Switch off the red badges",
-   "body": "The little red number on an app icon is designed to tug at attention, and an ADHD brain feels that tug more strongly. Turn badges off for everything except calls and the one or two apps you truly need. The messages still arrive; you just visit them when you choose, instead of being summoned every time you unlock the phone.",
-   "edition": "2026-12-14-am",
-   "order": 6,
-   "id": "2026-12-14-am-006"
-  },
-  {
-   "topic": "history",
-   "kind": "fact",
-   "title": "Ellora's Kailasa temple was carved from the top down",
-   "body": "Cave 16 at Ellora, the Kailasa temple, was cut out of a single basalt hillside in the 8th century under the Rashtrakuta king Krishna I. The carvers worked downward from the top of the rock, removing an estimated 200,000 tonnes of stone, so there was no room for a wrong cut: every pillar and elephant had to be imagined before it was revealed.",
-   "hook": "Wonder: how do you plan a building you make by taking away, never adding?",
-   "edition": "2026-12-14-am",
-   "order": 5,
-   "id": "2026-12-14-am-005"
-  },
-  {
-   "topic": "craft",
-   "kind": "tip",
-   "title": "Java 8: Comparator.comparing, then thenComparing",
-   "body": "Sorting by several fields reads like a sentence:\n\npeople.sort(Comparator.comparing(Person::lastName)\n    .thenComparing(Person::firstName));\n\nOne gotcha: .reversed() at the end flips the whole chain, not just the last key. To reverse only one key, pass a comparator to it: thenComparing(Person::age, Comparator.reverseOrder()).",
-   "q": "What does .reversed() at the end of a comparator chain reverse?",
-   "a": "The entire chain, every key, not just the last one.",
-   "edition": "2026-12-14-am",
-   "order": 4,
-   "id": "2026-12-14-am-004"
-  },
-  {
-   "topic": "chess",
-   "kind": "news",
-   "title": "A world-title match closes under CERN's wooden dome",
-   "body": "The Geneva World Championship match ended with a closing ceremony on 12 December at CERN's Globe of Science and Innovation. Javokhir Sindarov, chess's 19th World Champion, received the trophy and a laurel wreath, a fitting send-off for a match held beside a lab built for patient, careful questions.",
-   "hook": "Wonder: what do a physicist and a chess player have in common when they sit very still for an hour?",
-   "source": {
-    "name": "FIDE",
-    "url": "https://www.fide.com/salesforce-fide-world-championship-match-2026-a-new-chapter-in-chess-history-closes-under-the-sign-of-science/"
-   },
-   "edition": "2026-12-14-am",
-   "order": 3,
-   "id": "2026-12-14-am-003"
-  },
-  {
-   "topic": "writing",
-   "kind": "poem",
-   "title": "Monday, the meteor count",
-   "body": "I counted eleven before the cold won,\nthen lost the twelfth to a blink.\nThe kettle doesn't know about the sky.\nIt only hums its small, warm sum,\nand I add one more for the steam.",
-   "edition": "2026-12-14-am",
-   "order": 2,
-   "id": "2026-12-14-am-002"
-  },
-  {
-   "topic": "space",
-   "kind": "news",
-   "title": "Roman settles into its home near L2",
-   "body": "NASA's Nancy Grace Roman Space Telescope finished its orbit-insertion burn on 11 December and is now circling the second Sun–Earth Lagrange point, about 1.5 million km beyond Earth on the side away from the Sun. It's the same calm neighbourhood where Webb works: the Sun, Earth and Moon all sit roughly behind it, so one sunshield can keep the telescope cold and steady.",
-   "q": "Why do big infrared telescopes like to park at L2?",
-   "a": "The Sun, Earth and Moon all stay on one side, so a single shield keeps the telescope cold and its view steady.",
-   "source": {
-    "name": "NASA Roman blog",
-    "url": "https://science.nasa.gov/blogs/roman/2026/12/11/nasas-roman-completes-orbital-insertion-burn-arrives-at-l2/"
-   },
-   "edition": "2026-12-14-am",
-   "order": 1,
-   "id": "2026-12-14-am-001"
-  },
-  {
-   "topic": "ai",
-   "kind": "news",
-   "title": "Copilot can now write a tiny program to chain its tools",
-   "body": "GitHub added opt-in 'programmatic tool calling' to Copilot in public preview. Instead of calling tools one at a time and waiting for the model between each step, Copilot can write a short JavaScript program that runs several tool calls in a sandbox and hands back one combined result. It works in the Copilot app, the CLI, VS Code and the SDK on paid plans, and stays off until you switch it on.",
-   "hook": "Wonder: if each model round trip is a phone call, what does a written-out errand list save you?",
-   "source": {
-    "name": "Let's Data Science (citing GitHub changelog)",
-    "url": "https://letsdatascience.com/news/github-copilot-adds-opt-in-programmatic-tool-calling-in-publ-6080d949"
-   },
-   "edition": "2026-12-14-am",
-   "order": 0,
-   "id": "2026-12-14-am-000"
-  },
-  {
-   "topic": "mind",
-   "kind": "recall",
-   "title": "Quick retrieval: this edition",
-   "body": "Three quick questions from this edition. Try answering before peeking.",
-   "q": "(1) How far apart are the two black holes in MG B2016+112? (2) In what year did Turing describe his imaginary machine? (3) What does 'avatāra' mean?",
-   "a": "(1) About 570 light-years. (2) 1936. (3) Descent.",
-   "edition": "2026-12-13-pm",
-   "order": 29,
-   "id": "2026-12-13-pm-029"
-  },
-  {
-   "topic": "writing",
-   "kind": "poem",
-   "title": "Night, the tuning fork",
-   "body": "Strike it once on the knee\nand hold it to the ear.\nOne clean note, no hurry,\nthinning into the room\nlike a thought that knows\nexactly what it is.",
-   "edition": "2026-12-13-pm",
-   "order": 28,
-   "id": "2026-12-13-pm-028"
-  },
-  {
-   "topic": "wisdom",
-   "kind": "quote",
-   "title": "Think, then act",
-   "body": "Weigh it first, then begin. To begin and then weigh it is a fault.",
-   "who": "Thirukkural 467 (own rendering)",
-   "edition": "2026-12-13-pm",
-   "order": 27,
-   "id": "2026-12-13-pm-027"
-  },
-  {
-   "topic": "ai",
-   "kind": "tip",
-   "title": "Ask the agent for a three-line plan of its tests",
-   "body": "Before an agent writes code, ask: 'In three lines, how will you know this works?' The answer reveals whether it understood the goal, and gives you a checklist to hold its final report against.\nA plan for checking is often more telling than a plan for building.",
-   "hook": "Wonder: how would you prove to a stranger that your last task was really done?",
-   "edition": "2026-12-13-pm",
-   "order": 26,
-   "id": "2026-12-13-pm-026"
-  },
-  {
-   "topic": "computing",
-   "kind": "fact",
-   "title": "Moore's law began as a magazine article, 1965",
-   "body": "In 1965 Gordon Moore wrote an article for Electronics magazine predicting that the number of components on a chip would double every year for at least a decade. In 1975 he revised it to roughly every two years.\nIt was an observation and a forecast, not a law of nature, but the industry treated it as a target and kept it going for decades.",
-   "q": "In 1975, what doubling period did Gordon Moore revise his forecast to?",
-   "a": "About every two years.",
-   "edition": "2026-12-13-pm",
-   "order": 25,
-   "id": "2026-12-13-pm-025"
-  },
-  {
-   "topic": "chess",
-   "kind": "idea",
-   "title": "Absolute pins and relative pins",
-   "body": "A pin freezes a piece because something more valuable stands behind it on the same line.\nIf that something is the king, it is an absolute pin: the pinned piece may not legally move off the line. If it is the queen or a rook, it is a relative pin: the piece can move, but it will cost you.\nBefore you count on a pinned piece staying put, check which kind it is.",
-   "q": "What makes a pin 'absolute'?",
-   "a": "The piece behind is the king, so the pinned piece legally can't move off the line.",
-   "edition": "2026-12-13-pm",
-   "order": 24,
-   "id": "2026-12-13-pm-024"
-  },
-  {
-   "topic": "craft",
-   "kind": "idea",
-   "title": "Optimistic locking: a version number keeps the peace",
-   "body": "Instead of locking a row while a user edits it, store a version column. Update with:\n  UPDATE item SET ..., version = version + 1 WHERE id = ? AND version = ?\nIf zero rows change, someone else saved first: re-read and try again. In JPA, a field marked @Version does this for you.\nIt fits best when conflicts are rare and holding locks would waste time.",
-   "q": "In optimistic locking, what does an update that changes zero rows tell you?",
-   "a": "Someone else updated the row first (the version no longer matches).",
-   "edition": "2026-12-13-pm",
-   "order": 23,
-   "id": "2026-12-13-pm-023"
-  },
-  {
-   "topic": "facts",
-   "kind": "fact",
-   "title": "The cashew hangs below its 'apple'",
-   "body": "A cashew nut grows inside a kidney-shaped shell that dangles from the bottom of a fleshy, pear-like cashew apple. The 'apple' is really a swollen stalk, and in Goa its juice is used to make feni.\nOne fruit-looking thing, and the part we prize is the little hook underneath.",
-   "hook": "Wonder: what would a fruit bowl look like if we kept the cashew apples too?",
-   "edition": "2026-12-13-pm",
-   "order": 22,
-   "id": "2026-12-13-pm-022"
-  },
-  {
-   "topic": "history",
-   "kind": "fact",
-   "title": "Music written on a rock at Kudumiyanmalai",
-   "body": "On a rock face at Kudumiyanmalai in Pudukkottai district, Tamil Nadu, an inscription from around the 7th century CE records musical notes and patterns, often attributed to the Pallava king Mahendravarman I. It is one of the oldest known written records of music notation in India.",
-   "q": "What does the Kudumiyanmalai inscription record?",
-   "a": "Musical notation (notes and patterns), from around the 7th century CE.",
-   "edition": "2026-12-13-pm",
-   "order": 21,
-   "id": "2026-12-13-pm-021"
-  },
-  {
-   "topic": "mind",
-   "kind": "idea",
-   "title": "Soft fascination: why a window helps",
-   "body": "Rachel and Stephen Kaplan's Attention Restoration Theory proposes that focused work tires a limited kind of attention, while natural scenes such as leaves moving or clouds drifting hold us gently ('soft fascination') and let it recover.\nThe research is still debated, but the experiment costs nothing: between tasks, look at something green for a few minutes instead of a screen.",
-   "hook": "Wonder: what is the most restful thing you can see from where you sit right now?",
-   "edition": "2026-12-13-pm",
-   "order": 20,
-   "id": "2026-12-13-pm-020"
-  },
-  {
-   "topic": "writing",
-   "kind": "idea",
-   "title": "End on an image, not a moral",
-   "body": "When a story is nearly done, the urge is to explain what it meant. Resist it. End on one concrete picture (a door left open, a single note ringing out) and let the reader find the meaning themselves.\nA meaning the reader finds stays longer than one they are handed.",
-   "q": "Why end a story on an image rather than a stated lesson?",
-   "a": "The reader discovers the meaning themselves, and it lasts longer.",
-   "edition": "2026-12-13-pm",
-   "order": 19,
-   "id": "2026-12-13-pm-019"
-  },
-  {
-   "topic": "space",
-   "kind": "fact",
-   "title": "The universe's free magnifying glasses",
-   "body": "Einstein's general relativity says mass bends the path of light. During the 1919 solar eclipse, astronomers measured starlight bending around the Sun, just as predicted.\nToday a whole galaxy can act as a lens, stretching and brightening something far behind it. That is how astronomers could tell apart two black holes only 570 light-years apart, almost 12 billion light-years away.",
-   "q": "Which 1919 event confirmed that gravity bends light?",
-   "a": "A total solar eclipse, when starlight near the Sun was measured bending.",
-   "edition": "2026-12-13-pm",
-   "order": 18,
-   "id": "2026-12-13-pm-018"
-  },
-  {
-   "topic": "adhd",
-   "kind": "tip",
-   "title": "Start with the easiest bit, not the first bit",
-   "body": "Tasks don't have to be done in reading order. Write the conclusion before the introduction, fill in the easy rows of the spreadsheet first, wash the cups before the pan.\nAn easy win builds momentum, and momentum is what carries you into the hard part.",
-   "hook": "Wonder: which part of today's big task would take you under five minutes?",
-   "edition": "2026-12-13-pm",
-   "order": 17,
-   "id": "2026-12-13-pm-017"
-  },
-  {
-   "topic": "ai",
-   "kind": "news",
-   "title": "Datasette Agent learns to write GraphQL",
-   "body": "Simon Willison released datasette-graphql 3.2a0, which adds a GraphQL endpoint over SQLite data in Datasette and now lets Datasette Agent help build the queries. It is Day 11 of his Datasette advent series of small, steady releases.",
-   "source": {
-    "name": "Simon Willison's Weblog",
-    "url": "https://simonwillison.net/2026/Dec/11/adding-graphql-support-to-datasette/"
-   },
-   "hook": "Wonder: what would you build if every small database came with a helper who could write its queries?",
-   "edition": "2026-12-13-pm",
-   "order": 16,
-   "id": "2026-12-13-pm-016"
-  },
-  {
-   "topic": "craft",
-   "kind": "tip",
-   "title": "Java 8: Collectors.joining with brackets",
-   "body": "To print a list nicely you don't need a StringBuilder loop:\n  names.stream().collect(Collectors.joining(\", \", \"[\", \"]\"))\nThe three arguments are the delimiter, the prefix and the suffix. An empty stream gives just \"[]\". For a simple join without brackets, String.join(\", \", names) is even shorter.",
-   "q": "What are the three arguments of Collectors.joining?",
-   "a": "Delimiter, prefix, suffix.",
-   "edition": "2026-12-13-pm",
-   "order": 15,
-   "id": "2026-12-13-pm-015"
-  },
-  {
-   "topic": "wisdom",
-   "kind": "quote",
-   "title": "Few things",
-   "body": "Occupy thyself with few things, says the philosopher, if thou wouldst be tranquil.",
-   "who": "Marcus Aurelius, Meditations 4.24 (tr. George Long)",
-   "edition": "2026-12-13-pm",
-   "order": 14,
-   "id": "2026-12-13-pm-014"
-  },
-  {
-   "topic": "chess",
-   "kind": "news",
-   "title": "Hastings holds its 100th winter congress",
-   "body": "The 100th Hastings International Chess Congress runs from 28 December to 5 January in Hastings, England, with its Masters tournament alongside sections for all strengths. The winter tradition dates back to 1920/21, and the town's chess fame to the great tournament of 1895, won by the young American Harry Nelson Pillsbury ahead of Chigorin, Lasker, Tarrasch and Steinitz.",
-   "source": {
-    "name": "ChessBase",
-    "url": "https://en.chessbase.com/post/upcoming-tournaments-and-events-6"
-   },
-   "q": "Who won the famous Hastings tournament of 1895?",
-   "a": "Harry Nelson Pillsbury.",
-   "edition": "2026-12-13-pm",
-   "order": 13,
-   "id": "2026-12-13-pm-013"
   }
  ]
 }
