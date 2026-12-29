@@ -1,6 +1,331 @@
 {
- "updated": "2026-12-29T02:19:14+00:00",
+ "updated": "2026-12-29T17:21:10+00:00",
  "items": [
+  {
+   "topic": "mind",
+   "kind": "recall",
+   "title": "Quick retrieval: this edition",
+   "body": "Try these from memory before you peek.",
+   "q": "Name three things from tonight: the Ellora carving direction, who built FORTRAN, and what doodling did in Andrade's study.",
+   "a": "Kailasa was carved top-down; John Backus's IBM team; doodlers recalled about 29% more.",
+   "edition": "2026-12-29-pm",
+   "order": 28,
+   "id": "2026-12-29-pm-028"
+  },
+  {
+   "topic": "writing",
+   "kind": "poem",
+   "title": "Tuesday night, the last library card",
+   "body": "The library stamps one more date\ninto January, kindly,\nas if it already knows\nI'll come back.\nThe book waits in my bag\nlike a friend on a long bus,\nnot speaking, not needing to.",
+   "edition": "2026-12-29-pm",
+   "order": 27,
+   "id": "2026-12-29-pm-027"
+  },
+  {
+   "topic": "craft",
+   "kind": "idea",
+   "title": "Timeouts need a budget, not a number",
+   "body": "If service A calls B, which calls C, and each has a 5-second timeout, A might wait 15 seconds while the user already left. Pass a deadline down the chain instead ('finish by 10:00:02.500'), and each hop uses what's left. gRPC does this with deadlines that travel with the request.",
+   "hook": "Wonder: what's the total time your slowest page could make someone wait?",
+   "edition": "2026-12-29-pm",
+   "order": 26,
+   "id": "2026-12-29-pm-026"
+  },
+  {
+   "topic": "facts",
+   "kind": "fact",
+   "title": "Why the sky is darker at the zenith",
+   "body": "On a clear day the sky looks palest near the horizon and deepest blue straight overhead. Looking sideways, light travels through much more air, so it gets scattered many times and the colours mix toward white. Overhead, the air is thinner along your line of sight, so the blue stays rich.",
+   "q": "Why is the sky paler near the horizon?",
+   "a": "You're looking through much more air, so light scatters many times and whitens.",
+   "edition": "2026-12-29-pm",
+   "order": 25,
+   "id": "2026-12-29-pm-025"
+  },
+  {
+   "topic": "wisdom",
+   "kind": "quote",
+   "title": "Imagination's extra weight",
+   "body": "There are more things likely to frighten us than there are to crush us; we suffer more often in imagination than in reality.",
+   "who": "Seneca, Letters to Lucilius 13",
+   "edition": "2026-12-29-pm",
+   "order": 24,
+   "id": "2026-12-29-pm-024"
+  },
+  {
+   "topic": "adhd",
+   "kind": "tip",
+   "title": "Leave tomorrow's first task on the keyboard",
+   "body": "Before you close up, write tomorrow's very first step on a sticky note and put it on the keyboard: 'reply to Anu' or 'open budget sheet, row 12'. Morning-you doesn't have to decide anything. You just peel it off and begin.",
+   "hook": "Wonder: how much of starting is really deciding?",
+   "edition": "2026-12-29-pm",
+   "order": 23,
+   "id": "2026-12-29-pm-023"
+  },
+  {
+   "topic": "computing",
+   "kind": "fact",
+   "title": "The IBM PC arrives, 1981",
+   "body": "On 12 August 1981 IBM announced the Personal Computer, model 5150, with an Intel 8088 running at 4.77 MHz. IBM built it from mostly off-the-shelf parts and published its technical details, which let other companies make compatible machines. That openness is why 'PC' became a whole family, not one product.",
+   "q": "Which processor was in the original IBM PC?",
+   "a": "An Intel 8088 at 4.77 MHz.",
+   "edition": "2026-12-29-pm",
+   "order": 22,
+   "id": "2026-12-29-pm-022"
+  },
+  {
+   "topic": "space",
+   "kind": "news",
+   "title": "A starshade that works with telescopes on the ground",
+   "body": "NASA's NIAC programme moved John Mather's 'Hybrid Observatory for Earthlike Exoplanets' to Phase II, with up to $750,000 over two years. The idea: a 100-metre starshade flying far from Earth blocks a star's glare so giant ground telescopes like the ELT can photograph an Earth-like planet beside it. Simulations suggest a minute of looking could be enough for a nearby one.",
+   "hook": "Wonder: why is it easier to see a firefly next to a lighthouse if someone holds up a hand?",
+   "source": {
+    "name": "Universe Today",
+    "url": "https://www.universetoday.com/articles/nasa-selects-the-hybrid-observatory-for-earthlike-exoplanets-for-phase-ii-development"
+   },
+   "edition": "2026-12-29-pm",
+   "order": 21,
+   "id": "2026-12-29-pm-021"
+  },
+  {
+   "topic": "history",
+   "kind": "fact",
+   "title": "Korkai, the Pandyas' pearl port",
+   "body": "Korkai, near today's Thoothukudi, was an early capital and port of the Pandya kings, famous for pearls fished from the Gulf of Mannar. Greek and Roman writers knew it too: the Periplus of the Erythraean Sea mentions pearl fishing there. The sea has since pulled back, and Korkai now sits a few kilometres inland.",
+   "q": "What was the Pandya port of Korkai famous for?",
+   "a": "Pearls from the Gulf of Mannar.",
+   "edition": "2026-12-29-pm",
+   "order": 20,
+   "id": "2026-12-29-pm-020"
+  },
+  {
+   "topic": "writing",
+   "kind": "idea",
+   "title": "Give a character two wants that pull apart",
+   "body": "A character who wants one thing walks in a straight line. Give them two that can't both win: to be kind and to be honest, to stay and to go. Every scene then becomes a small choice, and the reader leans in to see which want wins this time.",
+   "hook": "Wonder: which two wants were pulling at you today?",
+   "edition": "2026-12-29-pm",
+   "order": 19,
+   "id": "2026-12-29-pm-019"
+  },
+  {
+   "topic": "mind",
+   "kind": "idea",
+   "title": "Doodlers remembered more",
+   "body": "In a 2009 study by Jackie Andrade, people listened to a dull phone message. Those asked to shade shapes while listening recalled about 29% more of it than those who just listened. Light doodling may keep the mind from drifting off, without stealing much attention.",
+   "q": "In Andrade's study, how much more did doodlers recall?",
+   "a": "About 29% more than non-doodlers.",
+   "edition": "2026-12-29-pm",
+   "order": 18,
+   "id": "2026-12-29-pm-018"
+  },
+  {
+   "topic": "ai",
+   "kind": "news",
+   "title": "Hermes Agent 1.1.2 offers to make a task repeat",
+   "body": "Nous Research's open-source Hermes Agent released version 1.1.2 on 28 December, a patch rolling up 343 merged pull requests. One trial feature: after finishing a task, it may offer to schedule it as a repeating job, at most once per chat, and the offer vanishes when you send your next message.",
+   "hook": "Wonder: what task do you do every week that you'd hand over if someone just offered?",
+   "source": {
+    "name": "Tesseract: Hermes Agent 1.1.2 release notes",
+    "url": "https://tesseract.dev/reports/coding-agents/hermes-agent/1.1.2/"
+   },
+   "edition": "2026-12-29-pm",
+   "order": 17,
+   "id": "2026-12-29-pm-017"
+  },
+  {
+   "topic": "chess",
+   "kind": "idea",
+   "title": "Knights dislike rook pawns",
+   "body": "A knight is happiest in the centre and clumsiest on the edge. Against an a- or h-pawn racing to queen, a lone knight has fewer squares to come at it from, so it often can't stop the pawn in time. When choosing which pawn to push in a knight ending, the rook pawn is often your best runner.",
+   "q": "Which pawns are hardest for a lone knight to stop?",
+   "a": "Rook pawns (a- and h-pawns): the edge limits the knight.",
+   "edition": "2026-12-29-pm",
+   "order": 16,
+   "id": "2026-12-29-pm-016"
+  },
+  {
+   "topic": "facts",
+   "kind": "fact",
+   "title": "Saturn's north pole has a hexagon",
+   "body": "A six-sided jet stream circles Saturn's north pole. Each side of the hexagon is longer than Earth is wide. It was first seen by Voyager in the early 1980s and was still there when Cassini looked decades later.",
+   "hook": "Wonder: how can moving air keep straight edges for forty years?",
+   "edition": "2026-12-29-pm",
+   "order": 15,
+   "id": "2026-12-29-pm-015"
+  },
+  {
+   "topic": "craft",
+   "kind": "idea",
+   "title": "Hot partitions: when one key gets all the traffic",
+   "body": "Splitting data across shards by key works only if the keys are busy evenly. If one key, say a celebrity's user id or today's date, gets most requests, its shard melts while the others idle. Fixes: choose a key with more spread, add a small random suffix to hot keys and merge on read, or cache that one key in front.",
+   "q": "Why is today's date a risky partition key?",
+   "a": "All of today's writes land on one shard: a hot partition.",
+   "edition": "2026-12-29-pm",
+   "order": 14,
+   "id": "2026-12-29-pm-014"
+  },
+  {
+   "topic": "space",
+   "kind": "news",
+   "title": "Known exocomet systems just doubled",
+   "body": "Using NASA's TESS telescope, a team led by Aislyn Bell of Johns Hopkins looked at 25 stars with heavy dusty discs and found two new systems with comets crossing in front of their stars. That takes the count of known transiting-exocomet systems from two (including Beta Pictoris) to four. One young star showed 76 comet dips.",
+   "hook": "Wonder: how do you see a comet around a star you can't even resolve as a disc?",
+   "source": {
+    "name": "Universe Today",
+    "url": "https://www.universetoday.com/articles/astronomers-just-doubled-the-number-of-known-transiting-exocomet-systems"
+   },
+   "edition": "2026-12-29-pm",
+   "order": 13,
+   "id": "2026-12-29-pm-013"
+  },
+  {
+   "topic": "wisdom",
+   "kind": "quote",
+   "title": "First the blossom",
+   "body": "No great thing is created suddenly, any more than a bunch of grapes or a fig. If you tell me that you desire a fig, I answer you that there must be time. Let it first blossom, then bear fruit, then ripen.",
+   "who": "Epictetus, Discourses 1.15",
+   "edition": "2026-12-29-pm",
+   "order": 12,
+   "id": "2026-12-29-pm-012"
+  },
+  {
+   "topic": "computing",
+   "kind": "fact",
+   "title": "Fortran, 1957: the first popular high-level language",
+   "body": "In 1957 IBM released FORTRAN ('Formula Translation'), built by a team led by John Backus. Engineers could write something close to algebra, and a compiler turned it into machine code that ran nearly as fast as hand-written code. That speed is what convinced people high-level languages were worth it.",
+   "q": "Who led the team that created FORTRAN?",
+   "a": "John Backus, at IBM (released 1957).",
+   "edition": "2026-12-29-pm",
+   "order": 11,
+   "id": "2026-12-29-pm-011"
+  },
+  {
+   "topic": "writing",
+   "kind": "story",
+   "title": "The man who tuned the school piano",
+   "body": "Every December the school closed and Mr. Varghese came with his small leather case. He tuned the old upright in the empty hall, one note at a time, listening to each the way you'd listen to someone tired. No one heard it but the dust and the windows. In January the children sang a little more in tune and never knew why.",
+   "edition": "2026-12-29-pm",
+   "order": 10,
+   "id": "2026-12-29-pm-010"
+  },
+  {
+   "topic": "ai",
+   "kind": "idea",
+   "title": "Ask for assumptions before answers",
+   "body": "Before an agent starts a task, ask it to list the assumptions it is making: which files, which version, what 'done' means. A wrong assumption is cheap to fix as one line in a list and expensive to find buried in 300 lines of work. You correct the map before anyone walks the road.",
+   "hook": "Wonder: which of your own assumptions would you catch if you had to write them down first?",
+   "edition": "2026-12-29-pm",
+   "order": 9,
+   "id": "2026-12-29-pm-009"
+  },
+  {
+   "topic": "mind",
+   "kind": "idea",
+   "title": "The IKEA effect",
+   "body": "In 2012 Norton, Mochon and Ariely found that people valued things they had assembled themselves, like flat-pack boxes or origami, more than identical ready-made ones. Effort adds love. It's a nice reason to build your own notes and summaries instead of only highlighting someone else's.",
+   "q": "What is the IKEA effect?",
+   "a": "We value things more when we've built them ourselves.",
+   "edition": "2026-12-29-pm",
+   "order": 8,
+   "id": "2026-12-29-pm-008"
+  },
+  {
+   "topic": "history",
+   "kind": "fact",
+   "title": "Ellora's Kailasa: a temple carved downward",
+   "body": "The Kailasa temple at Ellora (cave 16), made in the 8th century under the Rashtrakuta king Krishna I, was not built up from blocks. It was cut down into a single basalt hillside, from the top, with the carvers removing rock around a temple they could only see in their minds.",
+   "q": "In which direction was Ellora's Kailasa temple carved?",
+   "a": "From the top down, out of one basalt hillside.",
+   "edition": "2026-12-29-pm",
+   "order": 7,
+   "id": "2026-12-29-pm-007"
+  },
+  {
+   "topic": "adhd",
+   "kind": "tip",
+   "title": "A theme instead of a resolution",
+   "body": "Long lists of resolutions ask a lot of a brain that loves novelty and tires of rules. Try one theme word for January instead, like 'lighter' or 'finish'. When a choice comes up, ask which option fits the word. One word is easy to remember, and it bends to the day instead of breaking.",
+   "hook": "Wonder: what single word would you want January to feel like?",
+   "edition": "2026-12-29-pm",
+   "order": 6,
+   "id": "2026-12-29-pm-006"
+  },
+  {
+   "topic": "space",
+   "kind": "news",
+   "title": "Two 'Red Eyes' in a galaxy from the cosmic dawn",
+   "body": "A University of Tokyo team led by Hiroto Yanagisawa reports two tiny, red, compact objects inside one galaxy seen about 700 million years after the Big Bang, magnified by the lensing galaxy cluster PLCK G004.5-19.5. Nicknamed the 'Red Eyes', they sit nearly 500 light-years apart. They may be middleweight black holes or young star clusters; spectra should tell which.",
+   "hook": "Wonder: how can a cluster of galaxies act like a magnifying glass?",
+   "source": {
+    "name": "Tachyon Beam",
+    "url": "https://english.tachyonbeam.com/2026/12/29/two-red-eyes-spotted-in-the-early-universe/"
+   },
+   "edition": "2026-12-29-pm",
+   "order": 5,
+   "id": "2026-12-29-pm-005"
+  },
+  {
+   "topic": "craft",
+   "kind": "idea",
+   "title": "Java 9: Stream.ofNullable",
+   "body": "Stream.ofNullable(x) gives you a stream of one element if x is not null, and an empty stream if it is. It's handy inside flatMap: list.stream().flatMap(k -> Stream.ofNullable(map.get(k))) quietly skips the missing keys, with no if-statement and no Optional detour.",
+   "q": "What does Stream.ofNullable(null) return?",
+   "a": "An empty stream (Java 9+).",
+   "edition": "2026-12-29-pm",
+   "order": 4,
+   "id": "2026-12-29-pm-004"
+  },
+  {
+   "topic": "facts",
+   "kind": "fact",
+   "title": "The axolotl regrows whole limbs",
+   "body": "The axolotl, a salamander from the lakes around Mexico City, can regrow a lost leg, complete with bone, muscle and nerves. It can also repair parts of its spinal cord and heart. Scientists study it to learn how cells 'remember' what shape they're meant to build.",
+   "q": "Which salamander can regrow a complete leg, bones and all?",
+   "a": "The axolotl, from the lakes around Mexico City.",
+   "edition": "2026-12-29-pm",
+   "order": 3,
+   "id": "2026-12-29-pm-003"
+  },
+  {
+   "topic": "ai",
+   "kind": "news",
+   "title": "OpenCode 2.7.0: the planning agent can't touch the API by default",
+   "body": "The open-source coding agent OpenCode shipped version 2.7.0 on 29 December. It adds a new permission for its own internal API, and the built-in 'plan' agent is denied it by default, so a planner can think but not act. The separate web-fetch tool was folded into Code Mode's fetch, still behind the same permission.",
+   "hook": "Wonder: why give the 'thinking' agent fewer powers than the 'doing' agent?",
+   "source": {
+    "name": "Tesseract: OpenCode 2.7.0 release notes",
+    "url": "https://tesseract.dev/reports/coding-agents/opencode/2.7.0/"
+   },
+   "edition": "2026-12-29-pm",
+   "order": 2,
+   "id": "2026-12-29-pm-002"
+  },
+  {
+   "topic": "chess",
+   "kind": "news",
+   "title": "World Blitz: Duda and Yu Yangyi open with 5 out of 5",
+   "body": "The World Blitz Championship began in Istanbul on 29 December: 19 rounds of 3 minutes plus 2 seconds, spread over two days. After five rounds, Jan-Krzysztof Duda and Yu Yangyi were the only players on a perfect score. Jobava, Niemann and India's Aravindh Chithambaram followed on 4.5, with Carlsen, Arjun, Nihal and Pragg in a big group on 4.",
+   "q": "How many rounds does the 2026 World Blitz Championship have?",
+   "a": "19, over two days (3 minutes + 2 seconds a move).",
+   "source": {
+    "name": "Chess-Results: FIDE World Blitz Championship 2026",
+    "url": "https://s3.chess-results.com/tnr1562609.aspx?art=1"
+   },
+   "edition": "2026-12-29-pm",
+   "order": 1,
+   "id": "2026-12-29-pm-001"
+  },
+  {
+   "topic": "writing",
+   "kind": "poem",
+   "title": "Haiku: the year's last Tuesday night",
+   "body": "Two cups on the sill,\none still warm. The street lamp hums\nthe year down to two.",
+   "hook": "Wonder: why does a countdown feel softer when it's only two days long?",
+   "edition": "2026-12-29-pm",
+   "order": 0,
+   "id": "2026-12-29-pm-000"
+  },
   {
    "topic": "writing",
    "kind": "poem",
@@ -9889,344 +10214,6 @@
    "edition": "2026-12-15-am",
    "order": 15,
    "id": "2026-12-15-am-015"
-  },
-  {
-   "topic": "craft",
-   "kind": "idea",
-   "title": "Dead-letter queues: a quiet shelf for stuck messages",
-   "body": "Some messages fail every time: a malformed payload, a missing record. Retrying them forever blocks the queue and burns resources. A dead-letter queue catches a message after N failed attempts and parks it aside, so healthy messages keep flowing. Then you alert on the DLQ's size and replay messages once the bug is fixed.",
-   "hook": "Wonder: why is 'set it aside and keep going' often better than 'try again'?",
-   "edition": "2026-12-15-am",
-   "order": 14,
-   "id": "2026-12-15-am-014"
-  },
-  {
-   "topic": "writing",
-   "kind": "idea",
-   "title": "Start in the middle of things",
-   "body": "The Roman poet Horace praised Homer for rushing his listener 'in medias res' — into the middle of things. Open a scene after it has started: the argument is already on its second round, the train is already moving. The reader leans in to catch up, and you can slip the backstory in later, a sentence at a time.",
-   "q": "What does 'in medias res' mean, and who coined it?",
-   "a": "'Into the middle of things', from Horace's Ars Poetica.",
-   "edition": "2026-12-15-am",
-   "order": 13,
-   "id": "2026-12-15-am-013"
-  },
-  {
-   "topic": "space",
-   "kind": "news",
-   "title": "Jupiter and Mars take the late shift",
-   "body": "Sky & Telescope's guide for 11–20 December notes that Jupiter and Mars now rise in the late evening and stand high by dawn. If you're up early, look high in the sky before sunrise: Jupiter is the steady, bright creamy point; Mars is fainter and orange. Neither twinkles much — a quick way to tell planets from stars.",
-   "hook": "Wonder: why do planets shine steadily while stars twinkle?",
-   "source": {
-    "name": "Sky & Telescope",
-    "url": "https://skyandtelescope.org/astronomy-news/this-weeks-sky-at-a-glance-december-11-20/"
-   },
-   "edition": "2026-12-15-am",
-   "order": 12,
-   "id": "2026-12-15-am-012"
-  },
-  {
-   "topic": "computing",
-   "kind": "fact",
-   "title": "The moth wasn't the first 'bug'",
-   "body": "On 9 September 1947, operators of the Harvard Mark II found a moth trapped in a relay and taped it into the logbook with the note 'First actual case of bug being found.' The joke works because engineers already said 'bug' — Thomas Edison used it for glitches in the 1870s. The logbook page, moth and all, is at the Smithsonian's National Museum of American History.",
-   "q": "Why was the 1947 moth note funny?",
-   "a": "'Bug' already meant a technical glitch (Edison used it in the 1870s); this was a literal one.",
-   "edition": "2026-12-15-am",
-   "order": 11,
-   "id": "2026-12-15-am-011"
-  },
-  {
-   "topic": "wisdom",
-   "kind": "quote",
-   "title": "Everywhere is nowhere",
-   "body": "One who is everywhere is nowhere.",
-   "who": "Seneca, Letters to Lucilius 2 (own rendering of 'nusquam est qui ubique est')",
-   "hook": "Wonder: where would you most like to be fully present today?",
-   "edition": "2026-12-15-am",
-   "order": 10,
-   "id": "2026-12-15-am-010"
-  },
-  {
-   "topic": "ai",
-   "kind": "news",
-   "title": "Machine learning finds quasars from the young universe",
-   "body": "A team led by Daniel López-Cano at the University of São Paulo trained classifiers to sort sky-survey objects into stars, galaxies, nearby quasars and distant quasars. Pre-training on about 1.5 million simulated objects, then refining on about 15,000 real observations (including 242 distant quasars), worked best. It picked out quasars whose light set off about 10.6 billion years ago, when the universe was roughly 3.2 billion years old.",
-   "q": "Which training approach worked best for finding distant quasars?",
-   "a": "Combining simulated data for pre-training with real observations for refinement.",
-   "source": {
-    "name": "Universe Today",
-    "url": "https://www.universetoday.com/articles/ai-spots-ancient-quasars-hidden-in-deep-sky-surveys"
-   },
-   "edition": "2026-12-15-am",
-   "order": 9,
-   "id": "2026-12-15-am-009"
-  },
-  {
-   "topic": "facts",
-   "kind": "fact",
-   "title": "The tallest mountain starts underwater",
-   "body": "Everest has the highest summit above sea level, about 8,849 metres. But Mauna Kea in Hawaii rises from the Pacific floor: its summit is about 4,207 m above sea level, and measured from its base it's roughly 10,200 metres tall — more than a kilometre taller than Everest, with most of it hidden beneath the waves.",
-   "hook": "Wonder: what does 'tallest' even mean if you start measuring from the sea floor?",
-   "edition": "2026-12-15-am",
-   "order": 8,
-   "id": "2026-12-15-am-008"
-  },
-  {
-   "topic": "history",
-   "kind": "fact",
-   "title": "Uthiramerur's pot of palm leaves",
-   "body": "Inscriptions on the walls of a temple at Uthiramerur, near Kanchipuram, from the reign of the Chola king Parantaka I (around 920 CE), describe how the village chose its committee members. Names were written on palm-leaf tickets and put into a pot (the kudavolai system), and a young boy drew them out. The rules even listed who could stand: owners of some land, people of learning, and those of good conduct.",
-   "q": "What was the kudavolai system?",
-   "a": "Choosing village committee members by drawing palm-leaf name tickets from a pot, recorded at Uthiramerur around 920 CE.",
-   "edition": "2026-12-15-am",
-   "order": 7,
-   "id": "2026-12-15-am-007"
-  },
-  {
-   "topic": "mind",
-   "kind": "idea",
-   "title": "The expertise reversal effect",
-   "body": "Worked examples and step-by-step guidance help beginners a lot. But researchers in cognitive load theory, notably Slava Kalyuga and John Sweller, found the same guidance can slow down people who already know the material: they have to process instructions they no longer need. Good teaching fades the scaffolding as skill grows.",
-   "hook": "Wonder: which tutorial that once helped you would now get in your way?",
-   "edition": "2026-12-15-am",
-   "order": 6,
-   "id": "2026-12-15-am-006"
-  },
-  {
-   "topic": "craft",
-   "kind": "idea",
-   "title": "Java 15: text blocks",
-   "body": "Since Java 15 (JEP 378) you can write multi-line strings between triple quotes:\nString json = \"\"\"\n    {\"name\": \"Raghu\"}\n    \"\"\";\nJava strips the 'incidental' indentation, using the least-indented line (including the closing quotes) as the left margin. No more \\n and + chains for SQL, JSON or HTML snippets.",
-   "q": "What decides how much indentation a text block strips?",
-   "a": "The least-indented line, including the line with the closing triple quotes.",
-   "edition": "2026-12-15-am",
-   "order": 5,
-   "id": "2026-12-15-am-005"
-  },
-  {
-   "topic": "chess",
-   "kind": "news",
-   "title": "Nihal turns it around in bullet",
-   "body": "In the Speed Chess Championship round of 16, Nihal Sarin beat Hans Niemann 13.5–10.5. Niemann edged both the five-minute and three-minute sections 4.5–3.5, but Nihal took over in bullet, winning that section 6.5–1.5 after trailing by four points at one stage. He meets Hikaru Nakamura in the quarterfinals.",
-   "q": "Which time control decided Nihal's win over Niemann?",
-   "a": "Bullet (1+1), which Nihal won 6.5–1.5.",
-   "source": {
-    "name": "Chess.com",
-    "url": "https://chess.com/news/view/2026-speed-chess-championship-r16-nihal-niemann"
-   },
-   "edition": "2026-12-15-am",
-   "order": 4,
-   "id": "2026-12-15-am-004"
-  },
-  {
-   "topic": "writing",
-   "kind": "poem",
-   "title": "Tuesday morning, the first light on the tap",
-   "body": "The light comes in sideways\nand finds the steel tap first,\nas if checking it still works.\nThen the cup, then the spoon,\nthen my hand on the table,\neach thing being told, quietly,\nyou are here, you are here,\nyou made it to Tuesday.",
-   "who": "Original",
-   "edition": "2026-12-15-am",
-   "order": 3,
-   "id": "2026-12-15-am-003"
-  },
-  {
-   "topic": "ai",
-   "kind": "news",
-   "title": "Nvidia agents rewrite libraries to be smaller",
-   "body": "Nvidia researchers describe Nanolize, a method where AI agents rewrite software libraries from scratch while independent tests check the behaviour stays the same. Across nine open-source repositories, the rewritten code was 45.3% smaller on average when measured in tokens, and coding agents working with one rewritten computer-vision library used 36.5% fewer tokens.",
-   "hook": "Wonder: if code is read more by agents than by people, what does 'clean code' start to mean?",
-   "source": {
-    "name": "The Neuron, 14 Dec 2026 (paper: arXiv 2612.10354)",
-    "url": "https://theneuron.ai/digest/everything-that-happened-in-ai-today-december-14-2026"
-   },
-   "edition": "2026-12-15-am",
-   "order": 2,
-   "id": "2026-12-15-am-002"
-  },
-  {
-   "topic": "adhd",
-   "kind": "tip",
-   "title": "Give the rabbit hole a fence, not a wall",
-   "body": "When a curious tangent pulls at you mid-task, don't fight it head-on. Set a 15-minute 'explore' timer, follow the thread, and jot one line about what you found before returning. Curiosity gets fed, the main task gets you back, and the tangent's best bit is saved instead of lost.",
-   "q": "What do you write down before leaving a timed tangent?",
-   "a": "One line about what you found, so it's kept and you can return to the main task.",
-   "edition": "2026-12-15-am",
-   "order": 1,
-   "id": "2026-12-15-am-001"
-  },
-  {
-   "topic": "space",
-   "kind": "news",
-   "title": "Venus rocks that remember water",
-   "body": "A UTSA-led team baked six common minerals for 60 days inside NASA Glenn's GEER chamber, an 811-litre rig that recreates Venus's crushing pressure, lead-melting heat and a nine-gas atmosphere. Water-bearing minerals reacted with hydrogen fluoride to form fluorine-rich micas that stayed stable, and brucite turned into magnesite. Both could be fingerprints of an ancient wetter Venus for future missions like DAVINCI, VERITAS and EnVision to look for.",
-   "hook": "Wonder: how can a rock that's dry today still carry a memory of water?",
-   "source": {
-    "name": "ScienceDaily / UTSA",
-    "url": "https://www.sciencedaily.com/releases/2026/12/261209060238.htm"
-   },
-   "edition": "2026-12-15-am",
-   "order": 0,
-   "id": "2026-12-15-am-000"
-  },
-  {
-   "topic": "mind",
-   "kind": "recall",
-   "title": "Quick retrieval: this edition",
-   "body": "Try these without scrolling back:\n1. What colour gives the Seagull Nebula's wide wings their glow?\n2. Which two words made 'Tetris'?\n3. Who first looked for Neptune at the predicted spot?\n4. What does compare-and-swap do when it fails?\n5. In which city is the Gol Gumbaz?",
-   "q": "Who found Neptune in 1846 using Le Verrier's prediction?",
-   "a": "Johann Galle, in Berlin.",
-   "edition": "2026-12-14-pm",
-   "order": 27,
-   "id": "2026-12-14-pm-027"
-  },
-  {
-   "topic": "writing",
-   "kind": "poem",
-   "title": "Monday night, the slow clock",
-   "body": "The kitchen clock is always four minutes behind,\nand nobody fixes it.\nWe like the extra time it promises,\nthe little country\nwhere the rice is not yet late,\nthe bus has not yet gone,\nand the day, for four more minutes,\nis still deciding how to end.",
-   "who": "Original",
-   "edition": "2026-12-14-pm",
-   "order": 26,
-   "id": "2026-12-14-pm-026"
-  },
-  {
-   "topic": "chess",
-   "kind": "idea",
-   "title": "A rook on the seventh",
-   "body": "A rook that reaches the opponent's second rank (your seventh) attacks pawns that haven't moved yet and often traps the enemy king on its back rank. Two rooks there together, sometimes called 'pigs on the seventh', can sweep along the rank and threaten perpetual check or mate. In quiet endgames, getting a rook to the seventh is often worth more than a pawn.",
-   "hook": "Wonder: why are the pawns that haven't moved yet the easiest to attack from the side?",
-   "edition": "2026-12-14-pm",
-   "order": 25,
-   "id": "2026-12-14-pm-025"
-  },
-  {
-   "topic": "craft",
-   "kind": "idea",
-   "title": "Java 9: takeWhile and dropWhile",
-   "body": "filter checks every element; takeWhile stops at the first one that fails. On a sorted stream that's a big difference:\n\nsortedPrices.stream().takeWhile(p -> p < 100)   // the cheap prefix\nsortedPrices.stream().dropWhile(p -> p < 100)   // everything after it\n\nOn an unordered stream the result is unpredictable, so use these only when order means something.",
-   "q": "How does takeWhile differ from filter?",
-   "a": "takeWhile stops at the first element that fails the test; filter checks them all.",
-   "edition": "2026-12-14-pm",
-   "order": 24,
-   "id": "2026-12-14-pm-024"
-  },
-  {
-   "topic": "facts",
-   "kind": "fact",
-   "title": "Sloths grow gardens in their fur",
-   "body": "Sloths move so slowly, and their fur holds water so well, that green algae grow in it, giving them a faint green tint that helps them blend into the canopy. Their fur is a tiny ecosystem: moths, beetles and fungi live there too.",
-   "q": "What gives some sloths a greenish tint?",
-   "a": "Algae growing in their fur.",
-   "edition": "2026-12-14-pm",
-   "order": 23,
-   "id": "2026-12-14-pm-023"
-  },
-  {
-   "topic": "wisdom",
-   "kind": "quote",
-   "title": "Our doubts",
-   "body": "Our doubts are traitors,\nAnd make us lose the good we oft might win\nBy fearing to attempt.",
-   "who": "Shakespeare, Measure for Measure, Act 1 Scene 4",
-   "q": "According to Lucio, what do our doubts make us lose?",
-   "a": "The good we might often win, by fearing to try.",
-   "edition": "2026-12-14-pm",
-   "order": 22,
-   "id": "2026-12-14-pm-022"
-  },
-  {
-   "topic": "computing",
-   "kind": "fact",
-   "title": "The coffee pot that became the first webcam",
-   "body": "In 1991 researchers at the University of Cambridge Computer Laboratory pointed a camera at the coffee pot in the Trojan Room, so people elsewhere in the building could check from their desks whether it was worth the walk. In 1993 the image went onto the World Wide Web, and the pot became one of the first webcams anyone could watch.",
-   "hook": "Wonder: how many great tools started as someone saving themselves a short walk?",
-   "edition": "2026-12-14-pm",
-   "order": 21,
-   "id": "2026-12-14-pm-021"
-  },
-  {
-   "topic": "history",
-   "kind": "fact",
-   "title": "Gol Gumbaz and its whispering gallery",
-   "body": "In Vijayapura (Bijapur), Karnataka, stands the Gol Gumbaz, the mausoleum of Sultan Muhammad Adil Shah, finished around 1656. Its dome is one of the largest in the world built without inner pillars. Around the base of the dome runs a whispering gallery: a soft word spoken against the wall carries clearly to the far side, and a single clap echoes many times over.",
-   "q": "What is special about the gallery inside the Gol Gumbaz?",
-   "a": "A whisper against the wall carries across the dome, and sounds echo many times.",
-   "edition": "2026-12-14-pm",
-   "order": 20,
-   "id": "2026-12-14-pm-020"
-  },
-  {
-   "topic": "space",
-   "kind": "news",
-   "title": "Roman counts ten million stars next door",
-   "body": "NASA's Roman Space Telescope has produced a view of more than ten million individual stars in a neighbouring galaxy, a crowd so dense that earlier telescopes saw much of it as a smooth glow. Tracking that many stars at once lets astronomers watch the galaxy's stellar life unfold across a huge field.",
-   "hook": "Wonder: if you counted one star a second, how long would ten million take? (About four months, without sleep.)",
-   "source": {
-    "name": "ScienceDaily",
-    "url": "https://www.sciencedaily.com/releases/2026/12/261212012810.htm"
-   },
-   "edition": "2026-12-14-pm",
-   "order": 19,
-   "id": "2026-12-14-pm-019"
-  },
-  {
-   "topic": "adhd",
-   "kind": "tip",
-   "title": "Put a buffer between things",
-   "body": "Switching tasks often costs ADHD brains more than the clock shows. When you plan your day, leave ten minutes between blocks with nothing in them: time to close tabs, drink water, write one line about where you stopped, and walk to the next thing. A day with buffers looks shorter on paper and finishes more often.",
-   "hook": "Wonder: how many of your 'late' moments were really missing transitions?",
-   "edition": "2026-12-14-pm",
-   "order": 18,
-   "id": "2026-12-14-pm-018"
-  },
-  {
-   "topic": "writing",
-   "kind": "idea",
-   "title": "Chekhov's gun, gently",
-   "body": "Chekhov, in his letters, gave young writers a rule of thumb: if you show a rifle hanging on the wall early in a story, it should matter before the end; if it never will, take it down. It isn't really about guns. Any detail you dwell on — a key, a cough, a cracked cup — makes a quiet promise to the reader. Keep the promises, or cut the details that make them.",
-   "hook": "Wonder: what small object in your current draft is quietly promising something?",
-   "edition": "2026-12-14-pm",
-   "order": 17,
-   "id": "2026-12-14-pm-017"
-  },
-  {
-   "topic": "ai",
-   "kind": "news",
-   "title": "Grafana releases open models for watching systems and judging agents",
-   "body": "Grafana Labs has released O11y-1 Flash, an open-weight model fine-tuned from Qwen to build dashboards, write queries and investigate incidents, under the Apache 2.0 licence. It also introduced Gavel-1, a family of 'judge' models that check whether an AI agent actually did what the user asked; the two smaller versions are open weight. The benchmark scores in the announcement are Grafana's own.",
-   "q": "What job does Grafana's Gavel-1 do?",
-   "a": "It judges whether an AI agent did what the user asked.",
-   "source": {
-    "name": "Grafana Labs",
-    "url": "https://grafana.com/press/2026/12/10/grafana-labs-introduces-specialized-open-weight-and-decision-models/"
-   },
-   "edition": "2026-12-14-pm",
-   "order": 16,
-   "id": "2026-12-14-pm-016"
-  },
-  {
-   "topic": "chess",
-   "kind": "news",
-   "title": "Praggnanandhaa's five-point comeback",
-   "body": "In the Speed Chess Championship round of 16, Praggnanandhaa trailed Wesley So 8.5–3.5 after the 5+1 and 3+1 sections. He won the last two 3+1 games, then took the bullet section 6.5–2.5 to win the match 12–11. Chess.com notes that nobody had previously won a Speed Chess match from five points down. He meets Denis Lazavik in the quarterfinals.",
-   "hook": "Wonder: what changes in a player's mind when the score stops mattering and only the next game does?",
-   "source": {
-    "name": "Chess.com",
-    "url": "https://www.chess.com/news/view/2026-speed-chess-championship-r16-so-praggnanandhaa"
-   },
-   "edition": "2026-12-14-pm",
-   "order": 15,
-   "id": "2026-12-14-pm-015"
-  },
-  {
-   "topic": "craft",
-   "kind": "idea",
-   "title": "Compare-and-swap: change it only if nobody else did",
-   "body": "Compare-and-swap (CAS) is a single hardware instruction: 'if this memory still holds the value I expect, replace it with my new value; otherwise tell me it changed.' Java's AtomicInteger, AtomicReference and ConcurrentHashMap are built on it. Instead of locking, a thread reads, computes, and tries CAS; if another thread got there first, it simply rereads and tries again. Under light contention that is faster than a lock, and no thread ever sleeps holding one.",
-   "q": "What does a thread do when its compare-and-swap fails?",
-   "a": "Reads the current value again, recomputes and retries.",
-   "edition": "2026-12-14-pm",
-   "order": 14,
-   "id": "2026-12-14-pm-014"
   }
  ]
 }
