@@ -1,6 +1,364 @@
 {
- "updated": "2026-12-29T17:21:10+00:00",
+ "updated": "2026-12-30T02:16:50+00:00",
  "items": [
+  {
+   "topic": "mind",
+   "kind": "recall",
+   "title": "Quick retrieval: this edition",
+   "body": "Try these from memory before you peek.",
+   "q": "Three from this morning: how tall is the Thiruvalluvar statue, what did Shannon link in 1937, and what's the name of the galaxy that may hold the first stars?",
+   "a": "133 feet; Boolean algebra and relay circuits; Hebe.",
+   "edition": "2026-12-30-am",
+   "order": 30,
+   "id": "2026-12-30-am-030"
+  },
+  {
+   "topic": "writing",
+   "kind": "poem",
+   "title": "Wednesday night, the last calendar page",
+   "body": "The calendar on the kitchen wall\nhas one thin page left,\nlight enough to lift with a breath.\nI don't tear it yet.\nTomorrow can have its own morning;\ntonight the page and I\njust keep each other company.",
+   "edition": "2026-12-30-am",
+   "order": 29,
+   "id": "2026-12-30-am-029"
+  },
+  {
+   "topic": "facts",
+   "kind": "fact",
+   "title": "A fluffy cloud weighs about as much as a hundred elephants",
+   "body": "A typical small cumulus cloud holds hundreds of tonnes of water, spread as tiny droplets through a huge volume of air. It floats because the droplets are so small and spread out, and the air carrying them is slightly warmer and lighter than the air around it.",
+   "q": "Why doesn't a cloud full of water fall?",
+   "a": "Its droplets are tiny and widely spread, held up by rising, slightly lighter air.",
+   "edition": "2026-12-30-am",
+   "order": 28,
+   "id": "2026-12-30-am-028"
+  },
+  {
+   "topic": "ai",
+   "kind": "idea",
+   "title": "MCP is a plug shape, not a brain",
+   "body": "The Model Context Protocol is a shared way for AI apps to find and call tools: a server lists what it can do, and the agent calls those tools in a standard format. Think of it as a socket standard. It doesn't make the model smarter; it just means one tool, written once, can plug into many assistants. FastAPI 0.169, released 27 December, can now expose MCP tools straight from a web app.",
+   "q": "What does MCP standardise?",
+   "a": "How AI apps discover and call external tools, so one tool server works with many assistants.",
+   "source": {
+    "name": "AI TL;DR: FastAPI 0.169 MCP support",
+    "url": "https://ai-tldr.dev/releases/fastapi-0-169-mcp-support/"
+   },
+   "edition": "2026-12-30-am",
+   "order": 27,
+   "id": "2026-12-30-am-027"
+  },
+  {
+   "topic": "space",
+   "kind": "fact",
+   "title": "A sugar cube of neutron star",
+   "body": "A neutron star packs more mass than the Sun into a ball about 20 km across. Its matter is so dense that a sugar-cube-sized piece would weigh hundreds of millions of tonnes on Earth, roughly as much as all the people on Earth put together.",
+   "hook": "Wonder: what happens to atoms when they're squeezed until the empty space inside them is gone?",
+   "edition": "2026-12-30-am",
+   "order": 26,
+   "id": "2026-12-30-am-026"
+  },
+  {
+   "topic": "chess",
+   "kind": "idea",
+   "title": "Opposite-coloured bishops: drawish ending, sharp middlegame",
+   "body": "When each side has one bishop and they run on different colours, endgames often end in a draw even a pawn or two down, because the defender's bishop can block squares the attacker's bishop can never touch. In the middlegame it's the opposite: the attacker's bishop hits squares nobody can defend with a bishop, so attacks get stronger.",
+   "q": "Why do opposite-coloured bishop endings tend to be drawn?",
+   "a": "The defending bishop controls squares the other bishop can never reach, so it can build a blockade.",
+   "edition": "2026-12-30-am",
+   "order": 25,
+   "id": "2026-12-30-am-025"
+  },
+  {
+   "topic": "wisdom",
+   "kind": "quote",
+   "title": "Not the whole of life at once",
+   "body": "Do not disturb thyself by thinking of the whole of thy life.",
+   "who": "Marcus Aurelius, Meditations 8.36 (tr. George Long)",
+   "hook": "Wonder: what is the one piece in front of you right now?",
+   "edition": "2026-12-30-am",
+   "order": 24,
+   "id": "2026-12-30-am-024"
+  },
+  {
+   "topic": "computing",
+   "kind": "fact",
+   "title": "ASCII, 1963: agreeing what the numbers mean",
+   "body": "Before ASCII, makers used dozens of incompatible codes for letters. The American Standard Code for Information Interchange, first published in 1963, gave 128 seven-bit codes for letters, digits, punctuation and control signals. The first version had no lowercase letters; those were added in 1967. Its first 128 codes still live inside Unicode today.",
+   "hook": "Wonder: how many quiet agreements like this sit underneath every message you send?",
+   "edition": "2026-12-30-am",
+   "order": 23,
+   "id": "2026-12-30-am-023"
+  },
+  {
+   "topic": "craft",
+   "kind": "idea",
+   "title": "Java 9: takeWhile and dropWhile",
+   "body": "Stream.takeWhile keeps elements while a condition holds and stops at the first one that fails; dropWhile skips them and keeps the rest. Unlike filter, they stop looking at the first mismatch, so on an ordered stream like log lines sorted by time, `lines.takeWhile(l -> l.time().isBefore(cutoff))` reads only what it needs.",
+   "q": "How does takeWhile differ from filter?",
+   "a": "takeWhile stops at the first element that fails the test; filter checks every element.",
+   "edition": "2026-12-30-am",
+   "order": 22,
+   "id": "2026-12-30-am-022"
+  },
+  {
+   "topic": "mind",
+   "kind": "idea",
+   "title": "Mix your practice: interleaving",
+   "body": "Practising one kind of problem in a block feels smooth. Mixing kinds feels clumsier, but in studies such as Rohrer and Taylor's 2007 maths experiment, students who interleaved did much better on a test a week later. The reason: mixing forces you to choose the method each time, which is exactly what a real test, or real life, asks of you.",
+   "q": "Why does interleaved practice beat blocked practice, even though it feels harder?",
+   "a": "It makes you pick which method fits each problem, the skill real tests need.",
+   "edition": "2026-12-30-am",
+   "order": 21,
+   "id": "2026-12-30-am-021"
+  },
+  {
+   "topic": "history",
+   "kind": "fact",
+   "title": "Tharangambadi, the town of singing waves",
+   "body": "Tharangambadi, once called Tranquebar, means 'place of the singing waves'. The Danes built Fort Dansborg there in 1620. In 1706 the missionary Bartholomäus Ziegenbalg arrived, learned Tamil, and set up a printing press; the Tamil New Testament he translated was printed there in 1714, the first Bible translation printed in an Indian language.",
+   "hook": "Wonder: how might a town's name shape how people feel about the sea beside it?",
+   "edition": "2026-12-30-am",
+   "order": 20,
+   "id": "2026-12-30-am-020"
+  },
+  {
+   "topic": "ai",
+   "kind": "news",
+   "title": "Codex Cloud can now preview iPhone and iPad apps",
+   "body": "OpenAI added live app previews to Codex Cloud on 28 December. You describe an iPhone or iPad app, Codex builds it, and you can tap through a preview in the browser and ask for changes. The preview supports a subset of SwiftUI, and installing on a real device still needs a Mac with Xcode. It's for ChatGPT Plus, Pro and Business users with Codex Cloud.",
+   "q": "What do you still need to install a Codex-built app on your own iPhone?",
+   "a": "A Mac with Xcode.",
+   "source": {
+    "name": "AI TL;DR: Codex Cloud app previews",
+    "url": "https://ai-tldr.dev/releases/openai-codex-cloud-iphone-ipad-app-previews/"
+   },
+   "edition": "2026-12-30-am",
+   "order": 19,
+   "id": "2026-12-30-am-019"
+  },
+  {
+   "topic": "adhd",
+   "kind": "tip",
+   "title": "Two options, not ten",
+   "body": "When starting feels stuck, the menu may be too long. Pick just two candidates and choose between them: 'reply to Asha or tidy the desk'. A small choice is easy to make, and once you're moving, the rest of the list feels lighter. You can always take the other one next.",
+   "q": "What's a quick way past choice paralysis?",
+   "a": "Shrink the menu to two options and pick one.",
+   "edition": "2026-12-30-am",
+   "order": 18,
+   "id": "2026-12-30-am-018"
+  },
+  {
+   "topic": "writing",
+   "kind": "idea",
+   "title": "Let a scene turn on one small decision",
+   "body": "A scene feels alive when someone chooses. It needn't be big: she pockets the letter instead of reading it; he takes the long way home. Before writing, ask: what does my character decide here that they hadn't decided at the start? If the answer is 'nothing', the scene may be a summary in disguise.",
+   "hook": "Wonder: what small decision did you make today that a story could hinge on?",
+   "edition": "2026-12-30-am",
+   "order": 17,
+   "id": "2026-12-30-am-017"
+  },
+  {
+   "topic": "facts",
+   "kind": "fact",
+   "title": "January looks both ways",
+   "body": "January is named after Janus, the Roman god of doorways, gates and beginnings, usually shown with two faces: one looking back, one looking ahead. The Latin word for a doorway, ianua, comes from the same root.",
+   "q": "Why does Janus have two faces?",
+   "a": "As the god of doorways and beginnings, he looks back at the past and ahead to the future.",
+   "edition": "2026-12-30-am",
+   "order": 16,
+   "id": "2026-12-30-am-016"
+  },
+  {
+   "topic": "craft",
+   "kind": "idea",
+   "title": "Read-your-writes: don't let a user miss their own change",
+   "body": "A user saves a profile edit to the primary database, the page reloads, and the read goes to a replica that is half a second behind. Their change seems to have vanished. Read-your-writes consistency fixes this: send that user's reads to the primary for a short while after a write, or remember the write's version and only read from replicas that have caught up to it.",
+   "hook": "Wonder: where in your system could a user read from the past without knowing it?",
+   "edition": "2026-12-30-am",
+   "order": 15,
+   "id": "2026-12-30-am-015"
+  },
+  {
+   "topic": "space",
+   "kind": "news",
+   "title": "Three candidate moons around a planet with no star",
+   "body": "Webb has spotted at least three candidate exomoons passing in front of STORM 58, a super-Jupiter drifting on its own in the Orion Nebula, about 1,500 light-years away. The young planet glows hotter than 2,000 °C. The possible moons may be 3 to 7 times Earth's size, with orbits from about five days to under one day. The team, including Andrew Vanderburg and Mary Anne Limbach, calls them candidates for now.",
+   "hook": "Wonder: on such a moon, the 'sun' in the sky would be a glowing planet. What would a day look like?",
+   "source": {
+    "name": "Universe Today",
+    "url": "https://www.universetoday.com/articles/exomoons-found-around-a-hot-jupiter-in-the-orion-nebula"
+   },
+   "edition": "2026-12-30-am",
+   "order": 14,
+   "id": "2026-12-30-am-014"
+  },
+  {
+   "topic": "wisdom",
+   "kind": "quote",
+   "title": "Everywhere means nowhere",
+   "body": "Everywhere means nowhere.",
+   "who": "Seneca, Letters to Lucilius 2 (tr. Gummere, 1917)",
+   "hook": "Wonder: Seneca meant reading too many books at once. What's your 'too many tabs' today?",
+   "edition": "2026-12-30-am",
+   "order": 13,
+   "id": "2026-12-30-am-013"
+  },
+  {
+   "topic": "computing",
+   "kind": "fact",
+   "title": "Shannon's master's thesis, 1937",
+   "body": "At 21, Claude Shannon wrote an MIT master's thesis, 'A Symbolic Analysis of Relay and Switching Circuits'. He showed that George Boole's 19th-century algebra of true and false could describe, and simplify, circuits of on/off relays. That link between logic and wiring is the idea underneath every digital circuit since.",
+   "q": "What did Shannon's 1937 thesis connect?",
+   "a": "Boolean algebra (true/false logic) with relay and switching circuits.",
+   "edition": "2026-12-30-am",
+   "order": 12,
+   "id": "2026-12-30-am-012"
+  },
+  {
+   "topic": "chess",
+   "kind": "news",
+   "title": "Bodhana, 11, unbeaten on day one of the Women's World Blitz",
+   "body": "England's Bodhana Sivanandan, born in 2015, scored 8.5 out of 10 on the first day in Istanbul without a loss. She beat three former world champions in a row: Bibisara Assaubayeva, Mariya Muzychuk and Humpy Koneru, and drew with Tan Zhongyi and the leader Song Yuxin, who is on 9/10. Asked afterwards, she said blitz is her favourite time control. Five rounds remain today.",
+   "q": "Which three former world champions did Bodhana beat on day one?",
+   "a": "Bibisara Assaubayeva, Mariya Muzychuk and Humpy Koneru.",
+   "source": {
+    "name": "ChessBase India",
+    "url": "https://www.chessbase.in/news/11-year-old-bodhana-stunning-day-1-at-the-2026-fide-womens-world-blitz-championship"
+   },
+   "edition": "2026-12-30-am",
+   "order": 11,
+   "id": "2026-12-30-am-011"
+  },
+  {
+   "topic": "ai",
+   "kind": "news",
+   "title": "Blood: a programming language made for coding agents",
+   "body": "Anomaly, the team behind OpenCode, released version 0.0.26 of Blood on 28 December, an open-source (MIT) language designed with AI agents in mind. Every function declares which outside services it touches, and the checker gives short, clear errors an agent can act on. It compiles to native code and WebAssembly, and it's openly labelled pre-alpha: an experiment, not for production yet.",
+   "hook": "Wonder: if a language were designed for a reader that never gets tired but takes everything literally, what would you change?",
+   "source": {
+    "name": "AI TL;DR: Blood 0.0.26",
+    "url": "https://ai-tldr.dev/releases/anomalyco-blood-0-0-26/"
+   },
+   "edition": "2026-12-30-am",
+   "order": 10,
+   "id": "2026-12-30-am-010"
+  },
+  {
+   "topic": "mind",
+   "kind": "idea",
+   "title": "Hick's law: each doubling of choices adds a little time",
+   "body": "In the early 1950s, William Hick and Ray Hyman found that the time to choose grows with the logarithm of the number of equally likely options. Going from 2 to 4 choices adds about as much time as going from 4 to 8. That is why short menus feel fast, and why grouping options helps: you make a few small choices instead of one big one.",
+   "q": "Under Hick's law, how does decision time grow with the number of options?",
+   "a": "Roughly with the logarithm: each doubling adds about the same extra time.",
+   "edition": "2026-12-30-am",
+   "order": 9,
+   "id": "2026-12-30-am-009"
+  },
+  {
+   "topic": "writing",
+   "kind": "story",
+   "title": "The man who fixed the bus-stop bench",
+   "body": "The bench had a loose slat that clicked every time someone sat down. For years, people sat on the left side only.\n\nOne Wednesday, an old man came with a screwdriver in his coat pocket. He tightened two screws, sat down in the middle, and waited for his bus as if nothing had happened.\n\nBy evening, three strangers were sharing the bench, and none of them knew why it felt wider.",
+   "edition": "2026-12-30-am",
+   "order": 8,
+   "id": "2026-12-30-am-008"
+  },
+  {
+   "topic": "facts",
+   "kind": "fact",
+   "title": "Sea otters hold paws while they sleep",
+   "body": "Sea otters often sleep floating on their backs, and pairs or groups sometimes hold paws, or wrap themselves in kelp, so they don't drift apart on the current. A resting group is called a raft.",
+   "hook": "Wonder: what's your version of a kelp strand, the small habit that keeps you anchored overnight?",
+   "edition": "2026-12-30-am",
+   "order": 7,
+   "id": "2026-12-30-am-007"
+  },
+  {
+   "topic": "history",
+   "kind": "fact",
+   "title": "Thiruvalluvar's statue is measured in chapters",
+   "body": "On a rock off Kanyakumari stands a statue of the poet Thiruvalluvar, unveiled on 1 January 2000. Its full height is 133 feet, one foot for each of the Thirukkural's 133 chapters. The pedestal is 38 feet, for the 38 chapters of Aram (virtue), and the 95-foot figure stands on it, as if wealth and love rest on virtue.",
+   "q": "Why is the Thiruvalluvar statue 133 feet tall?",
+   "a": "The Thirukkural has 133 chapters; the 38-foot pedestal matches the 38 chapters on virtue.",
+   "edition": "2026-12-30-am",
+   "order": 6,
+   "id": "2026-12-30-am-006"
+  },
+  {
+   "topic": "craft",
+   "kind": "idea",
+   "title": "Java 14: NullPointerExceptions that say which part was null",
+   "body": "Before, `a.b().c().d()` failing just said NullPointerException at that line. JEP 358 (Java 14) added helpful messages like: Cannot invoke \"C.d()\" because the return value of \"B.c()\" is null. In Java 14 you switched it on with -XX:+ShowCodeDetailsInExceptionMessages; from Java 15 it is on by default.",
+   "q": "From which Java version are helpful NullPointerException messages on by default?",
+   "a": "Java 15 (they arrived in Java 14 behind a flag, JEP 358).",
+   "edition": "2026-12-30-am",
+   "order": 5,
+   "id": "2026-12-30-am-005"
+  },
+  {
+   "topic": "adhd",
+   "kind": "tip",
+   "title": "Put the thing where your eyes will trip over it",
+   "body": "For many ADHD brains, out of sight really is out of mind. So use sight on purpose: the book on your pillow, the gym bag against the door, the bill on top of the laptop. A visible cue does the remembering for you, and it costs no willpower at the moment it matters.",
+   "hook": "Wonder: which one object, moved tonight, would make tomorrow's first task impossible to miss?",
+   "edition": "2026-12-30-am",
+   "order": 4,
+   "id": "2026-12-30-am-004"
+  },
+  {
+   "topic": "space",
+   "kind": "news",
+   "title": "Hebe: a galaxy that may be full of the very first stars",
+   "body": "Webb has looked at a small galaxy nicknamed Hebe, seen about 440 million years after the Big Bang in the halo of the bright galaxy GN-z11. Its light shows hydrogen and helium but no metal lines, which fits 'Population III' stars: the first generation, made almost only of the Big Bang's ingredients. Such stars were likely huge, perhaps a hundred times the Sun's mass, and lived only a few million years.",
+   "q": "Why does a spectrum with no metal lines hint at the very first stars?",
+   "a": "Metals were forged inside earlier stars. The first generation formed from Big Bang hydrogen and helium alone, so their light shows no metals.",
+   "source": {
+    "name": "Universe Today",
+    "url": "https://www.universetoday.com/articles/jwst-spies-more-of-the-earliest-stars-in-the-universe"
+   },
+   "edition": "2026-12-30-am",
+   "order": 3,
+   "id": "2026-12-30-am-003"
+  },
+  {
+   "topic": "ai",
+   "kind": "news",
+   "title": "MiniCPM-o 5.5: listens, watches and uses tools at once",
+   "body": "OpenBMB released MiniCPM-o 5.5 on 29 December, an open-weight model under Apache 2.0. It is 'full-duplex': it can keep listening and watching a live audio-video stream while it talks, and call tools in the middle of that conversation. It is a mixture-of-experts model with about 35 billion parameters in total, but only around 3 billion do the work for each token.",
+   "hook": "Wonder: what changes when an assistant can be interrupted mid-sentence, the way a friend can?",
+   "source": {
+    "name": "New AI Models: December 2026 release log",
+    "url": "https://newaimodels.org/releases/2026-12"
+   },
+   "edition": "2026-12-30-am",
+   "order": 2,
+   "id": "2026-12-30-am-002"
+  },
+  {
+   "topic": "chess",
+   "kind": "news",
+   "title": "World Blitz, day one: Niemann leads, Gurel and Xiong close behind",
+   "body": "Thirteen of nineteen rounds were played in Istanbul on 29 December. Hans Niemann finished the day alone on 10.5/13. Home player Ediz Gurel, seeded 45th, and Jeffery Xiong are half a point back on 10, with Magnus Carlsen and Arjun Erigaisi on 9.5. Seventeen players sit on 9, including Praggnanandhaa and World Rapid champion Pranav V. Six rounds remain today, and then the top four play a semi-final and final for the medals.",
+   "q": "How are the World Blitz medals decided after the 19 rounds?",
+   "a": "The top four in the standings play a semi-final and a final.",
+   "source": {
+    "name": "FIDE: World Blitz 2026, Day 1",
+    "url": "https://www.fide.com/fide-world-blitz-championship-2026-day-1-hans-niemann-and-song-yuxin-surprise-leaders/"
+   },
+   "edition": "2026-12-30-am",
+   "order": 1,
+   "id": "2026-12-30-am-001"
+  },
+  {
+   "topic": "writing",
+   "kind": "poem",
+   "title": "Haiku: the year's last Wednesday",
+   "body": "Frost on the bus glass.\nA child draws one small window\nand waves through the year.",
+   "hook": "Wonder: why does a tiny cleared patch feel bigger than the whole fogged pane?",
+   "edition": "2026-12-30-am",
+   "order": 0,
+   "id": "2026-12-30-am-000"
+  },
   {
    "topic": "mind",
    "kind": "recall",
@@ -9856,364 +10214,6 @@
    "edition": "2026-12-15-pm",
    "order": 16,
    "id": "2026-12-15-pm-016"
-  },
-  {
-   "topic": "chess",
-   "kind": "news",
-   "title": "Istanbul gets ready for the year's fast finish",
-   "body": "The FIDE World Rapid & Blitz Championships run in Istanbul from 26 to 30 December. Magnus Carlsen arrives as defending champion in both open events, with Arjun Erigaisi, Praggnanandhaa and Nihal Sarin among those named in the field. The open rapid is 13 rounds at 15 minutes plus 10 seconds a move. The open blitz is 19 rounds at 3+2, then a knockout for the top four.",
-   "q": "How many rounds are in the open rapid and the open blitz Swiss?",
-   "a": "13 in the rapid and 19 in the blitz, followed by a top-four knockout in the blitz.",
-   "source": {
-    "name": "FIDE",
-    "url": "https://www.fide.com/istanbul-prepares-for-a-spectacular-end-to-the-chess-year/"
-   },
-   "edition": "2026-12-15-pm",
-   "order": 15,
-   "id": "2026-12-15-pm-015"
-  },
-  {
-   "topic": "ai",
-   "kind": "news",
-   "title": "An open voice model that listens while it talks",
-   "body": "Fish Audio released Realtime1-Mini with open weights on 14 December. It works in full duplex, so it can listen and speak at the same time, as people do on a call. A small companion model checks every 320 milliseconds to judge whose turn it is. The main model has 35 billion parameters but wakes only about 3 billion for each token.",
-   "hook": "Wonder: how do you know, mid-conversation, that someone is about to finish?",
-   "source": {
-    "name": "ComfyUI Wiki",
-    "url": "https://comfyui-wiki.com/en/news/2026-12-14-fish-realtime1-mini"
-   },
-   "edition": "2026-12-15-pm",
-   "order": 14,
-   "id": "2026-12-15-pm-014"
-  },
-  {
-   "topic": "craft",
-   "kind": "idea",
-   "title": "Java 16: stream.toList() has a small difference",
-   "body": "Since Java 16 you can end a stream with .toList() instead of .collect(Collectors.toList()). It's shorter, but not identical. The list from stream.toList() is unmodifiable, so add() throws UnsupportedOperationException. Collectors.toList() makes no promise about mutability, though in practice you get an ArrayList. Both allow nulls; List.of does not.",
-   "q": "What happens if you call add() on the result of stream.toList()?",
-   "a": "It throws UnsupportedOperationException, because the list is unmodifiable.",
-   "edition": "2026-12-15-pm",
-   "order": 13,
-   "id": "2026-12-15-pm-013"
-  },
-  {
-   "topic": "writing",
-   "kind": "story",
-   "title": "The map-seller's blank sheet",
-   "body": "Ibrahim sold maps outside the railway station: districts, rivers, bus routes. At the bottom of the pile he kept one sheet that was entirely blank. A boy asked what place it showed. 'Somewhere nobody has asked me about yet,' said Ibrahim, and sold it to him for a rupee. Years later a young woman stopped at the stall. 'My father gave me this,' she said, unfolding a sheet crowded with lanes, wells and mango trees. 'He says you'll want to see how it turned out.'",
-   "who": "Original",
-   "edition": "2026-12-15-pm",
-   "order": 12,
-   "id": "2026-12-15-pm-012"
-  },
-  {
-   "topic": "space",
-   "kind": "news",
-   "title": "The galaxy with fuel it doesn't use",
-   "body": "Astronomers studied a galaxy seen as it was about 700 million years after the Big Bang. RUBIES-UDS-QG-z7 holds around 16 billion Suns' worth of stars, yet it has already stopped making new ones. The puzzle: a reservoir of cold gas, the raw material for stars, is still there. The team's favoured explanation is an outflow driven by a past active phase of its central black hole.",
-   "hook": "Wonder: what else, besides fuel, does a star need to begin?",
-   "source": {
-    "name": "Universe Today",
-    "url": "https://www.universetoday.com/articles/this-galaxy-has-lots-of-gas-but-refuses-to-form-stars"
-   },
-   "edition": "2026-12-15-pm",
-   "order": 11,
-   "id": "2026-12-15-pm-011"
-  },
-  {
-   "topic": "computing",
-   "kind": "fact",
-   "title": "ELIZA, the program that mostly asked questions",
-   "body": "In 1966 Joseph Weizenbaum of MIT published ELIZA, a program that held typed conversations. Its best-known script, DOCTOR, imitated a therapist by spotting keywords and turning statements back into questions. It had no understanding of the topic. Weizenbaum was struck by how readily people felt understood by it.",
-   "q": "How did ELIZA keep a conversation going?",
-   "a": "It matched keywords and patterns, then rephrased the person's own words, often as a question.",
-   "edition": "2026-12-15-pm",
-   "order": 10,
-   "id": "2026-12-15-pm-010"
-  },
-  {
-   "topic": "wisdom",
-   "kind": "quote",
-   "title": "Keep the kindness, drop the hurt",
-   "body": "To forget a kindness is not good. To forget a wrong the very day it is done: that is good.",
-   "who": "Thirukkural 108 (own rendering)",
-   "hook": "Wonder: whose small kindness comes to mind first?",
-   "edition": "2026-12-15-pm",
-   "order": 9,
-   "id": "2026-12-15-pm-009"
-  },
-  {
-   "topic": "facts",
-   "kind": "fact",
-   "title": "Why Wednesday is Mercury's day twice over",
-   "body": "In Latin, Wednesday was dies Mercurii, Mercury's day, which lives on in French mercredi. In Sanskrit it is Budhavara, and Budha is also the planet Mercury. English swapped in the god Woden, who was matched with Mercury. The planetary week spread across languages, with the planets kept in the same order.",
-   "hook": "Wonder: which planets are hiding in the other six days?",
-   "edition": "2026-12-15-pm",
-   "order": 8,
-   "id": "2026-12-15-pm-008"
-  },
-  {
-   "topic": "history",
-   "kind": "fact",
-   "title": "Tolkappiyam, the grammar that describes a world",
-   "body": "Tolkappiyam is the oldest Tamil grammar that survives; scholars still debate its exact date. It has three books: Ezhuttu on sounds and letters, Sol on words, and Porul on subject matter. The third is the surprise. It sets out how poetry should speak of love, landscape and public life, so a grammar book also becomes a guide to feeling.",
-   "q": "What are the three books of Tolkappiyam?",
-   "a": "Ezhuttu (letters and sounds), Sol (words) and Porul (subject matter).",
-   "edition": "2026-12-15-pm",
-   "order": 7,
-   "id": "2026-12-15-pm-007"
-  },
-  {
-   "topic": "mind",
-   "kind": "idea",
-   "title": "The Stroop effect",
-   "body": "Write the word RED in blue ink and try to name the ink colour. You'll slow down. John Ridley Stroop published this in 1935, and it still works on nearly every fluent reader. Reading has become so automatic that you can't simply switch it off. The stumble is a side effect of a skill you practised for years.",
-   "q": "Why is it hard to name the ink colour of a mismatched colour word?",
-   "a": "Reading is automatic for fluent readers, so the word's meaning competes with the colour you're trying to name.",
-   "edition": "2026-12-15-pm",
-   "order": 6,
-   "id": "2026-12-15-pm-006"
-  },
-  {
-   "topic": "craft",
-   "kind": "idea",
-   "title": "HyperLogLog: count millions with a pinch of memory",
-   "body": "How many unique visitors today? A set of every ID grows with the crowd. HyperLogLog hashes each ID and remembers only the longest runs of leading zeros it has seen. Long runs are rare, so seeing one hints that many different IDs went by. Redis does this in at most 12 KB per counter, with a standard error of about 0.81%.",
-   "q": "Why does a long run of leading zeros suggest many unique items?",
-   "a": "In a random hash, each extra zero is half as likely, so you usually need many distinct items before a long run turns up.",
-   "edition": "2026-12-15-pm",
-   "order": 5,
-   "id": "2026-12-15-pm-005"
-  },
-  {
-   "topic": "chess",
-   "kind": "news",
-   "title": "A national title decided over 200 moves",
-   "body": "Lorenzo Lodici won the 2026 Italian Championship in Spilimbergo, beating defending champion Luca Moroni in the final. After drawn classical games, Lodici won the first rapid game, then held the second to a draw that ran to move 200. It's his second national title. Olga Zimina took the women's title, her fifth, in an Armageddon game.",
-   "hook": "Wonder: what keeps a mind steady on move 180?",
-   "source": {
-    "name": "FIDE",
-    "url": "https://www.fide.com/lorenzo-lodici-and-olga-zimina-claim-2026-italian-chess-championship-titles/"
-   },
-   "edition": "2026-12-15-pm",
-   "order": 4,
-   "id": "2026-12-15-pm-004"
-  },
-  {
-   "topic": "writing",
-   "kind": "poem",
-   "title": "Tuesday night, the bookmark",
-   "body": "I close the book at the part\nwhere the boat has not yet landed.\nLet them drift there till tomorrow,\nlanterns lit, the oars pulled in.\nThe shore will wait.\nIt has nowhere else to be.",
-   "who": "Original",
-   "edition": "2026-12-15-pm",
-   "order": 3,
-   "id": "2026-12-15-pm-003"
-  },
-  {
-   "topic": "ai",
-   "kind": "news",
-   "title": "An AI that goes looking for surprises",
-   "body": "Ai2's AutoDiscovery, an open-source tool on GitHub, hunts through research data for results that nobody expected. It ranks ideas by 'Bayesian surprise', meaning how much a finding would shift what you believed beforehand, and it can explore hundreds of hypotheses. People still do the confirming: researchers checked one of its findings in a separate dataset and in the lab.",
-   "q": "What is 'Bayesian surprise'?",
-   "a": "How much a new result changes your earlier belief. The bigger the shift, the bigger the surprise.",
-   "source": {
-    "name": "The AI Innovator",
-    "url": "https://theaiinnovator.com/microsoft-co-founders-nonprofit-builds-ai-tool-that-finds-what-scientists-might-miss/"
-   },
-   "edition": "2026-12-15-pm",
-   "order": 2,
-   "id": "2026-12-15-pm-002"
-  },
-  {
-   "topic": "adhd",
-   "kind": "tip",
-   "title": "Leave a breadcrumb when you're interrupted",
-   "body": "Someone calls your name mid-task. Before you turn, take five seconds to type or scribble half a line: 'was about to check the null case'. Coming back is hard mostly because the next step has evaporated. The breadcrumb keeps it on the page instead of in your head.",
-   "q": "What should the breadcrumb say?",
-   "a": "The very next step you were about to take, not a summary of the whole task.",
-   "edition": "2026-12-15-pm",
-   "order": 1,
-   "id": "2026-12-15-pm-001"
-  },
-  {
-   "topic": "space",
-   "kind": "news",
-   "title": "The Moon calls on Saturn",
-   "body": "On Thursday evening, 17 December, the Moon stands close to Saturn, high in the south after dark. Sky & Telescope puts the gap at about 6 degrees for North America; from India it will differ a little. Saturn is the steady, pale-yellow point that doesn't twinkle much. No equipment needed, just a minute outdoors.",
-   "hook": "Wonder: the Moon and Saturn look like neighbours, so how would you work out which one is farther?",
-   "source": {
-    "name": "Sky & Telescope",
-    "url": "https://skyandtelescope.org/astronomy-news/this-weeks-sky-at-a-glance-december-11-20/"
-   },
-   "edition": "2026-12-15-pm",
-   "order": 0,
-   "id": "2026-12-15-pm-000"
-  },
-  {
-   "topic": "mind",
-   "kind": "recall",
-   "title": "Quick retrieval: this edition",
-   "body": "Try these without scrolling back:\n1. Which mineral did brucite become in the Venus chamber?\n2. In what year was the moth taped into the Harvard Mark II logbook?\n3. What does 'in medias res' mean?\n4. What does a dead-letter queue do with a message that keeps failing?\n5. Near which town is Kodumanal?",
-   "q": "How tall is Mauna Kea measured from its base on the sea floor?",
-   "a": "About 10,200 metres — taller than Everest.",
-   "edition": "2026-12-15-am",
-   "order": 29,
-   "id": "2026-12-15-am-029"
-  },
-  {
-   "topic": "writing",
-   "kind": "poem",
-   "title": "Haiku: Orion rising",
-   "body": "Over the water tank\nthe hunter climbs, belt first —\nchai cooling slowly",
-   "who": "Original",
-   "edition": "2026-12-15-am",
-   "order": 28,
-   "id": "2026-12-15-am-028"
-  },
-  {
-   "topic": "ai",
-   "kind": "idea",
-   "title": "Ask the agent what would change its mind",
-   "body": "When an agent recommends something — a library, a fix, a design — follow up with: 'What evidence would make you recommend something else?' A good answer names concrete checks (a benchmark, a failing case, a constraint). A vague one tells you the recommendation was more habit than reasoning.",
-   "q": "Why ask an agent what would change its recommendation?",
-   "a": "It reveals whether the choice rests on concrete, checkable evidence or just habit.",
-   "edition": "2026-12-15-am",
-   "order": 27,
-   "id": "2026-12-15-am-027"
-  },
-  {
-   "topic": "wisdom",
-   "kind": "quote",
-   "title": "Firm in thought",
-   "body": "Those who think a thing through will reach what they thought, just as they thought it, if only they stay firm in the thinking.",
-   "who": "Thirukkural 666 (own rendering)",
-   "hook": "Wonder: which one intention deserves your steadiness this week?",
-   "edition": "2026-12-15-am",
-   "order": 26,
-   "id": "2026-12-15-am-026"
-  },
-  {
-   "topic": "chess",
-   "kind": "news",
-   "title": "Wednesday's speed chess double bill",
-   "body": "The Speed Chess Championship continues on Wednesday 16 December. First, Denis Lazavik faces Praggnanandhaa in the opening quarterfinal at 9 a.m. ET (7:30 p.m. IST). Then new world champion Javokhir Sindarov plays Fabiano Caruana in the round of 16 at 12:30 p.m. ET (11 p.m. IST). The finals will be played live in London on 7 February 2027.",
-   "source": {
-    "name": "Chess.com",
-    "url": "https://chess.com/news/view/2026-speed-chess-championship-r16-nihal-niemann"
-   },
-   "edition": "2026-12-15-am",
-   "order": 25,
-   "id": "2026-12-15-am-025"
-  },
-  {
-   "topic": "craft",
-   "kind": "idea",
-   "title": "Lower the DNS TTL before you move",
-   "body": "Every DNS answer comes with a TTL: how many seconds resolvers may cache it. If your record says 86,400 (a day) and you switch servers, some users keep going to the old address for up to a day. The calm migration: lower the TTL to a few minutes a day or two before the move, switch, confirm, then raise it again.",
-   "hook": "Wonder: why must you lower the TTL well before the switch, not at the same moment?",
-   "edition": "2026-12-15-am",
-   "order": 24,
-   "id": "2026-12-15-am-024"
-  },
-  {
-   "topic": "facts",
-   "kind": "fact",
-   "title": "Only the males are peacocks",
-   "body": "Strictly, 'peacock' means the male. The female is a peahen, the chicks are peachicks, and together they're peafowl. India's national bird is the Indian peafowl. The famous 'tail' is actually a train of long upper tail coverts; the real tail feathers underneath are short and help hold the train up.",
-   "q": "What's the right word for peacocks and peahens together?",
-   "a": "Peafowl.",
-   "edition": "2026-12-15-am",
-   "order": 23,
-   "id": "2026-12-15-am-023"
-  },
-  {
-   "topic": "computing",
-   "kind": "fact",
-   "title": "COBOL, a language meant to read like English",
-   "body": "In 1959 a committee of industry and government experts (CODASYL) met to design a common business language; the result was COBOL, with its first specification in 1960. It borrowed heavily from Grace Hopper's FLOW-MATIC and aimed to read almost like English: ADD TAX TO TOTAL. Lots of COBOL still quietly runs payroll and banking systems today.",
-   "q": "Which earlier language strongly influenced COBOL?",
-   "a": "Grace Hopper's FLOW-MATIC.",
-   "edition": "2026-12-15-am",
-   "order": 22,
-   "id": "2026-12-15-am-022"
-  },
-  {
-   "topic": "space",
-   "kind": "fact",
-   "title": "Betelgeuse would swallow Mars",
-   "body": "Betelgeuse, the orange-red star at Orion's shoulder, is a red supergiant hundreds of times wider than the Sun. Put it where the Sun is and its surface would reach beyond the orbit of Mars. Orion climbs the eastern sky in the evenings this month: the reddish bright star is Betelgeuse, and the bluish-white one at the opposite corner is Rigel.",
-   "hook": "Wonder: what would sunrise look like from a planet orbiting Betelgeuse?",
-   "edition": "2026-12-15-am",
-   "order": 21,
-   "id": "2026-12-15-am-021"
-  },
-  {
-   "topic": "writing",
-   "kind": "story",
-   "title": "The letter-writer at the post office",
-   "body": "Velu sat at the post office door with a wooden box and a pen, writing letters for people who asked. Most dictated slowly. One old woman came every month and said only, 'Tell him I am well, and the tamarind tree has fruited.' Every month he wrote it, adding nothing. In March she came smiling with a reply in her hand and asked Velu to read it. It said: 'Then I am well too. Save me some tamarind.'",
-   "who": "Original",
-   "edition": "2026-12-15-am",
-   "order": 20,
-   "id": "2026-12-15-am-020"
-  },
-  {
-   "topic": "mind",
-   "kind": "idea",
-   "title": "Cognitive offloading, with a catch",
-   "body": "Writing things down, setting reminders, using a calendar — psychologists Evan Risko and Sam Gilbert call this cognitive offloading. It frees working memory for the thinking you actually want to do. The catch: once something is safely saved, we tend to remember it less ourselves. So offload logistics freely, and practise recalling the ideas you want to keep.",
-   "q": "What's the trade-off of offloading?",
-   "a": "It frees working memory, but you tend to remember the offloaded information less yourself.",
-   "edition": "2026-12-15-am",
-   "order": 19,
-   "id": "2026-12-15-am-019"
-  },
-  {
-   "topic": "history",
-   "kind": "fact",
-   "title": "Kodumanal, a Sangam-era bead town",
-   "body": "On the banks of the Noyyal river near Erode lies Kodumanal, an ancient craft town excavated since the 1980s. Archaeologists found workshops for beads of carnelian, beryl and quartz, iron-working remains, and potsherds inscribed in Tamil-Brahmi. Sangam poetry mentions 'Kodumanam' as a place famed for its gems.",
-   "hook": "Wonder: how far might a carnelian bead from the Noyyal have travelled?",
-   "edition": "2026-12-15-am",
-   "order": 18,
-   "id": "2026-12-15-am-018"
-  },
-  {
-   "topic": "ai",
-   "kind": "news",
-   "title": "Click: a phone agent that taps for you",
-   "body": "MementoAI released Click on Google Play on 14 December. Rather than only answering questions, it operates apps already installed on the phone — tapping and swiping through them to get a task done. Its release came a day before South Korea's 'AI for All' service begins.",
-   "q": "What makes Click different from a chat assistant?",
-   "a": "It operates the phone's existing apps, tapping and swiping to complete tasks.",
-   "source": {
-    "name": "AI Agent Store daily news, 14 Dec 2026",
-    "url": "https://aiagentstore.ai/ai-agent-news/daily/2026-12-14"
-   },
-   "edition": "2026-12-15-am",
-   "order": 17,
-   "id": "2026-12-15-am-017"
-  },
-  {
-   "topic": "adhd",
-   "kind": "tip",
-   "title": "One small win before the inbox",
-   "body": "Messages pull you into other people's priorities. Before you open email or chat, do one tiny thing of your own — two lines of a draft, one test, one paragraph read. It sets the day's first momentum in your direction, and it's small enough that starting doesn't need willpower.",
-   "hook": "Wonder: what's the smallest thing you could finish before checking anything?",
-   "edition": "2026-12-15-am",
-   "order": 16,
-   "id": "2026-12-15-am-016"
-  },
-  {
-   "topic": "chess",
-   "kind": "idea",
-   "title": "Réti's king chases two hares",
-   "body": "Richard Réti's 1921 study: White king h8, pawn c6; Black king a6, pawn h5; White to move. White's king looks hopelessly far from both pawns, yet it draws by walking diagonally — Kg7, Kf6, Ke5 — heading toward the black pawn and toward supporting its own at the same time. Black can stop one plan only by letting the other succeed.",
-   "q": "How does White's king draw in the Réti study?",
-   "a": "By walking diagonally, threatening to catch Black's pawn and to support its own pawn at once.",
-   "edition": "2026-12-15-am",
-   "order": 15,
-   "id": "2026-12-15-am-015"
   }
  ]
 }
