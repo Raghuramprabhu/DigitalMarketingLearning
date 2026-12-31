@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>A Slice of the Shop: the stock market as a toy town</title>
+<meta name="description" content="Learn the basics of the stock market by walking through a 3D toy town: shares, prices, brokers, risk and US stocks, then a quiz.">
+<meta name="theme-color" content="#ffffff">
+<meta name="color-scheme" content="light">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cpath d='M9 30c-1-6 1-11 3-14h8c2 3 4 8 3 14z' fill='%23f5b41d'/%3E%3Cpath d='M9 24h14v3H9z' fill='%23d4342c'/%3E%3Ccircle cx='16' cy='10' r='7' fill='%23b97a4c'/%3E%3Cpath d='M9 9a7 7 0 0 1 14 0c-4-3-10-3-14 0z' fill='%23241a1c'/%3E%3C/svg%3E">
+<link rel="preload" as="font" type="font/woff2" href="fonts/baloo.woff2" crossorigin>
+<link rel="preload" as="font" type="font/woff2" href="fonts/anek.woff2" crossorigin>
+<link rel="stylesheet" href="town.css?v=1">
+</head>
+<body class="home">
+<main id="stage">
+  <canvas id="view" aria-label="A 3D wooden toy town by the sea"></canvas>
+  <div id="labels"></div>
+  <div id="load" role="status">Setting out the toys…</div>
+  <div id="bar">
+    <button id="map" type="button">Town map</button>
+    <span></span>
+    <button id="snd" type="button" aria-pressed="true">Sound</button>
+    <button id="voi" type="button" aria-pressed="false">Voice</button>
+    <button id="about" type="button">Notes</button>
+  </div>
+</main>
+<section id="panel">
+  <div id="front">
+    <h1>A Slice of the Shop</h1>
+    <p>The stock market, as a town you can walk through. Five places, one idea each, then a quiz across all of them.</p>
+    <p id="nogl" hidden>This page needs 3D graphics (WebGL), and this browser has it switched off. Try Safari or Chrome.</p>
+    <div class="row"><button id="start" class="act main" type="button">Start at the coffee shop</button><button id="toquiz" class="act" type="button">Go to the quiz</button></div>
+    <p id="best"></p>
+  </div>
+  <div id="words">
+    <p id="kick"></p>
+    <p id="cap" aria-live="polite"></p>
+    <div id="ctl"></div>
+    <p id="say" aria-live="polite"></p>
+  </div>
+  <nav id="nav" aria-label="Steps"><button id="back" type="button">Back</button><div id="beads" aria-hidden="true"></div><button id="next" type="button">Next</button></nav>
+</section>
+<dialog id="notes">
+  <form method="dialog"><button>Close</button></form>
+  <h2>Notes</h2>
+  <p>This is a practice town. It isn’t connected to PhonePe Invest or Kuvera, and it isn’t made by them. Nothing here is advice on what to buy. Kannamma Coffee is invented.</p>
+  <h3>Checked on 31 December 2026</h3>
+  <ul>
+    <li>Share.Market was renamed PhonePe Invest on 19 October 2026. <a href="https://www.phonepe.com/press/phonepe-evolves-its-stock-broking-platform-to-phonepe-invest-empowering-investors-with-smart-tools">PhonePe</a></li>
+    <li>Brokerage for delivery: 0.1% or ₹20 per order, whichever is lower, with a ₹2 minimum. Locker (DP) fee when you sell: ₹18.50 for each stock when the sale is above ₹300. <a href="https://www.phonepeinvest.com/charges">PhonePe Invest charges</a></li>
+    <li>The fee beads add securities transaction tax (0.1% on each side), stamp duty (0.015% on buying), exchange and SEBI charges, and 18% GST. Your contract note may differ by a rupee or two.</li>
+    <li>Indian listed shares: 20% tax up to 12 months, 12.5% after that on long-term profit above ₹1.25 lakh a year. The 4% cess is left out here. <a href="https://www.business-standard.com/budget/news/budget-2026-ltcg-tax-rates-unchanged-for-fy27-fm-sitharaman-126020100424_1.html">Business Standard</a></li>
+    <li>About 91% of individual F&amp;O traders lost money over FY25 and FY26. <a href="https://www.sebi.gov.in/sebi_data/attachdocs/aug-2026/1787233506209.pdf">SEBI study, August 2026</a></li>
+    <li>US shares on Kuvera are offered by Spenny Fintech, registered with IFSCA, working with Alpaca. <a href="https://apps.apple.com/si/app/kuvera-by-cred-mf-us-stocks/id1329701793">Kuvera’s App Store page</a>. I couldn’t find a public fee list, or a clear statement of who holds the shares, so check both in the app before sending money.</li>
+    <li>Sending money abroad: up to $250,000 a year, 20% TCS above ₹10 lakh, and US holdings reported in Schedule FA. <a href="https://kuvera.in/blog/invest-in-us-stocks-how-to-buy-us-stocks-during-us-market-hours-from-india/">Kuvera blog</a></li>
+  </ul>
+  <h3>Simplified on purpose</h3>
+  <ul>
+    <li>Real exchanges match orders in microseconds, at every 5 or 10 paise, with thousands of people on each step.</li>
+    <li>The harbour runs on dice, not market history. An average boat gains 11% a year, a storm swings all of them by about 18%, and each boat has its own 38% swing on top. The 100-saver odds use 9% average growth with a 19% spread.</li>
+    <li>The boats’ sizes are invented. Only the shape is like the Nifty 50, with a few heavy companies and many light ones.</li>
+    <li>Bank conversion costs vary. 1% to 1.5% is a common range, not a quote.</li>
+  </ul>
+  <p>Made with three.js (MIT) and N8AO (CC0). Typefaces: Baloo 2 and Anek Latin by Ek Type (OFL). The dolls borrow their shape from Channapatna’s lacquered wooden toys.</p>
+</dialog>
+<script type="module" src="town.js?v=1"></script>
+</body>
+</html>
