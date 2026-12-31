@@ -1,6 +1,338 @@
 {
- "updated": "2026-12-30T17:20:46+00:00",
+ "updated": "2026-12-31T02:21:18+00:00",
  "items": [
+  {
+   "topic": "mind",
+   "kind": "recall",
+   "title": "Quick retrieval: this edition",
+   "body": "Try these from memory before you peek.",
+   "q": "Three from this morning: who did Carlsen beat in the World Blitz final, what does 'Pongal' mean, and in what year did Rome's consuls start taking office on 1 January?",
+   "a": "Ediz Gurel (2.5–0.5); 'boiling over'; 153 BCE.",
+   "edition": "2026-12-31-am",
+   "order": 29,
+   "id": "2026-12-31-am-029"
+  },
+  {
+   "topic": "writing",
+   "kind": "poem",
+   "title": "Thursday, the last evening",
+   "body": "The calendar is down to its cardboard.\nSomeone downstairs is frying something with mustard seeds,\nsomeone is sweeping, someone is laughing at a phone.\nThe year doesn't end with a bell.\nIt ends like this:\na kettle, a broom, a window left open\nso the new one can come in\nwithout having to knock.",
+   "edition": "2026-12-31-am",
+   "order": 28,
+   "id": "2026-12-31-am-028"
+  },
+  {
+   "topic": "ai",
+   "kind": "news",
+   "title": "Roque: one desk for several coding agents",
+   "body": "Roque is a new free desktop app (macOS, Windows and Linux) for running Claude Code, OpenCode and other coding agents side by side while sharing context between them. You can switch to a different agent partway through a task and review the changes in one place.",
+   "source": {
+    "name": "DevHunt Daily, 30 Dec 2026",
+    "url": "https://devhunt.org/news/2026-12-30"
+   },
+   "edition": "2026-12-31-am",
+   "order": 27,
+   "id": "2026-12-31-am-027"
+  },
+  {
+   "topic": "wisdom",
+   "kind": "quote",
+   "title": "Prologue",
+   "body": "What's past is prologue.",
+   "who": "William Shakespeare, The Tempest, Act 2, Scene 1",
+   "edition": "2026-12-31-am",
+   "order": 26,
+   "id": "2026-12-31-am-026"
+  },
+  {
+   "topic": "craft",
+   "kind": "idea",
+   "title": "Hinted handoff: hold the letter for a neighbour",
+   "body": "In Dynamo-style stores like Cassandra, a write goes to several replicas. If one replica is briefly down, a healthy node accepts the write anyway and keeps a 'hint': a note saying this belongs to node C. When C comes back, the hint is delivered and deleted. Like a neighbour holding your parcel while you're out. Hints cover short outages; for long ones, background repair does the catching up.",
+   "edition": "2026-12-31-am",
+   "order": 25,
+   "id": "2026-12-31-am-025"
+  },
+  {
+   "topic": "space",
+   "kind": "fact",
+   "title": "Tonight you finish a 940-million-km lap",
+   "body": "Earth's orbit is about 940 million km around. To get round in a year it travels at roughly 30 km a second: at that speed you'd cover Chennai to Bengaluru in about twelve seconds. When the clock strikes midnight, you'll have ridden the whole lap without feeling a thing.",
+   "q": "Roughly how fast does Earth move around the Sun?",
+   "a": "About 30 km per second (nearly 108,000 km per hour).",
+   "edition": "2026-12-31-am",
+   "order": 24,
+   "id": "2026-12-31-am-024"
+  },
+  {
+   "topic": "chess",
+   "kind": "idea",
+   "title": "Réti's study: chasing two hares at once",
+   "body": "In 1921 Richard Réti composed a study that looks hopeless: White's king on h8 is far from Black's running pawn. The trick is that, on a chessboard, a diagonal walk is as short as a straight one. The king steps toward the pawn and toward its own pawn at the same time, so Black can stop one plan only by allowing the other. It ends in a draw no one expects.",
+   "hook": "Wonder: where in life does one move quietly serve two goals?",
+   "edition": "2026-12-31-am",
+   "order": 23,
+   "id": "2026-12-31-am-023"
+  },
+  {
+   "topic": "adhd",
+   "kind": "tip",
+   "title": "Give the resolution a minimum version",
+   "body": "'Read more' is foggy, and 'an hour a day' collapses the first busy day. Give the goal a tiny floor instead: one page, one push-up, one line in the journal. On a hard day you meet the floor and still count it. On a good day, momentum usually carries you past it. The win is not losing the thread.",
+   "q": "What's a 'minimum version' of a goal?",
+   "a": "A tiny floor (one page, one line) small enough to keep doing even on a hard day.",
+   "edition": "2026-12-31-am",
+   "order": 22,
+   "id": "2026-12-31-am-022"
+  },
+  {
+   "topic": "computing",
+   "kind": "fact",
+   "title": "The oldest recording of computer music, 1951",
+   "body": "In 1951 a BBC team recorded the Ferranti Mark 1 at Manchester University playing 'God Save the King', 'Baa Baa Black Sheep' and a bit of 'In the Mood'. The machine made notes by switching its loudspeaker on and off at the right rates, from routines built on Alan Turing's work. In 2016 researchers corrected the speed of the old disc, and the tunes finally sounded as the machine had played them.",
+   "q": "How did the Ferranti Mark 1 play notes?",
+   "a": "By clicking its loudspeaker on and off at the right frequency for each pitch.",
+   "edition": "2026-12-31-am",
+   "order": 21,
+   "id": "2026-12-31-am-021"
+  },
+  {
+   "topic": "mind",
+   "kind": "fact",
+   "title": "First and last stick best",
+   "body": "Ask people to recall a list of words and they do best with the first few (the primacy effect) and the last few (the recency effect), with the middle sagging. Murdock mapped this 'serial position curve' in 1962. A gentle study trick: when you review, start in a different place each time, so the middle gets its turn at the front.",
+   "hook": "Wonder: in a year of memories, which months will you remember best, the first, the last, or the ones that were different?",
+   "edition": "2026-12-31-am",
+   "order": 20,
+   "id": "2026-12-31-am-020"
+  },
+  {
+   "topic": "writing",
+   "kind": "idea",
+   "title": "Let the reader do the last step",
+   "body": "Subtext lives in the gap between what is said and what is meant. 'Did you eat?' from a mother at midnight is rarely about food. Write the plain line, show one small gesture, and stop. Don't add 'she was worried.' When a reader works out the feeling themselves, it lands harder than any explanation you could give.",
+   "edition": "2026-12-31-am",
+   "order": 19,
+   "id": "2026-12-31-am-019"
+  },
+  {
+   "topic": "history",
+   "kind": "fact",
+   "title": "Howrah Bridge: held together by rivets",
+   "body": "Kolkata's Howrah Bridge, opened to traffic in 1943, is a cantilever bridge across the Hooghly with no pillars in the river. Its steel was joined with rivets rather than nuts and bolts. In 1965 it was renamed Rabindra Setu after Rabindranath Tagore, though nearly everyone still calls it Howrah Bridge.",
+   "q": "What was Howrah Bridge renamed in 1965?",
+   "a": "Rabindra Setu, after Rabindranath Tagore.",
+   "edition": "2026-12-31-am",
+   "order": 18,
+   "id": "2026-12-31-am-018"
+  },
+  {
+   "topic": "ai",
+   "kind": "idea",
+   "title": "Ask for a handoff note before you stop",
+   "body": "A long agent session ends, and tomorrow a fresh session starts with an empty context. Before you stop, ask the agent to write a short handoff note into the repo: what's done, what's half-done, what it tried that didn't work, and the very next step. It costs a minute. Tomorrow's session (or tomorrow's you) starts warm instead of rediscovering everything.",
+   "hook": "Wonder: if an agent forgets everything between sessions, where does its 'experience' actually live?",
+   "edition": "2026-12-31-am",
+   "order": 17,
+   "id": "2026-12-31-am-017"
+  },
+  {
+   "topic": "facts",
+   "kind": "fact",
+   "title": "Why the year starts in January",
+   "body": "Rome's oldest calendar began the year in March, which is why September, October, November and December carry the Latin numbers seven to ten. In 153 BCE, Rome's new consuls began taking office on 1 January, and over time that date became the start of the year. India keeps many other new years too: Ugadi, Puthandu, Vishu, Diwali in some regions.",
+   "q": "Why is 'December' named after ten when it's the twelfth month?",
+   "a": "Rome's early year began in March, making December the tenth month; the start later moved to 1 January (consuls from 153 BCE).",
+   "edition": "2026-12-31-am",
+   "order": 16,
+   "id": "2026-12-31-am-016"
+  },
+  {
+   "topic": "craft",
+   "kind": "idea",
+   "title": "Keyset pagination: 'after this one', not 'skip 10,000'",
+   "body": "OFFSET 10000 LIMIT 20 looks harmless, but the database still has to walk past 10,000 rows to throw them away, and if a row is inserted while someone pages, items shift and get shown twice or skipped. Keyset (cursor) pagination remembers the last item seen instead: WHERE (created_at, id) < (:last_ts, :last_id) ORDER BY created_at DESC, id DESC LIMIT 20. With an index, every page is equally fast. The trade-off: you can say 'next', but not 'jump to page 437'.",
+   "q": "Why does keyset pagination stay fast on deep pages?",
+   "a": "It seeks straight to the last-seen key through an index instead of reading and discarding all the skipped rows like OFFSET does.",
+   "edition": "2026-12-31-am",
+   "order": 15,
+   "id": "2026-12-31-am-015"
+  },
+  {
+   "topic": "space",
+   "kind": "news",
+   "title": "Quadrantids under a thin Moon, then Antares",
+   "body": "The year's first meteor shower, the Quadrantids, is predicted to peak around 03:25 UTC on 4 January (about 9 am in India, so the best Indian viewing is the pre-dawn hours of 4 January), though the exact peak can shift. The Moon will be only a thin waning crescent, leaving the sky mostly dark. The same morning, that crescent sits near the red star Antares, low in the south-east before sunrise. New Moon follows on 7 January.",
+   "source": {
+    "name": "AstroBackyard: January 2027",
+    "url": "https://astrobackyard.com/january-2027-astronomy/"
+   },
+   "edition": "2026-12-31-am",
+   "order": 14,
+   "id": "2026-12-31-am-014"
+  },
+  {
+   "topic": "chess",
+   "kind": "news",
+   "title": "Zhu Jiner wins women's blitz; Bodhana, 11, takes silver",
+   "body": "China's Zhu Jiner won the Women's World Blitz title in Istanbul, beating England's Bodhana Sivanandan 3–1 in the final. Bodhana, just 11, had beaten Lu Miaoyi 2.5–0.5 in the semi-final, becoming the youngest finalist in the event's history, as FIDE put it. Tan Zhongyi and Lu Miaoyi shared bronze.",
+   "hook": "Wonder: what does an 11-year-old see on a blitz board that adults have trained themselves not to?",
+   "source": {
+    "name": "FIDE",
+    "url": "https://www.fide.com/fide-world-blitz-championship-2026-magnus-carlsen-makes-it-ten-as-bodhana-sivanandan-reaches-the-womens-world-blitz-final-at-just-11/"
+   },
+   "edition": "2026-12-31-am",
+   "order": 13,
+   "id": "2026-12-31-am-013"
+  },
+  {
+   "topic": "ai",
+   "kind": "news",
+   "title": "A speech model smaller than a photo",
+   "body": "Kanti Tiny is an open-source English text-to-speech model that weighs about 254 KB, less than a typical phone photo. It is small enough to run on an ESP32-C3, a microcontroller that costs a couple of dollars, and it also runs in a web browser through WebAssembly, so it can speak with no internet connection at all. It drew a lively discussion on Hacker News.",
+   "hook": "Wonder: what does a voice lose, and keep, when it's squeezed into a quarter of a megabyte?",
+   "source": {
+    "name": "DevHunt Daily, 30 Dec 2026",
+    "url": "https://devhunt.org/news/2026-12-30"
+   },
+   "edition": "2026-12-31-am",
+   "order": 12,
+   "id": "2026-12-31-am-012"
+  },
+  {
+   "topic": "writing",
+   "kind": "story",
+   "title": "The woman who reset the station clock",
+   "body": "On the last night of every year, Saroja climbed the stepladder at the small railway station and checked its clock against the radio. It was never more than a minute off. She moved it anyway, a careful nudge, then wiped the glass with her sari's end. The night train came in at 11:52, exactly as the clock said. Nobody on it noticed. That was the point.",
+   "edition": "2026-12-31-am",
+   "order": 11,
+   "id": "2026-12-31-am-011"
+  },
+  {
+   "topic": "computing",
+   "kind": "fact",
+   "title": "The moth in the logbook, 1947",
+   "body": "On 9 September 1947, operators of the Harvard Mark II found a moth stuck in one of its relays. They taped it into the logbook with the note 'First actual case of bug being found.' The joke was that 'bug' already meant a fault: Thomas Edison was using it in the 1870s. Grace Hopper loved telling the story, and the page, moth and all, is kept at the Smithsonian's National Museum of American History.",
+   "q": "Did the 1947 Harvard moth give us the word 'bug'?",
+   "a": "No. Engineers already called faults bugs (Edison used it in the 1870s); the logbook joke was that this was a literal one.",
+   "edition": "2026-12-31-am",
+   "order": 10,
+   "id": "2026-12-31-am-010"
+  },
+  {
+   "topic": "wisdom",
+   "kind": "quote",
+   "title": "Not only reformed",
+   "body": "I feel, my dear Lucilius, that I am being not only reformed, but transformed.",
+   "who": "Seneca, Moral Letters to Lucilius, Letter 6 (tr. Gummere, 1917)",
+   "edition": "2026-12-31-am",
+   "order": 9,
+   "id": "2026-12-31-am-009"
+  },
+  {
+   "topic": "mind",
+   "kind": "fact",
+   "title": "About four, not seven",
+   "body": "George Miller's 1956 paper made 'seven, plus or minus two' famous as the limit of short-term memory. In 2001 Nelson Cowan reviewed the evidence and argued that when people can't rehearse or group items, the real number is closer to three or four chunks. The practical lesson: don't hold a long list in your head. Group it into a few chunks, or put it on paper.",
+   "q": "About how many chunks did Nelson Cowan argue working memory holds?",
+   "a": "Around three to four (not Miller's famous seven plus or minus two).",
+   "edition": "2026-12-31-am",
+   "order": 8,
+   "id": "2026-12-31-am-008"
+  },
+  {
+   "topic": "history",
+   "kind": "fact",
+   "title": "Pongal means 'boiling over'",
+   "body": "In two weeks Tamil Nadu celebrates Pongal, on the first day of the month of Thai, when the Sun moves into Makara (Capricorn), usually 14 or 15 January. The name means 'boiling over'. New rice is cooked with milk and jaggery in a pot until it froths over the rim, and people call out 'Pongalo pongal!': plenty, spilling over, for the year ahead.",
+   "hook": "Wonder: why would a festival celebrate a pot that boils over, the thing every cook usually tries to stop?",
+   "edition": "2026-12-31-am",
+   "order": 7,
+   "id": "2026-12-31-am-007"
+  },
+  {
+   "topic": "adhd",
+   "kind": "tip",
+   "title": "The year in one sentence",
+   "body": "A full year-in-review can feel like homework with no end. Try writing just one sentence about 2026: what it was mostly about, or one thing you're glad happened. One line is easy to start, easy to finish, and still gives the year a shape. If a second sentence wants to come, let it; if not, you're done.",
+   "edition": "2026-12-31-am",
+   "order": 6,
+   "id": "2026-12-31-am-006"
+  },
+  {
+   "topic": "craft",
+   "kind": "idea",
+   "title": "Java 16: Stream.toList()",
+   "body": "Since Java 16 you can end a stream with .toList() instead of .collect(Collectors.toList()). It is shorter, and it says more: the list you get back is unmodifiable, so add() throws. Collectors.toList() makes no promise either way (in practice you get an ArrayList), which is how code quietly comes to depend on mutating it. Both happily hold nulls.",
+   "q": "What happens if you call add() on the list returned by stream.toList()?",
+   "a": "It throws UnsupportedOperationException: the list is unmodifiable.",
+   "edition": "2026-12-31-am",
+   "order": 5,
+   "id": "2026-12-31-am-005"
+  },
+  {
+   "topic": "space",
+   "kind": "news",
+   "title": "2027's closest full moon comes on 22 January",
+   "body": "The first full moon of 2027, often called the Wolf Moon, falls on 22 January at 12:17 UTC (5:47 pm in India). It is a supermoon, the year's closest full moon, with the Moon about 357,600 km from Earth's centre; perigee comes roughly fourteen and a half hours before the full phase. Star Walk notes it is the first of two full supermoons in 2027.",
+   "q": "What makes the 22 January 2027 full moon a 'supermoon'?",
+   "a": "It's full close to perigee, the nearest point of the Moon's orbit (about 357,600 km away), so it looks slightly larger and brighter.",
+   "source": {
+    "name": "Star Walk",
+    "url": "https://starwalk.space/news/full-moon-january"
+   },
+   "edition": "2026-12-31-am",
+   "order": 4,
+   "id": "2026-12-31-am-004"
+  },
+  {
+   "topic": "ai",
+   "kind": "news",
+   "title": "RAGFlow reaches 1.0",
+   "body": "RAGFlow, InfiniFlow's open-source engine for retrieval-augmented generation (letting a model look things up in your own documents before it answers), has released version 1.0.0. The release adds agent-style RAG modes, can pull in whole websites by reading their sitemaps, and connects to Google BigQuery. It was among the day's trending projects on GitHub.",
+   "hook": "Wonder: when a model 'looks something up', who decides which paragraph it gets to read?",
+   "source": {
+    "name": "DevHunt Daily, 30 Dec 2026",
+    "url": "https://devhunt.org/news/2026-12-30"
+   },
+   "edition": "2026-12-31-am",
+   "order": 3,
+   "id": "2026-12-31-am-003"
+  },
+  {
+   "topic": "facts",
+   "kind": "fact",
+   "title": "Hogmanay: a word nobody can quite trace",
+   "body": "In Scotland the last day of the year is Hogmanay. The word has been in Scots since at least the 1600s, but where it came from is still unsettled. The favourite guess is an old Northern French word for a New Year's gift or the call that asked for one; others point elsewhere. A word everyone shouts once a year, and no one can quite explain.",
+   "hook": "Wonder: how many everyday words have origins that dictionaries simply mark 'uncertain'?",
+   "edition": "2026-12-31-am",
+   "order": 2,
+   "id": "2026-12-31-am-002"
+  },
+  {
+   "topic": "chess",
+   "kind": "news",
+   "title": "Carlsen wins his tenth World Blitz title",
+   "body": "The World Blitz Championship in Istanbul ended on 30 December with Magnus Carlsen taking the title for a tenth time, and a fifth year running. After a 19-round Swiss, the top four played a short knockout. Carlsen drew four games with Yu Yangyi in the semi-final and won the Armageddon decider, then beat Türkiye's 18-year-old Ediz Gurel 2.5–0.5 in the final. Gurel had reached it by beating Swiss leader Hans Niemann 2.5–0.5.",
+   "q": "How many World Blitz titles has Magnus Carlsen now won?",
+   "a": "Ten (the 2026 title in Istanbul was his fifth in a row).",
+   "source": {
+    "name": "FIDE",
+    "url": "https://www.fide.com/fide-world-blitz-championship-2026-magnus-carlsen-makes-it-ten-as-bodhana-sivanandan-reaches-the-womens-world-blitz-final-at-just-11/"
+   },
+   "edition": "2026-12-31-am",
+   "order": 1,
+   "id": "2026-12-31-am-001"
+  },
+  {
+   "topic": "writing",
+   "kind": "poem",
+   "title": "Haiku: the year's last morning",
+   "body": "last dawn of the year —\nthe same crow, the same wire,\nas if nothing ends",
+   "edition": "2026-12-31-am",
+   "order": 0,
+   "id": "2026-12-31-am-000"
+  },
   {
    "topic": "mind",
    "kind": "recall",
@@ -9856,351 +10188,6 @@
    "edition": "2026-12-16-pm",
    "order": 14,
    "id": "2026-12-16-pm-014"
-  },
-  {
-   "topic": "chess",
-   "kind": "idea",
-   "title": "The Vancura: defend from the side",
-   "body": "White has a rook on a8 and a pawn on a6. Black's king waits on g7, and the black rook sits on f6, attacking the pawn from the side. White's rook is stuck guarding it. If White's king walks over to protect the pawn and free the rook, Black gives checks from the side, along the ranks, then returns to the sixth rank when the king steps away. It's a draw. Josef Vancura published the idea in the 1920s.",
-   "q": "In the Vancura position, from which direction does the defending rook attack the pawn?",
-   "a": "From the side, along the pawn's rank.",
-   "edition": "2026-12-16-pm",
-   "order": 13,
-   "id": "2026-12-16-pm-013"
-  },
-  {
-   "topic": "ai",
-   "kind": "news",
-   "title": "How much memory does that model need?",
-   "body": "Sebastian Raschka has given his free LLM Memory Calculator a fresh look. Pick an open-weight model and it shows how much memory it uses, now with a diagram of the model's architecture alongside. The first step is simple enough to do in your head: parameters times bytes per parameter. Seven billion parameters at two bytes each is about 14 GB, before you add working memory for the conversation.",
-   "source": {
-    "name": "dentro.de/ai",
-    "url": "https://dentro.de/ai/news/"
-   },
-   "q": "Roughly how much memory do 7 billion parameters need at 2 bytes each?",
-   "a": "About 14 GB, for the weights alone.",
-   "edition": "2026-12-16-pm",
-   "order": 12,
-   "id": "2026-12-16-pm-012"
-  },
-  {
-   "topic": "wisdom",
-   "kind": "quote",
-   "title": "The right moment",
-   "body": "A help given at the right time may be small in itself, yet it is larger than the world.",
-   "who": "Thirukkural 102 (our rendering)",
-   "hook": "Wonder: whose small, well-timed help do you still remember?",
-   "edition": "2026-12-16-pm",
-   "order": 11,
-   "id": "2026-12-16-pm-011"
-  },
-  {
-   "topic": "space",
-   "kind": "fact",
-   "title": "Uranus rolls along on its side",
-   "body": "Most planets spin a little like tilted tops. Uranus is tipped by about 98 degrees, so it nearly lies on its side as it goes round the Sun. One orbit takes about 84 years, so each pole gets roughly 42 years of sunlight followed by 42 years of night. A giant collision long ago is the leading explanation, though it isn't settled.",
-   "q": "Why does a pole on Uranus get about 42 years of daylight?",
-   "a": "The planet is tipped about 98° and takes 84 years to orbit, so each pole faces the Sun for half of that.",
-   "edition": "2026-12-16-pm",
-   "order": 10,
-   "id": "2026-12-16-pm-010"
-  },
-  {
-   "topic": "adhd",
-   "kind": "tip",
-   "title": "Keep it where you'd look first",
-   "body": "When you finally find a lost thing, don't put it back in its 'proper' place. Ask where you looked for it first, and make that its new home. Your first guess shows where your mind already files it. That way the system fits your memory, and your memory doesn't have to learn the system.",
-   "hook": "Wonder: where do you always look first for your keys?",
-   "edition": "2026-12-16-pm",
-   "order": 9,
-   "id": "2026-12-16-pm-009"
-  },
-  {
-   "topic": "computing",
-   "kind": "fact",
-   "title": "The pipe, a garden hose for programs",
-   "body": "In a 1964 note, Doug McIlroy wished that programs could be joined like lengths of garden hose, screwing in another piece when the data needed a new kind of massage. In 1973 Ken Thompson added pipes to Unix, by most accounts in a single night. The small | character has been joining little tools into bigger ones ever since.",
-   "hook": "Wonder: which two tools in your day are waiting for a pipe between them?",
-   "edition": "2026-12-16-pm",
-   "order": 8,
-   "id": "2026-12-16-pm-008"
-  },
-  {
-   "topic": "facts",
-   "kind": "fact",
-   "title": "'Catamaran' is a Tamil word",
-   "body": "It comes from kattumaram: kattu, 'to tie', and maram, 'wood'. The original was a simple craft of logs lashed together, used by fishers on the Coromandel coast. English speakers later stretched the word to cover boats with two hulls, which is what it usually means now.",
-   "q": "What does 'kattumaram' literally mean?",
-   "a": "Tied wood.",
-   "edition": "2026-12-16-pm",
-   "order": 7,
-   "id": "2026-12-16-pm-007"
-  },
-  {
-   "topic": "mind",
-   "kind": "idea",
-   "title": "Beanbags and the gift of variety",
-   "body": "In a 1978 study, Kerr and Booth had children toss beanbags at a target. One group practised only at the distance they would be tested on. The other practised at a nearer and a farther distance, but never at the test distance. The varied group did better on the test. Later studies have been mixed, so it's no law, but the idea is useful: a little variety can teach the rule, not just the one case.",
-   "hook": "Wonder: what could you practise from slightly too near and slightly too far?",
-   "edition": "2026-12-16-pm",
-   "order": 6,
-   "id": "2026-12-16-pm-006"
-  },
-  {
-   "topic": "history",
-   "kind": "fact",
-   "title": "A Tamil book printed in 1578",
-   "body": "Thambiran Vanakkam was printed at Kollam in October 1578. It was a 16-page Christian prayer book, translated into Tamil by the Portuguese Jesuit Henrique Henriques. It is generally counted as the first book printed in an Indian script. Metal type had to be made for letters that had mostly lived on palm leaves until then.",
-   "q": "Which language was the first book printed in an Indian script?",
-   "a": "Tamil: Thambiran Vanakkam, printed at Kollam in 1578.",
-   "edition": "2026-12-16-pm",
-   "order": 5,
-   "id": "2026-12-16-pm-005"
-  },
-  {
-   "topic": "ai",
-   "kind": "news",
-   "title": "Lyria 4 plans the song before it plays",
-   "body": "Google DeepMind released Lyria 4, a music model, on 15 December. It works out a song's structure first and then generates tracks of up to five minutes. You can hum a melody or upload one part, then change a single section or instrument without redoing the rest. Every track carries a SynthID watermark that marks it as AI-made.",
-   "source": {
-    "name": "dentro.de/ai",
-    "url": "https://dentro.de/ai/news/"
-   },
-   "hook": "Wonder: if you could only hum one line to it, which tune would you choose?",
-   "edition": "2026-12-16-pm",
-   "order": 4,
-   "id": "2026-12-16-pm-004"
-  },
-  {
-   "topic": "chess",
-   "kind": "news",
-   "title": "Two leaders at the National Junior in Kolkata",
-   "body": "After seven rounds of India's National Junior Championship, GM Ilamparthi A R and Paras Dilip Bhoir shared the Open lead on 6 out of 7. Both won in round seven, and they were paired to meet in round eight on 16 December. The girls' event had a three-way tie, also on 6: Cera Dagariya, Shubhi Gupta and Sneha Halder.",
-   "source": {
-    "name": "ChessBase India",
-    "url": "https://chessbase.in/news/national-junior-championship-2026-round-7-report"
-   },
-   "hook": "Wonder: would you play differently against the one person level with you?",
-   "edition": "2026-12-16-pm",
-   "order": 3,
-   "id": "2026-12-16-pm-003"
-  },
-  {
-   "topic": "writing",
-   "kind": "poem",
-   "title": "Wednesday night, the spare blanket",
-   "body": "The spare blanket comes down from the loft\nstill folded the way last year left it.\nSomeone shakes it once,\nand a whole December\nopens across the bed.",
-   "who": "Original",
-   "edition": "2026-12-16-pm",
-   "order": 2,
-   "id": "2026-12-16-pm-002"
-  },
-  {
-   "topic": "craft",
-   "kind": "idea",
-   "title": "Java: 2.0 and 2.00 are not equal",
-   "body": "new BigDecimal(\"2.0\").equals(new BigDecimal(\"2.00\")) is false. BigDecimal remembers its scale, the number of digits after the point, and equals checks that too. compareTo looks only at the value, so it returns 0. That leads to a nice oddity: put both in a HashSet and you get two entries, but a TreeSet keeps just one.",
-   "q": "How do you check that two BigDecimals have the same numeric value?",
-   "a": "Use a.compareTo(b) == 0, because equals also compares scale.",
-   "edition": "2026-12-16-pm",
-   "order": 1,
-   "id": "2026-12-16-pm-001"
-  },
-  {
-   "topic": "space",
-   "kind": "news",
-   "title": "A building block turns up in Titan's haze",
-   "body": "Astronomers using the ALMA telescopes have made the first definite detection of methanimine (CH2NH) on Saturn's moon Titan. It's a small molecule, linked to glycine and to adenine, one of the letters of DNA. There is very little of it: roughly 0.1 to 1 part per billion in Titan's upper haze. The first hint came in data from December 2024 and January 2025, and later observations added two more matching signals. Cassini had seen a possible trace years ago but couldn't be sure.",
-   "source": {
-    "name": "Sci.News",
-    "url": "https://www.sci.news/astronomy/alma-methanimine-titan-15265.html"
-   },
-   "hook": "Wonder: how do you recognise one molecule in a billion from across the solar system?",
-   "edition": "2026-12-16-pm",
-   "order": 0,
-   "id": "2026-12-16-pm-000"
-  },
-  {
-   "topic": "mind",
-   "kind": "recall",
-   "title": "Quick retrieval: this edition",
-   "body": "Try these without scrolling back:\n1. What did Parker Solar Probe notice about the direction of Venus's whistler waves?\n2. What does windowFixed(2) do with five elements?\n3. How many verses does the Thiruppavai have?\n4. Which piece did Saavedra promote to?\n5. Which number is TeX's version creeping towards?",
-   "q": "Why does a December full Moon climb so high?",
-   "a": "It sits opposite the low winter Sun, so it follows the Sun's high summer path.",
-   "edition": "2026-12-16-am",
-   "order": 30,
-   "id": "2026-12-16-am-030"
-  },
-  {
-   "topic": "writing",
-   "kind": "poem",
-   "title": "Haiku: Margazhi",
-   "body": "Before the first bus,\nrice flour falls from her fingers —\nthe street wakes in loops",
-   "who": "Original",
-   "edition": "2026-12-16-am",
-   "order": 29,
-   "id": "2026-12-16-am-029"
-  },
-  {
-   "topic": "ai",
-   "kind": "idea",
-   "title": "Ask for the commit message first",
-   "body": "Before the agent writes any code, ask for the commit message it expects to end up with: one line for what changes and two for why. If the message needs the word 'and' three times, the task is really three tasks. At the end, compare the message with the diff. Anything in the diff that the message doesn't explain deserves a question.",
-   "q": "What does a commit message full of 'and' tell you?",
-   "a": "The task is probably several tasks and should be split.",
-   "edition": "2026-12-16-am",
-   "order": 28,
-   "id": "2026-12-16-am-028"
-  },
-  {
-   "topic": "facts",
-   "kind": "fact",
-   "title": "The dandelion is a lion's tooth",
-   "body": "'Dandelion' comes from the French dent de lion, 'lion's tooth', after the jagged edges of its leaves. Each yellow head is really a crowd of tiny flowers, and each one can make a seed with its own parachute. Modern French mostly uses another name, pissenlit.",
-   "hook": "Wonder: which other plant names are hiding an animal?",
-   "edition": "2026-12-16-am",
-   "order": 27,
-   "id": "2026-12-16-am-027"
-  },
-  {
-   "topic": "chess",
-   "kind": "idea",
-   "title": "Saavedra's rook",
-   "body": "In 1895 a Glasgow newspaper printed an endgame that was thought to be a draw. White had only a king and a pawn about to promote, against a king and rook. If the pawn became a queen, Black had a trick that forced stalemate. Then Fernando Saavedra, a Spanish priest living in Glasgow, saw another way: promote to a rook. There's no stalemate, and White wins.",
-   "q": "Why is a rook better than a queen here?",
-   "a": "A queen lets Black force stalemate. A rook avoids that and still wins.",
-   "edition": "2026-12-16-am",
-   "order": 26,
-   "id": "2026-12-16-am-026"
-  },
-  {
-   "topic": "craft",
-   "kind": "idea",
-   "title": "Copy-on-write: readers never wait",
-   "body": "With Java's CopyOnWriteArrayList, every change makes a fresh copy of the underlying array and then swaps it in. Readers need no lock, and an iterator keeps seeing the list as it was when the loop began, so there's no ConcurrentModificationException. Writes are costly, though. It suits lists that are read often and rarely changed, such as event listeners.",
-   "q": "When is CopyOnWriteArrayList a poor choice?",
-   "a": "When writes are frequent or the list is large, because each write copies the whole array.",
-   "edition": "2026-12-16-am",
-   "order": 25,
-   "id": "2026-12-16-am-025"
-  },
-  {
-   "topic": "wisdom",
-   "kind": "quote",
-   "title": "Don't let 'difficult' decide",
-   "body": "Do not lose heart by saying 'this is too hard'. Steady effort brings its own greatness.",
-   "who": "Thirukkural 611 (own rendering)",
-   "hook": "Wonder: what would you try this week if 'hard' simply meant 'slow'?",
-   "edition": "2026-12-16-am",
-   "order": 24,
-   "id": "2026-12-16-am-024"
-  },
-  {
-   "topic": "space",
-   "kind": "news",
-   "title": "Ninety hours inside a pretend Enceladus",
-   "body": "How might carbon-rich molecules change the seabed of Saturn's moon Enceladus? At the Diamond Light Source in the UK, researchers sealed imitation asteroid rock in a sapphire tube about 0.6 mm wide, squeezed it to 108 bars and heated it to 150 °C. X-rays took a reading every 15 minutes for 90 hours. The organics sped up the breakdown of some minerals, so they may help shape the rock as well as sit in it.",
-   "hook": "Wonder: how small could you make a model ocean and still learn from it?",
-   "source": {
-    "name": "Universe Today",
-    "url": "https://www.universetoday.com/articles/carbon-rich-molecules-write-the-rules-of-enceladuss-ocean-floor"
-   },
-   "edition": "2026-12-16-am",
-   "order": 23,
-   "id": "2026-12-16-am-023"
-  },
-  {
-   "topic": "computing",
-   "kind": "fact",
-   "title": "TeX's version number is creeping up on pi",
-   "body": "Donald Knuth began TeX in the late 1970s because he was unhappy with how the new proofs of his own books looked. Since version 3, each update has added one more digit of pi: 3.1, 3.14, 3.141 and so on. Its sister program, Metafont, is approaching e. It's a joke with a point: the software is meant to settle down, not keep growing.",
-   "q": "What does a version number that approaches pi say about TeX?",
-   "a": "That it's converging. Each change is smaller, and the design is meant to stay stable.",
-   "edition": "2026-12-16-am",
-   "order": 22,
-   "id": "2026-12-16-am-022"
-  },
-  {
-   "topic": "writing",
-   "kind": "idea",
-   "title": "Give the scene a clock nobody mentions",
-   "body": "A kettle coming to the boil, a candle getting shorter, a train due at six: each one lets time press on a scene without anyone saying 'hurry'. Mention it once near the start, once in the middle, and let it finish at the end. The reader feels the minutes pass, and your characters can go on talking about something else.",
-   "hook": "Wonder: what's the quietest clock in the room you're in now?",
-   "edition": "2026-12-16-am",
-   "order": 21,
-   "id": "2026-12-16-am-021"
-  },
-  {
-   "topic": "ai",
-   "kind": "news",
-   "title": "Netflix gives its agents a room with a doorman",
-   "body": "Netflix engineers built a sandbox for AI agents that lets developers keep the tools and models they like. On Linux it uses bubblewrap and on macOS it uses seatbelt, so each agent gets its own closed-off files, processes and network. A proxy checks what goes in and out, and a central server hands out the rules.",
-   "q": "Why put the limits around the agent instead of inside its prompt?",
-   "a": "The walls hold whatever the model decides, and the same rules can cover any agent tool.",
-   "source": {
-    "name": "RIO Rundown",
-    "url": "https://riorundown.substack.com/p/ai-news-dec-15-2026-agent-safety"
-   },
-   "edition": "2026-12-16-am",
-   "order": 20,
-   "id": "2026-12-16-am-020"
-  },
-  {
-   "topic": "history",
-   "kind": "fact",
-   "title": "Rani ki Vav, a temple turned upside down",
-   "body": "At Patan in Gujarat, Queen Udayamati's 11th-century stepwell goes down into the earth through seven levels of carved stone, with more than 500 main sculptures on the way. Silt from the Saraswati river later filled it, which helped to keep the carvings sharp. UNESCO, which listed it in 2014, describes it as an inverted temple that honours the sanctity of water.",
-   "hook": "Wonder: how would a building feel if its holiest point were at the bottom?",
-   "edition": "2026-12-16-am",
-   "order": 19,
-   "id": "2026-12-16-am-019"
-  },
-  {
-   "topic": "mind",
-   "kind": "idea",
-   "title": "The goal-gradient effect",
-   "body": "We tend to speed up as the finish gets closer. In a 2006 study, café customers bought coffee more often as their stamp card filled up. A 12-stamp card with two stamps already on it also beat a blank 10-stamp card, though both needed ten coffees. So start your checklist with something you've already done.",
-   "q": "Why did the 12-stamp card work better, with the same ten coffees to buy?",
-   "a": "Two stamps were already there, so people felt they had started and were nearer the goal.",
-   "edition": "2026-12-16-am",
-   "order": 18,
-   "id": "2026-12-16-am-018"
-  },
-  {
-   "topic": "facts",
-   "kind": "news",
-   "title": "An early dolphin cousin that probably couldn't echolocate",
-   "body": "Researchers have described Olympicetus kahurangi, an early toothed whale from New Zealand that lived about 30 to 26 million years ago. Scans of its inner ear suggest it heard little or no ultrasound, so it probably didn't find its way by echoes as dolphins do now. That supports the idea that high-frequency hearing evolved twice among early toothed whales.",
-   "q": "Which part of the fossil hinted at how it heard?",
-   "a": "The cochlea in its inner ear, studied with micro-CT scans.",
-   "source": {
-    "name": "Sci.News",
-    "url": "https://www.sci.news/paleontology/olympicetus-kahurangi-15262.html"
-   },
-   "edition": "2026-12-16-am",
-   "order": 17,
-   "id": "2026-12-16-am-017"
-  },
-  {
-   "topic": "adhd",
-   "kind": "tip",
-   "title": "Write a break menu while you're calm",
-   "body": "A tired brain picks whatever is closest, and that's usually the phone. So choose earlier. Write a short menu of breaks you really like: two starters of two minutes (stretch, water), two mains of fifteen (a walk, one chess puzzle). Stick it near your desk. When you need a break, you only have to point.",
-   "hook": "Wonder: which break leaves you with more energy than you started with?",
-   "edition": "2026-12-16-am",
-   "order": 16,
-   "id": "2026-12-16-am-016"
-  },
-  {
-   "topic": "craft",
-   "kind": "idea",
-   "title": "Java 24: gatherers, your own middle step for streams",
-   "body": "Streams always let you write your own ending, a Collector. Since Java 24 you can write your own middle step too, a Gatherer. Some come ready-made: Stream.of(1,2,3,4,5).gather(Gatherers.windowFixed(2)).toList() gives [[1, 2], [3, 4], [5]]. There's also windowSliding, scan, fold and mapConcurrent.",
-   "q": "What does windowFixed(2) do with a leftover fifth element?",
-   "a": "It puts it in a final, smaller window: [5].",
-   "edition": "2026-12-16-am",
-   "order": 15,
-   "id": "2026-12-16-am-015"
   }
  ]
 }
