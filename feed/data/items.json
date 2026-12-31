@@ -1,6 +1,347 @@
 {
- "updated": "2026-12-31T02:21:18+00:00",
+ "updated": "2026-12-31T17:14:16+00:00",
  "items": [
+  {
+   "topic": "mind",
+   "kind": "recall",
+   "title": "Quick retrieval: this edition",
+   "body": "Try these from memory before you peek.",
+   "q": "Three from tonight: by what score did Torch beat Stockfish, which island reaches midnight first, and what does 'auld lang syne' mean?",
+   "a": "257.5–242.5; Kiritimati (UTC+14); 'old long since', for old times' sake.",
+   "edition": "2026-12-31-pm",
+   "order": 29,
+   "id": "2026-12-31-pm-029"
+  },
+  {
+   "topic": "writing",
+   "kind": "poem",
+   "title": "Thursday night, the hinge",
+   "body": "Not a door, a hinge.\nThe year doesn't open,\nit turns, a little,\nthe way a sleeping child turns,\nand the house goes on breathing.\nI rinse two cups.\nI leave one light on\nin case tomorrow\nwants to find its way in.",
+   "edition": "2026-12-31-pm",
+   "order": 28,
+   "id": "2026-12-31-pm-028"
+  },
+  {
+   "topic": "facts",
+   "kind": "fact",
+   "title": "Twelve grapes, twelve chimes",
+   "body": "In Spain, many people eat twelve grapes at midnight on New Year's Eve, one on each stroke of the clock, for luck in each month of the coming year. The best-known chimes are from the clock on Madrid's Puerta del Sol, broadcast across the country. The custom has been popular for well over a century, and keeping up with the chimes is half the fun.",
+   "hook": "Wonder: why do so many cultures tie the new year to counting out loud?",
+   "edition": "2026-12-31-pm",
+   "order": 27,
+   "id": "2026-12-31-pm-027"
+  },
+  {
+   "topic": "chess",
+   "kind": "news",
+   "title": "2027's variant championships: one a month",
+   "body": "Chess.com's 2027 Community Championships will run twelve events, a different variant each month, with $37,500 in prizes. It opens with Puzzles on 11–15 January, then moves through 3-Check, Atomic, Bughouse, Duck chess and more, ending with Fog of War in December. More than 18,000 members played in the 2026 series, and it's open to everyone.",
+   "hook": "Wonder: which chess variant would most change how you see the ordinary game?",
+   "source": {
+    "name": "Chess.com",
+    "url": "https://www.chess.com/news/view/announcing-chesscom-community-championships-2027"
+   },
+   "edition": "2026-12-31-pm",
+   "order": 26,
+   "id": "2026-12-31-pm-026"
+  },
+  {
+   "topic": "craft",
+   "kind": "tip",
+   "title": "Schedule jobs in UTC, not local time",
+   "body": "In places with daylight saving, 1:30 a.m. happens twice on the night clocks go back and not at all on the night they go forward. A job scheduled then can run twice or be skipped. Store and schedule times in UTC, convert only for display, and make jobs safe to run twice anyway. India has no daylight saving, but your servers and users may well be elsewhere.",
+   "q": "Why can a 1:30 a.m. local-time job run twice or not at all?",
+   "a": "When clocks fall back 1:30 happens twice; when they spring forward it's skipped. Scheduling in UTC avoids both.",
+   "edition": "2026-12-31-pm",
+   "order": 25,
+   "id": "2026-12-31-pm-025"
+  },
+  {
+   "topic": "wisdom",
+   "kind": "quote",
+   "title": "Firm in the resolving",
+   "body": "What they resolve, they reach, just as they resolved it, if only they stay firm in the resolving.",
+   "who": "Thirukkural 666 (own rendering), chapter on firmness in action",
+   "edition": "2026-12-31-pm",
+   "order": 24,
+   "id": "2026-12-31-pm-024"
+  },
+  {
+   "topic": "writing",
+   "kind": "story",
+   "title": "The ferryman's last crossing",
+   "body": "Every New Year's Eve, Mani ran one more ferry than the timetable said. 'Someone always misses the 11:30,' he told his nephew, 'running, waving, holding a cake.' Most years it was exactly that: a breathless woman, a man with flowers, once a whole family with a sleeping baby. They crossed slowly, nobody talking much. On the far bank, the passengers stepped off into the new year, and Mani poured himself tea from the flask and drifted, for a minute, in the middle of the river, belonging to neither year at all.",
+   "edition": "2026-12-31-pm",
+   "order": 23,
+   "id": "2026-12-31-pm-023"
+  },
+  {
+   "topic": "space",
+   "kind": "news",
+   "title": "Sunlight turns Titan's icy clouds into chemistry sets",
+   "body": "A University of Hawaii team, publishing in Science Advances, shone ultraviolet light on benzene ice like that in the clouds over Titan's south pole. The ice turned into larger ring-shaped molecules such as naphthalene and biphenyl, while lighter molecules escaped as gas. It suggests Titan's clouds are quietly building organic compounds. NASA's Dragonfly rotorcraft is due to launch in July 2028 and reach Titan around 2034.",
+   "q": "What did UV light do to benzene ice in the Titan lab experiment?",
+   "a": "It made larger ring molecules such as naphthalene and biphenyl, while lighter molecules escaped as gas.",
+   "source": {
+    "name": "Universe Today, 31 Dec 2026",
+    "url": "https://www.universetoday.com/articles/uv-light-turns-titans-icy-clouds-into-organic-factories"
+   },
+   "edition": "2026-12-31-pm",
+   "order": 22,
+   "id": "2026-12-31-pm-022"
+  },
+  {
+   "topic": "ai",
+   "kind": "news",
+   "title": "Qwen Image 3.5 makes and edits in one model",
+   "body": "Alibaba's Qwen Image 3.5, released 30 December, handles both creating pictures from text and editing existing ones. It can take up to ten reference images, render text in several languages inside the picture, and produce transparent backgrounds directly, which matters if you want a sticker or logo rather than a rectangle. Output goes up to 2048 × 2048 pixels.",
+   "hook": "Wonder: why would a transparent background be hard for a model that thinks in whole pictures?",
+   "source": {
+    "name": "LLM Gateway",
+    "url": "https://llmgateway.io/models/qwen-image-3.5"
+   },
+   "edition": "2026-12-31-pm",
+   "order": 21,
+   "id": "2026-12-31-pm-021"
+  },
+  {
+   "topic": "mind",
+   "kind": "idea",
+   "title": "Savouring: notice it on purpose",
+   "body": "Psychologist Fred Bryant has studied 'savouring', the habit of deliberately noticing and staying with good moments: pausing over the first sip, telling someone about a small pleasure, or saying 'this is nice' out loud. His work suggests that people who savour more tend to report more enjoyment from the same events. The moment doesn't change; your attention does.",
+   "hook": "Wonder: what small thing tonight is worth five extra seconds of noticing?",
+   "edition": "2026-12-31-pm",
+   "order": 20,
+   "id": "2026-12-31-pm-020"
+  },
+  {
+   "topic": "adhd",
+   "kind": "tip",
+   "title": "Pick your restart day now",
+   "body": "Habits break; that's ordinary. The trouble is the story that follows: 'I missed two days, so it's over.' Choose a standing restart day in advance, every Monday or the first of each month, and write it next to the habit. A miss then means 'see you Monday', not 'I failed'.",
+   "q": "What's the point of choosing a restart day in advance?",
+   "a": "A missed day turns into 'resume on the restart day' instead of 'it's over'.",
+   "edition": "2026-12-31-pm",
+   "order": 19,
+   "id": "2026-12-31-pm-019"
+  },
+  {
+   "topic": "computing",
+   "kind": "fact",
+   "title": "Y2K: two missing digits",
+   "body": "Early computers stored years as two digits, '72' instead of '1972', because memory was precious. As 2000 approached, '00' risked being read as 1900. Programmers worldwide spent years checking and fixing old code, and when midnight came on 1 January 2000, very little went wrong. It's a rare tale where the quiet result is the proof the work succeeded.",
+   "hook": "Wonder: how do you get credit for a problem that never happened?",
+   "edition": "2026-12-31-pm",
+   "order": 18,
+   "id": "2026-12-31-pm-018"
+  },
+  {
+   "topic": "history",
+   "kind": "fact",
+   "title": "The Big Temple does cast a shadow",
+   "body": "A popular story says the tower of Thanjavur's Brihadeeswarar temple, about 66 metres tall and built under Rajaraja Chola around 1010 CE, casts no shadow at noon. It does: on any sunny day you can watch its shadow move across the courtyard. The real marvel needs no myth. A tower of granite that tall was raised more than a thousand years ago, in a region with no granite quarries close by.",
+   "q": "Does the Brihadeeswarar temple's tower cast a shadow at noon?",
+   "a": "Yes. The 'no shadow' story is a myth; the tower's shadow is visible on the courtyard.",
+   "edition": "2026-12-31-pm",
+   "order": 17,
+   "id": "2026-12-31-pm-017"
+  },
+  {
+   "topic": "chess",
+   "kind": "news",
+   "title": "Firouzja wins the year's last Titled Tuesday",
+   "body": "Alireza Firouzja scored 10/11 to win the 29 December Titled Tuesday outright, his fourth win of the weekly event in 2026. Vladimir Fedoseev was second on 9.5 and IM Renato Terry third on 9.",
+   "hook": "Wonder: what does it take to stay sharp for eleven fast games in one evening?",
+   "source": {
+    "name": "Chess.com",
+    "url": "https://www.chess.com/news/view/firouzja-wins-titled-tuesday-december-29-2026"
+   },
+   "edition": "2026-12-31-pm",
+   "order": 16,
+   "id": "2026-12-31-pm-016"
+  },
+  {
+   "topic": "craft",
+   "kind": "idea",
+   "title": "Leap smear: hide a second by spreading it out",
+   "body": "A leap second makes a minute 61 seconds long, and plenty of software has tripped over a clock that reads 23:59:60. Google's fix is the 'leap smear': its time servers run each second very slightly long across 24 hours, noon to noon UTC, so the extra second disappears without any clock showing :60. The trade-off is that a smeared clock is briefly a fraction of a second off official time, so you shouldn't mix smeared and unsmeared servers. Leap seconds themselves are due to be dropped by 2035.",
+   "hook": "Wonder: is it better for a system to take one big surprise or a long, tiny, predictable one?",
+   "edition": "2026-12-31-pm",
+   "order": 15,
+   "id": "2026-12-31-pm-015"
+  },
+  {
+   "topic": "facts",
+   "kind": "fact",
+   "title": "Kiritimati says hello to the new year first",
+   "body": "Kiritimati (Christmas Island) in Kiribati keeps UTC+14, so it is among the first inhabited places to reach midnight, 8.5 hours before India. The last places to get there are uninhabited Baker and Howland Islands, at UTC−12. From first midnight to last takes about 26 hours.",
+   "q": "About how long does it take for every time zone to reach New Year's midnight?",
+   "a": "About 26 hours, from UTC+14 (Kiritimati) to UTC−12 (Baker and Howland Islands).",
+   "edition": "2026-12-31-pm",
+   "order": 14,
+   "id": "2026-12-31-pm-014"
+  },
+  {
+   "topic": "space",
+   "kind": "news",
+   "title": "A Venus balloon that refills itself from the air",
+   "body": "NASA has given a Phase II innovation award to Michael Hecht, who led the oxygen-making MOXIE experiment on Mars, to develop a balloon for Venus that tops itself up. An electrolyzer would split the carbon dioxide around it into oxygen and carbon monoxide, both lighter than Venus's air, to replace gas that leaks out. Run in reverse, it could act as a fuel cell to make power through the long Venusian night.",
+   "hook": "Wonder: what would you want to see if you could drift above Venus's clouds for months?",
+   "source": {
+    "name": "Universe Today, 31 Dec 2026",
+    "url": "https://www.universetoday.com/articles/nasa-just-funded-a-self-refilling-balloon-that-could-float-in-venuss-skies-indefinitely"
+   },
+   "edition": "2026-12-31-pm",
+   "order": 13,
+   "id": "2026-12-31-pm-013"
+  },
+  {
+   "topic": "wisdom",
+   "kind": "quote",
+   "title": "A separate life",
+   "body": "Begin at once to live, and count each separate day as a separate life.",
+   "who": "Seneca, Moral Letters to Lucilius, Letter 101 (tr. Richard M. Gummere)",
+   "edition": "2026-12-31-pm",
+   "order": 12,
+   "id": "2026-12-31-pm-012"
+  },
+  {
+   "topic": "ai",
+   "kind": "idea",
+   "title": "Ask three times, keep what agrees",
+   "body": "A model's answer to a tricky question can wobble from run to run. 'Self-consistency' uses that: ask the same question several times with a bit of randomness, then keep the answer most runs agree on. Wrong reasoning tends to go wrong in different ways, while right reasoning keeps arriving at the same place. It costs more calls, so save it for answers you can't easily check.",
+   "q": "Why does majority-voting across several runs help?",
+   "a": "Mistakes tend to scatter in different directions, while correct reasoning keeps converging on the same answer.",
+   "edition": "2026-12-31-pm",
+   "order": 11,
+   "id": "2026-12-31-pm-011"
+  },
+  {
+   "topic": "writing",
+   "kind": "idea",
+   "title": "Let a whole year pass in one line",
+   "body": "You don't need a montage to move time. A white line between paragraphs, then 'By March, the tree had leaves again,' carries a reader across months without a bump. The trick is to land on something concrete that has changed, so the reader feels the time instead of being told about it.",
+   "hook": "Wonder: what object in your room would show most clearly that a year had passed?",
+   "edition": "2026-12-31-pm",
+   "order": 10,
+   "id": "2026-12-31-pm-010"
+  },
+  {
+   "topic": "mind",
+   "kind": "idea",
+   "title": "The end of history illusion",
+   "body": "In a 2013 study in Science, Jordi Quoidbach, Daniel Gilbert and Timothy Wilson asked over 19,000 adults how much they had changed in the past ten years and how much they expected to change in the next ten. At every age, people predicted far less future change than people a decade older reported. We feel finished, and we rarely are. That's good news: the you of 2036 will likely care about things you haven't met yet.",
+   "q": "What is the 'end of history illusion'?",
+   "a": "People of every age expect to change much less in the next decade than they actually do.",
+   "edition": "2026-12-31-pm",
+   "order": 9,
+   "id": "2026-12-31-pm-009"
+  },
+  {
+   "topic": "computing",
+   "kind": "fact",
+   "title": "The first text message said 'Merry Christmas', 1992",
+   "body": "On 3 December 1992, engineer Neil Papworth sent the first SMS, typed on a computer because phones couldn't yet type messages, to Richard Jarvis's Orbitel 901 handset on the Vodafone network. It read 'Merry Christmas'. Jarvis couldn't reply: his phone could receive a text but not send one.",
+   "hook": "Wonder: why was a message channel built into phones for years before most people used it?",
+   "edition": "2026-12-31-pm",
+   "order": 8,
+   "id": "2026-12-31-pm-008"
+  },
+  {
+   "topic": "history",
+   "kind": "fact",
+   "title": "Andal's thirty dawn songs",
+   "body": "Andal, the only woman among the twelve Alvar poet-saints of Tamil Vaishnavism, composed the Tiruppavai in the 8th century: thirty verses, one for each morning of the month of Margazhi. In them a group of girls wake each other before dawn to go and bathe and sing. Across Tamil Nadu they are still sung at daybreak this month, so the songs are being heard right now, about 1,200 years on.",
+   "q": "How many verses are in Andal's Tiruppavai, and why that number?",
+   "a": "Thirty, one for each dawn of the month of Margazhi.",
+   "edition": "2026-12-31-pm",
+   "order": 7,
+   "id": "2026-12-31-pm-007"
+  },
+  {
+   "topic": "adhd",
+   "kind": "tip",
+   "title": "Plan for day ten, not day one",
+   "body": "New plans run on novelty, and an ADHD brain is very good at day one. The dip usually comes around the second week, when the shine wears off. Write down tonight what the plan looks like on a flat day: the smallest version, a different place to do it, or a new playlist. Then day ten has a door, not a wall.",
+   "hook": "Wonder: what small change would make your plan feel new again in two weeks?",
+   "edition": "2026-12-31-pm",
+   "order": 6,
+   "id": "2026-12-31-pm-006"
+  },
+  {
+   "topic": "chess",
+   "kind": "news",
+   "title": "Torch ends Stockfish's six-year run",
+   "body": "Chess.com's engine Torch won the 2026 Computer Chess Championship, beating Stockfish 257.5–242.5 in the final. Stockfish had won every CCC event since April 2020. Torch searched about 10% fewer positions per second than Stockfish, yet found forced mates about five moves sooner on average. The same engine powers Chess.com's Game Review and bots.",
+   "q": "Torch searched fewer positions per second than Stockfish. What did it do better?",
+   "a": "It found forced mates about five moves sooner on average, and won the final 257.5–242.5.",
+   "source": {
+    "name": "Chess.com",
+    "url": "https://www.chess.com/news/view/torch-wins-computer-chess-championship-over-stockfish"
+   },
+   "edition": "2026-12-31-pm",
+   "order": 5,
+   "id": "2026-12-31-pm-005"
+  },
+  {
+   "topic": "space",
+   "kind": "news",
+   "title": "Planet X2: a small world hiding past Neptune?",
+   "body": "A study led by Patryk Sofia Lykawka of Kindai University, published in Monthly Notices of the Royal Astronomical Society, suggests an unseen planet of up to about twice Earth's mass could explain some of the odd, stretched orbits of icy bodies like Sedna. Simulations with only the known planets couldn't reproduce those orbits; adding the hypothetical planet reproduced some, though not all. Nobody has seen it yet, and the Vera C. Rubin Observatory is the best bet to look.",
+   "hook": "Wonder: how do you find a planet by the way other things move around it?",
+   "source": {
+    "name": "The Daily Galaxy, 31 Dec 2026",
+    "url": "https://dailygalaxy.com/2026/12/hidden-planet-twice-earth-mass/"
+   },
+   "edition": "2026-12-31-pm",
+   "order": 4,
+   "id": "2026-12-31-pm-004"
+  },
+  {
+   "topic": "craft",
+   "kind": "tip",
+   "title": "Java 9: Optional.or, a fallback that is still optional",
+   "body": "orElse gives you a plain value. But sometimes the fallback is itself a maybe: look in the cache, and if that's empty, look in the database. Java 9's Optional.or(() -> fromDatabase(id)) takes a Supplier of another Optional, only calls it when the first is empty, and keeps the result wrapped. You can chain several: cache.or(this::db).or(this::defaults).",
+   "q": "How does Optional.or differ from orElseGet?",
+   "a": "or's supplier returns another Optional and the result stays an Optional; orElseGet unwraps to a plain value.",
+   "edition": "2026-12-31-pm",
+   "order": 3,
+   "id": "2026-12-31-pm-003"
+  },
+  {
+   "topic": "facts",
+   "kind": "fact",
+   "title": "Auld Lang Syne means 'old long since'",
+   "body": "The Scots phrase 'auld lang syne' means roughly 'old long since', or as we might say, 'for old times' sake'. Robert Burns sent the song to a collection called the Scots Musical Museum in 1788, saying he had written it down from an old man's singing, and it was published in 1796. So the song everyone half-knows at midnight is, at heart, about remembering old friends.",
+   "q": "What does 'auld lang syne' mean, roughly?",
+   "a": "'Old long since', i.e. 'for old times' sake'.",
+   "edition": "2026-12-31-pm",
+   "order": 2,
+   "id": "2026-12-31-pm-002"
+  },
+  {
+   "topic": "ai",
+   "kind": "news",
+   "title": "Qwen-Audio-4-Live listens while it talks",
+   "body": "Alibaba released a new Qwen-Audio-4 family on 30 December. The Live model is 'full-duplex': it keeps listening while it speaks, so you can cut in mid-sentence the way you would with a person, and it can call tools during the conversation. Alongside it came a text-to-speech model (138 languages, 33 built-in voices) and a speech-recognition model that marks who is speaking and when each word was said.",
+   "hook": "Wonder: why is interrupting so natural for people and so hard for machines?",
+   "source": {
+    "name": "LLM Gateway",
+    "url": "https://llmgateway.io/models/qwen-audio-4-live"
+   },
+   "edition": "2026-12-31-pm",
+   "order": 1,
+   "id": "2026-12-31-pm-001"
+  },
+  {
+   "topic": "writing",
+   "kind": "poem",
+   "title": "Haiku: the year's last night",
+   "body": "last night of the year —\nthe neighbour's lamp and mine\nkeeping the same hours",
+   "edition": "2026-12-31-pm",
+   "order": 0,
+   "id": "2026-12-31-pm-000"
+  },
   {
    "topic": "mind",
    "kind": "recall",
@@ -9844,350 +10185,6 @@
    "edition": "2026-12-17-am",
    "order": 13,
    "id": "2026-12-17-am-013"
-  },
-  {
-   "topic": "writing",
-   "kind": "story",
-   "title": "The spare chair at the tea stall",
-   "body": "Every morning Kannan set out six stools for his five regulars. 'Who is the sixth for?' asked the new boy. 'For whoever is tired today,' said Kannan. Weeks passed. A postman used it, then a bride's uncle, then a goat. One slow morning the boy found Kannan sitting there himself, looking at the road with a glass of his own tea. The boy picked up the kettle and, without a word, asked the others who wanted more.",
-   "who": "Original",
-   "edition": "2026-12-17-am",
-   "order": 12,
-   "id": "2026-12-17-am-012"
-  },
-  {
-   "topic": "space",
-   "kind": "fact",
-   "title": "Tonight, the half Moon shows its mountains",
-   "body": "The Moon is at first quarter today, so it's up from around midday until about midnight. Point binoculars or a small telescope at the line between the bright and dark halves. Along that line the Sun is only just rising, so every crater rim throws a long shadow. A full Moon is much brighter but looks flatter, because the light falls from straight above and the shadows almost vanish.",
-   "source": {
-    "name": "TheSkyLive",
-    "url": "https://theskylive.com/moon/2026-12-17"
-   },
-   "q": "Why do craters stand out best near the line between light and dark?",
-   "a": "The Sun is low there, so even small hills and rims cast long shadows.",
-   "edition": "2026-12-17-am",
-   "order": 11,
-   "id": "2026-12-17-am-011"
-  },
-  {
-   "topic": "wisdom",
-   "kind": "quote",
-   "title": "Right and true",
-   "body": "If it is not right, do not do it: if it is not true, do not say it.",
-   "who": "Marcus Aurelius, Meditations 12.17 (tr. George Long)",
-   "hook": "Wonder: how much quieter would a day be with just these two filters?",
-   "edition": "2026-12-17-am",
-   "order": 10,
-   "id": "2026-12-17-am-010"
-  },
-  {
-   "topic": "computing",
-   "kind": "fact",
-   "title": "Huffman coding began as homework, 1951",
-   "body": "At MIT, Robert Fano let his students choose between a final exam and a term paper on finding the most efficient binary code. David Huffman chose the paper, got stuck, and was close to giving up when it came to him: build the code tree from the bottom, joining the two rarest symbols first. It was provably optimal, and better than his teacher's own method. ZIP and JPEG files still use it.",
-   "q": "Which two symbols does Huffman coding join first?",
-   "a": "The two least frequent ones.",
-   "edition": "2026-12-17-am",
-   "order": 9,
-   "id": "2026-12-17-am-009"
-  },
-  {
-   "topic": "facts",
-   "kind": "fact",
-   "title": "The kiwifruit was renamed for its trip abroad",
-   "body": "For years New Zealanders called it the Chinese gooseberry. It came from China, and it isn't a gooseberry. In 1959 the Auckland fruit company Turners and Growers began selling it abroad as 'kiwifruit', after the country's small, round, brown and fuzzy bird. The name suited it so well that most people now assume the fruit began there.",
-   "q": "Where does the kiwifruit originally come from?",
-   "a": "China.",
-   "edition": "2026-12-17-am",
-   "order": 8,
-   "id": "2026-12-17-am-008"
-  },
-  {
-   "topic": "adhd",
-   "kind": "tip",
-   "title": "Give each room a landing basket",
-   "body": "Things that belong elsewhere can turn a two-minute tidy into a tour of the house. You carry a cup to the kitchen, notice the post, and the first room is forgotten. Keep one basket in the room you're in and drop every wanderer into it. Finish the room first. Deliver the basket once, at the end.",
-   "hook": "Wonder: how many rooms did your last tidy-up visit?",
-   "edition": "2026-12-17-am",
-   "order": 7,
-   "id": "2026-12-17-am-007"
-  },
-  {
-   "topic": "ai",
-   "kind": "news",
-   "title": "Small models that only choose",
-   "body": "Two new models do one modest job: they pick. Google's Gemini Decision 2 returns scores instead of text, for sorting and routing. Nvidia's open Nemotron 3.5 Decision, with 8 billion parameters, chooses among an agent's permitted next steps and gives each one a confidence score. The idea is simple. If the answer is always one of five options, you don't need a model that writes paragraphs.",
-   "source": {
-    "name": "The Neuron",
-    "url": "https://www.theneuron.ai/digest/everything-that-happened-in-ai-today-december-16-2026/"
-   },
-   "q": "What does a decision model return?",
-   "a": "A score for each allowed option, not free-form text.",
-   "edition": "2026-12-17-am",
-   "order": 6,
-   "id": "2026-12-17-am-006"
-  },
-  {
-   "topic": "history",
-   "kind": "fact",
-   "title": "A shipping contract from the pepper coast",
-   "body": "A papyrus in the Austrian National Library in Vienna, from the 2nd century CE, deals with trade between Roman Egypt and Muziris, the old port on the Kerala coast. One side lists a cargo: 60 containers of Gangetic nard, a fragrant plant oil, along with ivory and cloth. Tamil Sangam poems remember the same port, as Muciri, where ships came with gold and left with pepper.",
-   "source": {
-    "name": "Google Arts & Culture",
-    "url": "https://artsandculture.google.com/asset/muzuris-papyrus/pgEfEaSKzCNECw?hl=en"
-   },
-   "hook": "Wonder: which of your papers would tell the best story in 1,900 years?",
-   "edition": "2026-12-17-am",
-   "order": 5,
-   "id": "2026-12-17-am-005"
-  },
-  {
-   "topic": "mind",
-   "kind": "idea",
-   "title": "Test yourself later, not straight away",
-   "body": "Right after reading something, you feel sure you'll remember it. It's still sitting in your mind, so of course it feels easy. In 1991 Thomas Nelson and John Dunlosky showed that if people wait a little before judging what they know, their predictions become far more accurate. Look away, do something else for a few minutes, then ask yourself.",
-   "q": "Why is your confidence misleading right after you study?",
-   "a": "The material is still in short-term memory, so you're not yet testing what will last.",
-   "edition": "2026-12-17-am",
-   "order": 4,
-   "id": "2026-12-17-am-004"
-  },
-  {
-   "topic": "chess",
-   "kind": "news",
-   "title": "Eight leaders with three rounds to go",
-   "body": "Round eight of the National Junior Championship in Kolkata untied nothing. Ilamparthi A R and Paras Dilip Bhoir drew with each other, the chasers caught up, and eight players now share the Open lead on 6.5 out of 8. In the girls' event, Cera Dagariya, Shubhi Gupta and Sneha Halder are still level, also on 6.5. Round nine starts today, 17 December, at 3 pm IST.",
-   "source": {
-    "name": "ChessBase India",
-    "url": "https://chessbase.in/news/national-junior-championship-2026-round-8-report"
-   },
-   "hook": "Wonder: is it easier to play as one leader of eight, or as the only one?",
-   "edition": "2026-12-17-am",
-   "order": 3,
-   "id": "2026-12-17-am-003"
-  },
-  {
-   "topic": "writing",
-   "kind": "poem",
-   "title": "Thursday, the two buckets",
-   "body": "Two buckets under one tap.\nThe first fills with a drum's voice,\nthen a flute's,\nthen it hushes.\nThe second one, waiting,\nalready knows the tune.",
-   "who": "Original",
-   "edition": "2026-12-17-am",
-   "order": 2,
-   "id": "2026-12-17-am-002"
-  },
-  {
-   "topic": "craft",
-   "kind": "idea",
-   "title": "Java: 127 == 127, but 128 may not be",
-   "body": "Write Integer a = 127, b = 127, and a == b is true. Try 128 and it's usually false. On objects, == asks 'is this the same object?', not 'is this the same number?'. Java keeps ready-made Integer objects for -128 to 127 and hands out the same ones each time. Beyond that range, you usually get a new object. Use equals, or plain int.",
-   "q": "Why can == be true for two Integers of 127 but false for 128?",
-   "a": "Integers from -128 to 127 are cached and shared. Outside that range you usually get separate objects.",
-   "edition": "2026-12-17-am",
-   "order": 1,
-   "id": "2026-12-17-am-001"
-  },
-  {
-   "topic": "space",
-   "kind": "news",
-   "title": "A galaxy almost untouched by stars",
-   "body": "Astronomers have found the most chemically pristine galaxy seen so far, UMP-DLA-1. We see it as it was about 1.1 billion years after the Big Bang. Carbon there is about 11,000 times rarer than in our Solar System, and it probably holds fewer than 10,000 stars. It's too faint to see directly. It happened to drift in front of a bright quasar, and the Gemini South telescope read the shadow its gas left in the light.",
-   "source": {
-    "name": "Sci.News",
-    "url": "https://www.sci.news/astronomy/most-chemically-pristine-galaxy-15269.html"
-   },
-   "q": "How do you study a galaxy that's too faint to see?",
-   "a": "Look at the light of a brighter object behind it, and read what the galaxy's gas has absorbed.",
-   "edition": "2026-12-17-am",
-   "order": 0,
-   "id": "2026-12-17-am-000"
-  },
-  {
-   "topic": "mind",
-   "kind": "recall",
-   "title": "Quick retrieval: this edition",
-   "body": "Try these without scrolling back:\n1. Which molecule did ALMA find on Titan?\n2. What does 'kattumaram' mean?\n3. Who wished for programs joined like garden hose?\n4. Where was a Tamil book printed in 1578?\n5. Which way do mature sunflowers face?",
-   "q": "Why can a HashSet hold both 2.0 and 2.00 as BigDecimals?",
-   "a": "equals compares scale as well as value, so it treats them as different.",
-   "edition": "2026-12-16-pm",
-   "order": 30,
-   "id": "2026-12-16-pm-030"
-  },
-  {
-   "topic": "writing",
-   "kind": "poem",
-   "title": "Haiku: ten forty",
-   "body": "One lamp, one teacup —\nthe ceiling fan's slow shadow\nturning no pages",
-   "who": "Original",
-   "edition": "2026-12-16-pm",
-   "order": 29,
-   "id": "2026-12-16-pm-029"
-  },
-  {
-   "topic": "ai",
-   "kind": "idea",
-   "title": "Show the agent one near miss",
-   "body": "A good example shows an agent the target. A near miss shows it the edge. Give one answer you'd accept and one that looks right but isn't, with a single line on why it fails. 'This summary is accurate, but it buries the decision in paragraph three.' That line carries the standard you'd otherwise have to explain at length.",
-   "q": "What does a near-miss example add that a good example doesn't?",
-   "a": "It shows where the boundary is, and why something plausible still fails.",
-   "edition": "2026-12-16-pm",
-   "order": 28,
-   "id": "2026-12-16-pm-028"
-  },
-  {
-   "topic": "facts",
-   "kind": "fact",
-   "title": "Grown-up sunflowers face the morning",
-   "body": "Young sunflowers follow the Sun from east to west, then swing back overnight to wait for dawn. Once the flower matures, it stops moving and mostly settles facing east. Researchers found that east-facing flowers warm up faster in the morning and get more visits from bees than flowers turned to the west.",
-   "hook": "Wonder: which way do you naturally face in the morning?",
-   "edition": "2026-12-16-pm",
-   "order": 27,
-   "id": "2026-12-16-pm-027"
-  },
-  {
-   "topic": "chess",
-   "kind": "puzzle",
-   "title": "How many squares are on a chessboard?",
-   "body": "Sixty-four is the quick answer. But 2×2 blocks are squares too, and so are 3×3 blocks, all the way up to the whole board. Start small: how many places can a 7×7 square sit? Then look for the pattern.",
-   "q": "How many squares of every size are there?",
-   "a": "204. That's 8² + 7² + 6² + … + 1².",
-   "edition": "2026-12-16-pm",
-   "order": 26,
-   "id": "2026-12-16-pm-026"
-  },
-  {
-   "topic": "writing",
-   "kind": "idea",
-   "title": "'Said' is nearly invisible, so let it be",
-   "body": "Readers slide straight past 'said'. They stop at 'exclaimed', 'retorted' and 'opined'. If a line of dialogue is strong, it already carries its tone. If you need more, give the speaker something to do: 'She turned the cup so the chip faced the wall. \"It's fine.\"' The action tells us who spoke, and how.",
-   "hook": "Wonder: what would your hands be doing if you said 'it's fine' and didn't mean it?",
-   "edition": "2026-12-16-pm",
-   "order": 25,
-   "id": "2026-12-16-pm-025"
-  },
-  {
-   "topic": "craft",
-   "kind": "idea",
-   "title": "Leases: a lock that lets go by itself",
-   "body": "If a machine takes a lock and then vanishes, everyone else waits forever. A lease fixes that by adding an end time: 'this is yours for ten seconds'. A healthy holder keeps renewing it. If the holder goes quiet, the lease runs out and someone else can take over. Clocks and pauses can still cause trouble, so renew well before the end, and stop work if you can't.",
-   "q": "What does a lease add to a lock?",
-   "a": "An expiry time, so it frees itself if the holder disappears.",
-   "edition": "2026-12-16-pm",
-   "order": 24,
-   "id": "2026-12-16-pm-024"
-  },
-  {
-   "topic": "wisdom",
-   "kind": "quote",
-   "title": "The teacher's lesson",
-   "body": "Men learn while they teach.",
-   "who": "Seneca, Letters to Lucilius 7 (tr. Gummere)",
-   "hook": "Wonder: what could you explain to someone this week, just to learn it better?",
-   "edition": "2026-12-16-pm",
-   "order": 23,
-   "id": "2026-12-16-pm-023"
-  },
-  {
-   "topic": "computing",
-   "kind": "fact",
-   "title": "The most famous teapot in graphics, 1975",
-   "body": "Martin Newell at the University of Utah needed an everyday object to test his 3D software. At tea, his wife Sandra suggested the teapot. He sketched it, then described its curves as numbers. It was round, had a hole in its handle and could cast a shadow on itself, so it made a good test. Others borrowed the data, and it became graphics' standard example. The real pot is at the Computer History Museum.",
-   "q": "Why was a teapot a good test for 3D graphics?",
-   "a": "It has curves, a hole in the handle, and parts that can cast shadows on each other.",
-   "edition": "2026-12-16-pm",
-   "order": 22,
-   "id": "2026-12-16-pm-022"
-  },
-  {
-   "topic": "adhd",
-   "kind": "tip",
-   "title": "Take a photo before you take it apart",
-   "body": "Before you unplug the cables, clear the desk or stop halfway through a job, take one photo. It records where everything was without asking your working memory to hold on to it. It takes two seconds, and it makes starting again much easier. Delete it when you're done.",
-   "hook": "Wonder: what half-finished thing near you deserves a photo right now?",
-   "edition": "2026-12-16-pm",
-   "order": 21,
-   "id": "2026-12-16-pm-021"
-  },
-  {
-   "topic": "space",
-   "kind": "fact",
-   "title": "Tonight's quiet target: the Triangulum Galaxy",
-   "body": "M33 is a spiral galaxy about 2.7 million light-years away, some 60,000 light-years across, with around 40 billion stars. We see it face-on, so its light is spread thin and it's much harder to spot than Andromeda. On December evenings it rides high over India. Use binoculars under a dark sky: find Andromeda, go to the star Mirach, then continue about the same distance on the other side.",
-   "source": {
-    "name": "EarthSky",
-    "url": "https://earthsky.org/clusters-nebulae-galaxies/triangulum-galaxy-m33-a-binocular-challenge/"
-   },
-   "hook": "Wonder: what was Earth like when that light set out?",
-   "edition": "2026-12-16-pm",
-   "order": 20,
-   "id": "2026-12-16-pm-020"
-  },
-  {
-   "topic": "mind",
-   "kind": "idea",
-   "title": "Turning a shape in your head takes time",
-   "body": "In 1971 Roger Shepard and Jacqueline Metzler showed people pairs of block figures and asked whether they were the same shape. The farther one figure was turned from the other, the longer the answer took, and the increase was close to a straight line. It's as if people were really rotating the object in their minds, at a steady speed.",
-   "q": "What did Shepard and Metzler find about the angle between two figures?",
-   "a": "The bigger the angle, the longer people took, in an almost straight line.",
-   "edition": "2026-12-16-pm",
-   "order": 19,
-   "id": "2026-12-16-pm-019"
-  },
-  {
-   "topic": "history",
-   "kind": "fact",
-   "title": "Darasuram's chariot hall and singing steps",
-   "body": "The Airavatesvara temple at Darasuram, near Kumbakonam, was built in the 12th century under the Chola king Rajaraja II. One of its halls is carved as a chariot, with stone wheels and horses. Near the entrance is a small flight of stone steps known for giving out different notes when tapped. UNESCO added the temple to the Great Living Chola Temples in 2004.",
-   "hook": "Wonder: did the mason hear the notes first, or find them by accident?",
-   "edition": "2026-12-16-pm",
-   "order": 18,
-   "id": "2026-12-16-pm-018"
-  },
-  {
-   "topic": "ai",
-   "kind": "news",
-   "title": "An assistant that can drive a Mac as you talk",
-   "body": "OpenAI introduced Skydive on 14 December. It lets ChatGPT see a Mac's screen and operate it in real time, from typed or spoken instructions. OpenAI says it responds 17 times faster than ChatGPT's earlier computer use, and that a set of desktop test tasks now takes about 2 minutes instead of 11, with similar accuracy. Those are the company's own figures.",
-   "source": {
-    "name": "dentro.de/ai",
-    "url": "https://dentro.de/ai/news/"
-   },
-   "hook": "Wonder: which small chore on your computer would you happily say aloud?",
-   "edition": "2026-12-16-pm",
-   "order": 17,
-   "id": "2026-12-16-pm-017"
-  },
-  {
-   "topic": "facts",
-   "kind": "fact",
-   "title": "Nutmeg and mace grow in one fruit",
-   "body": "Split the fruit of the nutmeg tree and you find a brown seed wrapped in a bright red, lacy covering. The seed is nutmeg. The lace, once it's dried, is mace. So one tree gives two spices, which many kitchens keep in separate jars without ever introducing them. The tree comes from the Banda Islands in Indonesia.",
-   "q": "Which part of the fruit is mace?",
-   "a": "The red, lacy covering around the nutmeg seed.",
-   "edition": "2026-12-16-pm",
-   "order": 16,
-   "id": "2026-12-16-pm-016"
-  },
-  {
-   "topic": "writing",
-   "kind": "story",
-   "title": "The lost-umbrella shelf",
-   "body": "The station's lost-property clerk, Murugan, opened each forgotten umbrella once a month so that the cloth wouldn't crease. One evening a girl saw him through the glass, standing under eleven open umbrellas in a dry room. 'Is it raining in there?' she asked. 'Not yet,' he said, 'but they like to practise.' She came back the next day with her own umbrella. It hadn't been lost. She just thought it might enjoy the company.",
-   "who": "Original",
-   "edition": "2026-12-16-pm",
-   "order": 15,
-   "id": "2026-12-16-pm-015"
-  },
-  {
-   "topic": "craft",
-   "kind": "idea",
-   "title": "LSM trees: write now, tidy later",
-   "body": "Changing records in place means jumping around the disk. A log-structured merge tree collects new writes in memory, in sorted order, then saves them to disk as one unchanging file. In the background, it merges the small files into larger ones. Writes become quick and smooth. Reads may have to look in several files, so Bloom filters help skip the ones that can't have the key. RocksDB and Cassandra work this way.",
-   "hook": "Wonder: where else does 'drop it in the tray, sort it later' work well?",
-   "edition": "2026-12-16-pm",
-   "order": 14,
-   "id": "2026-12-16-pm-014"
   }
  ]
 }
