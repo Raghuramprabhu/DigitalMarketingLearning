@@ -11,7 +11,7 @@ const store = { d: { done: {}, best: null, at: null }, load() { try { Object.ass
 let S, W, T, P, tok = 0, sub = 0, cur = null, voice = false, busy = false, mode = 'home', where = { ch: 0, i: 0 }, fin = null, walk = [], target = 0, junk = [], tickers = [];
 const cap = $('#cap'), beads = $('#beads'), kick = $('#kick'), next = $('#next'), back = $('#back'), srs = $('#sr');
 const speak = h => { if (!voice || !window.speechSynthesis) return; speechSynthesis.cancel(); const u = new SpeechSynthesisUtterance(h.replace(/<br>/g, '. ').replace(/<[^>]+>/g, '').replace(/&amp;/g, ' and ').replace(/₹([\d,.]+)( lakh| crore)?/g, '$1$2 rupees')); u.lang = 'en-IN'; speechSynthesis.speak(u); };
-const setMode = m => { mode = m; document.body.dataset.mode = m; };
+let fit = () => { }; const setMode = m => { mode = m; document.body.dataset.mode = m; fit(); };
 function setCap(h) { if (cap.innerHTML === h) return; cap.innerHTML = h; cap.classList.remove('in'); void cap.offsetWidth; cap.classList.add('in'); }
 let sayT = 0; const say = h => { setCap(h); clearTimeout(sayT); sayT = setTimeout(() => speak(h), 350); };
 
@@ -70,7 +70,7 @@ function feet(dt) {
 }
 
 /* ---- town map ---- */
-const camHome = d => { const wide = S.w / (S.h - 150) > 1.1; S.go(wide ? [0, 40, 40] : HOME.p, wide ? [0, 0, -17] : HOME.t, HOME.f, d); };
+const camHome = d => { const wide = S.w / (S.h - 150) > 1.1, x = S.w > 1100 && mode === 'home' ? -13 : 0; S.go(wide ? [x, 42, 42] : HOME.p, wide ? [x, 0, -16] : HOME.t, HOME.f, d); };
 function home(d = 1600) {
   clear(); fin = null; rest(); setMode('home'); camHome(d); T.after = null; P.folk.forEach(f => { f.d.visible = true; }); const D = store.d;
   CH.forEach((c, i) => T.hot({ t: `<em>${D.done[c.k] ? '✓' : i + 1}</em>${c.name}`, cls: D.done[c.k] ? 'fin' : '', at: c.pin, arrow: false, tap: () => { sound.play('tap'); goTo(i, 0, 2200); } }));
@@ -96,7 +96,7 @@ addEventListener('keydown', e => { if (e.target.closest('input,dialog') || e.met
   try { S = makeStage(cv, hi); } catch (e) { setMode('home'); $('#load').remove(); $('#nogl').hidden = false; return; }
   cv.addEventListener('webglcontextlost', e => { e.preventDefault(); $('#lost').hidden = false; });
   S.calm = calm; W = makeTown(S.scene); P = makeProps(S.scene, W); T = makeTouch(S, W, cv, $('#labels')); T.wake = () => sound.wake(); clock.k = +(Q.get('k') || 1);
-  let last = 0, slow = 0, n = 0; const card = $('#card'); const fit = () => { tw(S.inset, { v: innerHeight <= 480 && innerWidth > innerHeight ? 0 : card.offsetHeight + 14, top: 52 }, last ? 380 : 1); }; new ResizeObserver(fit).observe(card); S.size(); new ResizeObserver(() => { S.size(); if (last) { S.apply(clock.t / 1000); S.render(); } T.tags.forEach(t => { t.w = 0; }); if (mode === 'home') camHome(300); }).observe(cv); document.fonts.ready.then(() => T.tags.forEach(t => { t.w = 0; }));
+  let last = 0, slow = 0, n = 0; const card = $('#card'); fit = () => { const side = innerHeight <= 480 && innerWidth > innerHeight; tw(S.inset, { right: side ? card.offsetWidth + 16 : 0, v: side || mode === 'home' && innerWidth > 1100 ? 12 : card.offsetHeight + 14, top: 52 }, last ? 380 : 1); }; new ResizeObserver(fit).observe(card); S.size(); new ResizeObserver(() => { S.size(); if (last) { S.apply(clock.t / 1000); S.render(); } T.tags.forEach(t => { t.w = 0; }); if (mode === 'home') camHome(300); }).observe(cv); document.fonts.ready.then(() => T.tags.forEach(t => { t.w = 0; }));
   const loop = t => { requestAnimationFrame(loop); const raw = t - (last || t), dt = Math.min(60, raw); last = t; step(dt); feet(Math.min(.05, dt * clock.k / 1000)); S.apply(clock.t / 1000); S.cam.updateMatrixWorld(); T.place(); S.render();
     if (!q && !S.simple && document.visibilityState === 'visible' && raw < 400 && ++n > 30) { slow = slow * .96 + raw * .04; if (n > 90 && slow > 27) { if (S.pr > 1.5) { S.pr = 1.5; S.size(); n = 31; slow = 16; } else { S.simple = true; S.pr = Math.min(devicePixelRatio || 1, 1.75); S.size(); } } } };
   home(1); const j = Q.get('at'); if (j) { const [c, i] = j.split('.').map(Number); c > CH.length ? quizIntro() : c < 1 ? (P.me.position.set(NODE.start[0], 0, NODE.start[1]), roam(i || 0)) : goTo(c - 1, (i || 1) - 1, 1); }

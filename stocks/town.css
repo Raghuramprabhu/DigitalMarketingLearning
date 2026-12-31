@@ -24,7 +24,7 @@ button{font:inherit;color:inherit;background:none;border:0;cursor:pointer;touch-
 .lab.seen:not(.ans):not(.chip)::after{content:"✓";color:var(--green);font-weight:800}.lab.sell.seen::after,.lab.buy.seen::after{color:inherit!important}
 .lab.chip{background:var(--ink);color:#fff}.lab.chip:hover{background:var(--indigo);color:#fff}
 .lab.money{background:var(--yellow);color:#3a2600}
-.lab.ans{white-space:normal;width:min(29vw,220px);text-align:center;justify-content:center;font:600 clamp(14px,1.25vw,18px)/1.16 "Anek Latin",sans-serif;padding:9px 8px 7px;text-wrap:balance}
+.lab.ans{white-space:normal;width:min(29vw,166px);text-align:center;justify-content:center;font:600 clamp(14px,1.25vw,18px)/1.16 "Anek Latin",sans-serif;padding:9px 8px 7px;text-wrap:balance}
 .lab.right,.lab.pin.right:hover{background:var(--green);color:#fff}.lab.wrong,.lab.pin.wrong:hover{background:var(--red);color:#fff}.lab.dim{opacity:.55}
 .lab.bub{white-space:normal;width:max-content;max-width:min(250px,64vw);font:550 16px/1.25 "Anek Latin",sans-serif;padding:10px 13px 8px;border-radius:14px;z-index:3;animation:pop .28s cubic-bezier(.2,1.5,.5,1);margin-top:-9px}
 .lab.bub::after{content:"";position:absolute;left:var(--tx,50%);bottom:-8px;border:8px solid transparent;border-bottom:0;border-top-color:#fff;margin-left:-8px}
@@ -63,5 +63,6 @@ dialog::backdrop{background:#1c255066}
 dialog h2{font:750 25px/1.1 "Baloo 2"}dialog h3{font:700 19px/1.2 "Baloo 2";margin:16px 0 6px}dialog p,dialog li{margin-top:7px}dialog ul{padding-left:19px}dialog a{color:var(--indigo)}
 dialog form{float:right}dialog form button{padding:7px 14px 5px;border-radius:9px;background:var(--tint);font-weight:650;min-height:40px}
 @media (min-width:820px) and (min-height:600px){#card{padding:16px 22px 14px}#cap{font-size:20px}b.ask{font-size:22px}h1{font-size:44px}.lab{font-size:17px}.lab.pin{font-size:18px}.lab.bub{font-size:18px;max-width:300px}.lab.price,.lab.dial{font-size:21px}}
-@media (max-height:480px){#card{left:auto;right:10px;transform:none;width:min(330px,42vw);top:54px;bottom:10px;overflow-y:auto}#cap{max-height:none;font-size:16.5px}}
+@media (min-width:1101px){[data-mode=home] #card{left:28px;bottom:28px;transform:none;width:430px;padding:20px 24px 20px}}
+@media (max-height:480px){#card{left:auto;right:10px;transform:none;width:min(330px,42vw);top:54px;bottom:auto;max-height:calc(100dvh - 64px);overflow-y:auto}#cap{max-height:none;font-size:16.5px}}
 @media (prefers-reduced-motion:reduce){.in,.lab.bub{animation:none}}
