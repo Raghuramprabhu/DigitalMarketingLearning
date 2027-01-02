@@ -1,6 +1,344 @@
 {
- "updated": "2027-01-01T17:13:59+00:00",
+ "updated": "2027-01-02T02:14:42+00:00",
  "items": [
+  {
+   "topic": "mind",
+   "kind": "recall",
+   "title": "Quick retrieval: this edition",
+   "body": "Try these from memory before you peek.",
+   "q": "Three from this morning: what did Yavana ships carry away from Muziris, how often does Comet Encke circle the Sun, and what does the Tamil word behind 'catamaran' mean?",
+   "a": "Pepper; about every 3.3 years; tied wood (kattu + maram).",
+   "edition": "2027-01-02-am",
+   "order": 28,
+   "id": "2027-01-02-am-028"
+  },
+  {
+   "topic": "writing",
+   "kind": "poem",
+   "title": "Saturday, the second morning",
+   "body": "The first day had its fireworks.\nThe second has the gas cylinder man\nwhistling up the stairs,\na crow testing the railing,\nsunlight reaching the same spot\non the kitchen floor it reached last year.\nThis is what the year is mostly made of:\nsmall returns,\nkept quietly, like promises.",
+   "edition": "2027-01-02-am",
+   "order": 27,
+   "id": "2027-01-02-am-027"
+  },
+  {
+   "topic": "wisdom",
+   "kind": "quote",
+   "title": "Our doubts are traitors",
+   "body": "Our doubts are traitors,\nAnd make us lose the good we oft might win\nBy fearing to attempt.",
+   "who": "William Shakespeare, Measure for Measure, Act 1, Scene 4",
+   "edition": "2027-01-02-am",
+   "order": 26,
+   "id": "2027-01-02-am-026"
+  },
+  {
+   "topic": "craft",
+   "kind": "idea",
+   "title": "Canary releases: a few users first",
+   "body": "A canary release sends a new version to a small slice of traffic first, say 1% of users, while everyone else stays on the old one. You watch error rates and latency side by side. If the new version looks healthy, you widen the slice: 5%, 25%, everyone. If not, you move that 1% back, and most people never noticed. The key ingredient isn't the routing; it's deciding in advance which numbers mean 'go' and which mean 'stop'.",
+   "hook": "Wonder: where else in life could you try the new version on 1% first?",
+   "edition": "2027-01-02-am",
+   "order": 25,
+   "id": "2027-01-02-am-025"
+  },
+  {
+   "topic": "ai",
+   "kind": "idea",
+   "title": "Make an agent's tools safe to repeat",
+   "body": "Agents retry. A network hiccup, a timeout, a confused step, and the same tool call goes out twice. If that tool sends an email or charges a card, two calls mean two emails or two charges. The fix comes straight from systems design: make tools idempotent. Give each action an ID, and have the tool ignore an ID it has already done. Then a retry is just a second knock on a door already opened.",
+   "hook": "Wonder: which buttons in your life would you like to be safe to press twice?",
+   "q": "Why should the tools an agent calls be idempotent?",
+   "a": "Agents often retry, so repeating a call must not repeat the effect (no double emails or charges).",
+   "edition": "2027-01-02-am",
+   "order": 24,
+   "id": "2027-01-02-am-024"
+  },
+  {
+   "topic": "computing",
+   "kind": "fact",
+   "title": "QWERTY wasn't built to slow you down",
+   "body": "The QWERTY layout grew out of Christopher Latham Sholes's typewriters in the 1870s. The popular story says it was designed to slow typists. The likelier story is calmer: the letters were shuffled over years of tinkering so that common pairs didn't jam the typebars, and some researchers think the needs of telegraph operators copying Morse code shaped it too. Once typists had learned it, nobody wanted to relearn, and it stuck, all the way to your phone.",
+   "hook": "Wonder: which other everyday designs are still here mostly because we learned them?",
+   "edition": "2027-01-02-am",
+   "order": 23,
+   "id": "2027-01-02-am-023"
+  },
+  {
+   "topic": "history",
+   "kind": "fact",
+   "title": "Kodumanal, a Sangam-era bead workshop",
+   "body": "Kodumanal, a village on the Noyyal river near Erode, was an ancient craft and trade centre. Excavations there have found workshops for beads of carnelian, beryl and quartz, iron-working remains, and hundreds of potsherds scratched with Tamil-Brahmi names. The Sangam anthology Pathitrupathu mentions a place called Kodumanam known for its gems, and many scholars think this is it.",
+   "q": "What kind of writing appears on many potsherds found at Kodumanal?",
+   "a": "Tamil-Brahmi script, often recording personal names.",
+   "edition": "2027-01-02-am",
+   "order": 22,
+   "id": "2027-01-02-am-022"
+  },
+  {
+   "topic": "adhd",
+   "kind": "tip",
+   "title": "Let your hands be busy while you think",
+   "body": "If your leg bounces or your fingers want a pen to click, that may be your brain helping itself. Studies of children with ADHD (for example Sarver and colleagues, 2015) found that more movement during working-memory tasks went with better performance, while the same wasn't true for children without ADHD. So try a quiet fidget: a smooth stone, a ring to turn, a stress ball under the desk. It's a tool, not a bad habit.",
+   "hook": "Wonder: what do your hands do when your thinking goes best?",
+   "edition": "2027-01-02-am",
+   "order": 21,
+   "id": "2027-01-02-am-021"
+  },
+  {
+   "topic": "space",
+   "kind": "news",
+   "title": "Starlight winds may brighten Webb's early galaxies",
+   "body": "The James Webb Space Telescope keeps finding more bright galaxies in the first few hundred million years than models expected. Shyam Menon of the Flatiron Institute and Aaron Smith of the University of Texas at Dallas suggest a reason: a particular ultraviolet light from young stars, called Lyman-alpha, pushes on the gas around it. In the dense cores of star nurseries gravity wins, but in thinner gaps that push can drive strong winds that sweep dust away, letting more starlight escape. The work appeared in The Astrophysical Journal.",
+   "hook": "Wonder: can light alone really push matter around?",
+   "q": "According to this idea, why might early galaxies look brighter than expected?",
+   "a": "Lyman-alpha light from young stars drives winds that clear away dust and gas, so more starlight escapes.",
+   "source": {
+    "name": "ScienceDaily / Simons Foundation, 31 Dec 2026",
+    "url": "https://www.sciencedaily.com/releases/2026/12/261214215238.htm"
+   },
+   "edition": "2027-01-02-am",
+   "order": 20,
+   "id": "2027-01-02-am-020"
+  },
+  {
+   "topic": "writing",
+   "kind": "idea",
+   "title": "Let a sound come back",
+   "body": "Pick one small sound and let it return three times in a story: a gate's squeak, a neighbour's radio, a pressure cooker's whistle. The first time it's scenery. The second time the reader recognises it. By the third, it carries everything that happened in between, and you don't have to explain a word. A repeated sound works like a chorus: the same notes, heard differently.",
+   "hook": "Wonder: which sound from your childhood home would you use?",
+   "edition": "2027-01-02-am",
+   "order": 19,
+   "id": "2027-01-02-am-019"
+  },
+  {
+   "topic": "ai",
+   "kind": "news",
+   "title": "AgentOS only proposes, never pushes",
+   "body": "The AgentOS release tagged 2026.12.31 lets an approved user ask an agent to change code straight from a GitHub issue. The safety idea is simple: the agent's work can only arrive as a draft pull request, which the repository's owner must approve before anything merges. The agent gets to do the typing; a person keeps the last word.",
+   "hook": "Wonder: which of your own tasks would you happily hand over, as long as you got the final yes?",
+   "source": {
+    "name": "AI Agent Store, weekly agent news, 1 Jan 2027",
+    "url": "https://aiagentstore.ai/ai-agent-news/this-week"
+   },
+   "edition": "2027-01-02-am",
+   "order": 18,
+   "id": "2027-01-02-am-018"
+  },
+  {
+   "topic": "facts",
+   "kind": "fact",
+   "title": "Wombats make cube-shaped droppings",
+   "body": "Wombats are the only animals known to produce cube-shaped droppings. Researchers found that the last part of a wombat's intestine has walls that stretch unevenly, stiffer in some bands and softer in others, which slowly presses the contents into cubes with fairly sharp edges. Wombats leave them on rocks and logs as scent markers, and the flat sides may help them stay put.",
+   "hook": "Wonder: what other shapes could a soft tube make, just by being stiffer in places?",
+   "edition": "2027-01-02-am",
+   "order": 17,
+   "id": "2027-01-02-am-017"
+  },
+  {
+   "topic": "craft",
+   "kind": "idea",
+   "title": "Vector clocks: who saw what first",
+   "body": "A Lamport clock gives events an order, but it can't tell you when two events happened without knowing about each other. A vector clock can. Each node keeps a counter for every node, bumps its own on each event, and sends the whole vector with messages. To compare two versions, look entry by entry: if one is at least as big everywhere, it came after. If each is bigger somewhere, they are concurrent, and you have a real conflict to merge. Amazon's original Dynamo used this to spot conflicting shopping-cart writes.",
+   "q": "Comparing two vector clocks, what does it mean if each is larger in at least one entry?",
+   "a": "The events are concurrent: neither saw the other, so there is a conflict to resolve.",
+   "edition": "2027-01-02-am",
+   "order": 16,
+   "id": "2027-01-02-am-016"
+  },
+  {
+   "topic": "mind",
+   "kind": "idea",
+   "title": "Attention residue: part of you is still in the last task",
+   "body": "In 2009 the management researcher Sophie Leroy showed that when people switch tasks, some of their attention stays behind on the old one, especially if it was left unfinished. She called it attention residue, and it made performance on the next task worse. One helpful move: before switching, jot a line about where you stopped and what comes next. The note holds the thought so your mind doesn't have to.",
+   "q": "What did Sophie Leroy call the attention that lingers on a previous task?",
+   "a": "Attention residue.",
+   "edition": "2027-01-02-am",
+   "order": 15,
+   "id": "2027-01-02-am-015"
+  },
+  {
+   "topic": "chess",
+   "kind": "news",
+   "title": "Kheerthi Ganta completes her WIM title norms",
+   "body": "Kheerthi Ganta, 19, from Telangana, earned her third and final Woman International Master norm at the First Saturday tournament in Budapest. Three norms are the performance part of the title, so the last step is the rating requirement and FIDE's paperwork. First Saturday events in Budapest have been a norm-hunting home for young players for decades.",
+   "hook": "Wonder: why do titles need several separate norms rather than one great tournament?",
+   "source": {
+    "name": "ChessBox Monthly, January 2027",
+    "url": "https://www.chessbox.in/chess-news/chessbox-monthly-january-2027/"
+   },
+   "edition": "2027-01-02-am",
+   "order": 14,
+   "id": "2027-01-02-am-014"
+  },
+  {
+   "topic": "wisdom",
+   "kind": "quote",
+   "title": "Master of himself",
+   "body": "No one is free who is not master of himself.",
+   "who": "Epictetus, Fragments (own rendering)",
+   "edition": "2027-01-02-am",
+   "order": 13,
+   "id": "2027-01-02-am-013"
+  },
+  {
+   "topic": "computing",
+   "kind": "fact",
+   "title": "Core memory: tiny rings that remembered, 1953",
+   "body": "In 1953 MIT's Whirlwind computer swapped its fussy storage tubes for magnetic core memory, developed by Jay Forrester's team. Each bit was a tiny ferrite ring threaded on a grid of wires, magnetised one way for 1 and the other way for 0. It was faster and far more reliable, and it kept its data with the power off. Core ruled computer memory for about two decades, and the phrase 'core dump' still lives on.",
+   "hook": "Wonder: why would a memory made of magnets keep its contents when the power goes?",
+   "q": "In core memory, what physically stored each bit?",
+   "a": "A small ferrite ring, magnetised in one of two directions.",
+   "edition": "2027-01-02-am",
+   "order": 12,
+   "id": "2027-01-02-am-012"
+  },
+  {
+   "topic": "space",
+   "kind": "fact",
+   "title": "Comet Encke comes round every 3.3 years",
+   "body": "Comet 2P/Encke has one of the shortest orbits of any known comet: it loops around the Sun about every 3.3 years. It's named after Johann Franz Encke, who worked out its orbit in 1819, and the '2P' means it was only the second periodic comet identified, after Halley's. Late in January 2027 it will sit low in the west after sunset, faint enough that you'll need a telescope.",
+   "hook": "Wonder: how many times has Encke lapped the Sun since 1819?",
+   "q": "What does the '2P' in 2P/Encke mean?",
+   "a": "It was the second periodic comet to be identified, after 1P/Halley.",
+   "source": {
+    "name": "NASA, What's Up: January 2027",
+    "url": "https://science.nasa.gov/solar-system/skywatching/skywatching-tips/whats-up-january-2027-skywatching-tips-from-nasa/"
+   },
+   "edition": "2027-01-02-am",
+   "order": 11,
+   "id": "2027-01-02-am-011"
+  },
+  {
+   "topic": "writing",
+   "kind": "story",
+   "title": "The man who painted the house numbers",
+   "body": "Every January he walked the colony with a tin of white paint and a thin brush. He didn't ask; he just knelt at each gate and went over the faded numbers. 14. 15. 15A, which everyone forgot. People thought he was a municipal worker. He was a retired postman. 'Forty years of guessing,' he said, when someone finally asked. 'Let the new one have it easy.' The new postman never knew whom to thank. He only noticed that on this one street, he never once got lost.",
+   "edition": "2027-01-02-am",
+   "order": 10,
+   "id": "2027-01-02-am-010"
+  },
+  {
+   "topic": "ai",
+   "kind": "news",
+   "title": "Flywheel: open-source agent teams with a receipt",
+   "body": "Hindsight AI released Flywheel on 30 December under the MIT licence. It runs a standing team of agents toward a goal you set, then reports what they tried, what it cost and which tools they called, so you can review the work instead of trusting it blindly. It runs on your own machine on top of Claude Code or Codex CLI, and needs Node.js 22.19 or newer plus your own model subscription or API key.",
+   "hook": "Wonder: would you trust a helper more if it handed you a receipt for every step?",
+   "source": {
+    "name": "AI Agent Store, weekly agent news, 1 Jan 2027",
+    "url": "https://aiagentstore.ai/ai-agent-news/this-week"
+   },
+   "edition": "2027-01-02-am",
+   "order": 9,
+   "id": "2027-01-02-am-009"
+  },
+  {
+   "topic": "history",
+   "kind": "fact",
+   "title": "Muziris, where pepper paid in gold",
+   "body": "Muziris was a Chera port on the Kerala coast that traded with the Roman world about two thousand years ago. A Sangam poem in the Akananuru describes Yavana (foreign) ships arriving with gold and leaving loaded with pepper. A 2nd-century papyrus now in Vienna records a loan for cargo shipped from Muziris to Alexandria. Since 2007, digs at Pattanam near Kodungallur have turned up Roman amphorae and beads, and many scholars think it was part of the old port.",
+   "q": "What did the Yavana ships carry away from Muziris, according to Sangam poetry?",
+   "a": "Pepper, paid for with gold.",
+   "edition": "2027-01-02-am",
+   "order": 8,
+   "id": "2027-01-02-am-008"
+  },
+  {
+   "topic": "adhd",
+   "kind": "tip",
+   "title": "A drop box for things without a home",
+   "body": "Clutter often isn't mess, it's objects waiting for a decision. Keep one basket or box where anything homeless can land: the charger, the letter, the mystery screw. You no longer have to decide right now, so the surfaces stay clear. Once a week, empty the box while the kettle boils. Anything that lands there three weeks running has earned a permanent home.",
+   "hook": "Wonder: how many of your small decisions could wait in one place?",
+   "edition": "2027-01-02-am",
+   "order": 7,
+   "id": "2027-01-02-am-007"
+  },
+  {
+   "topic": "craft",
+   "kind": "tip",
+   "title": "Java 11: toArray(String[]::new)",
+   "body": "Before Java 11, turning a list into an array meant the odd-looking list.toArray(new String[0]). Since Java 11, Collection has a default method that takes an array constructor: list.toArray(String[]::new). It reads like what it does: 'give me a String array, you pick the size.' Same result, fewer puzzles for the next reader.",
+   "q": "What does Collection.toArray(IntFunction) take as its argument?",
+   "a": "A function that builds an array of a given size, usually a constructor reference like String[]::new.",
+   "edition": "2027-01-02-am",
+   "order": 6,
+   "id": "2027-01-02-am-006"
+  },
+  {
+   "topic": "mind",
+   "kind": "idea",
+   "title": "Unfinished tasks tug at you, sometimes",
+   "body": "In 1927 the psychologist Bluma Zeigarnik reported that people remembered tasks they'd been interrupted in better than tasks they'd finished. It became famous as the Zeigarnik effect. Later studies were mixed: a recent meta-analysis found no reliable memory boost, but did find a steady urge to go back and complete what was left undone (called the Ovsiankina effect, after Zeigarnik's colleague Maria Ovsiankina). Practical upshot: stopping mid-task may not help you remember, but it can make restarting easier.",
+   "hook": "Wonder: is the pull of an unfinished task a memory, or an itch?",
+   "q": "Which effect held up better in later research: remembering interrupted tasks, or wanting to resume them?",
+   "a": "Wanting to resume them (the Ovsiankina effect); the memory advantage was unreliable.",
+   "edition": "2027-01-02-am",
+   "order": 5,
+   "id": "2027-01-02-am-005"
+  },
+  {
+   "topic": "chess",
+   "kind": "news",
+   "title": "An 11-year-old IM helps his school win the world final",
+   "body": "Kurchatov School from Russia won the World Schools Team Championship Grand Final in Istanbul on 29 December, beating Wisdom School of Uzbekistan 3–1 and winning every knockout match without a tiebreak. On their team was Roman Shogdzhiev, 11, whom FIDE describes as the youngest International Master ever. In the rapid event alongside, he scored 7 out of 13 and beat four grandmasters. Gymnasium No. 50 of Minsk took bronze.",
+   "hook": "Wonder: what does a school chess team practise together that a lone player can't?",
+   "source": {
+    "name": "FIDE, 29 Dec 2026",
+    "url": "https://www.fide.com/kurchatov-school-wins-the-world-schools-team-championship-in-istanbul/"
+   },
+   "edition": "2027-01-02-am",
+   "order": 4,
+   "id": "2027-01-02-am-004"
+  },
+  {
+   "topic": "space",
+   "kind": "news",
+   "title": "Apollo soil says meteorites didn't fill our oceans",
+   "body": "Researchers at the Lunar and Planetary Institute and the University of New Mexico measured three kinds of oxygen atoms in Apollo Moon soil to work out how much meteorite material has rained onto the Moon. At least about 1% of the soil turns out to be meteorite stuff, mostly carbon-rich rock. Scaling that up for Earth, which catches roughly 20 times more, meteorites of the last 4 billion years could have delivered only a few percent of one ocean's worth of water. So most of Earth's water was probably here much earlier. The study appeared in PNAS and was shared on 29 December.",
+   "hook": "Wonder: if the Moon is a record of what fell on Earth, what else might its dust remember?",
+   "q": "Why is lunar soil useful for studying what fell on Earth?",
+   "a": "The Moon has no weather or plate tectonics to erase the record, so its soil keeps the meteorite material that hit the Earth–Moon neighbourhood.",
+   "source": {
+    "name": "ScienceDaily / University of New Mexico, 29 Dec 2026",
+    "url": "https://www.sciencedaily.com/releases/2026/12/261217201322.htm"
+   },
+   "edition": "2027-01-02-am",
+   "order": 3,
+   "id": "2027-01-02-am-003"
+  },
+  {
+   "topic": "facts",
+   "kind": "fact",
+   "title": "Catamaran is Tamil for 'tied wood'",
+   "body": "The English word catamaran comes from the Tamil kattumaram: kattu means 'tie' and maram means 'wood' or 'tree'. The original was a fishing raft of logs lashed together, still used along the Coromandel coast. English sailors borrowed the word in the 1600s, and today it names sleek twin-hulled racing yachts that would surprise the first raft-makers.",
+   "q": "What do the two parts of the Tamil word kattumaram mean?",
+   "a": "Kattu means 'tie' and maram means 'wood' or 'tree': tied logs.",
+   "edition": "2027-01-02-am",
+   "order": 2,
+   "id": "2027-01-02-am-002"
+  },
+  {
+   "topic": "ai",
+   "kind": "news",
+   "title": "Deepin 27 ships with a desktop that can plan tasks",
+   "body": "The Deepin Linux desktop released version 27 on 31 December, with downloads for AMD64, ARM64 and LoongArch machines and a technology preview for RISC-V. Its built-in assistant has grown into a small agent: it can plan a task, carry out the steps, move around websites, and remember things you tell it across conversations. It's a sign of where desktops are heading: the assistant is becoming part of the operating system, not an app you open.",
+   "hook": "Wonder: if your computer remembered what you asked it last week, what would you want it to forget?",
+   "source": {
+    "name": "AI Agent Store, weekly agent news, 1 Jan 2027",
+    "url": "https://aiagentstore.ai/ai-agent-news/this-week"
+   },
+   "edition": "2027-01-02-am",
+   "order": 1,
+   "id": "2027-01-02-am-001"
+  },
+  {
+   "topic": "writing",
+   "kind": "poem",
+   "title": "Haiku: the second morning",
+   "body": "second day, no speeches —\nthe milk packet at the gate\nexactly on time",
+   "edition": "2027-01-02-am",
+   "order": 0,
+   "id": "2027-01-02-am-000"
+  },
   {
    "topic": "mind",
    "kind": "recall",
@@ -9856,332 +10194,6 @@
    "edition": "2026-12-18-pm",
    "order": 11,
    "id": "2026-12-18-pm-011"
-  },
-  {
-   "topic": "wisdom",
-   "kind": "quote",
-   "title": "Larger than the sea",
-   "body": "When someone helps without weighing what might come back, the kindness of it is larger than the sea.",
-   "who": "Thirukkural 103 (own rendering)",
-   "edition": "2026-12-18-pm",
-   "order": 10,
-   "id": "2026-12-18-pm-010"
-  },
-  {
-   "topic": "computing",
-   "kind": "fact",
-   "title": "A sorting trick from a translation job",
-   "body": "Around 1960, Tony Hoare was a visiting student in Moscow, working on translating Russian into English by machine. The dictionary sat in alphabetical order on a long tape, so it helped to sort each sentence's words first. His idea was to pick one word, put the smaller ones on one side and the larger on the other, then repeat on each side. We call it Quicksort, and its descendants still run inside many standard libraries.",
-   "q": "What does Quicksort do after splitting the items around the chosen one?",
-   "a": "The same thing again, on each side.",
-   "edition": "2026-12-18-pm",
-   "order": 9,
-   "id": "2026-12-18-pm-009"
-  },
-  {
-   "topic": "adhd",
-   "kind": "tip",
-   "title": "Set two alarms: 'landing' and 'landed'",
-   "body": "One alarm asks you to stop in the middle of a thought, so it's easy to swipe away. Try two. The first, ten minutes early, means 'start landing': finish the line, save, jot down the next step. The second means 'landed': stand up. Give them different sounds. Stopping is a small task of its own, and it goes better with a little runway.",
-   "edition": "2026-12-18-pm",
-   "order": 8,
-   "id": "2026-12-18-pm-008"
-  },
-  {
-   "topic": "history",
-   "kind": "fact",
-   "title": "The lake that still fills Chennai's glasses",
-   "body": "Near Kattumannarkoil lies Veeranam, a long reservoir dug in the 10th century under the Cholas. Its name comes from Viranarayana, a title of King Parantaka I. Kalki opens Ponniyin Selvan beside it, with a young rider gazing at its water in the month of Aadi. Today a pipeline carries Veeranam water more than 200 km north to Chennai.",
-   "q": "Whose title gave Veeranam lake its name?",
-   "a": "Parantaka I, who was called Viranarayana.",
-   "edition": "2026-12-18-pm",
-   "order": 7,
-   "id": "2026-12-18-pm-007"
-  },
-  {
-   "topic": "facts",
-   "kind": "fact",
-   "title": "The coins of light under a tree",
-   "body": "Look at the ground under a leafy tree on a sunny day. The gaps between leaves have all sorts of ragged shapes, yet many of the light spots are round. Each small gap works like a pinhole camera and throws a picture of the Sun on the ground. During a partial solar eclipse, the same spots turn into little crescents.",
-   "q": "Why are the light spots round when the gaps between leaves aren't?",
-   "a": "Each spot is an image of the Sun, made by a pinhole, so it takes the Sun's shape.",
-   "edition": "2026-12-18-pm",
-   "order": 6,
-   "id": "2026-12-18-pm-006"
-  },
-  {
-   "topic": "mind",
-   "kind": "idea",
-   "title": "Bouba and kiki",
-   "body": "Picture two shapes, one like a soft blob and one like a spiky star. Which is 'bouba' and which is 'kiki'? Most people give the blob 'bouba'. Wolfgang Köhler noticed this kind of match in the 1920s with other made-up words, and V. S. Ramachandran and Edward Hubbard made it famous in 2001. It has since turned up in speakers of many languages. Perhaps sounds and shapes were never quite strangers.",
-   "hook": "Does your own name sound round or pointed?",
-   "edition": "2026-12-18-pm",
-   "order": 5,
-   "id": "2026-12-18-pm-005"
-  },
-  {
-   "topic": "craft",
-   "kind": "idea",
-   "title": "Bloom filters: a firm no, a soft yes",
-   "body": "Is this username taken? Asking the database every time is slow. A Bloom filter keeps a row of bits, all zero at first. Adding an item hashes it several ways and sets those bits to 1. To check an item, look at its bits. If any is 0, it was never added. If all are 1, it's probably there, because other items may have set the same bits. So a 'no' is certain, and a 'yes' needs a second look.",
-   "q": "Which answer from a Bloom filter can you trust completely?",
-   "a": "'No'. A 'yes' only means probably.",
-   "edition": "2026-12-18-pm",
-   "order": 4,
-   "id": "2026-12-18-pm-004"
-  },
-  {
-   "topic": "chess",
-   "kind": "news",
-   "title": "Carlsen had to win the same game twice",
-   "body": "Magnus Carlsen beat Movahed 14–7 in the Speed Chess Championship, and Abdusattorov beat Keymer 16.5–7.5. In one King's Indian, with about two seconds left, Carlsen missed a lovely king move that steps straight into a check. The win slipped, so he had to earn it all over again. The two winners were paired to meet each other in Friday night's quarterfinal.",
-   "source": {
-    "name": "Chess.com",
-    "url": "https://www.chess.com/news/view/2026-speed-chess-championship-r16-carlsen-movahed-abdusattorov-keymer"
-   },
-   "hook": "Why do moves that walk into a check feel wrong even when they're best?",
-   "edition": "2026-12-18-pm",
-   "order": 3,
-   "id": "2026-12-18-pm-003"
-  },
-  {
-   "topic": "ai",
-   "kind": "news",
-   "title": "270 biology hunches, open to anyone",
-   "body": "Anthropic has published Claude Conjectures, a public catalogue of 270 possible discoveries in biology. Claude agents combed public DNA and protein data and produced 2.3 million leads, and human scientists chose which to keep. None of them is proven. Each is a guess that still needs a laboratory, and the company says it wants to hear about the ones that turn out wrong too.",
-   "source": {
-    "name": "The Neuron",
-    "url": "https://www.theneuron.ai/digest/everything-that-happened-in-ai-today-december-18-2026/"
-   },
-   "hook": "If guesses become cheap, what becomes precious?",
-   "edition": "2026-12-18-pm",
-   "order": 2,
-   "id": "2026-12-18-pm-002"
-  },
-  {
-   "topic": "writing",
-   "kind": "poem",
-   "title": "Friday night, the two keys",
-   "body": "One key for the gate,\none for the door.\nBetween them, eleven steps\nwhere I belong to no one\nand the jasmine is awake.",
-   "who": "Original",
-   "edition": "2026-12-18-pm",
-   "order": 1,
-   "id": "2026-12-18-pm-001"
-  },
-  {
-   "topic": "space",
-   "kind": "news",
-   "title": "A ring of carbon in a cloud with no star yet",
-   "body": "About 550 light-years away in Taurus sits L1544, a cold, dense clump of gas that may one day become a star. Using the 100-metre Green Bank radio telescope, astronomers have found benzonitrile there, a molecule built around a six-sided carbon ring. The signal suggests it is drifting inwards with the falling gas. Some of that carbon may end up in future planets, though that part is still a suggestion.",
-   "source": {
-    "name": "Universe Today",
-    "url": "https://www.universetoday.com/articles/the-importance-of-finding-carbon-in-a-prestellar-core"
-   },
-   "q": "Why look for benzonitrile when plain benzene is the simpler ring?",
-   "a": "Benzene can't be detected in radio observations, so benzonitrile acts as its stand-in.",
-   "edition": "2026-12-18-pm",
-   "order": 0,
-   "id": "2026-12-18-pm-000"
-  },
-  {
-   "topic": "mind",
-   "kind": "recall",
-   "title": "Quick retrieval: this edition",
-   "body": "Try these without scrolling back:\n1. How many seconds does 2025 WR7 need for one turn?\n2. How does a skip list choose which items get an express lane?\n3. What is the stone chariot at Hampi for?\n4. What keeps a gecko on the glass?\n5. Which spacecraft saw Earth's oceans glint?",
-   "q": "In the bridge-keeper's ledger, what was the officer doing for the first time?",
-   "a": "Looking at the river.",
-   "edition": "2026-12-18-am",
-   "order": 30,
-   "id": "2026-12-18-am-030"
-  },
-  {
-   "topic": "writing",
-   "kind": "poem",
-   "title": "Haiku: weekend near",
-   "body": "Friday's last email —\nthe cursor blinks a while, then\nI close the window",
-   "who": "Original",
-   "edition": "2026-12-18-am",
-   "order": 29,
-   "id": "2026-12-18-am-029"
-  },
-  {
-   "topic": "facts",
-   "kind": "fact",
-   "title": "Nobody else sees your rainbow",
-   "body": "A rainbow isn't a thing in a place. It's a set of directions. Drops send red light back at about 42 degrees from the point opposite the Sun, so your bow is made by exactly the drops that sit at that angle from your eyes. A friend standing beside you gets light from different drops. Take a step and you have a new one. It's also why you can never reach the end of it.",
-   "q": "Where is the Sun when you look at a rainbow?",
-   "a": "Behind you.",
-   "edition": "2026-12-18-am",
-   "order": 28,
-   "id": "2026-12-18-am-028"
-  },
-  {
-   "topic": "chess",
-   "kind": "idea",
-   "title": "The isolated queen's pawn: one pawn, two stories",
-   "body": "A white pawn on d4 with no pawns on the c or e files can't be defended by another pawn. Black would love to block it with a knight on d5, swap pieces and win it in the endgame. White sees something else: open lines, a strong e5 square for a knight, and a chance to push to d5. Both are right, at different times. Pieces on the board help the pawn's owner, and exchanges help the other side.",
-   "q": "Who usually gains when pieces are exchanged in an isolated-pawn position?",
-   "a": "The side playing against the pawn, because its attacking support fades.",
-   "edition": "2026-12-18-am",
-   "order": 27,
-   "id": "2026-12-18-am-027"
-  },
-  {
-   "topic": "wisdom",
-   "kind": "quote",
-   "title": "Gladly change",
-   "body": "If any man is able to convince me and show me that I do not think or act right, I will gladly change; for I seek the truth by which no man was ever injured.",
-   "who": "Marcus Aurelius, Meditations 6.21 (tr. George Long)",
-   "edition": "2026-12-18-am",
-   "order": 26,
-   "id": "2026-12-18-am-026"
-  },
-  {
-   "topic": "space",
-   "kind": "fact",
-   "title": "This weekend, the Moon visits a small ram",
-   "body": "On Saturday and Sunday evenings, find the bright gibbous Moon in the east to south-east about an hour after sunset. Near it is Aries, the ram, a faint pattern with two easy stars, Hamal and Sheratan. Hamal's light left about 66 years ago. More than 2,000 years ago the Sun stood in Aries at the March equinox. Earth's slow wobble has since moved that point into Pisces, yet it's still called the First Point of Aries.",
-   "hook": "Which other names have outlived the facts behind them?",
-   "source": {
-    "name": "When the Curves Line Up",
-    "url": "https://whenthecurveslineup.com/2026/12/10/2026-december-19-20-cold-moon-approaches-aries/"
-   },
-   "edition": "2026-12-18-am",
-   "order": 25,
-   "id": "2026-12-18-am-025"
-  },
-  {
-   "topic": "craft",
-   "kind": "idea",
-   "title": "Backpressure: let the slow part speak",
-   "body": "Suppose one service makes 1,000 messages a second and the next can handle 600. The extra 400 have to go somewhere. An endless queue only hides the problem until memory runs out. Backpressure lets the receiver set the pace: 'send me 50 more when I ask'. A bounded BlockingQueue in Java does it simply, since put() waits when the queue is full. TCP has done something like it for decades, with its receive window.",
-   "q": "What does put() do on a full, bounded BlockingQueue?",
-   "a": "It waits for space, which slows the producer to the consumer's pace.",
-   "edition": "2026-12-18-am",
-   "order": 24,
-   "id": "2026-12-18-am-024"
-  },
-  {
-   "topic": "adhd",
-   "kind": "tip",
-   "title": "'Could you send me that in a line?'",
-   "body": "Spoken instructions are hard on working memory, because the third point can push out the first. It's fine to ask for help with that. Try: 'Could you send me that in a line, so I get it right?' If that feels awkward, send the line yourself: 'Just checking, you need the report by Tuesday, with the new chart.' It takes half a minute, and people mostly read it as care.",
-   "edition": "2026-12-18-am",
-   "order": 23,
-   "id": "2026-12-18-am-023"
-  },
-  {
-   "topic": "history",
-   "kind": "fact",
-   "title": "Hampi's chariot of stone",
-   "body": "In the courtyard of the Vitthala temple at Hampi stands a chariot that has never gone anywhere. It's a shrine for Garuda, the eagle who carries Vishnu, which explains the shape: the bearer gets a vehicle of his own, facing his lord. It looks carved from a single rock, but it's built of granite blocks with the joins neatly hidden. Vijayanagara's builders made it in the 16th century. You may have one in your wallet, on the back of the ₹50 note.",
-   "q": "Whose shrine is the stone chariot at Hampi?",
-   "a": "Garuda, the mount of Vishnu.",
-   "edition": "2026-12-18-am",
-   "order": 22,
-   "id": "2026-12-18-am-022"
-  },
-  {
-   "topic": "computing",
-   "kind": "fact",
-   "title": "A bronze computer from ancient Greece",
-   "body": "Divers raised a corroded lump from an old wreck near the Greek island of Antikythera in 1901. The next year, someone noticed a gear wheel in it. It was part of a hand-cranked device around 2,000 years old. Turn the handle and pointers showed the Sun and Moon moving through the zodiac, the Moon's phases, and when eclipses might come. X-ray scans later revealed at least 30 gears. Nothing as intricate is known for over a thousand years afterwards.",
-   "hook": "What else did people once know how to make, and leave no note about?",
-   "edition": "2026-12-18-am",
-   "order": 21,
-   "id": "2026-12-18-am-021"
-  },
-  {
-   "topic": "ai",
-   "kind": "news",
-   "title": "An operating system that lives on the graphics chip",
-   "body": "AI agents spend a lot of time running little commands, and each one usually means a trip from the graphics chip to the main processor and back. GCPU, a new open-source project, keeps the agent and tools like Bash, Git and Python inside the GPU's own memory. Its makers quote a speed-up of 130 times, but that's for very tiny commands. Short Python jobs run in parallel gained about 3.5 times.",
-   "source": {
-    "name": "The Neuron",
-    "url": "https://www.theneuron.ai/digest/everything-that-happened-in-ai-today-december-17-2026/"
-   },
-   "q": "Why is the 130-times figure not a general speed-up?",
-   "a": "It comes from a test of tiny commands, where start-up and travel time dominate.",
-   "edition": "2026-12-18-am",
-   "order": 20,
-   "id": "2026-12-18-am-020"
-  },
-  {
-   "topic": "writing",
-   "kind": "idea",
-   "title": "Let a character be wrong about something small",
-   "body": "Give someone a harmless mistaken belief and leave it alone. She's sure the bus comes at ten past, and it's always quarter past. He thinks the neighbour's cat is called Biscuit. The reader notices, smiles, and knows something the character doesn't. That small gap makes a person feel real, and it's ready if you need it later. One day she arrives late and, for once, right on time.",
-   "hook": "What small thing might you be happily wrong about?",
-   "edition": "2026-12-18-am",
-   "order": 19,
-   "id": "2026-12-18-am-019"
-  },
-  {
-   "topic": "facts",
-   "kind": "fact",
-   "title": "A gecko holds on without glue",
-   "body": "A gecko can walk up polished glass, and there's nothing sticky on its feet. Each toe has ridges covered in tiny hairs, and each hair splits into hundreds of even finer tips. They get so close to the surface that the faint pull between neighbouring molecules adds up to a real grip. To let go, the gecko changes the angle of the hairs and peels its toe away, many times a second when it runs.",
-   "q": "What force does most of the work in a gecko's grip?",
-   "a": "Van der Waals forces, the weak pull between molecules that are very close together.",
-   "edition": "2026-12-18-am",
-   "order": 18,
-   "id": "2026-12-18-am-018"
-  },
-  {
-   "topic": "mind",
-   "kind": "idea",
-   "title": "Put the feeling into one word",
-   "body": "Naming an emotion can take a little of its heat away. In a 2007 brain-imaging study, Matthew Lieberman and colleagues showed people emotional faces. When they chose a word for the feeling, activity in the amygdala was lower than when they simply matched faces. Researchers call it affect labelling. It's a modest effect, not a cure-all, and it costs nothing. One plain word will do: restless, hopeful, tired.",
-   "hook": "What one word fits right now?",
-   "edition": "2026-12-18-am",
-   "order": 17,
-   "id": "2026-12-18-am-017"
-  },
-  {
-   "topic": "space",
-   "kind": "news",
-   "title": "Two stubborn eggs in a dark cloud",
-   "body": "Hubble has pictured a pair of 'frEGGs' in the Northern Coalsack, a dark nebula about 500 light-years away. The name is short for free-floating evaporating gaseous globules. They're dense knots of gas and dust that stayed put while light and wind from hot nearby stars blew the thinner gas away. Each has a rounded head and a trailing tail, and young stars may be forming inside.",
-   "source": {
-    "name": "Universe Today",
-    "url": "https://www.universetoday.com/articles/the-hubble-probes-a-dark-nebula-and-finds-freggs"
-   },
-   "hook": "What in your week is dense enough to keep its shape in a strong wind?",
-   "edition": "2026-12-18-am",
-   "order": 16,
-   "id": "2026-12-18-am-016"
-  },
-  {
-   "topic": "chess",
-   "kind": "idea",
-   "title": "A night at the opera, 1858",
-   "body": "Paul Morphy was invited to a box at the Paris opera, where the Duke of Brunswick and Count Isouard wanted a game. The two of them consulted against him. Morphy brought out every piece, usually with a threat, while their own sat at home. He gave up his queen on move 16 and mated with a rook on d8 the move after, using his last two pieces. Teachers still show it first, because you can see why each move works.",
-   "q": "What's the plain lesson of the Opera Game?",
-   "a": "Develop quickly and bring every piece. A lead in activity can be worth more than material.",
-   "edition": "2026-12-18-am",
-   "order": 15,
-   "id": "2026-12-18-am-015"
-  },
-  {
-   "topic": "craft",
-   "kind": "idea",
-   "title": "Java 8: groupingBy has two spare pockets",
-   "body": "Most people know Collectors.groupingBy(String::length), which gives a Map of lists. It also takes a map factory and a second collector:\n\nwords.collect(groupingBy(String::length, TreeMap::new, counting()))\n\nHere words is a stream. Now the keys come out sorted, and each group is a count, not a list. The last pocket can hold any collector, even another groupingBy. So think of it as 'split into groups, then do this to each group'.",
-   "q": "Which groupingBy argument decides what happens inside each group?",
-   "a": "The last one, the downstream collector, such as counting().",
-   "edition": "2026-12-18-am",
-   "order": 14,
-   "id": "2026-12-18-am-014"
-  },
-  {
-   "topic": "writing",
-   "kind": "story",
-   "title": "The bridge-keeper's ledger",
-   "body": "The footbridge needed no keeper, but Meenakshi had the job and did it. Each evening she wrote down who had crossed. 'Two boys, one mango.' 'Woman humming.' 'Dog, thoughtful.' When the new officer came to audit her, he read for an hour. 'There is nothing useful in this,' he said at last. She agreed. He walked home over the bridge, slowly. The next day he came back to see what she had written. 'Officer,' it said, 'looking at the river for the first time.'",
-   "who": "Original",
-   "edition": "2026-12-18-am",
-   "order": 13,
-   "id": "2026-12-18-am-013"
   }
  ]
 }
