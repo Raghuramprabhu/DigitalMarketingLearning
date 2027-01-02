@@ -1,6 +1,355 @@
 {
- "updated": "2027-01-02T02:14:42+00:00",
+ "updated": "2027-01-02T17:15:15+00:00",
  "items": [
+  {
+   "topic": "mind",
+   "kind": "recall",
+   "title": "Quick retrieval: this edition",
+   "body": "Three quick questions from tonight's feed. Try answering before peeking.",
+   "q": "(1) Which rule guides a knight's tour? (2) What was Manimekalai's bowl called? (3) What does HashMap use first, hashCode() or equals()?",
+   "a": "(1) Warnsdorff's rule. (2) Amudhasurabhi. (3) hashCode().",
+   "edition": "2027-01-02-pm",
+   "order": 30,
+   "id": "2027-01-02-pm-030"
+  },
+  {
+   "topic": "writing",
+   "kind": "poem",
+   "title": "Haiku: Saturday night",
+   "who": "Original",
+   "body": "Moonless Saturday,\nthe neighbour's wind chime keeps time\nfor no one at all.",
+   "edition": "2027-01-02-pm",
+   "order": 29,
+   "id": "2027-01-02-pm-029"
+  },
+  {
+   "topic": "facts",
+   "kind": "fact",
+   "title": "Tardigrades pack themselves away",
+   "body": "Tardigrades, or water bears, are eight-legged animals under a millimetre long. When their home dries out they pull in their legs, lose almost all their water and curl into a dormant 'tun'. In that state they can wait for years, and in 2007 some even survived days exposed to open space on a satellite flight. Add water and many simply wake up and walk away.",
+   "q": "What is the dried, dormant form of a tardigrade called?",
+   "a": "A tun.",
+   "edition": "2027-01-02-pm",
+   "order": 28,
+   "id": "2027-01-02-pm-028"
+  },
+  {
+   "topic": "ai",
+   "kind": "idea",
+   "title": "Give an agent a budget and a finish line",
+   "body": "An open-ended instruction like 'research this' has no natural end, so an agent may wander. Two lines fix most of it: a budget (say, at most ten searches or five minutes) and a finish line (stop when you can answer these three questions with sources). First principles: any search needs a stopping rule, or it's only a walk.",
+   "hook": "Wonder: what's the finish line for the thing you're working on today?",
+   "edition": "2027-01-02-pm",
+   "order": 27,
+   "id": "2027-01-02-pm-027"
+  },
+  {
+   "topic": "chess",
+   "kind": "puzzle",
+   "title": "The knight's tour",
+   "body": "Can a knight visit every square of the board exactly once? Yes, in many ways, and Leonhard Euler wrote a paper on it in 1759. A simple guide from 1823, Warnsdorff's rule, almost always finds a tour: always jump to the square from which the knight will have the fewest onward moves. Tricky corners get visited early, before they're stranded.",
+   "q": "What does Warnsdorff's rule tell the knight to do?",
+   "a": "Move to the square with the fewest onward moves.",
+   "edition": "2027-01-02-pm",
+   "order": 26,
+   "id": "2027-01-02-pm-026"
+  },
+  {
+   "topic": "wisdom",
+   "kind": "quote",
+   "title": "The wealth of the ear",
+   "who": "Thirukkural 411 (own rendering)",
+   "body": "Of all riches, the richest is the wealth of listening;\namong every kind of wealth, it stands first.",
+   "edition": "2027-01-02-pm",
+   "order": 25,
+   "id": "2027-01-02-pm-025"
+  },
+  {
+   "topic": "craft",
+   "kind": "idea",
+   "title": "Backpressure: let the slow part say 'slow down'",
+   "body": "When a fast producer feeds a slow consumer, the gap has to go somewhere. An unbounded queue hides it until memory runs out. Backpressure means the consumer signals its capacity, through a bounded queue that blocks, a credit count, or a request(n) call as in Reactive Streams and Java's Flow API, so the producer slows to match. It's the system admitting its real speed.",
+   "q": "In Reactive Streams, how does a subscriber tell the publisher how much it can take?",
+   "a": "By calling request(n) on its subscription.",
+   "edition": "2027-01-02-pm",
+   "order": 24,
+   "id": "2027-01-02-pm-024"
+  },
+  {
+   "topic": "computing",
+   "kind": "fact",
+   "title": "Intel 4004: a calculator's brain on one chip, 1971",
+   "body": "In 1971 Intel released the 4004, one of the first commercial microprocessors: a 4-bit CPU on a single chip with about 2,300 transistors. It was designed for the Japanese Busicom calculator by a team including Federico Faggin, Ted Hoff, Stan Mazor and Masatoshi Shima. Intel bought back the rights to sell it more widely, and the idea of a general computer on a chip took off.",
+   "hook": "Wonder: how many 4004s' worth of transistors fit in the phone in your pocket?",
+   "edition": "2027-01-02-pm",
+   "order": 23,
+   "id": "2027-01-02-pm-023"
+  },
+  {
+   "topic": "space",
+   "kind": "fact",
+   "title": "Proxima: our nearest star you can't see",
+   "body": "The closest star to the Sun is Proxima Centauri, about 4.2 light-years away. It is a small red dwarf, far too faint to see with the naked eye, even though it is our neighbour. Proxima belongs to the Alpha Centauri system; its two bright companions, Alpha Centauri A and B, are what southern sky-watchers actually see. Proxima was found in 1915 by Robert Innes.",
+   "q": "About how far away is Proxima Centauri?",
+   "a": "About 4.2 light-years.",
+   "edition": "2027-01-02-pm",
+   "order": 22,
+   "id": "2027-01-02-pm-022"
+  },
+  {
+   "topic": "adhd",
+   "kind": "tip",
+   "title": "First-then, in that order",
+   "body": "Pair a task you resist with something you were going to do anyway, and say it out loud: 'First the two emails, then the tea.' Psychologists call using a likely activity to reward a less likely one the Premack principle. It works best when the 'then' comes right away and the 'first' is small and specific.",
+   "q": "What is the name for using a preferred activity as the reward for a less preferred one?",
+   "a": "The Premack principle.",
+   "edition": "2027-01-02-pm",
+   "order": 21,
+   "id": "2027-01-02-pm-021"
+  },
+  {
+   "topic": "writing",
+   "kind": "idea",
+   "title": "Stories inside stories",
+   "body": "The Panchatantra, traditionally credited to Vishnu Sharma, frames itself as lessons for three slow-learning princes, and inside that frame animals tell one another tales, which contain more tales. One Thousand and One Nights works the same way. A frame story gives the reader two pleasures at once: the tale itself, and the question of why this character is telling it now, to this listener.",
+   "hook": "Wonder: if a character in your story told a story, what would it reveal about them?",
+   "edition": "2027-01-02-pm",
+   "order": 20,
+   "id": "2027-01-02-pm-020"
+  },
+  {
+   "topic": "facts",
+   "kind": "fact",
+   "title": "Everest's summit was once a seafloor",
+   "body": "The rock at the very top of Mount Everest is limestone laid down in an ancient ocean, and it contains fossils of sea creatures such as trilobites and crinoids. India drifting north into Asia folded that seabed upward, over millions of years, until it stood higher than anything else on Earth.",
+   "hook": "Wonder: what will today's seafloor become in a hundred million years?",
+   "edition": "2027-01-02-pm",
+   "order": 19,
+   "id": "2027-01-02-pm-019"
+  },
+  {
+   "topic": "history",
+   "kind": "fact",
+   "title": "Ajanta: thirty caves in a horseshoe gorge",
+   "body": "Cut into a horseshoe-shaped cliff above the Waghora river in Maharashtra, the Ajanta caves are about thirty Buddhist halls and monasteries made in two phases, from around the 2nd century BCE and again in the 5th century CE. Their wall paintings of stories, courts and everyday life are among the finest surviving from ancient India. After centuries hidden by forest, they were noticed again in 1819 and became a UNESCO World Heritage Site in 1983.",
+   "q": "Which river runs below the Ajanta caves?",
+   "a": "The Waghora.",
+   "edition": "2027-01-02-pm",
+   "order": 18,
+   "id": "2027-01-02-pm-018"
+  },
+  {
+   "topic": "ai",
+   "kind": "news",
+   "title": "Videoo's editor asks before each cut, if you want it to",
+   "body": "Videoo has opened public registration for its agentic video editor for Mac and Windows, in a staged rollout that began on 31 December. The agent searches footage, plans edits, trims clips, balances audio and syncs captions. In Planning mode it waits for your approval at each step; in Autonomous mode it runs from start to finish.",
+   "hook": "Wonder: which of your own tasks would you hand over step-by-step, and which all at once?",
+   "source": {
+    "name": "AI Agent Store, week to 2 Jan 2027",
+    "url": "https://aiagentstore.ai/ai-agent-news/this-week"
+   },
+   "edition": "2027-01-02-pm",
+   "order": 17,
+   "id": "2027-01-02-pm-017"
+  },
+  {
+   "topic": "mind",
+   "kind": "tip",
+   "title": "Learn it as if you'll teach it",
+   "body": "In a 2014 experiment by John Nestojko and colleagues, people who studied a passage expecting to teach it to others recalled it better, and in a more organised way, than people expecting a test, even though no one actually taught. The expectation changes how you read: you hunt for the main idea and the order of steps. Next time you learn something, picture the beginner you'll explain it to.",
+   "q": "What improved recall in Nestojko's study, even without any actual teaching?",
+   "a": "Expecting to teach the material.",
+   "edition": "2027-01-02-pm",
+   "order": 16,
+   "id": "2027-01-02-pm-016"
+  },
+  {
+   "topic": "chess",
+   "kind": "fact",
+   "title": "The Lewis chessmen: warriors biting their shields",
+   "body": "In 1831 a hoard of carved gaming pieces turned up on the Isle of Lewis in Scotland's Outer Hebrides. Made mostly of walrus ivory and whales' teeth in the 12th century, probably in Norway, they include glum kings, thoughtful queens and some rooks carved as foot-soldiers biting the tops of their shields. Most now live in the British Museum, the rest in the National Museum of Scotland.",
+   "hook": "Wonder: why would a carver give a chess rook a human face instead of a tower?",
+   "edition": "2027-01-02-pm",
+   "order": 15,
+   "id": "2027-01-02-pm-015"
+  },
+  {
+   "topic": "craft",
+   "kind": "idea",
+   "title": "The tail at scale: why 1% slow becomes 63% slow",
+   "body": "Suppose each server answers slowly 1% of the time. A single request is usually fine. But if one user request fans out to 100 servers and must wait for all of them, the chance at least one is slow is 1 − 0.99^100 ≈ 63%. Jeff Dean and Luiz Barroso described this in 'The Tail at Scale' (2013). Fixes include hedged requests and not waiting for every last reply.",
+   "q": "If 100 servers are each slow 1% of the time, roughly how often is a fan-out request slow?",
+   "a": "About 63% of the time (1 − 0.99^100).",
+   "edition": "2027-01-02-pm",
+   "order": 14,
+   "id": "2027-01-02-pm-014"
+  },
+  {
+   "topic": "space",
+   "kind": "news",
+   "title": "The Moon walks past Saturn, 13–15 January",
+   "body": "In the evening sky after sunset, the waxing crescent Moon sits close to Saturn on 13 and 14 January, and the first-quarter Moon hangs above it on 15 January. Saturn looks like a steady, pale golden star; even a small telescope shows its rings.",
+   "hook": "Wonder: the Moon is about 1.3 light-seconds away; how far is Saturn in light-minutes?",
+   "source": {
+    "name": "The Weather Network, January 2027 sky guide",
+    "url": "https://www.theweathernetwork.com/en/news/science/space/biggest-supermoon-best-meteor-shower-of-winter-and-a-chance-to-spot-a-comet-in-january-2027"
+   },
+   "edition": "2027-01-02-pm",
+   "order": 13,
+   "id": "2027-01-02-pm-013"
+  },
+  {
+   "topic": "writing",
+   "kind": "story",
+   "title": "The library that closed at dusk",
+   "who": "Original",
+   "body": "Every evening the old librarian turned off the lights row by row, starting at the back. Readers learned the rhythm: when poetry went dark, finish your chapter; when history went dark, find your coat. One winter a boy asked why she didn't just ring a bell. She switched off geography and said, 'A bell tells you to stop. A light going out tells you where you are.' He went home and, years later, taught his own children to end the day one room at a time.",
+   "edition": "2027-01-02-pm",
+   "order": 12,
+   "id": "2027-01-02-pm-012"
+  },
+  {
+   "topic": "computing",
+   "kind": "fact",
+   "title": "The Manchester Baby runs its first program, 1948",
+   "body": "On 21 June 1948 a room-sized machine in Manchester, the Small-Scale Experimental Machine or 'Baby', ran the first program ever held in a computer's own electronic memory. Built by Freddie Williams, Tom Kilburn and Geoff Tootill, it stored bits as dots on a cathode-ray tube. Kilburn's program searched for the highest proper factor of 2^18 and ran for 52 minutes.",
+   "q": "What was the answer to Kilburn's first program (highest proper factor of 262,144)?",
+   "a": "131,072, which is 2^17.",
+   "edition": "2027-01-02-pm",
+   "order": 11,
+   "id": "2027-01-02-pm-011"
+  },
+  {
+   "topic": "facts",
+   "kind": "fact",
+   "title": "The Dead Sea holds you up",
+   "body": "The shore of the Dead Sea lies about 430 metres below sea level, the lowest dry land on Earth. Its water is roughly nine to ten times saltier than the ocean, so dense that swimmers float without trying, lying back as if on a mattress. Few fish or plants can live in it, which gave it its name.",
+   "hook": "Wonder: why does salt make water push you up harder?",
+   "edition": "2027-01-02-pm",
+   "order": 10,
+   "id": "2027-01-02-pm-010"
+  },
+  {
+   "topic": "ai",
+   "kind": "news",
+   "title": "Hugging Face gives agents a map of open data",
+   "body": "Hugging Face released Agentic Resource Discovery 1.0, which lets an agent search around 125,000 public data variables from sources such as the World Bank, Eurostat and the US Census, instead of having sources hard-coded or whole catalogues stuffed into its prompt. In the company's own tests across 18 multi-step questions, answers came faster and at lower cost.",
+   "hook": "Wonder: is a good agent more like a memoriser or a librarian?",
+   "source": {
+    "name": "AI Agent Store, week to 2 Jan 2027",
+    "url": "https://aiagentstore.ai/ai-agent-news/this-week"
+   },
+   "edition": "2027-01-02-pm",
+   "order": 9,
+   "id": "2027-01-02-pm-009"
+  },
+  {
+   "topic": "history",
+   "kind": "fact",
+   "title": "Manimekalai and the bowl that never empties",
+   "body": "Manimekalai, one of the Five Great Epics of Tamil literature, is credited to the poet Seethalai Saathanaar. Its heroine, a young dancer of the port city of Puhar, turns to a Buddhist path and receives Amudhasurabhi, a begging bowl that never runs out of food. She spends the tale feeding the hungry. It is a story where the magic is used for kindness.",
+   "q": "What is the name of Manimekalai's never-empty bowl?",
+   "a": "Amudhasurabhi.",
+   "edition": "2027-01-02-pm",
+   "order": 8,
+   "id": "2027-01-02-pm-008"
+  },
+  {
+   "topic": "adhd",
+   "kind": "tip",
+   "title": "Bundle the boring with the lovely",
+   "body": "Pick something you enjoy, like a podcast series or a favourite playlist, and allow it only while doing a task you avoid: dishes, filing, the treadmill. Researchers call this temptation bundling; in a 2014 study by Katherine Milkman and colleagues, gym-goers who could hear gripping audiobooks only at the gym went more often. The task borrows the pull of the treat.",
+   "hook": "Wonder: which small pleasure could you lock to your least favourite chore?",
+   "edition": "2027-01-02-pm",
+   "order": 7,
+   "id": "2027-01-02-pm-007"
+  },
+  {
+   "topic": "wisdom",
+   "kind": "quote",
+   "title": "Books in the running brooks",
+   "who": "William Shakespeare, As You Like It, Act 2, Scene 1",
+   "body": "And this our life, exempt from public haunt,\nFinds tongues in trees, books in the running brooks,\nSermons in stones, and good in every thing.",
+   "edition": "2027-01-02-pm",
+   "order": 6,
+   "id": "2027-01-02-pm-006"
+  },
+  {
+   "topic": "craft",
+   "kind": "idea",
+   "title": "Java: override equals, override hashCode",
+   "body": "A HashMap first uses hashCode() to pick a bucket, then equals() to find the match inside it. If you override equals() but not hashCode(), two 'equal' objects land in different buckets and map.get() quietly returns null. The contract: equal objects must have equal hash codes. Java records generate both for you, consistently.",
+   "q": "Which method does HashMap use first to locate an entry?",
+   "a": "hashCode(), to choose the bucket; equals() then confirms the match.",
+   "edition": "2027-01-02-pm",
+   "order": 5,
+   "id": "2027-01-02-pm-005"
+  },
+  {
+   "topic": "chess",
+   "kind": "news",
+   "title": "Rakshitta Ravi and Niharika Challa climb the women's list",
+   "body": "The January 2027 FIDE list brought two happy jumps for Indian women. Rakshitta Ravi, fresh from winning the 52nd National Women's Championship in Hyderabad with 9.5/11, rose from world no. 72 to no. 57. Niharika Challa gained 106 points and entered the women's top 100 at no. 83. In the open list, Karthikeyan Murali climbed to no. 52 after winning the Kazakhstan Chess Cup Finals in Almaty.",
+   "q": "What score did Rakshitta Ravi make to win the National Women's Championship?",
+   "a": "9.5 out of 11.",
+   "source": {
+    "name": "ChessBase India, 2 Jan 2027",
+    "url": "https://chessbase.in/news/january-2027-fide-rating-list"
+   },
+   "edition": "2027-01-02-pm",
+   "order": 4,
+   "id": "2027-01-02-pm-004"
+  },
+  {
+   "topic": "mind",
+   "kind": "fact",
+   "title": "Masters see chunks, not pieces",
+   "body": "In 1973 William Chase and Herbert Simon showed chess masters a real game position for a few seconds. Masters rebuilt it far better than beginners. But when the pieces were placed at random, the masters' edge mostly vanished. Their memory wasn't bigger; they stored familiar patterns as single chunks. Expertise is largely a library of meaningful shapes.",
+   "q": "What happened to the masters' advantage when pieces were placed randomly?",
+   "a": "It mostly disappeared, because there were no familiar patterns to chunk.",
+   "edition": "2027-01-02-pm",
+   "order": 3,
+   "id": "2027-01-02-pm-003"
+  },
+  {
+   "topic": "space",
+   "kind": "news",
+   "title": "Roman telescope is ready to start its real work",
+   "body": "NASA's Nancy Grace Roman Space Telescope, which sent its first images in December, is scheduled to begin full science operations this month. Those first pictures already showed its reach: one view of the Large Magellanic Cloud holds more than 10 million stars, and a Galactic Centre mosaic stitched from 28 fields shows around 300 million.",
+   "q": "Roughly how many stars are in Roman's first image of the Large Magellanic Cloud?",
+   "a": "More than 10 million.",
+   "source": {
+    "name": "TLDR Daily News, 31 Dec 2026",
+    "url": "https://tldrdailynews.com/news/science/science/roman-telescopes-first-images-reveal-early-universe-candidates-and-10-million-stars-6yf0d8nky"
+   },
+   "edition": "2027-01-02-pm",
+   "order": 2,
+   "id": "2027-01-02-pm-002"
+  },
+  {
+   "topic": "ai",
+   "kind": "news",
+   "title": "ABForge teaches a small model to design ablation studies",
+   "body": "A new open research project called ABForge post-trains an 8-billion-parameter Qwen model on two jobs scientists do by habit: spotting what an ablation should test, and writing the controlled experiment that tests it. The training examples are drawn from the reasoning inside published papers, with an audit loop checking the outputs. Code and weights are released openly.",
+   "hook": "Wonder: if you removed one part of your own daily routine, which result would tell you it mattered?",
+   "source": {
+    "name": "explainx.ai, AI news 2 Jan 2027",
+    "url": "https://explainx.ai/catch-up-on-ai/2027-01-02"
+   },
+   "edition": "2027-01-02-pm",
+   "order": 1,
+   "id": "2027-01-02-pm-001"
+  },
+  {
+   "topic": "writing",
+   "kind": "poem",
+   "title": "Saturday, the second evening",
+   "who": "Original",
+   "body": "The kettle ticks as it cools.\nTwo days into the year,\nnothing is behind yet,\nnothing is asked of me but this:\na lamp, a page, the slow dark\nleaning in to read along.",
+   "edition": "2027-01-02-pm",
+   "order": 0,
+   "id": "2027-01-02-pm-000"
+  },
   {
    "topic": "mind",
    "kind": "recall",
@@ -9838,362 +10187,6 @@
    "edition": "2026-12-19-am",
    "order": 11,
    "id": "2026-12-19-am-011"
-  },
-  {
-   "topic": "writing",
-   "kind": "story",
-   "title": "The man who tuned ceiling fans",
-   "body": "Selvam could hear a fan's trouble from the street. He'd climb his ladder, tape a small coin to one blade, and the wobble would stop. One evening he fixed the fan in the library, where an old man was sleeping over a newspaper. The room went silent. The old man woke at once. 'What was that?' he asked. 'Nothing,' said Selvam, quite proud. The old man listened to it for a while. 'It's very good,' he said, and went back to sleep.",
-   "who": "Original",
-   "edition": "2026-12-19-am",
-   "order": 10,
-   "id": "2026-12-19-am-010"
-  },
-  {
-   "topic": "computing",
-   "kind": "fact",
-   "title": "Babbage's engine, finished 142 years later",
-   "body": "Charles Babbage drew up his Difference Engine No. 2 in the late 1840s and never saw it built. People long wondered if it could have worked. So the Science Museum in London made one from his drawings, keeping to the precision his own century could manage. The calculating section was finished in 1991, in time for his 200th birthday. Turn the handle and it computes, correct to 31 digits.",
-   "q": "What did the 1991 build show about Babbage's design?",
-   "a": "That it worked, using the precision available in his own time.",
-   "edition": "2026-12-19-am",
-   "order": 9,
-   "id": "2026-12-19-am-009"
-  },
-  {
-   "topic": "wisdom",
-   "kind": "quote",
-   "title": "Lightly held",
-   "body": "Receive wealth or prosperity without arrogance; and be ready to let it go.",
-   "who": "Marcus Aurelius, Meditations 8.33 (tr. George Long)",
-   "edition": "2026-12-19-am",
-   "order": 8,
-   "id": "2026-12-19-am-008"
-  },
-  {
-   "topic": "mind",
-   "kind": "fact",
-   "title": "Your eyes help you hear",
-   "body": "Play someone the sound 'ba' while they watch a face silently saying 'ga'. Many people hear neither. They hear 'da'. Harry McGurk and John MacDonald reported this in 1976. The brain doesn't keep sound and sight apart. It blends them into one best guess. Close your eyes and the 'ba' comes back. Not everyone gets the effect, and its strength varies from person to person.",
-   "q": "Sound 'ba', lips 'ga'. What do many people hear?",
-   "a": "'Da', a blend of the two. It's called the McGurk effect.",
-   "edition": "2026-12-19-am",
-   "order": 7,
-   "id": "2026-12-19-am-007"
-  },
-  {
-   "topic": "history",
-   "kind": "fact",
-   "title": "The rock shelters seen from a train",
-   "body": "In 1957 the archaeologist V. S. Wakankar was on a train near Bhopal when some rock formations caught his eye. They reminded him of painted shelters he had seen in Europe, so he went to look. He had found Bhimbetka: hundreds of sandstone shelters, many painted with animals, dancers and hunters. The oldest paintings are often dated to around 10,000 years ago. It has been a World Heritage Site since 2003.",
-   "q": "How did Wakankar first notice Bhimbetka?",
-   "a": "He saw its rock formations from a train window.",
-   "edition": "2026-12-19-am",
-   "order": 6,
-   "id": "2026-12-19-am-006"
-  },
-  {
-   "topic": "ai",
-   "kind": "news",
-   "title": "Dictation that hears you change your mind",
-   "body": "Claude's desktop app has a new beta feature called Quick Write. Click into any text box, hold a shortcut and talk, and your words land there. It tidies as it goes: say 'let's meet at 3, actually, make it 4', and it writes the version with 4. It's off until you switch it on, works in more than 60 languages, and is open to Pro, Max and Ultra plans.",
-   "hook": "Do you think differently when you talk than when you type?",
-   "source": {
-    "name": "SiliconANGLE",
-    "url": "https://siliconangle.com/2026/12/17/anthropics-claude-gets-dictation-support-with-quick-write/"
-   },
-   "edition": "2026-12-19-am",
-   "order": 5,
-   "id": "2026-12-19-am-005"
-  },
-  {
-   "topic": "adhd",
-   "kind": "tip",
-   "title": "One sticky note that says NOW",
-   "body": "A long list asks you to choose again every time you look at it. So copy just one task onto a sticky note, put it where your eyes land, and turn the list face down. If you drift, the note is a quick way back. When the task is done, move the note aside and write the next one.",
-   "hook": "What would the note say at this minute?",
-   "edition": "2026-12-19-am",
-   "order": 4,
-   "id": "2026-12-19-am-004"
-  },
-  {
-   "topic": "chess",
-   "kind": "news",
-   "title": "A lost endgame, rescued by having no moves",
-   "body": "Sina Movahed, 16, lost his Speed Chess Championship match to Magnus Carlsen 14–7, but he found one lovely escape. He was losing an endgame when Carlsen pushed a pawn to g3. Movahed could then give away his knight with a check. Once Black's knight takes it, White has no legal move and isn't in check. That's stalemate, so it's a draw. It was the only draw of the match.",
-   "hook": "When you're losing, which of your own pieces would you be better off without?",
-   "source": {
-    "name": "ChessBase",
-    "url": "https://en.chessbase.com/post/speed-chess-ch-2026-round-of-16"
-   },
-   "edition": "2026-12-19-am",
-   "order": 3,
-   "id": "2026-12-19-am-003"
-  },
-  {
-   "topic": "craft",
-   "kind": "idea",
-   "title": "Consistent hashing: add a server, move only a little",
-   "body": "Say you pick a server with hash(key) % N. Go from 4 servers to 5, and most keys suddenly belong somewhere else. Consistent hashing places servers and keys on the same imaginary ring. Each key belongs to the next server clockwise. A new server takes over only the stretch just before it, so roughly 1 key in 5 moves. Giving each server many small spots on the ring evens out the load.",
-   "q": "Going from 4 to 5 servers on a hash ring, about how many keys move?",
-   "a": "About one in five: only the keys the new server takes over.",
-   "edition": "2026-12-19-am",
-   "order": 2,
-   "id": "2026-12-19-am-002"
-  },
-  {
-   "topic": "space",
-   "kind": "news",
-   "title": "A young star nursery in warm colours",
-   "body": "Webb's picture of the month, released on 18 December, shows NGC 602, a star cluster in the Small Magellanic Cloud, about 200,000 light-years away. It was taken in mid-infrared light, which shows warm dust and stars still wrapped inside it. Astronomers estimate that about 1,600 Suns' worth of gas has become stars there. One possible new cluster is only about 8 light-years across, and its youngest members are at most half a million years old.",
-   "hook": "Those youngest stars are about as old as early human hearths. What else is 'new' by that clock?",
-   "source": {
-    "name": "ESA/Webb",
-    "url": "https://esawebb.org/images/potm2612a/"
-   },
-   "edition": "2026-12-19-am",
-   "order": 1,
-   "id": "2026-12-19-am-001"
-  },
-  {
-   "topic": "writing",
-   "kind": "poem",
-   "title": "Saturday, the unset alarm",
-   "body": "The alarm is off.\nI wake at the hour anyway,\nlook at it,\nand give it back.",
-   "who": "Original",
-   "edition": "2026-12-19-am",
-   "order": 0,
-   "id": "2026-12-19-am-000"
-  },
-  {
-   "topic": "mind",
-   "kind": "recall",
-   "title": "Quick retrieval: this edition",
-   "body": "Try these without scrolling back:\n1. Which answer from a Bloom filter is certain?\n2. What was Tony Hoare working on when he thought of Quicksort?\n3. Why are the light spots under a tree round?\n4. Where does the rook go first in the Lucena position?\n5. Which lake opens Ponniyin Selvan?",
-   "q": "What did Ilango tell the girl to do in her quiet new house?",
-   "a": "Go home and laugh in every room.",
-   "edition": "2026-12-18-pm",
-   "order": 30,
-   "id": "2026-12-18-pm-030"
-  },
-  {
-   "topic": "writing",
-   "kind": "poem",
-   "title": "Haiku: late scooter",
-   "body": "one scooter goes home —\nthe whole street listens to it,\nthen the street lets go",
-   "who": "Original",
-   "edition": "2026-12-18-pm",
-   "order": 29,
-   "id": "2026-12-18-pm-029"
-  },
-  {
-   "topic": "ai",
-   "kind": "news",
-   "title": "An Australian model built from two others",
-   "body": "Matilda Quokka 1 is a new open reasoning model with 40 billion parameters. Its makers at Maincode, in Australia, didn't start from nothing. They built it from two Qwen models that were already trained. They estimate the base took 240 to 580 times less computing than training from scratch, and report the best average among 13 open models on 24 tests. Those figures are their own for now.",
-   "source": {
-    "name": "The Neuron",
-    "url": "https://www.theneuron.ai/digest/everything-that-happened-in-ai-today-december-18-2026/"
-   },
-   "hook": "What could you make by joining two things you already have?",
-   "edition": "2026-12-18-pm",
-   "order": 28,
-   "id": "2026-12-18-pm-028"
-  },
-  {
-   "topic": "facts",
-   "kind": "fact",
-   "title": "Jackfruit carries a Malayalam name",
-   "body": "The 'jack' in jackfruit isn't a person. Portuguese traders on the Malabar coast heard the Malayalam word chakka and wrote it as jaca, and English turned that into jack. It's the largest fruit that grows on a tree, and big ones can pass 30 kg. Like a pineapple, it's really a crowd: each golden bulb inside grew from its own flower.",
-   "q": "Which language gave English the 'jack' in jackfruit?",
-   "a": "Malayalam, from chakka, by way of Portuguese jaca.",
-   "edition": "2026-12-18-pm",
-   "order": 27,
-   "id": "2026-12-18-pm-027"
-  },
-  {
-   "topic": "craft",
-   "kind": "idea",
-   "title": "Idempotency keys: press twice, pay once",
-   "body": "The app sends 'pay ₹500' and the connection drops. Did it go through? If the app simply tries again, you might pay twice. So it attaches a unique key to the request and reuses that key for every retry. The server stores the key with the result. When it sees the same key again, it returns the saved answer and does nothing new. It's the lift button idea: pressing it again doesn't call a second lift.",
-   "q": "When should a client create a new idempotency key?",
-   "a": "For each new intended action, never for a retry of the same one.",
-   "edition": "2026-12-18-pm",
-   "order": 26,
-   "id": "2026-12-18-pm-026"
-  },
-  {
-   "topic": "writing",
-   "kind": "idea",
-   "title": "Let your ear do the second draft",
-   "body": "Read your paragraph aloud, slowly, to an empty room. You'll trip somewhere. Don't explain the trip away, just mark the place. The eye forgives a tangled sentence because it already knows what you meant, but the breath doesn't. Most stumbles turn out to be one of three things: a sentence carrying two ideas, a word you'd never say, or a rhythm that repeats once too often.",
-   "hook": "Which sentence of yours has never been heard by anyone?",
-   "edition": "2026-12-18-pm",
-   "order": 25,
-   "id": "2026-12-18-pm-025"
-  },
-  {
-   "topic": "mind",
-   "kind": "idea",
-   "title": "The stranger who changed mid-sentence",
-   "body": "In a 1998 study, Daniel Simons and Daniel Levin had someone ask a passer-by for directions. Two people carrying a door walked between them, and behind it a different person took over. About half of the passers-by carried on without noticing. It's called change blindness. We seem to keep the gist of a scene rather than a full recording, and it feels complete because we can always look again.",
-   "q": "What does change blindness suggest about how we hold a scene in mind?",
-   "a": "We keep the gist, not every detail.",
-   "edition": "2026-12-18-pm",
-   "order": 24,
-   "id": "2026-12-18-pm-024"
-  },
-  {
-   "topic": "chess",
-   "kind": "news",
-   "title": "Chess where you can't see everything",
-   "body": "In Fog of War chess, you see only the squares your own pieces can move to. The rest of the board is hidden. Chess.com held eight open qualifying arenas for its championship on 17 December, with one winner from each going through to the finals, set for 11:30 pm IST on the 18th. Each move does two jobs here. It goes somewhere, and it lights up a new patch of the board.",
-   "source": {
-    "name": "Chess.com",
-    "url": "https://www.chess.com/news/view/announcing-chesscom-fog-of-war-championship-2026"
-   },
-   "hook": "Would you make a weaker move just to see more?",
-   "edition": "2026-12-18-pm",
-   "order": 23,
-   "id": "2026-12-18-pm-023"
-  },
-  {
-   "topic": "wisdom",
-   "kind": "quote",
-   "title": "The gentle rain",
-   "body": "The quality of mercy is not strain'd,\nIt droppeth as the gentle rain from heaven\nUpon the place beneath.",
-   "who": "Shakespeare, The Merchant of Venice, Act 4 Scene 1",
-   "edition": "2026-12-18-pm",
-   "order": 22,
-   "id": "2026-12-18-pm-022"
-  },
-  {
-   "topic": "computing",
-   "kind": "fact",
-   "title": "The bug that hid in binary search",
-   "body": "Binary search looks too simple to get wrong. Find the middle, (low + high) / 2, and go left or right. In 2006 Joshua Bloch explained that Java's own version had carried a bug for about nine years. With a huge array, low + high can grow past the largest int and turn negative. The fix is tiny: low + (high - low) / 2, or (low + high) >>> 1. The idea had been right all along. The numbers had edges.",
-   "q": "Why is low + (high - low) / 2 safer?",
-   "a": "It never forms a sum bigger than high, so it can't overflow.",
-   "edition": "2026-12-18-pm",
-   "order": 21,
-   "id": "2026-12-18-pm-021"
-  },
-  {
-   "topic": "adhd",
-   "kind": "tip",
-   "title": "Give the weekend one peg",
-   "body": "A completely open Saturday can feel like fog, and a packed one can feel like work. Try hanging it on a single peg: one small thing at a fixed time, such as a walk at five or coffee with a book at ten. Everything else may drift around it. Time is easier to feel when there's one landmark in it, and if the peg falls out, nothing else falls with it.",
-   "edition": "2026-12-18-pm",
-   "order": 20,
-   "id": "2026-12-18-pm-020"
-  },
-  {
-   "topic": "space",
-   "kind": "fact",
-   "title": "Next week's Moon: past the Pleiades, then very close",
-   "body": "On Monday evening, the bright Moon will be near the Pleiades, the small misty cluster in Taurus. Binoculars will help, because moonlight drowns the fainter stars. Full Moon comes at 6:58 am IST on Thursday, 24 December, so Wednesday night is a good time to look. It's the closest full Moon of 2026. Your eye may not notice the extra size, but it's a pleasant thing to know while looking up.",
-   "source": {
-    "name": "EarthSky",
-    "url": "https://earthsky.org/astronomy-essentials/visible-planets-tonight-mars-jupiter-venus-saturn-mercury/"
-   },
-   "hook": "Why would the Moon's distance change at all?",
-   "edition": "2026-12-18-pm",
-   "order": 19,
-   "id": "2026-12-18-pm-019"
-  },
-  {
-   "topic": "ai",
-   "kind": "news",
-   "title": "Ask in Arabic, and it listens in Arabic",
-   "body": "Nvidia tried a speech model on Arabic recordings with one small change: the instruction was written in Arabic instead of English. The word error rate dropped by 11.28 percentage points. With English instructions, 2,317 of 6,189 clips came back in some other script, including one in Tamil. With Arabic ones, only 422 did. It's one model and one test set, but the language of the request was clearly a clue.",
-   "source": {
-    "name": "Daily AI Report",
-    "url": "https://dailyai.report/archive/2026-12-18"
-   },
-   "q": "What was the only thing changed between the two tests?",
-   "a": "The language of the instruction.",
-   "edition": "2026-12-18-pm",
-   "order": 18,
-   "id": "2026-12-18-pm-018"
-  },
-  {
-   "topic": "history",
-   "kind": "fact",
-   "title": "The same little cubes, from city to city",
-   "body": "The Indus cities weighed things with small, polished stone cubes, many made of banded chert. The smaller ones double as they go: 1, 2, 4, 8, 16, 32, 64. The common '16' weighs about 13.7 grams. What's striking is how closely weights from distant towns agree. We can't yet read what those people wrote, but we know they had settled on what 'the same amount' meant.",
-   "q": "What pattern do the smaller Indus weights follow?",
-   "a": "Doubling: 1, 2, 4, 8, 16 and so on.",
-   "edition": "2026-12-18-pm",
-   "order": 17,
-   "id": "2026-12-18-pm-017"
-  },
-  {
-   "topic": "craft",
-   "kind": "idea",
-   "title": "Java 21: threads light enough to waste",
-   "body": "A classic Java thread is tied to an operating-system thread, so a few thousand are expensive. A virtual thread is managed by the JVM. When it waits on a network call, it steps off its carrier thread and something else climbs on. So you can give each request its own thread and write plain, blocking code:\n\nExecutors.newVirtualThreadPerTaskExecutor()\n\nThey don't make calculations faster. They make waiting cheap.",
-   "q": "Which kind of work gains most from virtual threads?",
-   "a": "Work that mostly waits, such as network or database calls. CPU-heavy work doesn't gain.",
-   "edition": "2026-12-18-pm",
-   "order": 16,
-   "id": "2026-12-18-pm-016"
-  },
-  {
-   "topic": "facts",
-   "kind": "fact",
-   "title": "Cicadas that count in primes",
-   "body": "In eastern North America, some cicadas live underground for 13 or 17 years, then come up together by the million. Both numbers are prime. One idea is that a prime cycle rarely lines up with the shorter cycles of predators. Another is that it keeps different broods from mixing. Nobody is certain. What's clear is that a small insect is keeping time in the dark, probably by the yearly rise of sap in tree roots.",
-   "hook": "How would you count to seventeen if you never saw a calendar?",
-   "edition": "2026-12-18-pm",
-   "order": 15,
-   "id": "2026-12-18-pm-015"
-  },
-  {
-   "topic": "ai",
-   "kind": "idea",
-   "title": "The context window is a desk, not a library",
-   "body": "A model can use only two things: what training left in its weights, and what is on its desk right now. The desk is the context window. Every file, message and tool result takes up room, and the page you need can get lost under the rest. So giving an agent more isn't always kinder. Put out the three pages that matter, and tell it which shelf holds the others.",
-   "q": "What two places can a model's knowledge come from while it answers?",
-   "a": "Its trained weights, and whatever is in the context window.",
-   "edition": "2026-12-18-pm",
-   "order": 14,
-   "id": "2026-12-18-pm-014"
-  },
-  {
-   "topic": "chess",
-   "kind": "idea",
-   "title": "The Lucena position: build a bridge",
-   "body": "You have a rook and a pawn one step from queening. Your king stands on the queening square, and the enemy king is cut off to one side. But if your king steps out, checks chase it. The answer is to bring your rook to the fourth rank first. Then walk the king out, and when the checks come, drop the rook in between as a shield. Your pawn goes through. It's called building a bridge, and rook endings are full of roads that lead to it.",
-   "q": "In the Lucena position, what is the rook on the fourth rank for?",
-   "a": "To block the checks later, so the king has shelter and the pawn can queen.",
-   "edition": "2026-12-18-pm",
-   "order": 13,
-   "id": "2026-12-18-pm-013"
-  },
-  {
-   "topic": "writing",
-   "kind": "story",
-   "title": "The shop that repaired echoes",
-   "body": "People brought Ilango their echoes in tins. A well had stopped answering. A stairwell had begun to mumble. He would open the lid, listen, and tighten something nobody could see. One evening a girl brought an empty tin. 'It's our new house,' she said. 'It doesn't say anything back.' He thought about it, then handed her the tin unopened. 'Nothing's broken. Go home and laugh in every room. It's only shy.'",
-   "who": "Original",
-   "edition": "2026-12-18-pm",
-   "order": 12,
-   "id": "2026-12-18-pm-012"
-  },
-  {
-   "topic": "space",
-   "kind": "fact",
-   "title": "The day itself is a little longer now",
-   "body": "Near the December solstice, the time from one noon to the next runs about half a minute over 24 hours, everywhere on Earth. Here's why: Earth moves along its orbit while it spins, so it must turn slightly extra to face the Sun again. In December it's near its closest point to the Sun and moving faster, and the Sun's slanted path adds more. This year's solstice falls at 2:20 am IST on Tuesday, 22 December.",
-   "source": {
-    "name": "EarthSky",
-    "url": "https://earthsky.org/astronomy-essentials/longest-days-of-year-accompany-the-december-solstice/"
-   },
-   "q": "Why must Earth turn a bit more than one full spin between two noons?",
-   "a": "It has moved along its orbit in the meantime, so the Sun's direction has shifted.",
-   "edition": "2026-12-18-pm",
-   "order": 11,
-   "id": "2026-12-18-pm-011"
   }
  ]
 }
